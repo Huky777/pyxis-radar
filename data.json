@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-11T20:27:15.951Z",
+  "updatedAt": "2026-12-11T22:03:25.722Z",
   "sources": {
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "HTTP 404"
+      "error": "fetch failed"
     },
     "gnews": {
       "ok": true,
-      "count": 10
+      "count": 11
     },
     "reddit": {
       "ok": false,
@@ -23,26 +23,26 @@
   "events": [
     {
       "id": "GNEWS-5",
-      "date": "2026-12-11T18:21:00.000Z",
+      "date": "2026-12-11T14:02:11.000Z",
       "lat": 39.047,
       "lng": -77.037,
       "region": "NA",
       "domain": "air",
       "state": 2,
-      "sources": 12,
+      "sources": 14,
       "channels": "Google News RSS • Mastodon (@greatawakeningreport)",
       "location": "Mid-Atlantic, USA",
-      "title": "Pentagon releases new batch of UFO files, including unexplained sighting reported this year - TriYakNews.com",
-      "summary": "Pentagon releases new batch of UFO files, including unexplained sighting reported this year - TriYakNews.com",
+      "title": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
+      "summary": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
       "links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdTBhZE5YOTdSQ2pBS0N3UmhuYlltVHJaZjFBYWJURTFMUXJXM3h0UmlITlk0OFoyRGJpWE9ERzZDeUlHN1NHV2VSR0x0QVNldWxMNDI4LUY1dXUwNURDT3E0cE9HZUpMVGhOUWp6NkktQXA0N2FCRmxzanl4cXRMNWZfS3FLbExUVFYtRE9XdXYtbFBoR1ZfNFowYThveFBkVkdaalUzcUNfWnBtR2dZQXBfYkZxOGZfWE13bEJqRk9fUmNMY3pkSmpvdlFUdld5NTNGd1Q4cGx5VzlXTXc1R3RrXzJ2U0EzLXRZUE9PSUZDSXY4SWl5RHd6QXlNT3M5S1E?oc=5",
-          "title": "Pentagon releases new batch of UFO files, including unexplained sighting reporte",
-          "source": "Google News"
-        },
         {
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWJGUlJUQnRQZW5rUFFuajZNQ2FpOGlSWE5jWXRxZmtTeXNTaVVWdlBWZFVrWE8xM1ppemF2YldBRnNZWmRjMVNtQlJudktPbmJIdEpkN0lITW5ZQ1l6TWRVc0I5aG5IcDZXWEYtV2tJX055aU9lLWZvMzZLMnYyVEthQQ?oc=5",
           "title": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
+          "source": "Google News"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdTBhZE5YOTdSQ2pBS0N3UmhuYlltVHJaZjFBYWJURTFMUXJXM3h0UmlITlk0OFoyRGJpWE9ERzZDeUlHN1NHV2VSR0x0QVNldWxMNDI4LUY1dXUwNURDT3E0cE9HZUpMVGhOUWp6NkktQXA0N2FCRmxzanl4cXRMNWZfS3FLbExUVFYtRE9XdXYtbFBoR1ZfNFowYThveFBkVkdaalUzcUNfWnBtR2dZQXBfYkZxOGZfWE13bEJqRk9fUmNMY3pkSmpvdlFUdld5NTNGd1Q4cGx5VzlXTXc1R3RrXzJ2U0EzLXRZUE9PSUZDSXY4SWl5RHd6QXlNT3M5S1E?oc=5",
+          "title": "Pentagon releases new batch of UFO files, including unexplained sighting reporte",
           "source": "Google News"
         },
         {
@@ -56,23 +56,23 @@
           "source": "Google News"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTXRMbTNBeFhqVTVRRzI1N2hVWmpOcktPek5tT3M3ZXpzWE1UNHZtRS1kUXJqS2V3VEZKb2YwR19vTDFSUDljYzFudTNVbmFDZ1VPb19mY2ZJd3lHaE9qZXBpam9QNTVXVS16RXg2Qm4tb1NHVXFpa3RXMm9TVHE2c3hLN1dMVmFVUmM4WS1B?oc=5",
-          "title": "Pentagon Releases Ninth Batch of Declassified UFO Files, Including a 1952 Newpor",
-          "source": "Google News"
-        },
-        {
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVHZ1WnpMcVB5THBIbk5RUHFEQm9vQkF6d0VETjY3SFhUOUdjc01PZ09SVjBFaTduZ0tpM1BLTkhjSVJibF9oV0RQWW45emZ1VllveXM3ZEFPMzE3NnFQRkdrUXpoWlkzNjIxNFZpUEtGNTY1WmUxd3lsTzg1c3ExanpDSnY?oc=5",
           "title": "Pentagon releases ninth batch of UFO files - Operativ Məlumat Mərkəzi",
           "source": "Google News"
         },
         {
-          "url": "https://mastodon.social/@greatawakeningreport/117769340077324805",
-          "title": "Mastodon — @greatawakeningreport",
-          "source": "Mastodon"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTXRMbTNBeFhqVTVRRzI1N2hVWmpOcktPek5tT3M3ZXpzWE1UNHZtRS1kUXJqS2V3VEZKb2YwR19vTDFSUDljYzFudTNVbmFDZ1VPb19mY2ZJd3lHaE9qZXBpam9QNTVXVS16RXg2Qm4tb1NHVXFpa3RXMm9TVHE2c3hLN1dMVmFVUmM4WS1B?oc=5",
+          "title": "Pentagon Releases Ninth Batch of Declassified UFO Files, Including a 1952 Newpor",
+          "source": "Google News"
         },
         {
-          "url": "https://mastodon.social/@aliens_isr/117769019080266298",
-          "title": "Mastodon — @aliens_isr",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZllWV3prVFF6WVJoVU5DZnhYMmRBb0FYU25UcWVhNkVwelBETzhuUTV3WlFXM0ljM29uUm0xQnVJM1gzMU96SDNmMXZhb1RSeXJXVmVVSkhPMUdFQ05CaWszR3VaSDNHOVZLaEVKQWFnck9rSEVoMjhPQXhYd3loRURFT0JfY21mM1E?oc=5",
+          "title": "Pentagon Releases Ninth Batch of UFO Files - Coast to Coast AM",
+          "source": "Google News"
+        },
+        {
+          "url": "https://mastodon.social/@greatawakeningreport/117769340077324805",
+          "title": "Mastodon — @greatawakeningreport",
           "source": "Mastodon"
         }
       ],
@@ -84,10 +84,10 @@
       }
     },
     {
-      "id": "GNEWS-33",
+      "id": "GNEWS-34",
       "date": "2026-12-09T17:06:38.000Z",
-      "lat": 35.676,
-      "lng": 139.58,
+      "lat": 35.746,
+      "lng": 139.79,
       "region": "APAC",
       "domain": "air",
       "state": 1,
@@ -111,10 +111,10 @@
       }
     },
     {
-      "id": "GNEWS-32",
+      "id": "GNEWS-31",
       "date": "2026-12-09T15:33:08.000Z",
-      "lat": 51.437,
-      "lng": -0.057999999999999996,
+      "lat": 51.367,
+      "lng": -0.268,
       "region": "EU",
       "domain": "air",
       "state": 2,
@@ -133,33 +133,6 @@
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQTVBNWpISjkwenV6Wjdoa1VxaTQ1TnFzSmxWTUVHMVNRYk9yU3ktQXFaNHBxRGo2WkVERkgtSGV6Y2gwVU9kczBscDJrVkZpeENHZEhHS1I0NTNPRnJYTUFibTk0cXc2Y3FJS2hkQ0huWUJTdnBxV1BJenNleW05Z3FiY2dFUG5rOU1aZ0IyWnIzSmJlYnl3RWNTRzE?oc=5",
           "title": "Christian Leaders Cite Bible Prophecy and Warn UFO Disclosures Signal 'Spiritual",
           "source": "Google News"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      }
-    },
-    {
-      "id": "MAST-17",
-      "date": "2026-12-09T15:07:03.000Z",
-      "lat": 38.827,
-      "lng": -76.95700000000001,
-      "region": "NA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "Mastodon (@x@niwego.com)",
-      "location": "Mid-Atlantic, USA",
-      "title": "Pentagon Taps Casepoint Software for UAP Records Review The U.S. Department of War has awarded C…",
-      "summary": "Pentagon Taps Casepoint Software for UAP Records Review The U.S. Department of War has awarded Casepoint a five-year contract worth up to $4.9 million for the software AARO uses to process, review and prepare UAP records for release. The award was announced on Dec. 8. DefenseScoo",
-      "links": [
-        {
-          "url": "https://niwego.com/display/a081e5c3-206b-196e-9740-2a7654111242",
-          "title": "Mastodon — @x@niwego.com",
-          "source": "Mastodon"
         }
       ],
       "checks": {
