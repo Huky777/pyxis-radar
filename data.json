@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T18:22:44.447Z",
+  "updatedAt": "2026-12-11T20:27:15.951Z",
   "sources": {
     "gdelt": {
       "ok": false,
@@ -17,37 +17,32 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 7
+      "count": 8
     }
   },
   "events": [
     {
-      "id": "GNEWS-4",
-      "date": "2026-12-11T14:02:11.000Z",
-      "lat": 38.977,
-      "lng": -76.897,
+      "id": "GNEWS-5",
+      "date": "2026-12-11T18:21:00.000Z",
+      "lat": 39.047,
+      "lng": -77.037,
       "region": "NA",
       "domain": "air",
       "state": 2,
       "sources": 12,
-      "channels": "Google News RSS • Mastodon (@aliens_isr)",
+      "channels": "Google News RSS • Mastodon (@greatawakeningreport)",
       "location": "Mid-Atlantic, USA",
-      "title": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
-      "summary": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
+      "title": "Pentagon releases new batch of UFO files, including unexplained sighting reported this year - TriYakNews.com",
+      "summary": "Pentagon releases new batch of UFO files, including unexplained sighting reported this year - TriYakNews.com",
       "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdTBhZE5YOTdSQ2pBS0N3UmhuYlltVHJaZjFBYWJURTFMUXJXM3h0UmlITlk0OFoyRGJpWE9ERzZDeUlHN1NHV2VSR0x0QVNldWxMNDI4LUY1dXUwNURDT3E0cE9HZUpMVGhOUWp6NkktQXA0N2FCRmxzanl4cXRMNWZfS3FLbExUVFYtRE9XdXYtbFBoR1ZfNFowYThveFBkVkdaalUzcUNfWnBtR2dZQXBfYkZxOGZfWE13bEJqRk9fUmNMY3pkSmpvdlFUdld5NTNGd1Q4cGx5VzlXTXc1R3RrXzJ2U0EzLXRZUE9PSUZDSXY4SWl5RHd6QXlNT3M5S1E?oc=5",
+          "title": "Pentagon releases new batch of UFO files, including unexplained sighting reporte",
+          "source": "Google News"
+        },
         {
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWJGUlJUQnRQZW5rUFFuajZNQ2FpOGlSWE5jWXRxZmtTeXNTaVVWdlBWZFVrWE8xM1ppemF2YldBRnNZWmRjMVNtQlJudktPbmJIdEpkN0lITW5ZQ1l6TWRVc0I5aG5IcDZXWEYtV2tJX055aU9lLWZvMzZLMnYyVEthQQ?oc=5",
           "title": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
-          "source": "Google News"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR3lZTEthU0ozOVd2TGd2YjJuUkZIMHlPQ2puU0pBZENjNmZBaW5GTGx6TndBdld4RHRvUTRkUHJySmRvSVU5TWZ3Q2xvbTFmZ1dyTjhLQmlHejhPTnNFWV9YSExsMGNfdXZpM0NUZDVsS3Q5ZDJJY1BzQ3lVSFVKRTBsbVhZejZwc29LaDJ0eGx5MkRfRTVYSm9jbldqd0t0dmpMdnp0S29DOVRab0tiOUk2clNzTmstYm1zQw?oc=5",
-          "title": "Pentagon drops 81 UAP files in ninth PURSUE release, including 1952 DC flap audi",
-          "source": "Google News"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WZTk2Z2IwTmV6OUk3UmVSemNHakpRY1kzUDhwa0lURGRWeEZxeTNYeHE3al9lckllMVpqQ0U4a2xjeWUxTlN2N1VmNU1CdlhmcXc?oc=5",
-          "title": "Pentagon scrambled to contain unexplained UFO sightings: declassified docs - Alt",
           "source": "Google News"
         },
         {
@@ -56,8 +51,8 @@
           "source": "Google News"
         },
         {
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVHZ1WnpMcVB5THBIbk5RUHFEQm9vQkF6d0VETjY3SFhUOUdjc01PZ09SVjBFaTduZ0tpM1BLTkhjSVJibF9oV0RQWW45emZ1VllveXM3ZEFPMzE3NnFQRkdrUXpoWlkzNjIxNFZpUEtGNTY1WmUxd3lsTzg1c3ExanpDSnY?oc=5",
-          "title": "Pentagon releases ninth batch of UFO files - Operativ Məlumat Mərkəzi",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WZTk2Z2IwTmV6OUk3UmVSemNHakpRY1kzUDhwa0lURGRWeEZxeTNYeHE3al9lckllMVpqQ0U4a2xjeWUxTlN2N1VmNU1CdlhmcXc?oc=5",
+          "title": "Pentagon scrambled to contain unexplained UFO sightings: declassified docs - Alt",
           "source": "Google News"
         },
         {
@@ -66,12 +61,17 @@
           "source": "Google News"
         },
         {
-          "url": "https://mastodon.social/@aliens_isr/117769019080266298",
-          "title": "Mastodon — @aliens_isr",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVHZ1WnpMcVB5THBIbk5RUHFEQm9vQkF6d0VETjY3SFhUOUdjc01PZ09SVjBFaTduZ0tpM1BLTkhjSVJibF9oV0RQWW45emZ1VllveXM3ZEFPMzE3NnFQRkdrUXpoWlkzNjIxNFZpUEtGNTY1WmUxd3lsTzg1c3ExanpDSnY?oc=5",
+          "title": "Pentagon releases ninth batch of UFO files - Operativ Məlumat Mərkəzi",
+          "source": "Google News"
+        },
+        {
+          "url": "https://mastodon.social/@greatawakeningreport/117769340077324805",
+          "title": "Mastodon — @greatawakeningreport",
           "source": "Mastodon"
         },
         {
-          "url": "https://mastodon.social/@aliens_isr/117768625540798387",
+          "url": "https://mastodon.social/@aliens_isr/117769019080266298",
           "title": "Mastodon — @aliens_isr",
           "source": "Mastodon"
         }
@@ -84,10 +84,10 @@
       }
     },
     {
-      "id": "GNEWS-35",
+      "id": "GNEWS-33",
       "date": "2026-12-09T17:06:38.000Z",
-      "lat": 35.816,
-      "lng": 139.65,
+      "lat": 35.676,
+      "lng": 139.58,
       "region": "APAC",
       "domain": "air",
       "state": 1,
@@ -111,10 +111,10 @@
       }
     },
     {
-      "id": "GNEWS-30",
+      "id": "GNEWS-32",
       "date": "2026-12-09T15:33:08.000Z",
-      "lat": 51.647,
-      "lng": -0.128,
+      "lat": 51.437,
+      "lng": -0.057999999999999996,
       "region": "EU",
       "domain": "air",
       "state": 2,
@@ -143,10 +143,37 @@
       }
     },
     {
-      "id": "MAST-23",
+      "id": "MAST-17",
+      "date": "2026-12-09T15:07:03.000Z",
+      "lat": 38.827,
+      "lng": -76.95700000000001,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "Mastodon (@x@niwego.com)",
+      "location": "Mid-Atlantic, USA",
+      "title": "Pentagon Taps Casepoint Software for UAP Records Review The U.S. Department of War has awarded C…",
+      "summary": "Pentagon Taps Casepoint Software for UAP Records Review The U.S. Department of War has awarded Casepoint a five-year contract worth up to $4.9 million for the software AARO uses to process, review and prepare UAP records for release. The award was announced on Dec. 8. DefenseScoo",
+      "links": [
+        {
+          "url": "https://niwego.com/display/a081e5c3-206b-196e-9740-2a7654111242",
+          "title": "Mastodon — @x@niwego.com",
+          "source": "Mastodon"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      }
+    },
+    {
+      "id": "MAST-25",
       "date": "2026-12-07T17:51:52.000Z",
-      "lat": 36.169,
-      "lng": -115.219,
+      "lat": 36.32899999999999,
+      "lng": -115.139,
       "region": "NA",
       "domain": "sea",
       "state": 0,
@@ -170,10 +197,10 @@
       }
     },
     {
-      "id": "GNEWS-10",
+      "id": "GNEWS-12",
       "date": "2026-12-06T11:03:00.000Z",
-      "lat": 42.018,
-      "lng": -87.63,
+      "lat": 41.808,
+      "lng": -87.56,
       "region": "NA",
       "domain": "air",
       "state": 1,
