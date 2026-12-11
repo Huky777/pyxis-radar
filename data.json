@@ -1,0 +1,222 @@
+{
+  "updatedAt": "2026-12-11T16:03:47.671Z",
+  "sources": {
+    "gdelt": {
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 404"
+    },
+    "gnews": {
+      "ok": true,
+      "count": 8
+    },
+    "reddit": {
+      "ok": false,
+      "count": 0,
+      "error": "HTTP 403"
+    },
+    "mastodon": {
+      "ok": true,
+      "count": 5
+    }
+  },
+  "events": [
+    {
+      "id": "GNEWS-3",
+      "date": "2026-12-11T08:44:30.000Z",
+      "lat": 38.907,
+      "lng": -77.107,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 7,
+      "channels": "Google News RSS • Mastodon (@aliens_isr)",
+      "location": "Mid-Atlantic, USA",
+      "title": "Pentagon releases 41 new UFO files with sightings from around the world; see images & videos here - Starlust.o",
+      "summary": "Pentagon releases 41 new UFO files with sightings from around the world; see images & videos here - Starlust.org",
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaklIUWVsQWdIUTdJSm0zRnNJMjRyR24xSHFXQ2U4ektlWDhzZFc3dnotY1VpcG9LX19ZdDdOY2RkVm5VMUF2bWJGWUk4YXExUER0a3FEZWJSTTYtT3l1MUVfTlFOX3ZLRmtqOHdxcEdpUmlFMzN0YXpYSlVFTW90ZGU4bkZoUTVoaHBWeXBsRFN2TURrRE1Yd0dpVHlOTk1oV3FtR0xKdEFLOU5fSGN2aTh0RWZZRXc?oc=5",
+          "title": "Pentagon releases 41 new UFO files with sightings from around the world; see ima",
+          "source": "Google News"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWJGUlJUQnRQZW5rUFFuajZNQ2FpOGlSWE5jWXRxZmtTeXNTaVVWdlBWZFVrWE8xM1ppemF2YldBRnNZWmRjMVNtQlJudktPbmJIdEpkN0lITW5ZQ1l6TWRVc0I5aG5IcDZXWEYtV2tJX055aU9lLWZvMzZLMnYyVEthQQ?oc=5",
+          "title": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
+          "source": "Google News"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR3lZTEthU0ozOVd2TGd2YjJuUkZIMHlPQ2puU0pBZENjNmZBaW5GTGx6TndBdld4RHRvUTRkUHJySmRvSVU5TWZ3Q2xvbTFmZ1dyTjhLQmlHejhPTnNFWV9YSExsMGNfdXZpM0NUZDVsS3Q5ZDJJY1BzQ3lVSFVKRTBsbVhZejZwc29LaDJ0eGx5MkRfRTVYSm9jbldqd0t0dmpMdnp0S29DOVRab0tiOUk2clNzTmstYm1zQw?oc=5",
+          "title": "Pentagon drops 81 UAP files in ninth PURSUE release, including 1952 DC flap audi",
+          "source": "Google News"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTXRMbTNBeFhqVTVRRzI1N2hVWmpOcktPek5tT3M3ZXpzWE1UNHZtRS1kUXJqS2V3VEZKb2YwR19vTDFSUDljYzFudTNVbmFDZ1VPb19mY2ZJd3lHaE9qZXBpam9QNTVXVS16RXg2Qm4tb1NHVXFpa3RXMm9TVHE2c3hLN1dMVmFVUmM4WS1B?oc=5",
+          "title": "Pentagon Releases Ninth Batch of Declassified UFO Files, Including a 1952 Newpor",
+          "source": "Google News"
+        },
+        {
+          "url": "https://mastodon.social/@aliens_isr/117768271327347710",
+          "title": "Mastodon — @aliens_isr",
+          "source": "Mastodon"
+        },
+        {
+          "url": "https://mastodon.social/@aliens_isr/117767905159765965",
+          "title": "Mastodon — @aliens_isr",
+          "source": "Mastodon"
+        },
+        {
+          "url": "https://niwego.com/display/a081e5c3-206b-196e-9740-2a7654111242",
+          "title": "Mastodon — @x@niwego.com",
+          "source": "Mastodon"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      }
+    },
+    {
+      "id": "GNEWS-32",
+      "date": "2026-12-09T17:06:38.000Z",
+      "lat": 35.606,
+      "lng": 139.72,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "Google News RSS",
+      "location": "Japan",
+      "title": "Daylight sighting over Yokohama: a loose cluster of glowing orbs hovering above power lines with no engine noi",
+      "summary": "Daylight sighting over Yokohama: a loose cluster of glowing orbs hovering above power lines with no engine noise. UFO or a mundane explanation? Debates ignite. 🛸 #UFO #Yokohama #Japan #UnexplainedPhenomena #Mystery - NewsBreak: Local News & Alerts",
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxQR2c4TDZYM0pNcW1wR242M2tYbExYSGtTVFNabU1zUURlMUZUbzdWWmQ5X25mR2ZTdUF5dy1GTmYxVHpaN3phNlFkUHJXbXRzNFhCRDdNUlowSHNodFFsSTJqSXpzbTU4cU11MGVHSVR4T0FQaURBUnlBMnRocXlTZEkxRU44c2c2bllqZGZpZThtanUzcWxiRzhVeGVXcjN6OXlaOVFUanZjUW13dkNySmw2bjZYclpBX3VQMW9KbWZRZTZKVnI4TzV3VDduZnFrOF9rSzNqakpJT04zWWxsNlJQYk9hTHd3U0Y0anZKcUdFSUV2R1dzMDFtUUxvbjV6b3BOX1p2LVdqbXFvT1NOSWRLSFhtQktkcTFKbE5GYUZsbVBrOTBBMzJ4bGNySFNkT1pXNnpZbG5aQ09xdkdndGFlYkV1TnpzcDRWaWFPenpXZUpVZnlaMUdMNEpLNlI3RFlCaWxieFFndFVYT2NSOW1XS1pLRHpSbTRFbkt2YjI?oc=5",
+          "title": "Daylight sighting over Yokohama: a loose cluster of glowing orbs hovering above ",
+          "source": "Google News"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      }
+    },
+    {
+      "id": "GNEWS-28",
+      "date": "2026-12-09T15:33:08.000Z",
+      "lat": 51.507,
+      "lng": -0.198,
+      "region": "EU",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "Google News RSS",
+      "location": "United Kingdom",
+      "title": "Former US UFO Official Jay Stratton Says Missing NDAs Convinced Him Nuclear Site Black Triangle 'Wasn't Ours' ",
+      "summary": "Former US UFO Official Jay Stratton Says Missing NDAs Convinced Him Nuclear Site Black Triangle 'Wasn't Ours' - International Business Times UK",
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNXpXb0dmbFZPdmptSGxPQS1md3ZueTB3cnVWUTZzQmdSZ2p0eVZLMzl5SXFJUFlyYURfVVpjTnJlS2Q4ZlFGQkxHXzZ1UFJ5WTZBbjJYcTd4UGdFeGhhUF9VZXd4V1NSVk5nb3ltU1VHalpEckN3S0lTLXVNTTZNTnQ0ci0?oc=5",
+          "title": "Former US UFO Official Jay Stratton Says Missing NDAs Convinced Him Nuclear Site",
+          "source": "Google News"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQTVBNWpISjkwenV6Wjdoa1VxaTQ1TnFzSmxWTUVHMVNRYk9yU3ktQXFaNHBxRGo2WkVERkgtSGV6Y2gwVU9kczBscDJrVkZpeENHZEhHS1I0NTNPRnJYTUFibTk0cXc2Y3FJS2hkQ0huWUJTdnBxV1BJenNleW05Z3FiY2dFUG5rOU1aZ0IyWnIzSmJlYnl3RWNTRzE?oc=5",
+          "title": "Christian Leaders Cite Bible Prophecy and Warn UFO Disclosures Signal 'Spiritual",
+          "source": "Google News"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      }
+    },
+    {
+      "id": "MAST-20",
+      "date": "2026-12-07T17:51:52.000Z",
+      "lat": 36.32899999999999,
+      "lng": -115.139,
+      "region": "NA",
+      "domain": "sea",
+      "state": 0,
+      "sources": 1,
+      "channels": "Mastodon (@x@niwego.com)",
+      "location": "Nevada, USA",
+      "title": "Avi Loeb says black triangles may be secret aircraft Avi Loeb says a share of the black triangle…",
+      "summary": "Avi Loeb says black triangles may be secret aircraft Avi Loeb says a share of the black triangle reports that have circulated for decades are classified American aircraft. Loeb directs Harvard's Galileo Project and now chairs a White House-appointed scientific council on UFOs. He",
+      "links": [
+        {
+          "url": "https://niwego.com/display/a081e5c3-396b-16f2-3815-d12492004530",
+          "title": "Mastodon — @x@niwego.com",
+          "source": "Mastodon"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "TEXT: aircraft"
+      }
+    },
+    {
+      "id": "MAST-29",
+      "date": "2026-12-06T11:44:51.000Z",
+      "lat": 34.132,
+      "lng": -118.084,
+      "region": "NA",
+      "domain": "sea",
+      "state": 1,
+      "sources": 1,
+      "channels": "Mastodon (@x@niwego.com)",
+      "location": "California, USA",
+      "title": "Congressman presses for records on alleged UAP materials A Missouri congressman says the UAP mat…",
+      "summary": "Congressman presses for records on alleged UAP materials A Missouri congressman says the UAP material briefings he received were detailed enough to justify an investigation. Eric Burlison wants records preserved on two items: a small, white egg-shaped object said to have been exa",
+      "links": [
+        {
+          "url": "https://niwego.com/display/a081e5c3-136b-154a-b3d5-e10611080882",
+          "title": "Mastodon — @x@niwego.com",
+          "source": "Mastodon"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      }
+    },
+    {
+      "id": "GNEWS-9",
+      "date": "2026-12-06T11:03:00.000Z",
+      "lat": 41.948,
+      "lng": -87.49,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "Google News RSS",
+      "location": "Midwest, USA",
+      "title": "ICE shouldn't have a heat ray | Letters - Detroit Free Press",
+      "summary": "ICE shouldn't have a heat ray | Letters - Detroit Free Press",
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS216R2xMdFhyQjFaeDlERVV0ajRVendNQ0JfNVBZUWYzN3ZCTkg2c01aVXkzaEFnWkJFYkhiYWg1UFlBOEQ2NUk2RDFUWHVqRE45MllZR2tabURCR1NBQ1RtMHA5SDRrYU15Q3hpYy16cVBLYkcxNnYzbTNBdVMtRlVULXRZSVVHd0E2bF9GVm5yMG9XU0NseEdIMTZzQnRXQm1r?oc=5",
+          "title": "ICE shouldn't have a heat ray | Letters - Detroit Free Press",
+          "source": "Google News"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      }
+    }
+  ]
+}
