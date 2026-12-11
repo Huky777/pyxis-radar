@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-11T16:03:47.671Z",
+  "updatedAt": "2026-12-11T16:05:27.532Z",
   "sources": {
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "HTTP 404"
+      "error": "fetch failed"
     },
     "gnews": {
       "ok": true,
-      "count": 8
+      "count": 9
     },
     "reddit": {
       "ok": false,
@@ -29,7 +29,7 @@
       "region": "NA",
       "domain": "air",
       "state": 2,
-      "sources": 7,
+      "sources": 8,
       "channels": "Google News RSS • Mastodon (@aliens_isr)",
       "location": "Mid-Atlantic, USA",
       "title": "Pentagon releases 41 new UFO files with sightings from around the world; see images & videos here - Starlust.o",
@@ -48,6 +48,11 @@
         {
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR3lZTEthU0ozOVd2TGd2YjJuUkZIMHlPQ2puU0pBZENjNmZBaW5GTGx6TndBdld4RHRvUTRkUHJySmRvSVU5TWZ3Q2xvbTFmZ1dyTjhLQmlHejhPTnNFWV9YSExsMGNfdXZpM0NUZDVsS3Q5ZDJJY1BzQ3lVSFVKRTBsbVhZejZwc29LaDJ0eGx5MkRfRTVYSm9jbldqd0t0dmpMdnp0S29DOVRab0tiOUk2clNzTmstYm1zQw?oc=5",
           "title": "Pentagon drops 81 UAP files in ninth PURSUE release, including 1952 DC flap audi",
+          "source": "Google News"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVHZ1WnpMcVB5THBIbk5RUHFEQm9vQkF6d0VETjY3SFhUOUdjc01PZ09SVjBFaTduZ0tpM1BLTkhjSVJibF9oV0RQWW45emZ1VllveXM3ZEFPMzE3NnFQRkdrUXpoWlkzNjIxNFZpUEtGNTY1WmUxd3lsTzg1c3ExanpDSnY?oc=5",
+          "title": "Pentagon releases ninth batch of UFO files - Operativ Məlumat Mərkəzi",
           "source": "Google News"
         },
         {
@@ -106,10 +111,10 @@
       }
     },
     {
-      "id": "GNEWS-28",
+      "id": "GNEWS-27",
       "date": "2026-12-09T15:33:08.000Z",
-      "lat": 51.507,
-      "lng": -0.198,
+      "lat": 51.437,
+      "lng": -0.057999999999999996,
       "region": "EU",
       "domain": "air",
       "state": 2,
