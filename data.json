@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-11T16:05:27.532Z",
+  "updatedAt": "2026-12-11T18:22:44.447Z",
   "sources": {
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "fetch failed"
+      "error": "HTTP 404"
     },
     "gnews": {
       "ok": true,
-      "count": 9
+      "count": 10
     },
     "reddit": {
       "ok": false,
@@ -17,29 +17,24 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 5
+      "count": 7
     }
   },
   "events": [
     {
-      "id": "GNEWS-3",
-      "date": "2026-12-11T08:44:30.000Z",
-      "lat": 38.907,
-      "lng": -77.107,
+      "id": "GNEWS-4",
+      "date": "2026-12-11T14:02:11.000Z",
+      "lat": 38.977,
+      "lng": -76.897,
       "region": "NA",
       "domain": "air",
       "state": 2,
-      "sources": 8,
+      "sources": 12,
       "channels": "Google News RSS • Mastodon (@aliens_isr)",
       "location": "Mid-Atlantic, USA",
-      "title": "Pentagon releases 41 new UFO files with sightings from around the world; see images & videos here - Starlust.o",
-      "summary": "Pentagon releases 41 new UFO files with sightings from around the world; see images & videos here - Starlust.org",
+      "title": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
+      "summary": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
       "links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaklIUWVsQWdIUTdJSm0zRnNJMjRyR24xSHFXQ2U4ektlWDhzZFc3dnotY1VpcG9LX19ZdDdOY2RkVm5VMUF2bWJGWUk4YXExUER0a3FEZWJSTTYtT3l1MUVfTlFOX3ZLRmtqOHdxcEdpUmlFMzN0YXpYSlVFTW90ZGU4bkZoUTVoaHBWeXBsRFN2TURrRE1Yd0dpVHlOTk1oV3FtR0xKdEFLOU5fSGN2aTh0RWZZRXc?oc=5",
-          "title": "Pentagon releases 41 new UFO files with sightings from around the world; see ima",
-          "source": "Google News"
-        },
         {
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWJGUlJUQnRQZW5rUFFuajZNQ2FpOGlSWE5jWXRxZmtTeXNTaVVWdlBWZFVrWE8xM1ppemF2YldBRnNZWmRjMVNtQlJudktPbmJIdEpkN0lITW5ZQ1l6TWRVc0I5aG5IcDZXWEYtV2tJX055aU9lLWZvMzZLMnYyVEthQQ?oc=5",
           "title": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
@@ -48,6 +43,16 @@
         {
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOR3lZTEthU0ozOVd2TGd2YjJuUkZIMHlPQ2puU0pBZENjNmZBaW5GTGx6TndBdld4RHRvUTRkUHJySmRvSVU5TWZ3Q2xvbTFmZ1dyTjhLQmlHejhPTnNFWV9YSExsMGNfdXZpM0NUZDVsS3Q5ZDJJY1BzQ3lVSFVKRTBsbVhZejZwc29LaDJ0eGx5MkRfRTVYSm9jbldqd0t0dmpMdnp0S29DOVRab0tiOUk2clNzTmstYm1zQw?oc=5",
           "title": "Pentagon drops 81 UAP files in ninth PURSUE release, including 1952 DC flap audi",
+          "source": "Google News"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WZTk2Z2IwTmV6OUk3UmVSemNHakpRY1kzUDhwa0lURGRWeEZxeTNYeHE3al9lckllMVpqQ0U4a2xjeWUxTlN2N1VmNU1CdlhmcXc?oc=5",
+          "title": "Pentagon scrambled to contain unexplained UFO sightings: declassified docs - Alt",
+          "source": "Google News"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamRjMl9iOUtGd0xEbmc2MUhpc3I5SmlXb2VMWWticEs5enZRT0YwNnRUR2JTTy0wZVltbjd2d05XdVpDby1BNmVHdVdSdFhvMVZ3MEFsRUxBY1RhbWJDYnVTam1nemJTN0k2SEZYQ1Uyb1Q1VHBsUHVXM1ZyYjJtZjliTU44NVRq?oc=5",
+          "title": "Pentagon Releases Dozens Of New UFO Files, Including Audio Recordings Related To",
           "source": "Google News"
         },
         {
@@ -61,18 +66,13 @@
           "source": "Google News"
         },
         {
-          "url": "https://mastodon.social/@aliens_isr/117768271327347710",
+          "url": "https://mastodon.social/@aliens_isr/117769019080266298",
           "title": "Mastodon — @aliens_isr",
           "source": "Mastodon"
         },
         {
-          "url": "https://mastodon.social/@aliens_isr/117767905159765965",
+          "url": "https://mastodon.social/@aliens_isr/117768625540798387",
           "title": "Mastodon — @aliens_isr",
-          "source": "Mastodon"
-        },
-        {
-          "url": "https://niwego.com/display/a081e5c3-206b-196e-9740-2a7654111242",
-          "title": "Mastodon — @x@niwego.com",
           "source": "Mastodon"
         }
       ],
@@ -84,10 +84,10 @@
       }
     },
     {
-      "id": "GNEWS-32",
+      "id": "GNEWS-35",
       "date": "2026-12-09T17:06:38.000Z",
-      "lat": 35.606,
-      "lng": 139.72,
+      "lat": 35.816,
+      "lng": 139.65,
       "region": "APAC",
       "domain": "air",
       "state": 1,
@@ -111,10 +111,10 @@
       }
     },
     {
-      "id": "GNEWS-27",
+      "id": "GNEWS-30",
       "date": "2026-12-09T15:33:08.000Z",
-      "lat": 51.437,
-      "lng": -0.057999999999999996,
+      "lat": 51.647,
+      "lng": -0.128,
       "region": "EU",
       "domain": "air",
       "state": 2,
@@ -143,10 +143,10 @@
       }
     },
     {
-      "id": "MAST-20",
+      "id": "MAST-23",
       "date": "2026-12-07T17:51:52.000Z",
-      "lat": 36.32899999999999,
-      "lng": -115.139,
+      "lat": 36.169,
+      "lng": -115.219,
       "region": "NA",
       "domain": "sea",
       "state": 0,
@@ -170,37 +170,10 @@
       }
     },
     {
-      "id": "MAST-29",
-      "date": "2026-12-06T11:44:51.000Z",
-      "lat": 34.132,
-      "lng": -118.084,
-      "region": "NA",
-      "domain": "sea",
-      "state": 1,
-      "sources": 1,
-      "channels": "Mastodon (@x@niwego.com)",
-      "location": "California, USA",
-      "title": "Congressman presses for records on alleged UAP materials A Missouri congressman says the UAP mat…",
-      "summary": "Congressman presses for records on alleged UAP materials A Missouri congressman says the UAP material briefings he received were detailed enough to justify an investigation. Eric Burlison wants records preserved on two items: a small, white egg-shaped object said to have been exa",
-      "links": [
-        {
-          "url": "https://niwego.com/display/a081e5c3-136b-154a-b3d5-e10611080882",
-          "title": "Mastodon — @x@niwego.com",
-          "source": "Mastodon"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      }
-    },
-    {
-      "id": "GNEWS-9",
+      "id": "GNEWS-10",
       "date": "2026-12-06T11:03:00.000Z",
-      "lat": 41.948,
-      "lng": -87.49,
+      "lat": 42.018,
+      "lng": -87.63,
       "region": "NA",
       "domain": "air",
       "state": 1,
