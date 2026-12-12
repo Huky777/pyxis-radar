@@ -1,23 +1,35 @@
-// fetch-osint.mjs — Motore OSINT server-side (zero dipendenze npm, Node 20+)
+// fetch-osint.mjs — Motore OSINT + Agente Verificatore IA (Gemini) + 8 Lingue + Retention
 import fs from 'node:fs';
 
+const RETENTION_DAYS = {
+  0: 30,   // Eventi Spiegati: 30 giorni
+  1: 60,   // Segnali Isolati: 60 giorni
+  2: 365   // Eventi Aperti: 12 mesi (rinnovati solo su link realmente nuovi)
+};
+const MAX_ARCHIVE_EVENTS = 250;
+const MS_PER_DAY = 24 * 60 * 60 * 1000;
+const GEMINI_API_KEY = (process.env.GEMINI_API_KEY || '').trim();
+const GEMINI_MODEL = 'gemini-2.5-flash';
+
+// Filtri rapidi pre-IA per scartare rumore evidente prima ancora di chiamare Gemini
+const NOISE_REGEX = /\b(congress|senate|hearing|subcommittee|bill|legislation|whistleblower|podcast|interview|netflix|documentary|movie|film|trailer|box office|book|novel|comic|video game|merch|alienware|ufo catcher|meme|joke)\b/i;
+
 const GAZETTEER = [
-  { keys: ['new jersey', 'toms river', 'atlantic city', 'nj'], name: 'New Jersey, USA', lat: 40.058, lng: -74.406, region: 'NA' },
+  { keys: ['new jersey', 'toms river', 'atlantic city'], name: 'New Jersey, USA', lat: 40.058, lng: -74.406, region: 'NA' },
   { keys: ['new york', 'nyc', 'brooklyn', 'manhattan', 'long island'], name: 'New York, USA', lat: 40.713, lng: -74.006, region: 'NA' },
   { keys: ['los angeles', 'california', 'san diego', 'san francisco', 'socal'], name: 'California, USA', lat: 34.052, lng: -118.244, region: 'NA' },
   { keys: ['phoenix', 'arizona', 'tucson', 'sedona'], name: 'Arizona, USA', lat: 33.448, lng: -112.074, region: 'NA' },
-  { keys: ['las vegas', 'nevada', 'area 51'], name: 'Nevada, USA', lat: 36.169, lng: -115.139, region: 'NA' },
+  { keys: ['las vegas', 'nevada'], name: 'Nevada, USA', lat: 36.169, lng: -115.139, region: 'NA' },
   { keys: ['texas', 'austin', 'houston', 'dallas', 'san antonio'], name: 'Texas, USA', lat: 30.267, lng: -97.743, region: 'NA' },
   { keys: ['florida', 'miami', 'orlando', 'tampa'], name: 'Florida, USA', lat: 27.994, lng: -81.760, region: 'NA' },
-  { keys: ['seattle', 'washington state', 'oregon', 'portland'], name: 'Pacific Northwest, USA', lat: 47.606, lng: -122.332, region: 'NA' },
+  { keys: ['seattle', 'oregon', 'portland'], name: 'Pacific Northwest, USA', lat: 47.606, lng: -122.332, region: 'NA' },
   { keys: ['chicago', 'illinois', 'michigan', 'ohio', 'detroit'], name: 'Midwest, USA', lat: 41.878, lng: -87.630, region: 'NA' },
   { keys: ['colorado', 'denver', 'utah', 'new mexico', 'albuquerque'], name: 'Mountain West, USA', lat: 39.739, lng: -104.990, region: 'NA' },
-  { keys: ['washington dc', 'virginia', 'maryland', 'pentagon', 'langley'], name: 'Mid-Atlantic, USA', lat: 38.907, lng: -77.037, region: 'NA' },
   { keys: ['alaska', 'anchorage', 'fairbanks'], name: 'Alaska, USA', lat: 64.201, lng: -149.494, region: 'ARCTIC' },
   { keys: ['hawaii', 'honolulu', 'maui'], name: 'Hawaii, Pacific', lat: 21.307, lng: -157.858, region: 'APAC' },
   { keys: ['toronto', 'ontario', 'montreal', 'vancouver', 'canada', 'alberta'], name: 'Canada', lat: 43.653, lng: -79.383, region: 'NA' },
-  { keys: ['mexico', 'mexico city', 'cdmx', 'tijuana', 'guadalajara', 'monterrey'], name: 'Mexico', lat: 19.433, lng: -99.133, region: 'NA' },
-  { keys: ['london', 'uk', 'england', 'manchester', 'scotland', 'suffolk', 'lakenheath', 'britain'], name: 'United Kingdom', lat: 51.507, lng: -0.128, region: 'EU' },
+  { keys: ['mexico', 'mexico city', 'tijuana', 'guadalajara', 'monterrey'], name: 'Mexico', lat: 19.433, lng: -99.133, region: 'NA' },
+  { keys: ['london', 'england', 'manchester', 'scotland', 'suffolk', 'lakenheath', 'wales', 'cornwall'], name: 'United Kingdom', lat: 51.507, lng: -0.128, region: 'EU' },
   { keys: ['ireland', 'dublin', 'cork'], name: 'Ireland', lat: 53.350, lng: -6.260, region: 'EU' },
   { keys: ['milano', 'milan', 'lombardia', 'garda', 'torino', 'turin', 'venezia', 'venice'], name: 'Nord Italia', lat: 45.464, lng: 9.190, region: 'EU' },
   { keys: ['roma', 'rome', 'napoli', 'naples', 'sicilia', 'sicily', 'palermo', 'italy', 'italia'], name: 'Italia', lat: 41.903, lng: 12.496, region: 'EU' },
@@ -29,18 +41,12 @@ const GAZETTEER = [
   { keys: ['amsterdam', 'netherlands', 'holland', 'belgium', 'brussels'], name: 'Benelux, EU', lat: 52.368, lng: 4.904, region: 'EU' },
   { keys: ['norway', 'oslo', 'hessdalen', 'sweden', 'stockholm', 'finland', 'denmark'], name: 'Nordics, EU', lat: 59.914, lng: 10.752, region: 'EU' },
   { keys: ['svalbard', 'arctic', 'greenland', 'iceland', 'reykjavik'], name: 'Arctic Circle', lat: 74.500, lng: 15.000, region: 'ARCTIC' },
-  { keys: ['poland', 'warsaw', 'czech', 'prague', 'romania', 'greece', 'athens'], name: 'Eastern / SE Europe', lat: 50.064, lng: 19.945, region: 'EU' },
-  { keys: ['ukraine', 'kyiv', 'russia', 'moscow', 'siberia'], name: 'Eastern Europe / Russia', lat: 55.756, lng: 37.617, region: 'EU' },
   { keys: ['brazil', 'brasil', 'sao paulo', 'rio de janeiro', 'amazon'], name: 'Brazil', lat: -23.551, lng: -46.633, region: 'SA' },
   { keys: ['argentina', 'buenos aires', 'patagonia', 'cordoba'], name: 'Argentina', lat: -34.604, lng: -58.382, region: 'SA' },
   { keys: ['chile', 'santiago', 'atacama', 'peru', 'lima', 'colombia', 'bogota'], name: 'Andes / South America', lat: -23.650, lng: -70.400, region: 'SA' },
-  { keys: ['japan', 'tokyo', 'osaka', 'okinawa', 'fukushima'], name: 'Japan', lat: 35.676, lng: 139.650, region: 'APAC' },
-  { keys: ['china', 'beijing', 'shanghai', 'guangzhou', 'taiwan', 'taipei'], name: 'East Asia', lat: 31.230, lng: 121.474, region: 'APAC' },
-  { keys: ['korea', 'seoul', 'busan'], name: 'South Korea', lat: 37.567, lng: 126.978, region: 'APAC' },
+  { keys: ['japan', 'tokyo', 'osaka', 'okinawa'], name: 'Japan', lat: 35.676, lng: 139.650, region: 'APAC' },
   { keys: ['australia', 'sydney', 'melbourne', 'perth', 'brisbane', 'new zealand', 'auckland'], name: 'Australia / NZ', lat: -33.869, lng: 151.209, region: 'APAC' },
-  { keys: ['india', 'delhi', 'mumbai', 'bangalore', 'pakistan', 'dubai', 'israel', 'turkey', 'istanbul'], name: 'Middle East / South Asia', lat: 28.614, lng: 77.209, region: 'APAC' },
-  { keys: ['antarctica', 'antarctic', 'south pole', 'mcmurdo'], name: 'Antarctica', lat: -65.000, lng: -62.000, region: 'ANTARCTIC' },
-  { keys: ['atlantic ocean', 'pacific ocean', 'mediterranean', 'north sea', 'baltic sea', 'caribbean'], name: 'Open Sea Sector', lat: 36.000, lng: -25.000, region: 'EU' }
+  { keys: ['antarctica', 'antarctic', 'south pole', 'mcmurdo'], name: 'Antarctica', lat: -65.000, lng: -62.000, region: 'ANTARCTIC' }
 ];
 
 function inferRegion(lat, lng) {
@@ -62,6 +68,11 @@ function classify(text) {
     cause: m ? m[0] : null,
     domain: isTrans ? 'transmedium' : (isSea ? 'sea' : 'air')
   };
+}
+
+function cleanHeadline(rawTitle) {
+  // Rimuove il suffisso " - Nome Testata" tipico di Google News (evita di geolocalizzare la sede del giornale)
+  return String(rawTitle || '').replace(/\s+[-–—|]\s+[^-–—|]{2,60}$/, '').trim();
 }
 
 function geoNLP(text) {
@@ -86,13 +97,14 @@ function haversineKm(lat1, lng1, lat2, lng2) {
   return 2 * R * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
 }
 
-async function safeFetch(url, headers = {}) {
+async function safeFetch(url, options = {}) {
   const ctrl = new AbortController();
-  const id = setTimeout(() => ctrl.abort(), 14000);
+  const id = setTimeout(() => ctrl.abort(), 16000);
   try {
     const res = await fetch(url, {
+      ...options,
       signal: ctrl.signal,
-      headers: { 'User-Agent': 'PYXIS-OSINT-Bot/1.0 (+https://github.com)', ...headers }
+      headers: { 'User-Agent': 'PYXIS-OSINT-Bot/2.0 (+https://github.com)', ...(options.headers || {}) }
     });
     clearTimeout(id);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -103,9 +115,12 @@ async function safeFetch(url, headers = {}) {
   }
 }
 
+// ============================================================================
+// RACCOLTA CANDIDATI GREZZI (GDPR-safe: zero username privati salvati)
+// ============================================================================
 async function getGDELT() {
-  const q = encodeURIComponent('(UFO OR UAP OR "mystery drone" OR "strange lights")');
-  const url = `https://api.gdeltproject.org/api/v2/geo/geo?query=${q}&format=GeoJSON&timespan=7d&maxpoints=60`;
+  const q = encodeURIComponent('(UFO OR UAP OR "mystery drone" OR "strange lights") sighting');
+  const url = `https://api.gdeltproject.org/api/v2/geo/geo?query=${q}&format=GeoJSON&timespan=7d&maxpoints=40`;
   const data = await (await safeFetch(url)).json();
   const feats = Array.isArray(data?.features) ? data.features : [];
   const out = [];
@@ -118,33 +133,35 @@ async function getGDELT() {
     if (!isFinite(lat) || !isFinite(lng) || Math.abs(lat) > 81.5) return;
 
     const props = f.properties || {};
-    const place = props.name || `${lat.toFixed(2)}, ${lng.toFixed(2)}`;
+    const place = props.name || '';
     const html = String(props.html || '');
     const links = [];
     const re = /<a[^>]+href=["']([^"']+)["'][^>]*>(.*?)<\/a>/gi;
     let m;
-    while ((m = re.exec(html)) !== null && links.length < 5) {
+    while ((m = re.exec(html)) !== null && links.length < 4) {
       const href = m[1].trim();
-      const title = stripTags(m[2]);
+      const title = cleanHeadline(stripTags(m[2]));
       if (href.startsWith('http') && title) links.push({ url: href, title, source: 'GDELT Press' });
     }
-    const title = links[0]?.title || `Segnalazione stampa — ${place}`;
-    const sig = classify(`${title} ${place}`);
+    const rawTitle = links[0]?.title || '';
+    if (!rawTitle || NOISE_REGEX.test(rawTitle)) return;
+
+    const sig = classify(`${rawTitle} ${place}`);
     const count = Math.max(Number(props.count) || 1, links.length, 1);
-    const dt = new Date(now - (idx % 7) * 86400000);
+    const dt = new Date(now - (idx % 7) * MS_PER_DAY).toISOString();
 
     out.push({
-      id: `GDELT-${idx + 1}`,
-      date: dt.toISOString(),
+      id: `GDELT-${Math.abs(Math.round(lat * 100))}-${Math.abs(Math.round(lng * 100))}-${idx}`,
+      date: dt, firstSeen: dt, lastSeen: dt,
       lat, lng,
       region: inferRegion(lat, lng),
       domain: sig.domain,
       state: sig.explained ? 0 : (count >= 2 ? 2 : 1),
       sources: count,
       channels: 'GDELT 2.0 Press',
-      location: place,
-      title,
-      summary: links.length > 1 ? `${links.length} articoli reali indicizzati da GDELT nell'area di ${place}.` : `Notizia geolocalizzata da GDELT Press presso ${place}.`,
+      location: place || `${lat.toFixed(2)}, ${lng.toFixed(2)}`,
+      rawTitle,
+      rawSnippet: `${rawTitle}. Area reported by GDELT: ${place}`,
       links,
       checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
     });
@@ -153,34 +170,37 @@ async function getGDELT() {
 }
 
 async function getGoogleNews() {
-  const url = 'https://news.google.com/rss/search?q=UFO+OR+UAP+sighting+when:7d&hl=en-US&gl=US&ceid=US:en';
+  const url = 'https://news.google.com/rss/search?q=(UFO+OR+UAP+OR+"strange+lights"+OR+"mystery+drone")+sighting+when:7d&hl=en-US&gl=US&ceid=US:en';
   const xml = await (await safeFetch(url)).text();
   const items = xml.match(/<item>[\s\S]*?<\/item>/gi) || [];
   const out = [];
 
-  items.slice(0, 40).forEach((raw, idx) => {
-    const title = stripTags((raw.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '');
+  items.slice(0, 35).forEach((raw, idx) => {
+    const fullTitle = stripTags((raw.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '');
+    const title = cleanHeadline(fullTitle);
     const link = stripTags((raw.match(/<link>([\s\S]*?)<\/link>/i) || [])[1] || '');
     const pubDate = stripTags((raw.match(/<pubDate>([\s\S]*?)<\/pubDate>/i) || [])[1] || '');
-    const geo = geoNLP(title);
-    if (!geo || !link) return;
+    if (!title || !link || NOISE_REGEX.test(title)) return;
 
-    const dt = new Date(pubDate);
-    const validDt = isNaN(dt.getTime()) ? new Date() : dt;
+    const geo = geoNLP(title);
+    if (!geo && !GEMINI_API_KEY) return; // Senza IA servono coordinate dal gazetteer
+
+    const dtObj = new Date(pubDate);
+    const dt = (isNaN(dtObj.getTime()) ? new Date() : dtObj).toISOString();
     const sig = classify(title);
     out.push({
-      id: `GNEWS-${idx + 1}`,
-      date: validDt.toISOString(),
-      lat: geo.lat + ((idx % 5) - 2) * 0.07,
-      lng: geo.lng + (((idx * 3) % 5) - 2) * 0.07,
-      region: geo.region,
+      id: `GNEWS-${Date.now().toString(36).slice(-4)}-${idx + 1}`,
+      date: dt, firstSeen: dt, lastSeen: dt,
+      lat: geo ? geo.lat : 0,
+      lng: geo ? geo.lng : 0,
+      region: geo ? geo.region : 'NA',
       domain: sig.domain,
       state: sig.explained ? 0 : 1,
       sources: 1,
       channels: 'Google News RSS',
-      location: geo.name,
-      title: title.slice(0, 110),
-      summary: title,
+      location: geo ? geo.name : 'Pending AI Geo',
+      rawTitle: title.slice(0, 140),
+      rawSnippet: title,
       links: [{ url: link, title: title.slice(0, 80), source: 'Google News' }],
       checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
     });
@@ -189,36 +209,38 @@ async function getGoogleNews() {
 }
 
 async function getReddit() {
-  const url = 'https://www.reddit.com/r/UFOs/new.json?limit=35';
+  const url = 'https://www.reddit.com/r/UFOs/new.json?limit=30';
   const data = await (await safeFetch(url)).json();
   const children = Array.isArray(data?.data?.children) ? data.data.children : [];
   const out = [];
 
   children.forEach((c, idx) => {
     const d = c.data || {};
-    const title = String(d.title || '');
-    const body = String(d.selftext || '');
-    const geo = geoNLP(`${title} ${body}`);
-    if (!geo) return;
+    const title = String(d.title || '').trim();
+    const body = String(d.selftext || '').trim();
+    if (!title || NOISE_REGEX.test(title)) return;
 
-    const dt = d.created_utc ? new Date(d.created_utc * 1000) : new Date();
+    const geo = geoNLP(`${title} ${body.slice(0, 300)}`);
+    if (!geo && !GEMINI_API_KEY) return;
+
+    const dt = (d.created_utc ? new Date(d.created_utc * 1000) : new Date()).toISOString();
     const sig = classify(`${title} ${body}`);
     const link = d.permalink ? `https://www.reddit.com${d.permalink}` : 'https://www.reddit.com/r/UFOs';
 
     out.push({
-      id: `RDT-${idx + 1}`,
-      date: dt.toISOString(),
-      lat: geo.lat + ((idx % 5) - 2) * 0.08,
-      lng: geo.lng + (((idx * 2) % 5) - 2) * 0.08,
-      region: geo.region,
+      id: `RDT-${d.id || idx + 1}`,
+      date: dt, firstSeen: dt, lastSeen: dt,
+      lat: geo ? geo.lat : 0,
+      lng: geo ? geo.lng : 0,
+      region: geo ? geo.region : 'NA',
       domain: sig.domain,
       state: sig.explained ? 0 : 1,
       sources: 1,
       channels: 'Reddit r/UFOs',
-      location: geo.name,
-      title: title.slice(0, 110),
-      summary: body ? body.slice(0, 260) : title,
-      links: [{ url: link, title: `r/UFOs — ${title.slice(0, 65)}`, source: 'Reddit' }],
+      location: geo ? geo.name : 'Pending AI Geo',
+      rawTitle: title.slice(0, 140),
+      rawSnippet: `${title}. ${body.slice(0, 260)}`,
+      links: [{ url: link, title: `Reddit r/UFOs`, source: 'Reddit' }],
       checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
     });
   });
@@ -226,88 +248,299 @@ async function getReddit() {
 }
 
 async function getMastodon() {
-  const url = 'https://mastodon.social/api/v1/timelines/tag/uap?limit=30';
+  const url = 'https://mastodon.social/api/v1/timelines/tag/uap?limit=25';
   const posts = await (await safeFetch(url)).json();
   if (!Array.isArray(posts)) return [];
   const out = [];
 
   posts.forEach((p, idx) => {
     const text = stripTags(p.content || '');
+    if (!text || NOISE_REGEX.test(text)) return;
     const geo = geoNLP(text);
-    if (!geo) return;
-    const dt = p.created_at ? new Date(p.created_at) : new Date();
-    const sig = classify(text);
-    const acct = p.account?.acct || 'mastodon';
+    if (!geo && !GEMINI_API_KEY) return;
 
+    const dt = (p.created_at ? new Date(p.created_at) : new Date()).toISOString();
+    const sig = classify(text);
+
+    // GDPR: non salviamo username privati (@acct), ma solo la piattaforma
     out.push({
-      id: `MAST-${idx + 1}`,
-      date: dt.toISOString(),
-      lat: geo.lat + ((idx % 5) - 2) * 0.08,
-      lng: geo.lng + (((idx * 3) % 5) - 2) * 0.08,
-      region: geo.region,
+      id: `MAST-${p.id || idx + 1}`,
+      date: dt, firstSeen: dt, lastSeen: dt,
+      lat: geo ? geo.lat : 0,
+      lng: geo ? geo.lng : 0,
+      region: geo ? geo.region : 'EU',
       domain: sig.domain,
       state: sig.explained ? 0 : 1,
       sources: 1,
-      channels: `Mastodon (@${acct})`,
-      location: geo.name,
-      title: text.slice(0, 96) + (text.length > 96 ? '…' : ''),
-      summary: text.slice(0, 280),
-      links: p.url ? [{ url: p.url, title: `Mastodon — @${acct}`, source: 'Mastodon' }] : [],
+      channels: 'Mastodon #UAP',
+      location: geo ? geo.name : 'Pending AI Geo',
+      rawTitle: text.slice(0, 120),
+      rawSnippet: text.slice(0, 280),
+      links: p.url ? [{ url: p.url, title: 'Mastodon #UAP', source: 'Mastodon' }] : [],
       checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
     });
   });
   return out;
 }
 
-function clusterEvents(raw) {
-  const clustered = [];
-  for (const item of raw) {
+// ============================================================================
+// AGENTE VERIFICATORE IA (GEMINI API — 1 CHIAMATA BATCH PER SOLI EVENTI NUOVI)
+// ============================================================================
+async function verifyBatchWithGemini(candidates) {
+  if (!GEMINI_API_KEY || candidates.length === 0) {
+    return { usedAI: false, verified: candidates.filter(c => c.lat !== 0 || c.lng !== 0).map(finalizeWithoutAI) };
+  }
+
+  // Analizza al massimo 18 candidati nuovi per run per restare leggeri e veloci
+  const batch = candidates.slice(0, 18).map((c, idx) => ({
+    idx,
+    source: c.channels,
+    text: c.rawSnippet.slice(0, 320),
+    hintLocation: c.location
+  }));
+
+  const prompt = `You are PYXIS, a strict OSINT verification agent for aerial (UAP) and maritime (USO) sighting reports.
+Analyze each candidate in the JSON array below and decide whether it describes a REAL physical sky/sea sighting at an identifiable geographic location.
+
+STRICT RULES:
+1. REJECT (keep: false) if it is politics/Congress/Pentagon commentary, movies, podcasts, memes, opinion pieces, historical retrospectives without a recent sighting, or if the REAL sighting location cannot be determined.
+2. CRITICAL LOCATION RULE: Extract the exact city/region/sea where the SIGHTING OCCURRED. NEVER use the city where the newspaper is published or where a government official spoke.
+3. COPYRIGHT RULE: Write an original, neutral, factual title (max 75 chars) and summary (1-2 concise neutral sentences, max 190 chars) WITHOUT copying phrasing from the source.
+4. Translate BOTH title and summary accurately into all 8 languages: it, en, es, pt, fr, ru, zh, ar.
+5. Classify state: 0 = conventional cause mentioned (Starlink, SpaceX, drone show, balloon, aircraft, meteor, hoax/debunk), 1 = single unconfirmed report, 2 = multiple witnesses/sources reported in the same area with no conventional cause.
+6. Classify domain: "air", "sea", or "transmedium".
+
+Return ONLY a valid JSON array of objects with this exact schema:
+[
+  {
+    "idx": 0,
+    "keep": true,
+    "locationName": "City/Area, Country",
+    "lat": 45.822,
+    "lng": 10.785,
+    "state": 1,
+    "domain": "air",
+    "cause": null,
+    "title": { "it": "", "en": "", "es": "", "pt": "", "fr": "", "ru": "", "zh": "", "ar": "" },
+    "summary": { "it": "", "en": "", "es": "", "pt": "", "fr": "", "ru": "", "zh": "", "ar": "" }
+  }
+]
+
+CANDIDATES:
+${JSON.stringify(batch)}`;
+
+  try {
+    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+    const res = await safeFetch(endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: prompt }] }],
+        generationConfig: {
+          temperature: 0.15,
+          responseMimeType: 'application/json'
+        }
+      })
+    });
+
+    const data = await res.json();
+    const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '[]';
+    const decisions = JSON.parse(rawText);
+    if (!Array.isArray(decisions)) throw new Error('Invalid AI JSON');
+
+    const verified = [];
+    for (const dec of decisions) {
+      if (!dec || dec.keep !== true) continue;
+      const orig = candidates[dec.idx];
+      if (!orig) continue;
+      const lat = Number(dec.lat);
+      const lng = Number(dec.lng);
+      if (!isFinite(lat) || !isFinite(lng) || Math.abs(lat) > 81.5 || Math.abs(lng) > 180) continue;
+
+      const st = [0, 1, 2].includes(Number(dec.state)) ? Number(dec.state) : orig.state;
+      const dom = ['air', 'sea', 'transmedium'].includes(dec.domain) ? dec.domain : orig.domain;
+
+      verified.push({
+        id: orig.id,
+        date: orig.date,
+        firstSeen: orig.firstSeen,
+        lastSeen: orig.lastSeen,
+        lat,
+        lng,
+        region: inferRegion(lat, lng),
+        domain: dom,
+        state: st,
+        sources: orig.sources,
+        channels: orig.channels,
+        location: String(dec.locationName || orig.location).slice(0, 80),
+        title: dec.title && dec.title.en ? dec.title : { en: orig.rawTitle, it: orig.rawTitle },
+        summary: dec.summary && dec.summary.en ? dec.summary : { en: orig.rawTitle, it: orig.rawTitle },
+        links: orig.links,
+        checks: {
+          adsb: 'PENDING',
+          ais: 'NONE',
+          sat: dec.cause && /starlink|spacex|satellite|rocket/i.test(String(dec.cause)) ? `MATCH: ${dec.cause}` : 'NONE',
+          weather: dec.cause ? `AI: ${String(dec.cause).slice(0, 32)}` : 'CLEAR'
+        },
+        aiVerified: true
+      });
+    }
+    return { usedAI: true, verified, analyzed: batch.length };
+  } catch (err) {
+    console.warn('Gemini verifier failed, falling back to rules:', err.message);
+    return { usedAI: false, error: err.message, verified: candidates.filter(c => c.lat !== 0 || c.lng !== 0).map(finalizeWithoutAI) };
+  }
+}
+
+function finalizeWithoutAI(c) {
+  return {
+    id: c.id,
+    date: c.date,
+    firstSeen: c.firstSeen,
+    lastSeen: c.lastSeen,
+    lat: c.lat,
+    lng: c.lng,
+    region: c.region,
+    domain: c.domain,
+    state: c.state,
+    sources: c.sources,
+    channels: c.channels,
+    location: c.location,
+    title: c.rawTitle,
+    summary: `OSINT report indexed via ${c.channels} near ${c.location}.`,
+    links: c.links,
+    checks: c.checks,
+    aiVerified: false
+  };
+}
+
+// ============================================================================
+// ARCHIVIO STORICO, DEDUPLICAZIONE & SCADENZE AUTOMATICHE
+// ============================================================================
+function loadPreviousArchive() {
+  try {
+    if (!fs.existsSync('data.json')) return [];
+    const parsed = JSON.parse(fs.readFileSync('data.json', 'utf8'));
+    if (!Array.isArray(parsed?.events)) return [];
+    return parsed.events.map(ev => ({
+      ...ev,
+      firstSeen: ev.firstSeen || ev.date || new Date().toISOString(),
+      lastSeen: ev.lastSeen || ev.date || new Date().toISOString(),
+      links: Array.isArray(ev.links) ? ev.links : []
+    }));
+  } catch {
+    return [];
+  }
+}
+
+function mergeAndExpireEvents(previousArchive, verifiedIncoming) {
+  const nowIso = new Date().toISOString();
+  const nowMs = Date.now();
+  const archive = previousArchive.map(e => ({ ...e, links: [...(e.links || [])] }));
+
+  for (const item of verifiedIncoming) {
+    const itemLinks = Array.isArray(item.links) ? item.links : [];
     const itemMs = new Date(item.date).getTime();
-    const existing = clustered.find(e =>
-      Math.abs(new Date(e.date).getTime() - itemMs) <= 2 * 86400000 &&
-      haversineKm(e.lat, e.lng, item.lat, item.lng) <= 85
-    );
+
+    const existing = archive.find(e => {
+      const sameUrl = itemLinks.some(lk => e.links.some(ex => ex.url === lk.url));
+      if (sameUrl) return true;
+      const eMs = new Date(e.lastSeen || e.date).getTime();
+      return Math.abs(eMs - itemMs) <= 14 * MS_PER_DAY && haversineKm(e.lat, e.lng, item.lat, item.lng) <= 85;
+    });
+
     if (existing) {
-      existing.sources += item.sources;
-      for (const lk of (item.links || [])) {
-        if (!existing.links.some(x => x.url === lk.url) && existing.links.length < 8) existing.links.push(lk);
+      const genuinelyNewLinks = itemLinks.filter(lk => !existing.links.some(ex => ex.url === lk.url));
+      if (genuinelyNewLinks.length > 0) {
+        for (const lk of genuinelyNewLinks) {
+          if (existing.links.length < 12) existing.links.push(lk);
+        }
+        existing.sources = Math.max(existing.sources + genuinelyNewLinks.length, existing.links.length);
+        existing.lastSeen = nowIso;
+        existing.date = nowIso;
+        if (item.aiVerified && !existing.aiVerified) {
+          existing.title = item.title;
+          existing.summary = item.summary;
+          existing.location = item.location;
+          existing.lat = item.lat;
+          existing.lng = item.lng;
+          existing.aiVerified = true;
+        }
+        if (item.channels && !existing.channels.includes(item.channels.split(' ')[0])) {
+          existing.channels = `${existing.channels} • ${item.channels}`;
+        }
+        if (item.state === 0) {
+          existing.state = 0;
+          existing.checks = item.checks || existing.checks;
+        } else if (existing.state !== 0 && existing.sources >= 2) {
+          existing.state = 2;
+        }
       }
-      if (!existing.channels.includes(item.channels.split(' ')[0])) {
-        existing.channels = `${existing.channels} • ${item.channels}`;
-      }
-      if (existing.state !== 0 && item.state !== 0 && existing.sources >= 2) existing.state = 2;
     } else {
-      clustered.push(item);
+      archive.push({
+        ...item,
+        firstSeen: item.firstSeen || item.date || nowIso,
+        lastSeen: item.lastSeen || item.date || nowIso
+      });
     }
   }
-  clustered.sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());
-  return clustered.slice(0, 150);
+
+  const active = archive.filter(ev => {
+    const maxDays = RETENTION_DAYS[ev.state] ?? 60;
+    const refMs = new Date(ev.lastSeen || ev.date).getTime();
+    if (!isFinite(refMs)) return false;
+    return (nowMs - refMs) <= maxDays * MS_PER_DAY;
+  });
+
+  active.sort((a, b) => new Date(b.lastSeen || b.date).getTime() - new Date(a.lastSeen || a.date).getTime());
+  return active.slice(0, MAX_ARCHIVE_EVENTS);
 }
 
 async function run() {
+  const previousArchive = loadPreviousArchive();
+  const knownUrls = new Set();
+  previousArchive.forEach(ev => (ev.links || []).forEach(lk => { if (lk?.url) knownUrls.add(lk.url); }));
+
   const results = await Promise.allSettled([getGDELT(), getGoogleNews(), getReddit(), getMastodon()]);
   const names = ['gdelt', 'gnews', 'reddit', 'mastodon'];
   const sources = {};
-  const combined = [];
+  const rawIncoming = [];
 
   results.forEach((r, i) => {
     const key = names[i];
     if (r.status === 'fulfilled') {
       sources[key] = { ok: true, count: r.value.length };
-      combined.push(...r.value);
+      rawIncoming.push(...r.value);
     } else {
       sources[key] = { ok: false, count: 0, error: String(r.reason?.message || 'err') };
     }
   });
 
+  // Invia a Gemini SOLO i candidati che contengono almeno un URL mai visto prima (risparmio quota API)
+  const freshCandidates = rawIncoming.filter(item =>
+    Array.isArray(item.links) && item.links.some(lk => lk.url && !knownUrls.has(lk.url))
+  );
+
+  const aiResult = await verifyBatchWithGemini(freshCandidates);
+  const mergedEvents = mergeAndExpireEvents(previousArchive, aiResult.verified);
+
   const payload = {
     updatedAt: new Date().toISOString(),
+    aiVerifier: {
+      enabled: Boolean(GEMINI_API_KEY),
+      usedInRun: aiResult.usedAI,
+      model: GEMINI_API_KEY ? GEMINI_MODEL : null,
+      analyzedNew: aiResult.analyzed || 0,
+      keptNew: aiResult.verified.length,
+      error: aiResult.error || null
+    },
+    retentionDays: RETENTION_DAYS,
     sources,
-    events: clusterEvents(combined)
+    events: mergedEvents
   };
 
   fs.writeFileSync('data.json', JSON.stringify(payload, null, 2));
-  console.log(`Saved ${payload.events.length} live OSINT events to data.json`, sources);
+  console.log(`Saved ${payload.events.length} events (AI used: ${aiResult.usedAI}, fresh: ${freshCandidates.length} -> kept: ${aiResult.verified.length})`);
 }
 
 run();
