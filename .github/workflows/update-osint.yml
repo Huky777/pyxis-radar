@@ -1,41 +1,23 @@
- - name: Setup Node.js runtime
+  - name: Setup Node.js
     uses: actions/setup-node@v4
     with:
-      # Versione LTS recente per evitare avvisi di deprecazione
       node-version: 22
-
-  - name: Check Gemini API secret configuration
-    env:
-      HAS_GEMINI_KEY: ${{ secrets.GEMINI_API_KEY != '' }}
-    run: |
-      # Verifica non invasiva: non stampa mai il valore del segreto nei log
-      if [ "$HAS_GEMINI_KEY" = "true" ]; then
-        echo "GEMINI_API_KEY presente: Agente Verificatore IA abilitato."
-      else
-        echo "ATTENZIONE: GEMINI_API_KEY assente o vuota. Esecuzione in modalita regole/fallback."
-      fi
 
   - name: Fetch and AI-Verify live OSINT feeds
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-    run: |
-      # Esegue lo script OSINT con gestione errori esplicita
-      set -e
-      node fetch-osint.mjs
+    run: node fetch-osint.mjs
 
-  - name: Commit and push updated data.json
+  - name: Commit updated data.json
     run: |
       set -e
       git config user.name "pyxis-bot"
       git config user.email "bot@pyxis.local"
       git add data.json
-
-      # Procede con commit e push solo se data.json ha effettivamente subito modifiche
       if ! git diff --staged --quiet; then
         git commit -m "chore: update AI-verified OSINT data.json [skip ci]"
-        # Allinea il branch locale alle modifiche remote prima del push per evitare conflitti non-fast-forward
         git pull --rebase origin main
         git push
       else
-        echo "Nessuna modifica rilevata in data.json; commit saltato."
+        echo "No changes in data.json"
       fi
