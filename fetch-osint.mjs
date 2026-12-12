@@ -9,9 +9,8 @@ const RETENTION_DAYS = {
 const MAX_ARCHIVE_EVENTS = 250;
 const MS_PER_DAY = 24 * 60 * 60 * 1000;
 const GEMINI_API_KEY = (process.env.GEMINI_API_KEY || '').trim();
-const GEMINI_MODEL = 'gemini-2.5-flash';
+const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-2.0-flash', 'gemini-2.0-flash-lite', 'gemini-1.5-flash'];
 
-// Filtri rapidi pre-IA per scartare rumore evidente prima ancora di chiamare Gemini
 const NOISE_REGEX = /\b(congress|senate|hearing|subcommittee|bill|legislation|whistleblower|podcast|interview|netflix|documentary|movie|film|trailer|box office|book|novel|comic|video game|merch|alienware|ufo catcher|meme|joke)\b/i;
 
 const GAZETTEER = [
@@ -71,7 +70,6 @@ function classify(text) {
 }
 
 function cleanHeadline(rawTitle) {
-  // Rimuove il suffisso " - Nome Testata" tipico di Google News (evita di geolocalizzare la sede del giornale)
   return String(rawTitle || '').replace(/\s+[-–—|]\s+[^-–—|]{2,60}$/, '').trim();
 }
 
@@ -107,7 +105,10 @@ async function safeFetch(url, options = {}) {
       headers: { 'User-Agent': 'PYXIS-OSINT-Bot/2.0 (+https://github.com)', ...(options.headers || {}) }
     });
     clearTimeout(id);
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    if (!res.ok) {
+      const errBody = await res.text().catch(() => '');
+      throw new Error(`HTTP ${res.status} ${errBody.slice(0, 140)}`);
+    }
     return res;
   } catch (e) {
     clearTimeout(id);
@@ -115,9 +116,6 @@ async function safeFetch(url, options = {}) {
   }
 }
 
-// ============================================================================
-// RACCOLTA CANDIDATI GREZZI (GDPR-safe: zero username privati salvati)
-// ============================================================================
 async function getGDELT() {
   const q = encodeURIComponent('(UFO OR UAP OR "mystery drone" OR "strange lights") sighting');
   const url = `https://api.gdeltproject.org/api/v2/geo/geo?query=${q}&format=GeoJSON&timespan=7d&maxpoints=40`;
@@ -183,7 +181,7 @@ async function getGoogleNews() {
     if (!title || !link || NOISE_REGEX.test(title)) return;
 
     const geo = geoNLP(title);
-    if (!geo && !GEMINI_API_KEY) return; // Senza IA servono coordinate dal gazetteer
+    if (!geo && !GEMINI_API_KEY) return;
 
     const dtObj = new Date(pubDate);
     const dt = (isNaN(dtObj.getTime()) ? new Date() : dtObj).toISOString();
@@ -262,7 +260,6 @@ async function getMastodon() {
     const dt = (p.created_at ? new Date(p.created_at) : new Date()).toISOString();
     const sig = classify(text);
 
-    // GDPR: non salviamo username privati (@acct), ma solo la piattaforma
     out.push({
       id: `MAST-${p.id || idx + 1}`,
       date: dt, firstSeen: dt, lastSeen: dt,
@@ -284,14 +281,40 @@ async function getMastodon() {
 }
 
 // ============================================================================
-// AGENTE VERIFICATORE IA (GEMINI API — 1 CHIAMATA BATCH PER SOLI EVENTI NUOVI)
+// AGENTE VERIFICATORE IA CON AUTO-SELEZIONE MODELLO DISPONIBILE
 // ============================================================================
+async function callGeminiWithFallback(prompt) {
+  let lastErr = null;
+  for (const model of GEMINI_MODELS) {
+    try {
+      const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+      const res = await safeFetch(endpoint, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          contents: [{ parts: [{ text: prompt }] }],
+          generationConfig: {
+            temperature: 0.15,
+            responseMimeType: 'application/json'
+          }
+        })
+      });
+      const data = await res.json();
+      const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '[]';
+      return { model, decisions: JSON.parse(rawText) };
+    } catch (err) {
+      lastErr = err;
+      console.warn(`Model ${model} failed: ${err.message}`);
+    }
+  }
+  throw lastErr || new Error('All Gemini models failed');
+}
+
 async function verifyBatchWithGemini(candidates) {
   if (!GEMINI_API_KEY || candidates.length === 0) {
-    return { usedAI: false, verified: candidates.filter(c => c.lat !== 0 || c.lng !== 0).map(finalizeWithoutAI) };
+    return { usedAI: false, model: null, verified: candidates.filter(c => c.lat !== 0 || c.lng !== 0).map(finalizeWithoutAI) };
   }
 
-  // Analizza al massimo 18 candidati nuovi per run per restare leggeri e veloci
   const batch = candidates.slice(0, 18).map((c, idx) => ({
     idx,
     source: c.channels,
@@ -330,22 +353,7 @@ CANDIDATES:
 ${JSON.stringify(batch)}`;
 
   try {
-    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${GEMINI_MODEL}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
-    const res = await safeFetch(endpoint, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        contents: [{ parts: [{ text: prompt }] }],
-        generationConfig: {
-          temperature: 0.15,
-          responseMimeType: 'application/json'
-        }
-      })
-    });
-
-    const data = await res.json();
-    const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '[]';
-    const decisions = JSON.parse(rawText);
+    const { model, decisions } = await callGeminiWithFallback(prompt);
     if (!Array.isArray(decisions)) throw new Error('Invalid AI JSON');
 
     const verified = [];
@@ -385,10 +393,10 @@ ${JSON.stringify(batch)}`;
         aiVerified: true
       });
     }
-    return { usedAI: true, verified, analyzed: batch.length };
+    return { usedAI: true, model, verified, analyzed: batch.length };
   } catch (err) {
     console.warn('Gemini verifier failed, falling back to rules:', err.message);
-    return { usedAI: false, error: err.message, verified: candidates.filter(c => c.lat !== 0 || c.lng !== 0).map(finalizeWithoutAI) };
+    return { usedAI: false, model: null, error: err.message, verified: candidates.filter(c => c.lat !== 0 || c.lng !== 0).map(finalizeWithoutAI) };
   }
 }
 
@@ -414,9 +422,6 @@ function finalizeWithoutAI(c) {
   };
 }
 
-// ============================================================================
-// ARCHIVIO STORICO, DEDUPLICAZIONE & SCADENZE AUTOMATICHE
-// ============================================================================
 function loadPreviousArchive() {
   try {
     if (!fs.existsSync('data.json')) return [];
@@ -516,7 +521,6 @@ async function run() {
     }
   });
 
-  // Invia a Gemini SOLO i candidati che contengono almeno un URL mai visto prima (risparmio quota API)
   const freshCandidates = rawIncoming.filter(item =>
     Array.isArray(item.links) && item.links.some(lk => lk.url && !knownUrls.has(lk.url))
   );
@@ -529,7 +533,7 @@ async function run() {
     aiVerifier: {
       enabled: Boolean(GEMINI_API_KEY),
       usedInRun: aiResult.usedAI,
-      model: GEMINI_API_KEY ? GEMINI_MODEL : null,
+      model: aiResult.model || null,
       analyzedNew: aiResult.analyzed || 0,
       keptNew: aiResult.verified.length,
       error: aiResult.error || null
@@ -540,7 +544,7 @@ async function run() {
   };
 
   fs.writeFileSync('data.json', JSON.stringify(payload, null, 2));
-  console.log(`Saved ${payload.events.length} events (AI used: ${aiResult.usedAI}, fresh: ${freshCandidates.length} -> kept: ${aiResult.verified.length})`);
+  console.log(`Saved ${payload.events.length} events (AI used: ${aiResult.usedAI}, model: ${aiResult.model}, fresh: ${freshCandidates.length} -> kept: ${aiResult.verified.length})`);
 }
 
 run();
