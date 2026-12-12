@@ -1,0 +1,23 @@
+  - name: Setup Node.js
+    uses: actions/setup-node@v4
+    with:
+      node-version: 22
+
+  - name: Fetch and AI-Verify live OSINT feeds
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    run: node fetch-osint.mjs
+
+  - name: Commit updated data.json
+    run: |
+      set -e
+      git config user.name "pyxis-bot"
+      git config user.email "bot@pyxis.local"
+      git add data.json
+      if ! git diff --staged --quiet; then
+        git commit -m "chore: update AI-verified OSINT data.json [skip ci]"
+        git pull --rebase origin main
+        git push
+      else
+        echo "No changes in data.json"
+      fi
