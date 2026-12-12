@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-12T00:00:30.012Z",
+  "updatedAt": "2026-12-12T02:51:42.871Z",
   "sources": {
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "fetch failed"
+      "error": "HTTP 404"
     },
     "gnews": {
       "ok": true,
-      "count": 11
+      "count": 12
     },
     "reddit": {
       "ok": false,
@@ -17,13 +17,40 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 8
+      "count": 9
     }
   },
   "events": [
     {
+      "id": "MAST-1",
+      "date": "2026-12-12T02:41:58.019Z",
+      "lat": 27.834,
+      "lng": -81.92,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "Mastodon (@aliens_isr)",
+      "location": "Florida, USA",
+      "title": "A Plane Reported a UAP Off Florida. Radar Didn’t Pick It Up The official record is nearly empty:…",
+      "summary": "A Plane Reported a UAP Off Florida. Radar Didn’t Pick It Up The official record is nearly empty: It gives no altitude, direction, or description, and doesn’t explain why radar failed to detect the phenomenon. https:// aliens.co.il/en/official/faa-u ap-d011-skywatch-incident-repor",
+      "links": [
+        {
+          "url": "https://mastodon.social/@aliens_isr/117771030889492835",
+          "title": "Mastodon — @aliens_isr",
+          "source": "Mastodon"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      }
+    },
+    {
       "id": "GNEWS-5",
-      "date": "2026-12-11T08:44:30.000Z",
+      "date": "2026-12-11T14:02:11.000Z",
       "lat": 39.047,
       "lng": -77.037,
       "region": "NA",
@@ -32,14 +59,9 @@
       "sources": 15,
       "channels": "Google News RSS • Mastodon (@greatawakeningreport)",
       "location": "Mid-Atlantic, USA",
-      "title": "Pentagon releases 41 new UFO files with sightings from around the world; see images & videos here - Starlust.o",
-      "summary": "Pentagon releases 41 new UFO files with sightings from around the world; see images & videos here - Starlust.org",
+      "title": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
+      "summary": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
       "links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaklIUWVsQWdIUTdJSm0zRnNJMjRyR24xSHFXQ2U4ektlWDhzZFc3dnotY1VpcG9LX19ZdDdOY2RkVm5VMUF2bWJGWUk4YXExUER0a3FEZWJSTTYtT3l1MUVfTlFOX3ZLRmtqOHdxcEdpUmlFMzN0YXpYSlVFTW90ZGU4bkZoUTVoaHBWeXBsRFN2TURrRE1Yd0dpVHlOTk1oV3FtR0xKdEFLOU5fSGN2aTh0RWZZRXc?oc=5",
-          "title": "Pentagon releases 41 new UFO files with sightings from around the world; see ima",
-          "source": "Google News"
-        },
         {
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWJGUlJUQnRQZW5rUFFuajZNQ2FpOGlSWE5jWXRxZmtTeXNTaVVWdlBWZFVrWE8xM1ppemF2YldBRnNZWmRjMVNtQlJudktPbmJIdEpkN0lITW5ZQ1l6TWRVc0I5aG5IcDZXWEYtV2tJX055aU9lLWZvMzZLMnYyVEthQQ?oc=5",
           "title": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
@@ -66,6 +88,11 @@
           "source": "Google News"
         },
         {
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIcXQ1bnUtYy0yYXM5VF9RYi1QR2M5WmpZNG1obXN4anZweF9RT0M1aGY4dWU0OGFCZ3NONVozbFd0UXUxLW9lTWU3M1FEQ2VKN0RXVXVHMWZkVDk3NEliTFU5ME0ydw?oc=5",
+          "title": "Pentagon Releases 81 UFO Files With New 2026 Sighting Report - cwibc.co.id",
+          "source": "Google News"
+        },
+        {
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTXRMbTNBeFhqVTVRRzI1N2hVWmpOcktPek5tT3M3ZXpzWE1UNHZtRS1kUXJqS2V3VEZKb2YwR19vTDFSUDljYzFudTNVbmFDZ1VPb19mY2ZJd3lHaE9qZXBpam9QNTVXVS16RXg2Qm4tb1NHVXFpa3RXMm9TVHE2c3hLN1dMVmFVUmM4WS1B?oc=5",
           "title": "Pentagon Releases Ninth Batch of Declassified UFO Files, Including a 1952 Newpor",
           "source": "Google News"
@@ -84,10 +111,10 @@
       }
     },
     {
-      "id": "GNEWS-35",
+      "id": "GNEWS-37",
       "date": "2026-12-09T17:06:38.000Z",
-      "lat": 35.816,
-      "lng": 139.65,
+      "lat": 35.606,
+      "lng": 139.72,
       "region": "APAC",
       "domain": "air",
       "state": 1,
@@ -117,8 +144,8 @@
       "lng": -0.057999999999999996,
       "region": "EU",
       "domain": "air",
-      "state": 1,
-      "sources": 1,
+      "state": 2,
+      "sources": 2,
       "channels": "Google News RSS",
       "location": "United Kingdom",
       "title": "Former US UFO Official Jay Stratton Says Missing NDAs Convinced Him Nuclear Site Black Triangle 'Wasn't Ours' ",
@@ -127,6 +154,11 @@
         {
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNXpXb0dmbFZPdmptSGxPQS1md3ZueTB3cnVWUTZzQmdSZ2p0eVZLMzl5SXFJUFlyYURfVVpjTnJlS2Q4ZlFGQkxHXzZ1UFJ5WTZBbjJYcTd4UGdFeGhhUF9VZXd4V1NSVk5nb3ltU1VHalpEckN3S0lTLXVNTTZNTnQ0ci0?oc=5",
           "title": "Former US UFO Official Jay Stratton Says Missing NDAs Convinced Him Nuclear Site",
+          "source": "Google News"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQTVBNWpISjkwenV6Wjdoa1VxaTQ1TnFzSmxWTUVHMVNRYk9yU3ktQXFaNHBxRGo2WkVERkgtSGV6Y2gwVU9kczBscDJrVkZpeENHZEhHS1I0NTNPRnJYTUFibTk0cXc2Y3FJS2hkQ0huWUJTdnBxV1BJenNleW05Z3FiY2dFUG5rOU1aZ0IyWnIzSmJlYnl3RWNTRzE?oc=5",
+          "title": "Christian Leaders Cite Bible Prophecy and Warn UFO Disclosures Signal 'Spiritual",
           "source": "Google News"
         }
       ],
@@ -138,10 +170,10 @@
       }
     },
     {
-      "id": "MAST-25",
+      "id": "MAST-26",
       "date": "2026-12-07T17:51:52.000Z",
-      "lat": 36.32899999999999,
-      "lng": -115.139,
+      "lat": 36.009,
+      "lng": -115.29899999999999,
       "region": "NA",
       "domain": "sea",
       "state": 0,
