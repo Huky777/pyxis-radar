@@ -1,12 +1,12 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-12T19:11:37.913Z",
+  "updatedAt": "2026-12-12T20:16:50.371Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
-    "model": "gemini-3.1-flash-lite-preview",
+    "model": "gemini-3.6-flash",
     "analyzedNew": 48,
-    "keptNew": 5,
+    "keptNew": 1,
     "error": null
   },
   "retentionDays": {
@@ -18,11 +18,11 @@
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to"
+      "error": "fetch failed"
     },
     "gnews": {
       "ok": true,
-      "count": 50
+      "count": 49
     },
     "reddit": {
       "ok": true,
@@ -128,6 +128,54 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "AI: meteor"
+      },
+      "aiVerified": true
+    },
+    {
+      "id": "GNEWS-tp6u-42",
+      "date": "2026-12-11T02:31:48.000Z",
+      "firstSeen": "2026-12-11T02:31:48.000Z",
+      "lastSeen": "2026-12-11T02:31:48.000Z",
+      "lat": 19.023,
+      "lng": -98.622,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "Google News ES",
+      "location": "Popocatépetl, Mexico",
+      "title": {
+        "it": "Oggetto non identificato registrato vicino al vulcano Popocatépetl",
+        "en": "Unidentified Object Recorded Near Popocatépetl Volcano",
+        "es": "Objeto no identificado grabado cerca del volcán Popocatépetl",
+        "pt": "Objeto não identificado filmado perto do vulcão Popocatépetl",
+        "fr": "Objet non identifié filmé près du volcan Popocatépetl",
+        "ru": "Неопознанный объект снят возле вулкана Попокатепетль",
+        "zh": "波波卡特佩特火山附近拍到不明飞行物",
+        "ar": "رصد جسم غير حدد بالقرب من بركان بوبوكاتيبيتل"
+      },
+      "summary": {
+        "it": "È stato diffuso un video che mostra un oggetto luminoso non identificato in movimento vicino al vulcano Popocatépetl in Messico.",
+        "en": "Video footage has emerged showing an unidentified glowing object moving near the Popocatépetl volcano in Mexico.",
+        "es": "Se ha publicado un video que muestra un objeto luminoso no identificado moviéndose cerca del volcán Popocatépetl en México.",
+        "pt": "Foi divulgado um vídeo mostrando um objeto luminoso não identificado se movendo perto do vulcão Popocatépetl, no México.",
+        "fr": "Une vidéo a été publiée montrant un objet lumineux non identifié se déplaçant près du volcan Popocatépetl au Mexique.",
+        "ru": "Опубликована видеозапись, на которой зафиксирован неизвестный светящийся объект вблизи вулкана Попокатепетль в Мексике.",
+        "zh": "一段新视频显示，墨西哥波波卡特佩特火山附近有一个不明发光物体在移动。",
+        "ar": "تم الكشف عن مقطع فيديو يظهر جسماً مضيئاً غير حدد وهو يتحرك بالقرب من بركان بوبوكاتيبيتل في المكسيك."
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYVRVTUh2OHNkN1RTWFhWUGhjRWF0alk0RGpyUDhGLVNWdkFlQzJpT3hRcHh5Rk93S3hPcmR1RkRyblg0emtHRWVWMGZFWTZiaTYtdk0zTmFUM2tlUEVFTlI0ZjB1NG1MQXh4OWRpYjNPd0dLeTNpOTZKTjY2dUpUSjZkVWRQRk11emw4Um5WNEVhWHY5ZERYSVA1YVcwVy1MZjgyOEhkT215MEZybFdSSlBqYjZmMjVtbHpHYkRINA?oc=5",
+          "title": "Revelan el video de un OVNI captado en el Popocatépetl",
+          "source": "Google News ES"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
       },
       "aiVerified": true
     },
