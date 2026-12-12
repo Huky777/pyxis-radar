@@ -1,12 +1,12 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-12T18:55:24.655Z",
+  "updatedAt": "2026-12-12T19:11:37.913Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
-    "model": "gemini-flash-lite-latest",
-    "analyzedNew": 24,
-    "keptNew": 0,
+    "model": "gemini-3.1-flash-lite-preview",
+    "analyzedNew": 48,
+    "keptNew": 5,
     "error": null
   },
   "retentionDays": {
@@ -18,19 +18,19 @@
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "fetch failed"
+      "error": "HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to"
     },
     "gnews": {
       "ok": true,
-      "count": 18
+      "count": 50
     },
     "reddit": {
       "ok": true,
-      "count": 13
+      "count": 22
     },
     "mastodon": {
       "ok": true,
-      "count": 16
+      "count": 29
     }
   },
   "events": [
@@ -84,6 +84,150 @@
       "aiVerified": true
     },
     {
+      "id": "GNEWS-gp6b-19",
+      "date": "2026-12-11T12:39:37.000Z",
+      "firstSeen": "2026-12-11T12:39:37.000Z",
+      "lastSeen": "2026-12-11T12:39:37.000Z",
+      "lat": 39.399,
+      "lng": -8.224,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "Google News IT",
+      "location": "Portugal",
+      "title": {
+        "it": "Scia luminosa avvistata nei cieli del Portogallo",
+        "en": "Bright trail sighted in the skies of Portugal",
+        "es": "Estela brillante avistada en los cielos de Portugal",
+        "pt": "Rastro brilhante avistado nos céus de Portugal",
+        "fr": "Traînée lumineuse aperçue dans le ciel du Portugal",
+        "ru": "Яркий след замечен в небе над Португалией",
+        "zh": "葡萄牙上空出现明亮轨迹",
+        "ar": "رصد أثر مضيء في سماء البرتغال"
+      },
+      "summary": {
+        "it": "Un oggetto luminoso che si è disintegrato è stato identificato dalle autorità come un evento meteorico.",
+        "en": "A bright object that disintegrated was identified by authorities as a meteoric event.",
+        "es": "Un objeto brillante que se desintegró fue identificado por las autoridades como un evento meteórico.",
+        "pt": "Um objeto brilhante que se desintegrou foi identificado pelas autoridades como um evento meteórico.",
+        "fr": "Un objet brillant qui s'est désintégré a été identifié par les autorités comme un événement météorique.",
+        "ru": "Яркий объект, который распался в небе, был идентифицирован властями как метеор.",
+        "zh": "当局确认在天空中解体的明亮物体为流星现象。",
+        "ar": "تم تحديد الجسم المضيء الذي تفكك في السماء من قبل السلطات على أنه حدث نيزكي."
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQZzVia2c4Yko0Y0RfbXgzQ3B1QXczRTNUNWR1c250UjVBU0NHUFJfNnd3SkhKMHZ1YkZxdDBYQmpEd1FweUJMS3liN3RpR3AycWE3ZHBkVzR0TjdNN0pPeFhVTDA0TWpxOGcyTzNldS1JdElXa00zZ2RRY0Rxd01jUHMtSkRXekZOR3pqQ29JU202V1pqeDBCR0ZHaVJLREFxUGg1djZ3UTNMTEhHQU13VnVCYXVSOThuamZ5cGRlZVpPeWhPMlo3cEhoWXVnYkpkeDlJd1JaZ2hodkxlbVJvVDIzazhWMFRnOFVObmRhNWxnUTZNeVJwT3hEUmdZMHdCY2w5UlBuUkhWV2ZRazdnLU5wOHBjM0lSdVhjN2JnOVNuUWZVSmdzVFl1NUROZlJrN2ZlVldaYzNoNURwd0s4X1pZZ2JrWWVGdnVLbkZIYkd2QTY4MkJyYjJXa2Rjb1R5?oc=5",
+          "title": "\"Sono Ufo?\": una misteriosa scia di fuoco attraversa il cielo del Portogallo con",
+          "source": "Google News IT"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: meteor"
+      },
+      "aiVerified": true
+    },
+    {
+      "id": "GNEWS-gp6e-33",
+      "date": "2026-12-10T10:29:44.000Z",
+      "firstSeen": "2026-12-10T10:29:44.000Z",
+      "lastSeen": "2026-12-10T10:29:44.000Z",
+      "lat": 38.466,
+      "lng": 16.458,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "Google News IT",
+      "location": "Bivongi, Italy",
+      "title": {
+        "it": "Avvistamento UFO a Bivongi",
+        "en": "UFO Sighting in Bivongi",
+        "es": "Avistamiento de ovni en Bivongi",
+        "pt": "Avistamento de OVNI em Bivongi",
+        "fr": "Observation d'OVNI à Bivongi",
+        "ru": "Наблюдение НЛО в Бивонджи",
+        "zh": "比翁吉UFO目击事件",
+        "ar": "مشاهدة جسم غامض في بيفونجي"
+      },
+      "summary": {
+        "it": "Testimoni segnalano un avvistamento di un oggetto non identificato nei cieli sopra Bivongi.",
+        "en": "Witnesses report the sighting of an unidentified object in the skies over Bivongi.",
+        "es": "Testigos informan sobre el avistamiento de un objeto no identificado en los cielos de Bivongi.",
+        "pt": "Testemunhas relatam o avistamento de um objeto não identificado nos céus de Bivongi.",
+        "fr": "Des témoins signalent l'observation d'un objet non identifié dans le ciel au-dessus de Bivongi.",
+        "ru": "Очевидцы сообщают о наблюдении неопознанного объекта в небе над Бивонджи.",
+        "zh": "目击者报告称在比翁吉上空发现不明飞行物。",
+        "ar": "أبلغ شهود عيان عن رصد جسم غير محدد الهوية في سماء بيفونجي."
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNUFtX3kxMThJLVVEV2ZnT3lfVTgycTBhUi1wM3laLUxfVjhkX2NDXzJwS2VUUGN1b1lvQWV6S1FIa09BdDJkVXhDUG5LWHE5YkZpT3VJYzBfZHlMNnE0bm1DUERUcnRfVk1tckpGZFI0TVViRWtLX2g3TkQ3OHZyYjJjTlBEWWs?oc=5",
+          "title": "Avvistamento di UFO a Bivongi: Una serata indimenticabile",
+          "source": "Google News IT"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "aiVerified": true
+    },
+    {
+      "id": "GNEWS-gp6f-29",
+      "date": "2026-12-09T19:01:08.000Z",
+      "firstSeen": "2026-12-09T19:01:08.000Z",
+      "lastSeen": "2026-12-09T19:01:08.000Z",
+      "lat": 56.083,
+      "lng": -4.816,
+      "region": "EU",
+      "domain": "sea",
+      "state": 1,
+      "sources": 1,
+      "channels": "Google News ES",
+      "location": "Faslane, Scotland",
+      "title": {
+        "it": "Oggetto luminoso avvistato vicino a base navale scozzese",
+        "en": "Bright object sighted near Scottish naval base",
+        "es": "Objeto brillante avistado cerca de base naval escocesa",
+        "pt": "Objeto brilhante avistado perto de base naval escocesa",
+        "fr": "Objet brillant aperçu près d'une base navale écossaise",
+        "ru": "Яркий объект замечен рядом с военно-морской базой в Шотландии",
+        "zh": "苏格兰海军基地附近发现不明发光体",
+        "ar": "رصد جسم مضيء بالقرب من قاعدة بحرية اسكتلندية"
+      },
+      "summary": {
+        "it": "Un oggetto luminoso è stato osservato sopra le acque vicino a una base di sottomarini nucleari in Scozia.",
+        "en": "A bright object was observed over the waters near a nuclear submarine base in Scotland.",
+        "es": "Un objeto brillante fue observado sobre las aguas cerca de una base de submarinos nucleares en Escocia.",
+        "pt": "Um objeto brilhante foi observado sobre as águas perto de uma base de submarinos nucleares na Escócia.",
+        "fr": "Un objet brillant a été observé au-dessus des eaux près d'une base de sous-marins nucléaires en Écosse.",
+        "ru": "Яркий объект был замечен над водой рядом с базой атомных подводных лодок в Шотландии.",
+        "zh": "在苏格兰一处核潜艇基地附近的水域上空观察到一个发光物体。",
+        "ar": "تم رصد جسم مضيء فوق المياه بالقرب من قاعدة غواصات نووية في اسكتلندا."
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPelFpdE9Nd2pJWFNaYmFVVUR2aU5MUF9lWnM3UnJIbjFaeGNSMUdpelIyY09TbmVHc0MyUU8ySHd6c0EtdGZlaU0xOGFXN0cwWTQwTzVoWUR0ZlNOb0k3Y2VRdHo5Q3JvTzhOQ2VYTUhROGpibmhmOVpfMWFWRWJ3eFBtcHZRbzcxOThLYnRQQ3BJbEQ3Tmo4bHczbkJicFJaaU5lN1JwQVg?oc=5",
+          "title": "Un objeto brillante sobre el mar, junto a submarinos nucleares: ¿qué vieron en E",
+          "source": "Google News ES"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "aiVerified": true
+    },
+    {
       "id": "GNEWS-t2qi-3",
       "date": "2026-12-09T17:54:55.000Z",
       "firstSeen": "2026-12-09T17:54:55.000Z",
@@ -121,6 +265,102 @@
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNai1xUmg0Q0dmVHlsZXpDTzVCdFMwZGJ2ZkNkOGx0NGYzU3p6ZUpfV1dRdGRYRU5FUHFUWjJQMXhOSGYzUVpaSnlEOVdTekhCNDFieXo1d1RoVXRoSWNYWkVVbzU3eDFNWF9VSHVYVFoyOE8xaHd0elhfZC03M292N25PLW5TSnlzSy03OXRqV21sTDB6U3NBQk1EeDduOWhEb0VaSXZzWFYxMkN3Rk9pbDdKYjJUaDhvUzA4bjMwdDdWcVZ5OW5nLWVuZC1LUlJRdTV4bm43OA?oc=5",
           "title": "San Angelo looks up and asks: What are those lights?",
           "source": "Google News"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "aiVerified": true
+    },
+    {
+      "id": "GNEWS-gp6g-35",
+      "date": "2026-12-08T22:12:11.000Z",
+      "firstSeen": "2026-12-08T22:12:11.000Z",
+      "lastSeen": "2026-12-08T22:12:11.000Z",
+      "lat": -31.913,
+      "lng": -71.516,
+      "region": "SA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "Google News ES",
+      "location": "Los Vilos, Chile",
+      "title": {
+        "it": "Luci misteriose avvistate a Los Vilos",
+        "en": "Mysterious lights sighted in Los Vilos",
+        "es": "Luces misteriosas avistadas en Los Vilos",
+        "pt": "Luzes misteriosas avistadas em Los Vilos",
+        "fr": "Lumières mystérieuses aperçues à Los Vilos",
+        "ru": "Загадочные огни замечены в Лос-Вилос",
+        "zh": "洛斯比洛斯发现神秘光点",
+        "ar": "أضواء غامضة رُصدت في لوس فيلوس"
+      },
+      "summary": {
+        "it": "Osservazioni di luci brillanti all'orizzonte hanno riacceso l'interesse per i fenomeni aerei a Los Vilos.",
+        "en": "Sightings of bright lights on the horizon have renewed interest in aerial phenomena in Los Vilos.",
+        "es": "Avistamientos de luces brillantes en el horizonte han renovado el interés por fenómenos aéreos en Los Vilos.",
+        "pt": "Avistamentos de luzes brilhantes no horizonte renovaram o interesse por fenômenos aéreos em Los Vilos.",
+        "fr": "Des observations de lumières brillantes à l'horizon ont ravivé l'intérêt pour les phénomènes aériens à Los Vilos.",
+        "ru": "Наблюдения ярких огней на горизонте возобновили интерес к атмосферным явлениям в Лос-Вилос.",
+        "zh": "地平线上出现的明亮光点再次引发了人们对洛斯比洛斯空中现象的关注。",
+        "ar": "أدت مشاهدات أضواء ساطعة في الأفق إلى تجدد الاهتمام بالظواهر الجوية في لوس فيلوس."
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUpOMUVzcTc4VUk3NktXdE1wMFFWN1o1QjR1OHQ0dFdrMWVDTlFvQ2FzamU5SGFsMWM0MXE2d0RGSDNPMTVoXzlBck1nd19mdnhfTmR6cGhRTHJ6US15a21PV1E4ZG9KREJzLS1mVmFoTVJwR1N5M0UxSlV2cDdoWk9YSThfbl9rak1NYlNULTBZN1E3TTZzQVJZWUJKUQ?oc=5",
+          "title": "Luces brillantes en el horizonte reavivan teorías ovni en Los Vilos",
+          "source": "Google News ES"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "aiVerified": true
+    },
+    {
+      "id": "GNEWS-gp6g-37",
+      "date": "2026-12-06T18:30:00.000Z",
+      "firstSeen": "2026-12-06T18:30:00.000Z",
+      "lastSeen": "2026-12-06T18:30:00.000Z",
+      "lat": -30.025,
+      "lng": -70.625,
+      "region": "SA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "Google News ES",
+      "location": "Paihuano, Chile",
+      "title": {
+        "it": "Indagini su avvistamenti UFO a Paihuano",
+        "en": "Investigation into UFO sightings in Paihuano",
+        "es": "Investigación sobre avistamientos ovni en Paihuano",
+        "pt": "Investigação sobre avistamentos de OVNIs em Paihuano",
+        "fr": "Enquête sur des observations d'OVNI à Paihuano",
+        "ru": "Расследование наблюдений НЛО в Пайуано",
+        "zh": "帕伊瓦诺UFO目击事件调查",
+        "ar": "تحقيق في مشاهدات أجسام غامضة في بايهوانو"
+      },
+      "summary": {
+        "it": "Sono in corso indagini locali riguardanti recenti segnalazioni di oggetti volanti non identificati a Paihuano.",
+        "en": "Local investigations are underway regarding recent reports of unidentified flying objects in Paihuano.",
+        "es": "Se están realizando investigaciones locales sobre informes recientes de objetos voladores no identificados en Paihuano.",
+        "pt": "Investigações locais estão em andamento sobre relatos recentes de objetos voadores não identificados em Paihuano.",
+        "fr": "Des enquêtes locales sont en cours concernant des rapports récents d'objets volants non identifiés à Paihuano.",
+        "ru": "Проводятся местные расследования по поводу недавних сообщений о неопознанных летающих объектах в Пайуано.",
+        "zh": "当地正在对帕伊瓦诺近期出现的不明飞行物报告进行调查。",
+        "ar": "تجري تحقيقات محلية بشأن تقارير حديثة عن أجسام طائرة غير محددة الهوية في بايهوانو."
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONC1rT19qLTRZNF9McjItRmJ3Uk1fY0VHRDh4d25BZWlXZ1Y5cmtCWEVoSm5hZ09nS2NyZjF4aEthOEZQSFBDOXNBT0FfVGdqeUF1MkFBd3pYQmZBeFI3TG5MaWZCamV1RFg2UWhVNXlzdlFMWVI1Q19hOFc2ZENDM3JRXzVWS3BiMTlzTVc2STlIS0hQeWxtT3VWY0c2bFYz0gGmAUFVX3lxTE4tX1AwcHdKYUo1UzE1SloyZ0psRzZPTm1NeVUtTjBIWnI5ZnpRdWlCeUkyY1RpZHR6T3pEOXFlaU8ybEoxaENTQjFnUV8xTDYyZ2U2Sm5rWDdpM2xpZDZDR0R3bXpqVVVxSElYalNGQTI1bHZhMEhZdUNKT2NGcFNRTExKcWFpWjhpX3lBaC1SSFJRUXIxeDJHc1JhZjNFUFpfQzNjQWc?oc=5",
+          "title": "Investigando avistamientos de ovnis en Paihuano",
+          "source": "Google News ES"
         }
       ],
       "checks": {
