@@ -1,11 +1,12 @@
 {
-  "updatedAt": "2026-12-12T18:39:23.590Z",
+  "filterVersion": 2,
+  "updatedAt": "2026-12-12T18:51:27.970Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
     "model": "gemini-flash-lite-latest",
-    "analyzedNew": 20,
-    "keptNew": 0,
+    "analyzedNew": 24,
+    "keptNew": 2,
     "error": null
   },
   "retentionDays": {
@@ -21,145 +22,57 @@
     },
     "gnews": {
       "ok": true,
-      "count": 34
+      "count": 18
     },
     "reddit": {
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 404 <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<feed xmlns=\"http://www.w3.org/2005/Atom\">\n<updated>2026-12-12T18:38:58Z</updated>\n<id>https://rss.re"
+      "ok": true,
+      "count": 13
     },
     "mastodon": {
       "ok": true,
-      "count": 17
+      "count": 15
     }
   },
   "events": [
     {
-      "id": "GNEWS-5",
-      "date": "2026-12-12T17:41:34.381Z",
-      "lat": 38.8951,
-      "lng": -77.0364,
-      "region": "NA",
-      "domain": "air",
-      "state": 2,
-      "sources": 18,
-      "channels": "Google News RSS • Mastodon (@greatawakeningreport)",
-      "location": "Washington, D.C., USA",
-      "title": {
-        "it": "Avvistamenti storici sui cieli di Washington nel 1952",
-        "en": "1952 Washington historic aerial sightings",
-        "es": "Avistamientos aéreos históricos en Washington de 1952",
-        "pt": "Avistamentos aéreos históricos em Washington em 1952",
-        "fr": "Observations aériennes historiques à Washington en 1952",
-        "ru": "Исторические наблюдения в небе над Вашингтоном в 1952 году",
-        "zh": "1952年华盛顿历史空中目击事件",
-        "ar": "مشاهدات جوية تاريخية في واشنطن عام 1952"
-      },
-      "summary": {
-        "it": "Retrospettiva sugli avvistamenti multipli di oggetti non identificati registrati sopra la capitale nel 1952.",
-        "en": "Retrospective on multiple unexplained aerial sightings recorded above the capital in 1952.",
-        "es": "Retrospectiva sobre múltiples avistamientos aéreos inexplicados registrados sobre la capital en 1952.",
-        "pt": "Retrospectiva sobre múltiplos avistamentos aéreos inexplicados registrados sobre a capital em 1952.",
-        "fr": "Rétrospective sur de multiples observations aériennes inexpliquées enregistrées au-dessus de la capitale en 1952.",
-        "ru": "Ретроспектива множественных необъяснимых наблюдений в воздухе над столицей в 1952 году.",
-        "zh": "回顾1952年在首都上空记录的多次不明空中目击事件。",
-        "ar": "استعراض لمشاهدات جوية متعددة غير مفسرة سجلت فوق العاصمة في عام 1952."
-      },
-      "links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaklIUWVsQWdIUTdJSm0zRnNJMjRyR24xSHFXQ2U4ektlWDhzZFc3dnotY1VpcG9LX19ZdDdOY2RkVm5VMUF2bWJGWUk4YXExUER0a3FEZWJSTTYtT3l1MUVfTlFOX3ZLRmtqOHdxcEdpUmlFMzN0YXpYSlVFTW90ZGU4bkZoUTVoaHBWeXBsRFN2TURrRE1Yd0dpVHlOTk1oV3FtR0xKdEFLOU5fSGN2aTh0RWZZRXc?oc=5",
-          "title": "Pentagon releases 41 new UFO files with sightings from around the world; see ima",
-          "source": "Google News"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWJGUlJUQnRQZW5rUFFuajZNQ2FpOGlSWE5jWXRxZmtTeXNTaVVWdlBWZFVrWE8xM1ppemF2YldBRnNZWmRjMVNtQlJudktPbmJIdEpkN0lITW5ZQ1l6TWRVc0I5aG5IcDZXWEYtV2tJX055aU9lLWZvMzZLMnYyVEthQQ?oc=5",
-          "title": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
-          "source": "Google News"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdTBhZE5YOTdSQ2pBS0N3UmhuYlltVHJaZjFBYWJURTFMUXJXM3h0UmlITlk0OFoyRGJpWE9ERzZDeUlHN1NHV2VSR0x0QVNldWxMNDI4LUY1dXUwNURDT3E0cE9HZUpMVGhOUWp6NkktQXA0N2FCRmxzanl4cXRMNWZfS3FLbExUVFYtRE9XdXYtbFBoR1ZfNFowYThveFBkVkdaalUzcUNfWnBtR2dZQXBfYkZxOGZfWE13bEJqRk9fUmNMY3pkSmpvdlFUdld5NTNGd1Q4cGx5VzlXTXc1R3RrXzJ2U0EzLXRZUE9PSUZDSXY4SWl5RHd6QXlNT3M5S1E?oc=5",
-          "title": "Pentagon releases new batch of UFO files, including unexplained sighting reporte",
-          "source": "Google News"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNamRjMl9iOUtGd0xEbmc2MUhpc3I5SmlXb2VMWWticEs5enZRT0YwNnRUR2JTTy0wZVltbjd2d05XdVpDby1BNmVHdVdSdFhvMVZ3MEFsRUxBY1RhbWJDYnVTam1nemJTN0k2SEZYQ1Uyb1Q1VHBsUHVXM1ZyYjJtZjliTU44NVRq?oc=5",
-          "title": "Pentagon Releases Dozens Of New UFO Files, Including Audio Recordings Related To",
-          "source": "Google News"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WZTk2Z2IwTmV6OUk3UmVSemNHakpRY1kzUDhwa0lURGRWeEZxeTNYeHE3al9lckllMVpqQ0U4a2xjeWUxTlN2N1VmNU1CdlhmcXc?oc=5",
-          "title": "Pentagon scrambled to contain unexplained UFO sightings: declassified docs - Alt",
-          "source": "Google News"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVHZ1WnpMcVB5THBIbk5RUHFEQm9vQkF6d0VETjY3SFhUOUdjc01PZ09SVjBFaTduZ0tpM1BLTkhjSVJibF9oV0RQWW45emZ1VllveXM3ZEFPMzE3NnFQRkdrUXpoWlkzNjIxNFZpUEtGNTY1WmUxd3lsTzg1c3ExanpDSnY?oc=5",
-          "title": "Pentagon releases ninth batch of UFO files - Operativ Məlumat Mərkəzi",
-          "source": "Google News"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIcXQ1bnUtYy0yYXM5VF9RYi1QR2M5WmpZNG1obXN4anZweF9RT0M1aGY4dWU0OGFCZ3NONVozbFd0UXUxLW9lTWU3M1FEQ2VKN0RXVXVHMWZkVDk3NEliTFU5ME0ydw?oc=5",
-          "title": "Pentagon Releases 81 UFO Files With New 2026 Sighting Report - cwibc.co.id",
-          "source": "Google News"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTXRMbTNBeFhqVTVRRzI1N2hVWmpOcktPek5tT3M3ZXpzWE1UNHZtRS1kUXJqS2V3VEZKb2YwR19vTDFSUDljYzFudTNVbmFDZ1VPb19mY2ZJd3lHaE9qZXBpam9QNTVXVS16RXg2Qm4tb1NHVXFpa3RXMm9TVHE2c3hLN1dMVmFVUmM4WS1B?oc=5",
-          "title": "Pentagon Releases Ninth Batch of Declassified UFO Files, Including a 1952 Newpor",
-          "source": "Google News"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbVpKR3BtaEkxc2xKd0R3UklyNjItTmNuMUtRd3hkQVlMckVNQmRUaVpvd3JQU2pwaWZHN1k4cjlVaFdZYkRfVnRqSkw1eGd0RC1LeEp5MWx1R3A5Z25CcWNMTmdOeE5Kd0ZXeWVrMTZ5MHAzSVlrRTdEZkFycGd2eXlpUWVvbWRhNzd4bDdrUUtJdTBONFc0LV9lbGd5WXdNUlBncEFGMzVJc0RZdmZXZUVKU1hUanAyYjY4cU56dw?oc=5",
-          "title": "The 1952 Washington, D.C. UFO sightings that still puzzle investigators decades ",
-          "source": "Google News"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "firstSeen": "2026-12-11T08:44:30.000Z",
-      "lastSeen": "2026-12-12T17:41:34.381Z",
-      "aiVerified": true
-    },
-    {
-      "id": "GNEWS-bbzr-18",
-      "date": "2026-12-10T21:02:01.000Z",
-      "firstSeen": "2026-12-10T21:02:01.000Z",
-      "lastSeen": "2026-12-10T21:02:01.000Z",
-      "lat": -40.9006,
-      "lng": 174.886,
+      "id": "MAST-117774327075225985",
+      "date": "2026-12-12T16:40:13.832Z",
+      "firstSeen": "2026-12-12T16:40:13.832Z",
+      "lastSeen": "2026-12-12T16:40:13.832Z",
+      "lat": 23.8103,
+      "lng": 90.4125,
       "region": "APAC",
       "domain": "air",
-      "state": 2,
+      "state": 1,
       "sources": 1,
-      "channels": "Google News RSS",
-      "location": "New Zealand",
+      "channels": "Mastodon #UAP/#UFO",
+      "location": "Dhaka, Bangladesh",
       "title": {
-        "it": "Incontro aereo di linea del 1979",
-        "en": "1979 commercial airliner UFO encounter",
-        "es": "Encuentro de avión comercial con ovni en 1979",
-        "pt": "Encontro de aeronave comercial com óvni em 1979",
-        "fr": "Rencontre d'avion de ligne avec un ovni en 1979",
-        "ru": "Инцидент с гражданским авиалайнером 1979 года",
-        "zh": "1979年民航客机目击事件",
-        "ar": "لقاء طائرة رتجارة تجارية مع جسم غامض عام 1979"
+        "it": "Oggetto non identificato abbattuto in Bangladesh",
+        "en": "Unidentified Object Shot Down in Bangladesh",
+        "id": "Unidentified Object Shot Down in Bangladesh",
+        "es": "Objeto no identificado derribado en Bangladés",
+        "pt": "Objeto não identificado abatido em Bangladesh",
+        "fr": "Objet non identifié abattu au Bangladesh",
+        "ru": "Не опознанный объект сбит в Бангладеш",
+        "zh": "不明物体在孟加拉国被击落",
+        "ar": "اسقاط جسم مجهول في بنغلاديش"
       },
       "summary": {
-        "it": "Rievocazione di un volo di linea commerciale costretto a un atterraggio d'emergenza dopo avvistamenti nei cieli.",
-        "en": "Recounting of a commercial flight forced into an emergency landing following aerial sightings.",
-        "es": "Relato de un vuelo comercial obligado a un aterrizaje de emergencia tras avistamientos aéreos.",
-        "pt": "Relato de um voo comercial forçado a um pouso de emergência após avistamentos aéreos.",
-        "fr": "Récit d'un vol commercial contraint à un atterrissage d'urgence après des observations aériennes.",
-        "ru": "Рассказ о коммерческом рейс, совершившем экстренную посадку после наблюдений в воздухе.",
-        "zh": "讲述了一架商业航班在空中目击后被迫紧急降落的事件。",
-        "ar": "رواية لرحلة تجارية اضطرت للهبوط الاضطراري عقب مشاهدات جوية."
+        "it": "L'aeronautica militare del Bangladesh ha riferito di aver abbattuto un oggetto non identificato a un'altitudine di 6.700 metri.",
+        "en": "The Bangladesh Air Force reported shooting down an unidentified object at an altitude of 6,700 meters.",
+        "es": "La Fuerza Aérea de Bangladés informó haber derribado un objeto no identificado a una altitud de 6.700 metros.",
+        "pt": "A Força Aérea de Bangladesh relatou ter abatido um objeto não identificado a uma altitude de 6.700 metros.",
+        "fr": "L'armée de l'air du Bangladesh a signalé avoir abattu un objet non identifié à une altitude de 6 700 mètres.",
+        "ru": "ВВС Бангладеш сообщили о сбитии неопознанного объекта на высоте 6700 метров.",
+        "zh": "孟加拉国空军报告在6700米高度击落了一个不明物体。",
+        "ar": "أبلغ سلاح الجو البنغلاديشي عن إسقاط جسم مجهول على ارتفاع 6700 متر."
       },
       "links": [
         {
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTGlZMlJsckZKMnUwalNacThrQjlUTGNsVGJmTngyY3Y5NmRWX1QyM08yRDFqbVhld2hqcTBHRXRSeVFITHVIeG5UUllFQ0pMZE9xV0RJZ3hEOU9EOTJOSXhHMmhpZHhmV1d5amJQLWNxN09GVXhoRnVuc2ZhTmJFTXdLcW84T0RzYWJoNHdacVZna09na0lISnM2YWdYQTJGQkNydWFLMVRZMHZaNHZNTG9VVUljRC1LQU9FVVV5VEIyQQ?oc=5",
-          "title": "The 1979 UFO encounter that forced a commercial airliner to make an emergency la",
-          "source": "Google News"
+          "url": "https://mastodon.social/@aliens_isr/117774327075225985",
+          "title": "Mastodon Fediverse",
+          "source": "Mastodon"
         }
       ],
       "checks": {
@@ -171,90 +84,42 @@
       "aiVerified": true
     },
     {
-      "id": "GNEWS-bbzq-14",
-      "date": "2026-12-09T23:15:41.000Z",
-      "firstSeen": "2026-12-09T23:15:41.000Z",
-      "lastSeen": "2026-12-09T23:15:41.000Z",
-      "lat": 40.2184,
-      "lng": -79.4627,
+      "id": "GNEWS-t2qi-3",
+      "date": "2026-12-09T17:54:55.000Z",
+      "firstSeen": "2026-12-09T17:54:55.000Z",
+      "lastSeen": "2026-12-09T17:54:55.000Z",
+      "lat": 31.4638,
+      "lng": -100.4433,
       "region": "NA",
       "domain": "air",
       "state": 1,
       "sources": 1,
       "channels": "Google News RSS",
-      "location": "Kecksburg, Pennsylvania, USA",
+      "location": "San Angelo, USA",
       "title": {
-        "it": "Incidente storico di un oggetto aereo nel 1965",
-        "en": "1965 historical aerial object crash incident",
-        "es": "Incidente histórico de objeto aéreo en 1965",
-        "pt": "Incidente histórico de queda de objeto aéreo em 1965",
-        "fr": "Incident historique de crash d'objet aérien en 1965",
-        "ru": "Исторический инцидент с крушением воздушного объекта в 1965 году",
-        "zh": "1965年历史空中物体坠毁事件",
-        "ar": "حادثة تحطم جسم جوي تاريخية عام 1965"
+        "it": "Luci misteriose nei cieli di San Angelo",
+        "en": "Mysterious Lights Spotted Over San Angelo",
+        "es": "Luces misteriosas avistadas sobre San Angelo",
+        "pt": "Luzes misteriosas avistadas sobre San Angelo",
+        "fr": "Lumières mystérieuses aperçues au-dessus de San Angelo",
+        "ru": "Загадочные огни замечены над Сан-Анджело",
+        "zh": "圣安赫洛上空出现神秘光芒",
+        "ar": "رصد أضواء غامضة فوق سان أنجيلو"
       },
       "summary": {
-        "it": "Resoconto storico di un oggetto non identificato precipitato nei boschi locali decenni fa.",
-        "en": "Historical account of an unidentified object crashing into local woodlands decades ago.",
-        "es": "Reloj histórico de un objeto no identificado que cayó en bosques locales hace décadas.",
-        "pt": "Relato histórico de um objeto não identificado que caiu em matas locais décadas atrás.",
-        "fr": "Récit historique d'un objet non identifié s'étant écrasé dans les bois locaux il y a des décennies.",
-        "ru": "Исторический рассказ о падении неустановленного объекта в местный лес десятилетия назад.",
-        "zh": "几十年前未识别物体坠入当地树林的历史记述。",
-        "ar": "رواية تاريخية لجسم مجهول تحطم في الغابات المحلية قبل عقود."
+        "it": "I residenti di San Angelo hanno segnalato la presenza di insolite luci in movimento nel cielo notturno locale.",
+        "en": "Residents of San Angelo reported observing unusual moving lights in the local night sky.",
+        "es": "Residentes de San Angelo informaron haber observado luces inusuales en movimiento en el cielo nocturno local.",
+        "pt": "Moradores de San Angelo relataram ter observado luzes incomuns em movimento no céu noturno local.",
+        "fr": "Des habitants de San Angelo ont signalé avoir observé des lumières inhabituelles se déplaçant dans le ciel nocturne local.",
+        "ru": "Жители Сан-Анджело сообщили о наблюдении необычных движущихся огней в ночном небе.",
+        "zh": "圣安赫洛居民报告在当地夜空中观察到不寻常的移动光点。",
+        "ar": "أبلغ سكان سان أنجيلو عن رصد أضواء متحركة غير معتادة في سماء الليل المحلية."
       },
       "links": [
         {
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPeGtxQi11NzhTV185ZFNWRkxfQTI5UndXSTlqUkdkbEdyM0tjRWxQQVR3UXQ4ODdVS0loRVFSRWo3WXFXc1VSd2ZZVEpEc25ZQ050VlltOHp0bnhNOGRVSk5zdV9DNlIyR3lydkswWjhoZEdiMUlfREdlTHVWdThnbkRaWnNzeHhnVHQwZFU5TjRiSndTcnptbXRleE5PSnJMR3Z4cFlyM25QdFUzSzFYMV96WTJtUFRmWFFYXzgwd3diUW96M0hGY0tqcFhCT0RnT1lXQnR2Q1Bkd2JzYzFlNk1JWHlJVjhNRTZpUHlR?oc=5",
-          "title": "Something Fell into the Woods Outside Kecksburg, Pennsylvania, on Dec. 9, 1965, ",
-          "source": "Google News"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "aiVerified": true
-    },
-    {
-      "id": "GNEWS-bbzr-17",
-      "date": "2026-12-08T19:55:06.000Z",
-      "firstSeen": "2026-12-08T19:55:06.000Z",
-      "lastSeen": "2026-12-08T19:55:06.000Z",
-      "lat": 35.6892,
-      "lng": 51.389,
-      "region": "APAC",
-      "domain": "air",
-      "state": 2,
-      "sources": 1,
-      "channels": "Google News RSS",
-      "location": "Tehran, Iran",
-      "title": {
-        "it": "Incontro ravvicinato militare a Teheran nel 1976",
-        "en": "1976 Tehran military close encounter",
-        "es": "Encuentro militar cercano en Teherán de 1976",
-        "pt": "Encontro militar próximo em Teerã em 1976",
-        "fr": "Rencontre militaire rapprochée à Téhéran en 1976",
-        "ru": "Военный инцидент сближения в Тегеране 1976 года",
-        "zh": "1976年德黑兰军事近距离接触",
-        "ar": "لقاء عسكري قريب في طهران عام 1976"
-      },
-      "summary": {
-        "it": "Analisi dello storico incidente del 1976 in cui due caccia militari intercettarono un oggetto anomalo.",
-        "en": "Analysis of the historic 1976 incident where two military jets intercepted an anomalous object.",
-        "es": "Análisis del histórico incidente de 1976 en el que dos cazas militares interceptaron un objeto anómalo.",
-        "pt": "Análise do histórico incidente de 1976 em que dois caças militares interceptaram um objeto anômalo.",
-        "fr": "Analyse de l'incident historique de 1976 où deux chasseurs militaires ont intercepté un objet anomalo.",
-        "ru": "Анализ исторического инцидента 1976 года, когда два военных истребителя перехватили аномальный объект.",
-        "zh": "分析1976年的历史事件，当时两架军用喷气机拦截了一个异常物体。",
-        "ar": "تحليل حادثة عام 1976 التاريخية حيث اعترضت مقاتلتان عسكريتان جسماً غير معتاد."
-      },
-      "links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRjItN2J0c2pRUE5teGNHeDNSR3VXMlJGVkZ5c1YwVlh0UFZ6SXhVQlBPUGVwUTQ2dkpyU3VFc1BDOTJGZ1FxQTlvNEUwVGlXX0pOM0otdV9oM0pvdkZEalNtN1pXMlNmX0FKTV80SDBYNjVHcHNuTWYxcmpvOTVUWGtjOWw3ZUdwbzdROGtHTmtyN1hjN2Nxc0xQQ2g5UlExUTBxT05SOWd3Nl9IU0Qwd09KdkNLMzg?oc=5",
-          "title": "Inside the 1976 Tehran UFO encounter that shut down two military fighter jets",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNai1xUmg0Q0dmVHlsZXpDTzVCdFMwZGJ2ZkNkOGx0NGYzU3p6ZUpfV1dRdGRYRU5FUHFUWjJQMXhOSGYzUVpaSnlEOVdTekhCNDFieXo1d1RoVXRoSWNYWkVVbzU3eDFNWF9VSHVYVFoyOE8xaHd0elhfZC03M292N25PLW5TSnlzSy03OXRqV21sTDB6U3NBQk1EeDduOWhEb0VaSXZzWFYxMkN3Rk9pbDdKYjJUaDhvUzA4bjMwdDdWcVZ5OW5nLWVuZC1LUlJRdTV4bm43OA?oc=5",
+          "title": "San Angelo looks up and asks: What are those lights?",
           "source": "Google News"
         }
       ],
