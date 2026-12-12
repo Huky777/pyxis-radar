@@ -266,6 +266,16 @@ async function getGoogleNews() {
     const items = xml.match(/<item>[\s\S]*?<\/item>/gi) || [];
 
     items.slice(0, 10).forEach((raw, idx) => {
+      const fullTitle = stripTags((raw.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '');
+      const title = cleanHeadline(fullTitle);
+      const link = stripTags((raw.match(/<link>([\s\S]*?)<\/link>/i) || [])[1] || '');
+      if (!title || !link || seenLinks.has(link) || NOISE_REGEX.test(title)) return;
+      seenLinks.add(link);
+
+      const pubDate = stripTags((raw.match(/<pubDate>([\s\S]*?)<\/pubDate>/i) || [])[1] || '');
+      const descRaw = stripTags((raw.match(/<description>([\s\S]*?)<\/description>/i) || [])[1] || '');
+      const descClean = cleanHeadline(descRaw);
+      const combinedText = descClean && descClean.toLowerCase() !== title.toLowerCase()
         ? `${title}. ${descClean}`
         : title;
 
