@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T22:03:25.722Z",
+  "updatedAt": "2026-12-12T00:00:30.012Z",
   "sources": {
     "gdelt": {
       "ok": false,
@@ -23,18 +23,23 @@
   "events": [
     {
       "id": "GNEWS-5",
-      "date": "2026-12-11T14:02:11.000Z",
+      "date": "2026-12-11T08:44:30.000Z",
       "lat": 39.047,
       "lng": -77.037,
       "region": "NA",
       "domain": "air",
       "state": 2,
-      "sources": 14,
+      "sources": 15,
       "channels": "Google News RSS • Mastodon (@greatawakeningreport)",
       "location": "Mid-Atlantic, USA",
-      "title": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
-      "summary": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
+      "title": "Pentagon releases 41 new UFO files with sightings from around the world; see images & videos here - Starlust.o",
+      "summary": "Pentagon releases 41 new UFO files with sightings from around the world; see images & videos here - Starlust.org",
       "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaklIUWVsQWdIUTdJSm0zRnNJMjRyR24xSHFXQ2U4ektlWDhzZFc3dnotY1VpcG9LX19ZdDdOY2RkVm5VMUF2bWJGWUk4YXExUER0a3FEZWJSTTYtT3l1MUVfTlFOX3ZLRmtqOHdxcEdpUmlFMzN0YXpYSlVFTW90ZGU4bkZoUTVoaHBWeXBsRFN2TURrRE1Yd0dpVHlOTk1oV3FtR0xKdEFLOU5fSGN2aTh0RWZZRXc?oc=5",
+          "title": "Pentagon releases 41 new UFO files with sightings from around the world; see ima",
+          "source": "Google News"
+        },
         {
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWJGUlJUQnRQZW5rUFFuajZNQ2FpOGlSWE5jWXRxZmtTeXNTaVVWdlBWZFVrWE8xM1ppemF2YldBRnNZWmRjMVNtQlJudktPbmJIdEpkN0lITW5ZQ1l6TWRVc0I5aG5IcDZXWEYtV2tJX055aU9lLWZvMzZLMnYyVEthQQ?oc=5",
           "title": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
@@ -69,11 +74,6 @@
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZllWV3prVFF6WVJoVU5DZnhYMmRBb0FYU25UcWVhNkVwelBETzhuUTV3WlFXM0ljM29uUm0xQnVJM1gzMU96SDNmMXZhb1RSeXJXVmVVSkhPMUdFQ05CaWszR3VaSDNHOVZLaEVKQWFnck9rSEVoMjhPQXhYd3loRURFT0JfY21mM1E?oc=5",
           "title": "Pentagon Releases Ninth Batch of UFO Files - Coast to Coast AM",
           "source": "Google News"
-        },
-        {
-          "url": "https://mastodon.social/@greatawakeningreport/117769340077324805",
-          "title": "Mastodon — @greatawakeningreport",
-          "source": "Mastodon"
         }
       ],
       "checks": {
@@ -84,10 +84,10 @@
       }
     },
     {
-      "id": "GNEWS-34",
+      "id": "GNEWS-35",
       "date": "2026-12-09T17:06:38.000Z",
-      "lat": 35.746,
-      "lng": 139.79,
+      "lat": 35.816,
+      "lng": 139.65,
       "region": "APAC",
       "domain": "air",
       "state": 1,
@@ -111,14 +111,14 @@
       }
     },
     {
-      "id": "GNEWS-31",
+      "id": "GNEWS-32",
       "date": "2026-12-09T15:33:08.000Z",
-      "lat": 51.367,
-      "lng": -0.268,
+      "lat": 51.437,
+      "lng": -0.057999999999999996,
       "region": "EU",
       "domain": "air",
-      "state": 2,
-      "sources": 2,
+      "state": 1,
+      "sources": 1,
       "channels": "Google News RSS",
       "location": "United Kingdom",
       "title": "Former US UFO Official Jay Stratton Says Missing NDAs Convinced Him Nuclear Site Black Triangle 'Wasn't Ours' ",
@@ -127,11 +127,6 @@
         {
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNXpXb0dmbFZPdmptSGxPQS1md3ZueTB3cnVWUTZzQmdSZ2p0eVZLMzl5SXFJUFlyYURfVVpjTnJlS2Q4ZlFGQkxHXzZ1UFJ5WTZBbjJYcTd4UGdFeGhhUF9VZXd4V1NSVk5nb3ltU1VHalpEckN3S0lTLXVNTTZNTnQ0ci0?oc=5",
           "title": "Former US UFO Official Jay Stratton Says Missing NDAs Convinced Him Nuclear Site",
-          "source": "Google News"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQTVBNWpISjkwenV6Wjdoa1VxaTQ1TnFzSmxWTUVHMVNRYk9yU3ktQXFaNHBxRGo2WkVERkgtSGV6Y2gwVU9kczBscDJrVkZpeENHZEhHS1I0NTNPRnJYTUFibTk0cXc2Y3FJS2hkQ0huWUJTdnBxV1BJenNleW05Z3FiY2dFUG5rOU1aZ0IyWnIzSmJlYnl3RWNTRzE?oc=5",
-          "title": "Christian Leaders Cite Bible Prophecy and Warn UFO Disclosures Signal 'Spiritual",
           "source": "Google News"
         }
       ],
