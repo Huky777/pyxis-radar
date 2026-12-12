@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-12T17:41:34.381Z",
+  "updatedAt": "2026-12-12T17:52:36.601Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
     "model": "gemini-flash-lite-latest",
     "analyzedNew": 18,
-    "keptNew": 4,
+    "keptNew": 0,
     "error": null
   },
   "retentionDays": {
@@ -15,9 +15,8 @@
   },
   "sources": {
     "gdelt": {
-      "ok": false,
-      "count": 0,
-      "error": "HTTP 404 <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01//EN\" \"http://www.w3.org/TR/html4/strict.dtd\">\n<html><head>\n<title>404 Not Found</title>\n</head>"
+      "ok": true,
+      "count": 0
     },
     "gnews": {
       "ok": true,
@@ -26,7 +25,7 @@
     "reddit": {
       "ok": false,
       "count": 0,
-      "error": "HTTP 403 <body class=theme-beta><div><style>.theme-light,:root{--rem360:22.5rem;--rem320:20rem;--rem192:12rem;--rem144:9rem;--rem128:8rem;--rem96:6re"
+      "error": "HTTP 404 <?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<feed xmlns=\"http://www.w3.org/2005/Atom\">\n<updated>2026-12-12T17:52:01Z</updated>\n<id>https://rss.re"
     },
     "mastodon": {
       "ok": true,
