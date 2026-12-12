@@ -103,12 +103,16 @@ function haversineKm(lat1, lng1, lat2, lng2) {
 
 async function safeFetch(url, options = {}) {
   const ctrl = new AbortController();
-  const id = setTimeout(() => ctrl.abort(), 16000);
+  const id = setTimeout(() => ctrl.abort(), 22000);
   try {
     const res = await fetch(url, {
       ...options,
       signal: ctrl.signal,
-      headers: { 'User-Agent': 'PYXIS-OSINT-Bot/2.0 (+https://github.com)', ...(options.headers || {}) }
+      headers: {
+        'User-Agent': 'Mozilla/5.0 (compatible; PYXIS-OSINT-Radar/2.0; +https://github.com)',
+        'Accept': 'application/json, application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8',
+        ...(options.headers || {})
+      }
     });
     clearTimeout(id);
     if (!res.ok) {
@@ -124,49 +128,88 @@ async function safeFetch(url, options = {}) {
 
 async function getGDELT() {
   const q = encodeURIComponent('(UFO OR UAP OR "mystery drone" OR "strange lights") sighting');
-  const url = `https://api.gdeltproject.org/api/v2/geo/geo?query=${q}&format=GeoJSON&timespan=7d&maxpoints=40`;
-  const data = await (await safeFetch(url)).json();
-  const feats = Array.isArray(data?.features) ? data.features : [];
   const out = [];
   const now = Date.now();
 
-  feats.forEach((f, idx) => {
-    const coords = f?.geometry?.coordinates;
-    if (!Array.isArray(coords)) return;
-    const lng = Number(coords[0]), lat = Number(coords[1]);
-    if (!isFinite(lat) || !isFinite(lng) || Math.abs(lat) > 81.5) return;
+  try {
+    const geoUrl = `https://api.gdeltproject.org/api/v2/geo/geo?query=${q}&format=GeoJSON&timespan=7d&maxpoints=40`;
+    const data = await (await safeFetch(geoUrl)).json();
+    const feats = Array.isArray(data?.features) ? data.features : [];
 
-    const props = f.properties || {};
-    const place = props.name || '';
-    const html = String(props.html || '');
-    const links = [];
-    const re = /<a[^>]+href=["']([^"']+)["'][^>]*>(.*?)<\/a>/gi;
-    let m;
-    while ((m = re.exec(html)) !== null && links.length < 4) {
-      const href = m[1].trim();
-      const title = cleanHeadline(stripTags(m[2]));
-      if (href.startsWith('http') && title) links.push({ url: href, title, source: 'GDELT Press' });
-    }
-    const rawTitle = links[0]?.title || '';
-    if (!rawTitle || NOISE_REGEX.test(rawTitle)) return;
+    feats.forEach((f, idx) => {
+      const coords = f?.geometry?.coordinates;
+      if (!Array.isArray(coords)) return;
+      const lng = Number(coords[0]), lat = Number(coords[1]);
+      if (!isFinite(lat) || !isFinite(lng) || Math.abs(lat) > 81.5) return;
 
-    const sig = classify(`${rawTitle} ${place}`);
-    const count = Math.max(Number(props.count) || 1, links.length, 1);
+      const props = f.properties || {};
+      const place = props.name || '';
+      const html = String(props.html || '');
+      const links = [];
+      const re = /<a[^>]+href=["']([^"']+)["'][^>]*>(.*?)<\/a>/gi;
+      let m;
+      while ((m = re.exec(html)) !== null && links.length < 4) {
+        const href = m[1].trim();
+        const title = cleanHeadline(stripTags(m[2]));
+        if (href.startsWith('http') && title) links.push({ url: href, title, source: 'GDELT Press' });
+      }
+      const rawTitle = links[0]?.title || '';
+      if (!rawTitle || NOISE_REGEX.test(rawTitle)) return;
+
+      const sig = classify(`${rawTitle} ${place}`);
+      const count = Math.max(Number(props.count) || 1, links.length, 1);
+      const dt = new Date(now - (idx % 7) * MS_PER_DAY).toISOString();
+
+      out.push({
+        id: `GDELT-${Math.abs(Math.round(lat * 100))}-${Math.abs(Math.round(lng * 100))}-${idx}`,
+        date: dt, firstSeen: dt, lastSeen: dt,
+        lat, lng,
+        region: inferRegion(lat, lng),
+        domain: sig.domain,
+        state: sig.explained ? 0 : (count >= 2 ? 2 : 1),
+        sources: count,
+        channels: 'GDELT 2.0 Press',
+        location: place || `${lat.toFixed(2)}, ${lng.toFixed(2)}`,
+        rawTitle,
+        rawSnippet: `${rawTitle}. Area reported by GDELT: ${place}`,
+        links,
+        checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
+      });
+    });
+    if (out.length > 0) return out;
+  } catch {
+    // Fallback automatico su GDELT 2.0 DOC API se GEO va in timeout
+  }
+
+  const docUrl = `https://api.gdeltproject.org/api/v2/doc/doc?query=${q}&mode=ArtList&maxrecords=30&timespan=7d&format=json`;
+  const docData = await (await safeFetch(docUrl)).json();
+  const articles = Array.isArray(docData?.articles) ? docData.articles : [];
+
+  articles.forEach((art, idx) => {
+    const title = cleanHeadline(art.title || '');
+    const link = String(art.url || '').trim();
+    if (!title || !link || NOISE_REGEX.test(title)) return;
+
+    const countryHint = String(art.sourcecountry || '');
+    const geo = geoNLP(`${title} ${countryHint}`);
+    if (!geo && !GEMINI_API_KEY) return;
+
     const dt = new Date(now - (idx % 7) * MS_PER_DAY).toISOString();
-
+    const sig = classify(title);
     out.push({
-      id: `GDELT-${Math.abs(Math.round(lat * 100))}-${Math.abs(Math.round(lng * 100))}-${idx}`,
+      id: `GDELT-DOC-${Date.now().toString(36).slice(-4)}-${idx + 1}`,
       date: dt, firstSeen: dt, lastSeen: dt,
-      lat, lng,
-      region: inferRegion(lat, lng),
+      lat: geo ? geo.lat : 0,
+      lng: geo ? geo.lng : 0,
+      region: geo ? geo.region : 'NA',
       domain: sig.domain,
-      state: sig.explained ? 0 : (count >= 2 ? 2 : 1),
-      sources: count,
+      state: sig.explained ? 0 : 1,
+      sources: 1,
       channels: 'GDELT 2.0 Press',
-      location: place || `${lat.toFixed(2)}, ${lng.toFixed(2)}`,
-      rawTitle,
-      rawSnippet: `${rawTitle}. Area reported by GDELT: ${place}`,
-      links,
+      location: geo ? geo.name : (countryHint || 'Pending AI Geo'),
+      rawTitle: title.slice(0, 140),
+      rawSnippet: `${title} (${countryHint})`,
+      links: [{ url: link, title: title.slice(0, 80), source: art.domain || 'GDELT Press' }],
       checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
     });
   });
@@ -213,26 +256,68 @@ async function getGoogleNews() {
 }
 
 async function getReddit() {
-  const url = 'https://www.reddit.com/r/UFOs/new.json?limit=30';
-  const data = await (await safeFetch(url)).json();
-  const children = Array.isArray(data?.data?.children) ? data.data.children : [];
   const out = [];
 
-  children.forEach((c, idx) => {
-    const d = c.data || {};
-    const title = String(d.title || '').trim();
-    const body = String(d.selftext || '').trim();
+  try {
+    const url = 'https://www.reddit.com/r/UFOs/new.json?limit=30';
+    const data = await (await safeFetch(url)).json();
+    const children = Array.isArray(data?.data?.children) ? data.data.children : [];
+
+    children.forEach((c, idx) => {
+      const d = c.data || {};
+      const title = String(d.title || '').trim();
+      const body = String(d.selftext || '').trim();
+      if (!title || NOISE_REGEX.test(title)) return;
+
+      const geo = geoNLP(`${title} ${body.slice(0, 300)}`);
+      if (!geo && !GEMINI_API_KEY) return;
+
+      const dt = (d.created_utc ? new Date(d.created_utc * 1000) : new Date()).toISOString();
+      const sig = classify(`${title} ${body}`);
+      const link = d.permalink ? `https://www.reddit.com${d.permalink}` : 'https://www.reddit.com/r/UFOs';
+
+      out.push({
+        id: `RDT-${d.id || idx + 1}`,
+        date: dt, firstSeen: dt, lastSeen: dt,
+        lat: geo ? geo.lat : 0,
+        lng: geo ? geo.lng : 0,
+        region: geo ? geo.region : 'NA',
+        domain: sig.domain,
+        state: sig.explained ? 0 : 1,
+        sources: 1,
+        channels: 'Reddit r/UFOs',
+        location: geo ? geo.name : 'Pending AI Geo',
+        rawTitle: title.slice(0, 140),
+        rawSnippet: `${title}. ${body.slice(0, 260)}`,
+        links: [{ url: link, title: 'Reddit r/UFOs', source: 'Reddit' }],
+        checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
+      });
+    });
+    if (out.length > 0) return out;
+  } catch {
+    // Fallback automatico sul feed RSS pubblico se Reddit blocca .json da IP cloud
+  }
+
+  const rssUrl = 'https://www.reddit.com/r/UFOs/new/.rss?limit=30';
+  const xml = await (await safeFetch(rssUrl)).text();
+  const entries = xml.match(/<entry>[\s\S]*?<\/entry>/gi) || [];
+
+  entries.forEach((raw, idx) => {
+    const title = stripTags((raw.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '');
+    const link = (raw.match(/<link[^>]+href=["']([^"']+)["']/i) || [])[1] || 'https://www.reddit.com/r/UFOs';
+    const updated = stripTags((raw.match(/<updated>([\s\S]*?)<\/updated>/i) || [])[1] || '');
+    const content = stripTags((raw.match(/<content[^>]*>([\s\S]*?)<\/content>/i) || [])[1] || '');
     if (!title || NOISE_REGEX.test(title)) return;
 
-    const geo = geoNLP(`${title} ${body.slice(0, 300)}`);
+    const geo = geoNLP(`${title} ${content.slice(0, 300)}`);
     if (!geo && !GEMINI_API_KEY) return;
 
-    const dt = (d.created_utc ? new Date(d.created_utc * 1000) : new Date()).toISOString();
-    const sig = classify(`${title} ${body}`);
-    const link = d.permalink ? `https://www.reddit.com${d.permalink}` : 'https://www.reddit.com/r/UFOs';
+    const dtObj = new Date(updated);
+    const dt = (isNaN(dtObj.getTime()) ? new Date() : dtObj).toISOString();
+    const sig = classify(`${title} ${content}`);
 
     out.push({
-      id: `RDT-${d.id || idx + 1}`,
+      id: `RDT-RSS-${Date.now().toString(36).slice(-4)}-${idx + 1}`,
       date: dt, firstSeen: dt, lastSeen: dt,
       lat: geo ? geo.lat : 0,
       lng: geo ? geo.lng : 0,
@@ -243,8 +328,8 @@ async function getReddit() {
       channels: 'Reddit r/UFOs',
       location: geo ? geo.name : 'Pending AI Geo',
       rawTitle: title.slice(0, 140),
-      rawSnippet: `${title}. ${body.slice(0, 260)}`,
-      links: [{ url: link, title: `Reddit r/UFOs`, source: 'Reddit' }],
+      rawSnippet: `${title}. ${content.slice(0, 260)}`,
+      links: [{ url: link, title: 'Reddit r/UFOs', source: 'Reddit' }],
       checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
     });
   });
