@@ -1,27 +1,27 @@
-name: Update PYXIS OSINT Data
+ - name: Setup Node.js
+    uses: actions/setup-node@v4
+    with:
+      node-version: 22
 
-on:
-  schedule:
-    - cron: '0 * * * *' # Si aggiorna in automatico ogni ora, 24/7
-  workflow_dispatch:    # Ti permette anche di lanciarlo a mano con un clic
+  - name: Verify AI secret presence
+    env:
+      HAS_GEMINI_KEY: ${{ secrets.GEMINI_API_KEY != '' }}
+    run: |
+      if [ "$HAS_GEMINI_KEY" = "true" ]; then
+        echo "GEMINI_API_KEY detected: AI Verifier enabled."
+      else
+        echo "WARNING: GEMINI_API_KEY is empty or missing. Running in non-AI fallback mode."
+      fi
 
-permissions:
-  contents: write
+  - name: Fetch & AI-Verify live OSINT feeds
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    run: node fetch-osint.mjs
 
-jobs:
-  fetch:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-      - name: Fetch live OSINT feeds
-        run: node fetch-osint.mjs
-      - name: Commit data.json
-        run: |
-          git config user.name "pyxis-bot"
-          git config user.email "bot@pyxis.local"
-          git add data.json
-          git diff --staged --quiet || git commit -m "chore: update OSINT data.json [skip ci]"
-          git push
+  - name: Commit updated data.json
+    run: |
+      git config user.name "pyxis-bot"
+      git config user.email "bot@pyxis.local"
+      git add data.json
+      git diff --staged --quiet || git commit -m "chore: update AI-verified OSINT data.json [skip ci]"
+      git push
