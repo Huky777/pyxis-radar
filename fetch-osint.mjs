@@ -7,6 +7,7 @@ const RETENTION_DAYS = {
   2: 365   // Eventi Aperti: 12 mesi (rinnovati solo su link realmente nuovi)
 };
 const MAX_ARCHIVE_EVENTS = 250;
+const FILTER_VERSION = 2;
 const MS_PER_DAY = 24 * 60 * 60 * 1000;
 const GEMINI_API_KEY = (process.env.GEMINI_API_KEY || '').trim();
 const FALLBACK_GEMINI_MODELS = [
@@ -16,7 +17,7 @@ const FALLBACK_GEMINI_MODELS = [
   'gemini-2.5-flash-lite'
 ];
 
-const NOISE_REGEX = /\b(congress|senate|hearing|subcommittee|bill|legislation|whistleblower|podcast|interview|netflix|documentary|movie|film|trailer|box office|book|novel|comic|video game|merch|alienware|ufo catcher|meme|joke)\b/i;
+const NOISE_REGEX = /\b(congress|senate|hearing|subcommittee|bill|legislation|whistleblower|pentagon|aaro|dod|department of defense|declassif\w*|ufo files|uap files|new files|batch of|historic\w*|19\d{2}|200\d|201\d|archive|records|audio recording\w*|nasa|seti|james webb|extraterrestrial life|alien life|podcast|interview|netflix|documentary|movie|film|trailer|box office|book|novel|comic|video game|merch|alienware|ufo catcher|meme|joke)\b/i;
 
 const GAZETTEER = [
   { keys: ['new jersey', 'toms river', 'atlantic city'], name: 'New Jersey, USA', lat: 40.058, lng: -74.406, region: 'NA' },
@@ -225,19 +226,19 @@ async function getGDELT() {
 }
 
 async function getGoogleNews() {
-  const url = 'https://news.google.com/rss/search?q=(UFO+OR+UAP+OR+"strange+lights"+OR+"mystery+drone")+sighting+when:7d&hl=en-US&gl=US&ceid=US:en';
+  const url = 'https://news.google.com/rss/search?q=(UFO+OR+UAP+OR+"strange+lights"+OR+"mystery+drone")+(spotted+OR+filmed+OR+witnesses+OR+sky)+-Pentagon+-Congress+-files+-declassified+when:7d&hl=en-US&gl=US&ceid=US:en';
   const xml = await (await safeFetch(url)).text();
   const items = xml.match(/<item>[\s\S]*?<\/item>/gi) || [];
   const out = [];
 
-  items.slice(0, 35).forEach((raw, idx) => {
+  items.slice(0, 20).forEach((raw, idx) => {
     const fullTitle = stripTags((raw.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '');
     const title = cleanHeadline(fullTitle);
     const link = stripTags((raw.match(/<link>([\s\S]*?)<\/link>/i) || [])[1] || '');
     const pubDate = stripTags((raw.match(/<pubDate>([\s\S]*?)<\/pubDate>/i) || [])[1] || '');
     const descRaw = stripTags((raw.match(/<description>([\s\S]*?)<\/description>/i) || [])[1] || '');
     const descClean = cleanHeadline(descRaw);
-    if (!title || !link || NOISE_REGEX.test(title)) return;
+    if (!title || !link || NOISE_REGEX.test(title) || NOISE_REGEX.test(descClean)) return;
 
     const combinedText = descClean && descClean.toLowerCase() !== title.toLowerCase()
       ? `${title}. ${descClean}`
@@ -273,7 +274,7 @@ async function getReddit() {
   const out = [];
 
   try {
-    const url = 'https://www.reddit.com/r/UFOs/new.json?limit=30';
+    const url = 'https://www.reddit.com/r/UFOs/new.json?limit=25';
     const data = await (await safeFetch(url)).json();
     const children = Array.isArray(data?.data?.children) ? data.data.children : [];
 
@@ -309,29 +310,35 @@ async function getReddit() {
     });
     if (out.length > 0) return out;
   } catch {
-    // Fallback su RSS pubblico
+    // Fallback su feed indicizzato
   }
 
-  const rssUrl = 'https://www.reddit.com/r/UFOs/new/.rss?limit=30';
-  const xml = await (await safeFetch(rssUrl)).text();
-  const entries = xml.match(/<entry>[\s\S]*?<\/entry>/gi) || [];
+  // Fallback indicizzato via Google News RSS (bypassa il blocco IP di Reddit su GitHub Actions, zero username salvati)
+  const idxUrl = 'https://news.google.com/rss/search?q=site:reddit.com/r/UFOs+(sighting+OR+spotted+OR+filmed+OR+lights+OR+orb)+when:7d&hl=en-US&gl=US&ceid=US:en';
+  const xml = await (await safeFetch(idxUrl)).text();
+  const items = xml.match(/<item>[\s\S]*?<\/item>/gi) || [];
 
-  entries.forEach((raw, idx) => {
-    const title = stripTags((raw.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '');
-    const link = (raw.match(/<link[^>]+href=["']([^"']+)["']/i) || [])[1] || 'https://www.reddit.com/r/UFOs';
-    const updated = stripTags((raw.match(/<updated>([\s\S]*?)<\/updated>/i) || [])[1] || '');
-    const content = stripTags((raw.match(/<content[^>]*>([\s\S]*?)<\/content>/i) || [])[1] || '');
-    if (!title || NOISE_REGEX.test(title)) return;
+  items.slice(0, 18).forEach((raw, idx) => {
+    const fullTitle = stripTags((raw.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '');
+    const title = cleanHeadline(fullTitle);
+    const link = stripTags((raw.match(/<link>([\s\S]*?)<\/link>/i) || [])[1] || '');
+    const pubDate = stripTags((raw.match(/<pubDate>([\s\S]*?)<\/pubDate>/i) || [])[1] || '');
+    const descRaw = stripTags((raw.match(/<description>([\s\S]*?)<\/description>/i) || [])[1] || '');
+    const descClean = cleanHeadline(descRaw);
+    if (!title || !link || NOISE_REGEX.test(title)) return;
 
-    const geo = geoNLP(`${title} ${content.slice(0, 300)}`);
+    const combinedText = descClean && descClean.toLowerCase() !== title.toLowerCase()
+      ? `${title}. ${descClean}`
+      : title;
+    const geo = geoNLP(combinedText);
     if (!geo && !GEMINI_API_KEY) return;
 
-    const dtObj = new Date(updated);
+    const dtObj = new Date(pubDate);
     const dt = (isNaN(dtObj.getTime()) ? new Date() : dtObj).toISOString();
-    const sig = classify(`${title} ${content}`);
+    const sig = classify(combinedText);
 
     out.push({
-      id: `RDT-RSS-${Date.now().toString(36).slice(-4)}-${idx + 1}`,
+      id: `RDT-IDX-${Date.now().toString(36).slice(-4)}-${idx + 1}`,
       date: dt, firstSeen: dt, lastSeen: dt,
       lat: geo ? geo.lat : 0,
       lng: geo ? geo.lng : 0,
@@ -342,7 +349,7 @@ async function getReddit() {
       channels: 'Reddit r/UFOs',
       location: geo ? geo.name : 'Pending AI Geo',
       rawTitle: title.slice(0, 140),
-      rawSnippet: `${title}. ${content.slice(0, 320)}`,
+      rawSnippet: combinedText.slice(0, 380),
       links: [{ url: link, title: 'Reddit r/UFOs', source: 'Reddit' }],
       checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
     });
@@ -351,37 +358,46 @@ async function getReddit() {
 }
 
 async function getMastodon() {
-  const url = 'https://mastodon.social/api/v1/timelines/tag/uap?limit=25';
-  const posts = await (await safeFetch(url)).json();
-  if (!Array.isArray(posts)) return [];
+  const tagUrls = [
+    'https://mastodon.social/api/v1/timelines/tag/uap?limit=20',
+    'https://mastodon.social/api/v1/timelines/tag/ufo?limit=20'
+  ];
+  const responses = await Promise.allSettled(tagUrls.map(u => safeFetch(u).then(r => r.json())));
+  const seenIds = new Set();
   const out = [];
 
-  posts.forEach((p, idx) => {
-    const text = stripTags(p.content || '');
-    if (!text || NOISE_REGEX.test(text)) return;
-    const geo = geoNLP(text);
-    if (!geo && !GEMINI_API_KEY) return;
+  for (const res of responses) {
+    if (res.status !== 'fulfilled' || !Array.isArray(res.value)) continue;
+    for (const p of res.value) {
+      if (!p?.id || seenIds.has(p.id)) continue;
+      seenIds.add(p.id);
 
-    const dt = (p.created_at ? new Date(p.created_at) : new Date()).toISOString();
-    const sig = classify(text);
+      const text = stripTags(p.content || '');
+      if (!text || text.length < 25 || NOISE_REGEX.test(text)) continue;
+      const geo = geoNLP(text);
+      if (!geo && !GEMINI_API_KEY) continue;
 
-    out.push({
-      id: `MAST-${p.id || idx + 1}`,
-      date: dt, firstSeen: dt, lastSeen: dt,
-      lat: geo ? geo.lat : 0,
-      lng: geo ? geo.lng : 0,
-      region: geo ? geo.region : 'EU',
-      domain: sig.domain,
-      state: sig.explained ? 0 : 1,
-      sources: 1,
-      channels: 'Mastodon #UAP',
-      location: geo ? geo.name : 'Pending AI Geo',
-      rawTitle: text.slice(0, 120),
-      rawSnippet: text.slice(0, 340),
-      links: p.url ? [{ url: p.url, title: 'Mastodon #UAP', source: 'Mastodon' }] : [],
-      checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
-    });
-  });
+      const dt = (p.created_at ? new Date(p.created_at) : new Date()).toISOString();
+      const sig = classify(text);
+
+      out.push({
+        id: `MAST-${p.id}`,
+        date: dt, firstSeen: dt, lastSeen: dt,
+        lat: geo ? geo.lat : 0,
+        lng: geo ? geo.lng : 0,
+        region: geo ? geo.region : 'EU',
+        domain: sig.domain,
+        state: sig.explained ? 0 : 1,
+        sources: 1,
+        channels: 'Mastodon #UAP/#UFO',
+        location: geo ? geo.name : 'Pending AI Geo',
+        rawTitle: text.slice(0, 120),
+        rawSnippet: text.slice(0, 360),
+        links: p.url ? [{ url: p.url, title: 'Mastodon Fediverse', source: 'Mastodon' }] : [],
+        checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
+      });
+    }
+  }
   return out;
 }
 
@@ -438,19 +454,22 @@ async function verifyBatchWithGemini(candidates) {
     return { usedAI: false, model: null, verified: candidates.filter(c => c.lat !== 0 || c.lng !== 0).map(finalizeWithoutAI) };
   }
 
-  // Passiamo SOLO il testo puro all'IA (nessun hintLocation da GDELT, per evitare bias sulla sede del giornale)
-  const batch = candidates.slice(0, 20).map((c, idx) => ({
+  // Analizza fino a 24 candidati bilanciati tra tutte le fonti (1 singola chiamata API all'ora)
+  const batch = candidates.slice(0, 24).map((c, idx) => ({
     idx,
     source: c.channels,
     text: c.rawSnippet.slice(0, 400)
   }));
 
-  const prompt = `You are PYXIS, a strict OSINT geolocation and verification agent for aerial (UAP) and maritime (USO) sighting reports.
-Analyze each candidate in the JSON array below and decide whether it describes a REAL physical sky/sea sighting at a clearly identifiable geographic location.
+  const prompt = `You are PYXIS, a strict OSINT geolocation and verification agent for RECENT aerial (UAP) and maritime (USO) sighting reports.
+Analyze each candidate in the JSON array below and decide whether it describes a REAL, RECENT physical sky/sea sighting at a specific local geographic location.
 
 CRITICAL GEOLOCATION & REJECTION RULES:
-1. REJECT (keep: false) if it is politics/Congress/Pentagon commentary, movies, podcasts, memes, opinion pieces, historical retrospectives without a recent sighting, OR if the text does NOT explicitly name the city/region/body of water where the sighting took place.
-2. NEVER GUESS OR USE PUBLISHER HEADQUARTERS: Newspapers in New York, London, Washington DC, or national outlets frequently report sightings that happened elsewhere. NEVER assign a city unless the text explicitly states the sighting occurred there. If ambiguous, set "keep": false.
+1. REJECT (keep: false) if it is:
+   - Pentagon/government file releases, declassifications, Congress hearings, scientific/NASA studies, podcasts, movies, memes, or opinions.
+   - Historical cases (anything before 2025, e.g. 1952 Washington, Roswell, Rendlesham, 1997 Phoenix Lights).
+   - Missing a specific local sighting location (city, town, village, beach, sea, island, mountain, or local area).
+2. NEVER USE PUBLISHER HEADQUARTERS OR GENERIC CAPITALS: Newspapers in Washington DC, New York, or London frequently report news from elsewhere. NEVER assign Washington DC, London, or a generic country center unless the text explicitly states the eyewitness sighting occurred in that specific city. If ambiguous or country-wide only, set "keep": false.
 3. COPYRIGHT RULE: Write an original, neutral, factual title (max 75 chars) and summary (1-2 concise neutral sentences, max 190 chars) WITHOUT copying phrasing from the source.
 4. Translate BOTH title and summary accurately into all 8 languages: it, en, es, pt, fr, ru, zh, ar.
 5. Classify state: 0 = conventional cause mentioned (Starlink, SpaceX, drone show, balloon, aircraft, meteor, hoax/debunk), 1 = single unconfirmed report, 2 = multiple witnesses/sources reported in the same area with no conventional cause.
@@ -488,6 +507,11 @@ ${JSON.stringify(batch)}`;
       const lng = Number(dec.lng);
       if (!isFinite(lat) || !isFinite(lng) || Math.abs(lat) > 81.5 || Math.abs(lng) > 180) continue;
       if (Math.abs(lat) < 0.01 && Math.abs(lng) < 0.01) continue;
+
+      const locName = String(dec.locationName || orig.location).trim();
+      const titleEn = String(dec.title?.en || orig.rawTitle);
+      if (NOISE_REGEX.test(titleEn) || NOISE_REGEX.test(locName)) continue;
+      if (/^(usa|united states|worldwide|global|unknown|earth)$/i.test(locName)) continue;
 
       const st = [0, 1, 2].includes(Number(dec.state)) ? Number(dec.state) : orig.state;
       const dom = ['air', 'sea', 'transmedium'].includes(dec.domain) ? dec.domain : orig.domain;
@@ -548,26 +572,33 @@ function finalizeWithoutAI(c) {
 
 function loadPreviousArchive() {
   try {
-    if (!fs.existsSync('data.json')) return [];
+    if (!fs.existsSync('data.json')) return { filterVersion: 0, events: [] };
     const parsed = JSON.parse(fs.readFileSync('data.json', 'utf8'));
-    if (!Array.isArray(parsed?.events)) return [];
-    return parsed.events.map(ev => ({
-      ...ev,
-      firstSeen: ev.firstSeen || ev.date || new Date().toISOString(),
-      lastSeen: ev.lastSeen || ev.date || new Date().toISOString(),
-      links: Array.isArray(ev.links) ? ev.links : []
-    }));
+    if (!Array.isArray(parsed?.events)) return { filterVersion: 0, events: [] };
+    return {
+      filterVersion: Number(parsed?.filterVersion || 1),
+      events: parsed.events.map(ev => ({
+        ...ev,
+        firstSeen: ev.firstSeen || ev.date || new Date().toISOString(),
+        lastSeen: ev.lastSeen || ev.date || new Date().toISOString(),
+        links: Array.isArray(ev.links) ? ev.links : []
+      }))
+    };
   } catch {
-    return [];
+    return { filterVersion: 0, events: [] };
   }
 }
 
-function mergeAndExpireEvents(previousArchive, verifiedIncoming, aiIsActive) {
+function mergeAndExpireEvents(previousArchive, verifiedIncoming, aiIsActive, previousFilterVersion) {
   const nowIso = new Date().toISOString();
   const nowMs = Date.now();
-  // Se l'IA è attiva, rimuove automaticamente i vecchi pin pre-IA (aiVerified: false) che usavano coordinate grezze delle testate
-  const archive = previousArchive
-    .filter(e => !aiIsActive || e.aiVerified === true)
+  // Scarta automaticamente i vecchi pin pre-v2 (es. articoli Pentagon/1952) e i pin non verificati dall'IA
+  const archive = (previousFilterVersion === FILTER_VERSION ? previousArchive : [])
+    .filter(e => (!aiIsActive || e.aiVerified === true))
+    .filter(e => {
+      const t = typeof e.title === 'string' ? e.title : (e.title?.en || '');
+      return !NOISE_REGEX.test(t) && !NOISE_REGEX.test(String(e.location || ''));
+    })
     .map(e => ({ ...e, links: [...(e.links || [])] }));
 
   for (const item of verifiedIncoming) {
@@ -620,10 +651,28 @@ function mergeAndExpireEvents(previousArchive, verifiedIncoming, aiIsActive) {
   return active.slice(0, MAX_ARCHIVE_EVENTS);
 }
 
+function interleaveFreshCandidates(listsBySource, knownUrls) {
+  const queues = listsBySource.map(list =>
+    list.filter(item => Array.isArray(item.links) && item.links.some(lk => lk.url && !knownUrls.has(lk.url)))
+  );
+  const interleaved = [];
+  let added = true;
+  while (added) {
+    added = false;
+    for (const q of queues) {
+      if (q.length > 0) {
+        interleaved.push(q.shift());
+        added = true;
+      }
+    }
+  }
+  return interleaved;
+}
+
 async function run() {
-  const previousArchive = loadPreviousArchive();
+  const prev = loadPreviousArchive();
+  const previousArchive = prev.filterVersion === FILTER_VERSION ? prev.events : [];
   const knownUrls = new Set();
-  // Considera già visti solo gli URL appartenenti a eventi già verificati dall'IA
   previousArchive
     .filter(ev => ev.aiVerified === true)
     .forEach(ev => (ev.links || []).forEach(lk => { if (lk?.url) knownUrls.add(lk.url); }));
@@ -631,26 +680,28 @@ async function run() {
   const results = await Promise.allSettled([getGDELT(), getGoogleNews(), getReddit(), getMastodon()]);
   const names = ['gdelt', 'gnews', 'reddit', 'mastodon'];
   const sources = {};
-  const rawIncoming = [];
+  const listsBySource = [];
 
   results.forEach((r, i) => {
     const key = names[i];
     if (r.status === 'fulfilled') {
       sources[key] = { ok: true, count: r.value.length };
-      rawIncoming.push(...r.value);
+      listsBySource.push(r.value);
     } else {
       sources[key] = { ok: false, count: 0, error: String(r.reason?.message || 'err') };
+      listsBySource.push([]);
     }
   });
 
-  const freshCandidates = rawIncoming.filter(item =>
-    Array.isArray(item.links) && item.links.some(lk => lk.url && !knownUrls.has(lk.url))
-  );
+  // Priorità bilanciata: alterna Mastodon, Reddit, GDELT e Google News così tutte le fonti arrivano all'IA
+  const [gdeltList, gnewsList, redditList, mastodonList] = listsBySource;
+  const freshCandidates = interleaveFreshCandidates([mastodonList, redditList, gdeltList, gnewsList], knownUrls);
 
   const aiResult = await verifyBatchWithGemini(freshCandidates);
-  const mergedEvents = mergeAndExpireEvents(previousArchive, aiResult.verified, aiResult.usedAI);
+  const mergedEvents = mergeAndExpireEvents(previousArchive, aiResult.verified, aiResult.usedAI, prev.filterVersion);
 
   const payload = {
+    filterVersion: FILTER_VERSION,
     updatedAt: new Date().toISOString(),
     aiVerifier: {
       enabled: Boolean(GEMINI_API_KEY),
