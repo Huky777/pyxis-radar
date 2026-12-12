@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-12T10:01:09.395Z",
+  "updatedAt": "2026-12-12T17:27:39.648Z",
   "aiVerifier": {
-    "enabled": false,
+    "enabled": true,
     "usedInRun": false,
-    "model": null,
+    "model": "gemini-2.5-flash",
     "analyzedNew": 0,
-    "keptNew": 0,
-    "error": null
+    "keptNew": 1,
+    "error": "HTTP 404"
   },
   "retentionDays": {
     "0": 30,
@@ -17,11 +17,11 @@
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "fetch failed"
+      "error": "HTTP 404"
     },
     "gnews": {
       "ok": true,
-      "count": 0
+      "count": 34
     },
     "reddit": {
       "ok": false,
@@ -30,10 +30,40 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 1
+      "count": 16
     }
   },
   "events": [
+    {
+      "id": "MAST-117773972718029472",
+      "date": "2026-12-12T15:10:06.765Z",
+      "firstSeen": "2026-12-12T15:10:06.765Z",
+      "lastSeen": "2026-12-12T15:10:06.765Z",
+      "lat": 33.448,
+      "lng": -112.074,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "Mastodon #UAP",
+      "location": "Arizona, USA",
+      "title": "Arizona UFO Report Boils Down to a Single Line A military pilot spotted it on March 8, 2023, at 19,000 feet. The documen",
+      "summary": "OSINT report indexed via Mastodon #UAP near Arizona, USA.",
+      "links": [
+        {
+          "url": "https://mastodon.social/@aliens_isr/117773972718029472",
+          "title": "Mastodon #UAP",
+          "source": "Mastodon"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "aiVerified": false
+    },
     {
       "id": "MAST-1",
       "date": "2026-12-12T02:41:58.019Z",
