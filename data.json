@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T04:33:23.827Z",
+  "updatedAt": "2026-12-12T06:27:28.673Z",
   "sources": {
     "gdelt": {
       "ok": false,
@@ -50,23 +50,18 @@
     },
     {
       "id": "GNEWS-5",
-      "date": "2026-12-11T08:44:30.000Z",
+      "date": "2026-12-11T14:02:11.000Z",
       "lat": 39.047,
       "lng": -77.037,
       "region": "NA",
       "domain": "air",
       "state": 2,
-      "sources": 17,
+      "sources": 16,
       "channels": "Google News RSS • Mastodon (@greatawakeningreport)",
       "location": "Mid-Atlantic, USA",
-      "title": "Pentagon releases 41 new UFO files with sightings from around the world; see images & videos here - Starlust.o",
-      "summary": "Pentagon releases 41 new UFO files with sightings from around the world; see images & videos here - Starlust.org",
+      "title": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
+      "summary": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
       "links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaklIUWVsQWdIUTdJSm0zRnNJMjRyR24xSHFXQ2U4ektlWDhzZFc3dnotY1VpcG9LX19ZdDdOY2RkVm5VMUF2bWJGWUk4YXExUER0a3FEZWJSTTYtT3l1MUVfTlFOX3ZLRmtqOHdxcEdpUmlFMzN0YXpYSlVFTW90ZGU4bkZoUTVoaHBWeXBsRFN2TURrRE1Yd0dpVHlOTk1oV3FtR0xKdEFLOU5fSGN2aTh0RWZZRXc?oc=5",
-          "title": "Pentagon releases 41 new UFO files with sightings from around the world; see ima",
-          "source": "Google News"
-        },
         {
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWWJGUlJUQnRQZW5rUFFuajZNQ2FpOGlSWE5jWXRxZmtTeXNTaVVWdlBWZFVrWE8xM1ppemF2YldBRnNZWmRjMVNtQlJudktPbmJIdEpkN0lITW5ZQ1l6TWRVc0I5aG5IcDZXWEYtV2tJX055aU9lLWZvMzZLMnYyVEthQQ?oc=5",
           "title": "Pentagon releases fresh batch of UFO files - Anadolu Ajansı",
@@ -100,6 +95,11 @@
         {
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTXRMbTNBeFhqVTVRRzI1N2hVWmpOcktPek5tT3M3ZXpzWE1UNHZtRS1kUXJqS2V3VEZKb2YwR19vTDFSUDljYzFudTNVbmFDZ1VPb19mY2ZJd3lHaE9qZXBpam9QNTVXVS16RXg2Qm4tb1NHVXFpa3RXMm9TVHE2c3hLN1dMVmFVUmM4WS1B?oc=5",
           "title": "Pentagon Releases Ninth Batch of Declassified UFO Files, Including a 1952 Newpor",
+          "source": "Google News"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfNVczX0I2WXNSLWpubkNTMGxWX24xTjIxbGdfX1pjaUowMWRBRHZJV2hZR1BsUmlYRXA4VzFYdnY0cXU4alZSNGpKQzRKX0d0YklQVV9xUjZUMzFsYUlfSw?oc=5",
+          "title": "Pentagon Releases New UFO Files on Unexplained Aerial Sightings - SuaraGarut.ID",
           "source": "Google News"
         }
       ],
@@ -189,6 +189,33 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "TEXT: aircraft"
+      }
+    },
+    {
+      "id": "GNEWS-11",
+      "date": "2026-12-06T11:03:00.000Z",
+      "lat": 41.738,
+      "lng": -87.77,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "Google News RSS",
+      "location": "Midwest, USA",
+      "title": "ICE shouldn't have a heat ray | Letters - Detroit Free Press",
+      "summary": "ICE shouldn't have a heat ray | Letters - Detroit Free Press",
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS216R2xMdFhyQjFaeDlERVV0ajRVendNQ0JfNVBZUWYzN3ZCTkg2c01aVXkzaEFnWkJFYkhiYWg1UFlBOEQ2NUk2RDFUWHVqRE45MllZR2tabURCR1NBQ1RtMHA5SDRrYU15Q3hpYy16cVBLYkcxNnYzbTNBdVMtRlVULXRZSVVHd0E2bF9GVm5yMG9XU0NseEdIMTZzQnRXQm1r?oc=5",
+          "title": "ICE shouldn't have a heat ray | Letters - Detroit Free Press",
+          "source": "Google News"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
       }
     }
   ]
