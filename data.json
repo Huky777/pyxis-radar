@@ -1,12 +1,12 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-12T22:00:43.878Z",
+  "updatedAt": "2026-12-12T22:59:00.237Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
-    "model": "gemini-3.5-flash",
+    "model": "gemini-flash-lite-latest",
     "analyzedNew": 48,
-    "keptNew": 0,
+    "keptNew": 2,
     "error": null
   },
   "retentionDays": {
@@ -22,7 +22,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 49
+      "count": 48
     },
     "reddit": {
       "ok": true,
@@ -30,10 +30,63 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 29
+      "count": 32
     }
   },
   "events": [
+    {
+      "id": "GNEWS-njt1-24",
+      "date": "2026-12-12T22:59:00.236Z",
+      "firstSeen": "2026-12-11T12:39:37.000Z",
+      "lastSeen": "2026-12-12T22:59:00.236Z",
+      "lat": 38.7223,
+      "lng": -9.1393,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 2,
+      "channels": "Google News IT",
+      "location": "Lisbon, Portugal",
+      "title": {
+        "it": "Scia luminosa attraversa i cieli portoghesi",
+        "en": "Luminous trail streaks across Portuguese skies",
+        "es": "Estela luminosa cruza los cielos portugueses",
+        "pt": "Trilha luminosa atravessa os céus portugueses",
+        "fr": "Traînée lumineuse traverse le ciel portugais",
+        "ru": "Светящийся след пронесся по небу Португалии",
+        "zh": "发光轨迹划过葡萄牙上空",
+        "ar": "أثر مضيء يعبر سماء البرتغال"
+      },
+      "summary": {
+        "it": "Una misteriosa scia di fuoco con frammenti incandescenti è stata osservata sopra i tetti in Portogallo, attirando l'intervento dell'Aeronautica.",
+        "en": "A mysterious fiery trail with glowing fragments was observed above rooftops in Portugal, prompting a response from the Air Force.",
+        "es": "Una misteriosa estela de fuego con fragmentos incandescentes fue observada sobre tejados en Portugal, provocando la intervención de la Fuerza Aérea.",
+        "pt": "Um misterioso rastro de fogo com fragmentos incandescentes foi observado sobre telhados em Portugal, atraindo a intervenção da Força Aérea.",
+        "fr": "Une mystérieuse traînée de feu avec des fragments incandescents a été observée au-dessus des toits au Portugal, provoquant l'intervention de l'armée de l'air.",
+        "ru": "Таинственный огненный след с раскаленными фрагментами наблюдали над крышами в Португалии, что привлекло внимание ВВС.",
+        "zh": "葡萄牙屋顶上方出现了一条带有白炽碎片的神秘火迹，引发空军介入。",
+        "ar": "رُصد أثر ناري غامض به شظايا متوهجة فوق أسطح المنازل في البرتغال، مما استدعى تدخل القوات الجوية."
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOcG5OaEZieV9rbHprQnQxNkhQb0FuNjJEZmZaeEFFZl9rcUVWMFJDRWNWMEpxTUEwUXQ4ZF9ERlFMbVZpQ1VCZ1FDOE9jalVGOV9OTnpGLTZNaGw3ZUVWR08yM0tNemthb2F2UFRqVFlYeTV1NHZJWEU1QUwxeng1Qmd5eEowdmpKRVJrU19wZGlkN0ZyUkNkbDg0RVg0bTdsQ3pVU0xycnR4Vkx0ZWxneHhBV1YtZ3RtVHQzUk5JXzFjOFY0ODk3UW1JZFItQ2dDcFl5ME51TC1YRGU2YjR4T3JQQkRSZWNTZ3l1QUJLLWQxNE40ell5QTRFSjZJQ3RGYjBqbHBOek9Eb0QtUWxFdmVuUUdySmpNdG9HeHlMekVHcXppaWhScm13QmMwc1pJeU9peHAxNDc5MHJWTEdoaDRvYmNFYkZDd3ZPS0NYOU5NZU9sYmc4bW1sYk0zbzFvV09r?oc=5",
+          "title": "“Sono Ufo?”: una misteriosa scia di fuoco attraversa il cielo del Portogallo con",
+          "source": "Google News IT"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxONUhOSGkxZnhGNG0wRnJRbDlYQWZWVlNPVm9wZnFqMkN1VGJOZXB2M1R6NEdoZGQwWTBBWlRiZjNnbERhX1lSaWR5X3JEcWtFejBucmFQX3B2TXRsTnVvdjBhTkJVQ0drVGYxWDZkd2gwRThsVjZxYTlOQzRJa1hUZjdScWtGR0I4NjRBSjNxLUg0UTFVc0xINUVLSEF1S3picUFIZ3N4eFZxeDRNblRNNFZoLVNnSGxmTDFaa29OT2NJUFpLcDJaTXVLWFEyY2ZXTjlIdnMzMGd6S3o3c3hyYWdCMFZYblYtRjFkOWU3Y2dmem1VZjV2Y1IwZkFXSUlzOWVKVlgweFM2bjhJU2M4emFxbjN0QnNVbW1xSFBWTFhoNnNYbkRob1pwNW01UmpUM1BKclJEZk9UZ2YzRm5rVloxYw?oc=5",
+          "title": "Sono Ufo? | una misteriosa scia di fuoco attraversa il cielo del Portogallo con ",
+          "source": "Google News IT"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: meteor"
+      },
+      "aiVerified": true
+    },
     {
       "id": "MAST-117774327075225985",
       "date": "2026-12-12T16:40:13.832Z",
