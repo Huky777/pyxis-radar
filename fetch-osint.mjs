@@ -9,7 +9,13 @@ const RETENTION_DAYS = {
 const MAX_ARCHIVE_EVENTS = 250;
 const MS_PER_DAY = 24 * 60 * 60 * 1000;
 const GEMINI_API_KEY = (process.env.GEMINI_API_KEY || '').trim();
-const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-2.0-flash', 'gemini-2.0-flash-lite', 'gemini-1.5-flash'];
+const FALLBACK_GEMINI_MODELS = [
+  'gemini-3-flash-preview',
+  'gemini-3.1-flash-lite-preview',
+  'gemini-3-flash',
+  'gemini-2.5-flash-lite',
+  'gemini-2.5-pro'
+];
 
 const NOISE_REGEX = /\b(congress|senate|hearing|subcommittee|bill|legislation|whistleblower|podcast|interview|netflix|documentary|movie|film|trailer|box office|book|novel|comic|video game|merch|alienware|ufo catcher|meme|joke)\b/i;
 
@@ -281,11 +287,29 @@ async function getMastodon() {
 }
 
 // ============================================================================
-// AGENTE VERIFICATORE IA CON AUTO-SELEZIONE MODELLO DISPONIBILE
+// AGENTE VERIFICATORE IA CON AUTO-DISCOVERY MODELLO ATTIVO SULLA CHIAVE
 // ============================================================================
+async function discoverAvailableFlashModels() {
+  try {
+    const url = `https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(GEMINI_API_KEY)}`;
+    const res = await safeFetch(url);
+    const data = await res.json();
+    const list = Array.isArray(data?.models) ? data.models : [];
+    const flashModels = list
+      .filter(m => Array.isArray(m.supportedGenerationMethods) && m.supportedGenerationMethods.includes('generateContent'))
+      .map(m => String(m.name || '').replace(/^models\//, ''))
+      .filter(name => /gemini/i.test(name) && /flash/i.test(name) && !/image|audio|tts|exp/i.test(name))
+      .sort((a, b) => b.localeCompare(a));
+    return [...new Set([...flashModels, ...FALLBACK_GEMINI_MODELS])];
+  } catch {
+    return FALLBACK_GEMINI_MODELS;
+  }
+}
+
 async function callGeminiWithFallback(prompt) {
+  const candidateModels = await discoverAvailableFlashModels();
   let lastErr = null;
-  for (const model of GEMINI_MODELS) {
+  for (const model of candidateModels) {
     try {
       const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
       const res = await safeFetch(endpoint, {
