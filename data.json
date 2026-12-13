@@ -1,12 +1,12 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-13T17:59:49.350Z",
+  "updatedAt": "2026-12-13T19:06:57.446Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
     "model": "gemini-flash-lite-latest",
     "analyzedNew": 52,
-    "keptNew": 9,
+    "keptNew": 1,
     "error": null
   },
   "retentionDays": {
@@ -17,7 +17,7 @@
   "sources": {
     "reddit": {
       "ok": true,
-      "count": 39
+      "count": 0
     },
     "bluesky": {
       "ok": true,
@@ -25,15 +25,16 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 78
+      "count": 76
     },
     "gdelt": {
-      "ok": true,
-      "count": 0
+      "ok": false,
+      "count": 0,
+      "error": "This operation was aborted"
     },
     "gnews": {
       "ok": true,
-      "count": 46
+      "count": 44
     }
   },
   "events": [
@@ -88,6 +89,55 @@
         "sat": "NONE",
         "weather": "CLEAR"
       },
+      "aiVerified": true
+    },
+    {
+      "id": "BSKY-3n4klor2aud26",
+      "date": "2026-12-13T14:05:03.993Z",
+      "firstSeen": "2026-12-13T14:05:03.993Z",
+      "lastSeen": "2026-12-13T14:05:03.993Z",
+      "lat": 52.0833,
+      "lng": 5.2333,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "Bluesky Witness Feed",
+      "location": "Zeist, Utrecht, Netherlands",
+      "title": {
+        "it": "Avvistamento di UFO a Zeist",
+        "en": "UFO Sighting Reported in Zeist",
+        "es": "Avistamiento de ovni en Zeist",
+        "pt": "Avistamento de OVNIs em Zeist",
+        "fr": "Observation d'ovni signalée à Zeist",
+        "ru": "Сообщение об НЛО в Зейсте",
+        "zh": "载斯特目击UFO报告",
+        "ar": "الإبلاغ عن مشاهدة جسم غامض في زايست"
+      },
+      "summary": {
+        "it": "Un nuovo rapporto di avvistamento di oggetti volanti non identificati è stato registrato nel registro olandese per la località di Zeist.",
+        "en": "A new unidentified aerial object sighting report has been submitted to the Dutch registry for the Zeist area.",
+        "es": "Se ha presentado un nuevo informe de avistamiento de objetos aéreos no identificados en el registro holandés para la zona de Zeist.",
+        "pt": "Um novo relatório de avistamento de objetos aéreos não identificados foi enviado ao registro holandês para a área de Zeist.",
+        "fr": "Un nouveau rapport d'observation d'objets volants non identifiés a été soumis au registre néerlandais pour la région de Zeist.",
+        "ru": "Новое сообщение о наблюдении неопознанного воздушного объекта поступило в нидерландский реестр по району Зейст.",
+        "zh": "荷兰登记处收到一份关于载斯特地区的不明飞行物目击报告。",
+        "ar": "تم تقديم تقرير جديد حول مشاهدة جسم طائر مجهول في السجل الهولندي لمنطقة زايست."
+      },
+      "links": [
+        {
+          "url": "https://bsky.app/profile/lightf1ow.com/post/3n4klor2aud26",
+          "title": "Bluesky Public Report",
+          "source": "Bluesky"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "isWitness": true,
       "aiVerified": true
     },
     {
