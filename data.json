@@ -1,6 +1,6 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-13T16:58:00.403Z",
+  "updatedAt": "2026-12-13T17:15:01.307Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
@@ -25,7 +25,7 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 61
+      "count": 79
     },
     "gdelt": {
       "ok": false,
@@ -34,7 +34,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 28
+      "count": 45
     }
   },
   "events": [
