@@ -1,12 +1,12 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-13T07:45:31.435Z",
+  "updatedAt": "2026-12-13T09:39:51.063Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
-    "model": "gemini-flash-lite-latest",
+    "model": "gemini-3.1-flash-lite-preview",
     "analyzedNew": 48,
-    "keptNew": 0,
+    "keptNew": 1,
     "error": null
   },
   "retentionDays": {
@@ -16,13 +16,12 @@
   },
   "sources": {
     "gdelt": {
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
+      "ok": true,
+      "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 48
+      "count": 50
     },
     "reddit": {
       "ok": true,
@@ -30,10 +29,63 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 30
+      "count": 31
     }
   },
   "events": [
+    {
+      "id": "GNEWS-gp6f-29",
+      "date": "2026-12-13T09:39:51.062Z",
+      "firstSeen": "2026-12-09T19:01:08.000Z",
+      "lastSeen": "2026-12-13T09:39:51.062Z",
+      "lat": 56.083,
+      "lng": -4.816,
+      "region": "EU",
+      "domain": "sea",
+      "state": 2,
+      "sources": 2,
+      "channels": "Google News ES",
+      "location": "Faslane, Scotland",
+      "title": {
+        "it": "Oggetto luminoso avvistato vicino a base navale scozzese",
+        "en": "Bright object sighted near Scottish naval base",
+        "es": "Objeto brillante avistado cerca de base naval escocesa",
+        "pt": "Objeto brilhante avistado perto de base naval escocesa",
+        "fr": "Objet brillant aperçu près d'une base navale écossaise",
+        "ru": "Яркий объект замечен рядом с военно-морской базой в Шотландии",
+        "zh": "苏格兰海军基地附近发现不明发光体",
+        "ar": "رصد جسم مضيء بالقرب من قاعدة بحرية اسكتلندية"
+      },
+      "summary": {
+        "it": "Un oggetto luminoso è stato osservato sopra le acque vicino a una base di sottomarini nucleari in Scozia.",
+        "en": "A bright object was observed over the waters near a nuclear submarine base in Scotland.",
+        "es": "Un objeto brillante fue observado sobre las aguas cerca de una base de submarinos nucleares en Escocia.",
+        "pt": "Um objeto brilhante foi observado sobre as águas perto de uma base de submarinos nucleares na Escócia.",
+        "fr": "Un objet brillant a été observé au-dessus des eaux près d'une base de sous-marins nucléaires en Écosse.",
+        "ru": "Яркий объект был замечен над водой рядом с базой атомных подводных лодок в Шотландии.",
+        "zh": "在苏格兰一处核潜艇基地附近的水域上空观察到一个发光物体。",
+        "ar": "تم رصد جسم مضيء فوق المياه بالقرب من قاعدة غواصات نووية في اسكتلندا."
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPelFpdE9Nd2pJWFNaYmFVVUR2aU5MUF9lWnM3UnJIbjFaeGNSMUdpelIyY09TbmVHc0MyUU8ySHd6c0EtdGZlaU0xOGFXN0cwWTQwTzVoWUR0ZlNOb0k3Y2VRdHo5Q3JvTzhOQ2VYTUhROGpibmhmOVpfMWFWRWJ3eFBtcHZRbzcxOThLYnRQQ3BJbEQ3Tmo4bHczbkJicFJaaU5lN1JwQVg?oc=5",
+          "title": "Un objeto brillante sobre el mar, junto a submarinos nucleares: ¿qué vieron en E",
+          "source": "Google News ES"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlamROTWFVaHA5dUVVM3A3QkZmbXpfWmR2VTlLSktfTnpGS0VEZU9pem5tRXBwZ01jZExVa2p1c3l1bzJrRDc5WElla1NBZm00RDFvbUstVUd6Z3d2bm5qWTM5OUx1ajM4TF8zOU5tMlJMclpmb1BDVQ?oc=5",
+          "title": "Shocked couple spot UFO hovering over nuclear sub base while out for a walk",
+          "source": "Google News US"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "aiVerified": true
+    },
     {
       "id": "GNEWS-njt1-24",
       "date": "2026-12-12T22:59:00.236Z",
@@ -365,54 +417,6 @@
         {
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ1Z1ZlQzck1LcWttTTRUS0JVYmhIbjBOVUhlYnZTRjJIdzIzdUE5VWlQeXdwTjhtNTFDU0c0b05FWVFrR05SLS04cWxXTEpzUThpV05YM0JQanVrQjVKSTNlU2pfdENIOE03V1ZvcGlOeUJhZVRaWngwVVNUeWh2UWpjTm03eHNLdWoydU1ocFZheGd6OG8xOGhYbkZRN2pQeG5aZWVVRG8zQ1dlS0Z4V2ZNSHBLZnlhcG9YSTRwV0VXNXh0d1h3dmtPa3hpQQ?oc=5",
           "title": "OVNIS en forma de esfera: tres aterradores avistamientos captados en video duran",
-          "source": "Google News ES"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "aiVerified": true
-    },
-    {
-      "id": "GNEWS-gp6f-29",
-      "date": "2026-12-09T19:01:08.000Z",
-      "firstSeen": "2026-12-09T19:01:08.000Z",
-      "lastSeen": "2026-12-09T19:01:08.000Z",
-      "lat": 56.083,
-      "lng": -4.816,
-      "region": "EU",
-      "domain": "sea",
-      "state": 1,
-      "sources": 1,
-      "channels": "Google News ES",
-      "location": "Faslane, Scotland",
-      "title": {
-        "it": "Oggetto luminoso avvistato vicino a base navale scozzese",
-        "en": "Bright object sighted near Scottish naval base",
-        "es": "Objeto brillante avistado cerca de base naval escocesa",
-        "pt": "Objeto brilhante avistado perto de base naval escocesa",
-        "fr": "Objet brillant aperçu près d'une base navale écossaise",
-        "ru": "Яркий объект замечен рядом с военно-морской базой в Шотландии",
-        "zh": "苏格兰海军基地附近发现不明发光体",
-        "ar": "رصد جسم مضيء بالقرب من قاعدة بحرية اسكتلندية"
-      },
-      "summary": {
-        "it": "Un oggetto luminoso è stato osservato sopra le acque vicino a una base di sottomarini nucleari in Scozia.",
-        "en": "A bright object was observed over the waters near a nuclear submarine base in Scotland.",
-        "es": "Un objeto brillante fue observado sobre las aguas cerca de una base de submarinos nucleares en Escocia.",
-        "pt": "Um objeto brilhante foi observado sobre as águas perto de uma base de submarinos nucleares na Escócia.",
-        "fr": "Un objet brillant a été observé au-dessus des eaux près d'une base de sous-marins nucléaires en Écosse.",
-        "ru": "Яркий объект был замечен над водой рядом с базой атомных подводных лодок в Шотландии.",
-        "zh": "在苏格兰一处核潜艇基地附近的水域上空观察到一个发光物体。",
-        "ar": "تم رصد جسم مضيء فوق المياه بالقرب من قاعدة غواصات نووية في اسكتلندا."
-      },
-      "links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPelFpdE9Nd2pJWFNaYmFVVUR2aU5MUF9lWnM3UnJIbjFaeGNSMUdpelIyY09TbmVHc0MyUU8ySHd6c0EtdGZlaU0xOGFXN0cwWTQwTzVoWUR0ZlNOb0k3Y2VRdHo5Q3JvTzhOQ2VYTUhROGpibmhmOVpfMWFWRWJ3eFBtcHZRbzcxOThLYnRQQ3BJbEQ3Tmo4bHczbkJicFJaaU5lN1JwQVg?oc=5",
-          "title": "Un objeto brillante sobre el mar, junto a submarinos nucleares: ¿qué vieron en E",
           "source": "Google News ES"
         }
       ],
