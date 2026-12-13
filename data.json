@@ -1,12 +1,12 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-13T11:09:26.573Z",
+  "updatedAt": "2026-12-13T12:58:57.561Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
     "model": "gemini-flash-lite-latest",
     "analyzedNew": 48,
-    "keptNew": 3,
+    "keptNew": 0,
     "error": null
   },
   "retentionDays": {
@@ -21,11 +21,11 @@
     },
     "gnews": {
       "ok": true,
-      "count": 50
+      "count": 48
     },
     "reddit": {
       "ok": true,
-      "count": 22
+      "count": 21
     },
     "mastodon": {
       "ok": true,
