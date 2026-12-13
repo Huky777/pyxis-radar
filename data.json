@@ -1,12 +1,12 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-13T09:39:51.063Z",
+  "updatedAt": "2026-12-13T11:09:26.573Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
-    "model": "gemini-3.1-flash-lite-preview",
+    "model": "gemini-flash-lite-latest",
     "analyzedNew": 48,
-    "keptNew": 1,
+    "keptNew": 3,
     "error": null
   },
   "retentionDays": {
@@ -75,6 +75,54 @@
         {
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlamROTWFVaHA5dUVVM3A3QkZmbXpfWmR2VTlLSktfTnpGS0VEZU9pem5tRXBwZ01jZExVa2p1c3l1bzJrRDc5WElla1NBZm00RDFvbUstVUd6Z3d2bm5qWTM5OUx1ajM4TF8zOU5tMlJMclpmb1BDVQ?oc=5",
           "title": "Shocked couple spot UFO hovering over nuclear sub base while out for a walk",
+          "source": "Google News US"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "aiVerified": true
+    },
+    {
+      "id": "GNEWS-qrcp-18",
+      "date": "2026-12-13T01:25:37.000Z",
+      "firstSeen": "2026-12-13T01:25:37.000Z",
+      "lastSeen": "2026-12-13T01:25:37.000Z",
+      "lat": 39.0997,
+      "lng": -94.5786,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "Google News US",
+      "location": "Kansas City, USA",
+      "title": {
+        "it": "Luci insolite nei cieli di Kansas City",
+        "en": "Unusual Lights Spotted Over Kansas City",
+        "es": "Luces inusuales avistadas sobre Kansas City",
+        "pt": "Luzes incomuns avistadas sobre Kansas City",
+        "fr": "Lumières insolites aperçues au-dessus de Kansas City",
+        "ru": "Необычные огни замечены над Канзас-Сити",
+        "zh": "堪萨斯城上空发现异常光芒",
+        "ar": "رصد أضواء غير عادية فوق كانساس سيتي"
+      },
+      "summary": {
+        "it": "Residenti locali hanno segnalato il passaggio di misteriose luci nel cielo notturno di Kansas City.",
+        "en": "Local residents reported observing mysterious glowing lights moving across the night sky in Kansas City.",
+        "es": "Residentes locales informaron haber observado misteriosas luces brillantes moviéndose por el cielo nocturno en Kansas City.",
+        "pt": "Residentes locais relataram ter observado luzes brilhantes misteriosas se movendo pelo céu notturno em Kansas City.",
+        "fr": "Des résidents locaux ont signalé avoir observé de mystérieuses lumières brillantes se déplaçant dans le ciel nocturne à Kansas City.",
+        "ru": "Местные жители сообщили, что наблюдали таинственные светящиеся огни, движущиеся по ночному небу в Канзас-Сити.",
+        "zh": "当地居民报告称，在堪萨斯城的夜空中观察到神秘的发光体移动。",
+        "ar": "أبلغ سكان محليون عن مراقبة أضواء ساطعة غامضة تتحرك عبر سماء الليل في كانساس سيتي."
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbmtMeVJJN1BiTlNzeWFuNXlxeUtrMnE0Q2FiSElLSGYzbjZVVXhrQmVCMno3QzZXNFRMb0VQc0l0M0NwZ0hMY1hnWnVCWFgxc19lZFhQRFBONE53MzhuZmphT3h1TG5mb05NOGdxaTNFcHg3bHpkVGsyY1c0SHFPdExkWHdJQ0VXRUNpQ21YdHpnTjVkNm9UdE5qMnZEYTFPSGpNN3pZcF85alZ5STZpc2I2U3FIOEZLQVNB?oc=5",
+          "title": "What Was That? Strange Lights Spotted Over Kansas City",
           "source": "Google News US"
         }
       ],
@@ -514,6 +562,102 @@
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZUpOMUVzcTc4VUk3NktXdE1wMFFWN1o1QjR1OHQ0dFdrMWVDTlFvQ2FzamU5SGFsMWM0MXE2d0RGSDNPMTVoXzlBck1nd19mdnhfTmR6cGhRTHJ6US15a21PV1E4ZG9KREJzLS1mVmFoTVJwR1N5M0UxSlV2cDdoWk9YSThfbl9rak1NYlNULTBZN1E3TTZzQVJZWUJKUQ?oc=5",
           "title": "Luces brillantes en el horizonte reavivan teorías ovni en Los Vilos",
           "source": "Google News ES"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "aiVerified": true
+    },
+    {
+      "id": "GNEWS-qrcu-37",
+      "date": "2026-12-08T19:03:48.000Z",
+      "firstSeen": "2026-12-08T19:03:48.000Z",
+      "lastSeen": "2026-12-08T19:03:48.000Z",
+      "lat": 19.5665,
+      "lng": -101.7068,
+      "region": "NA",
+      "domain": "sea",
+      "state": 1,
+      "sources": 1,
+      "channels": "Google News ES",
+      "location": "Michoacán, Mexico",
+      "title": {
+        "it": "Presunto UFO vicino a una base navale in Messico",
+        "en": "Suspected UFO Near Naval Base in Mexico",
+        "es": "Supuesto OVNI cerca de base naval en México",
+        "pt": "Suposto OVNI perto de base naval no México",
+        "fr": "OVNI présumé près d'une base navale au Mexique",
+        "ru": "Предполагаемый НЛО у военно-морской базы в Мексике",
+        "zh": "墨西哥海军基地附近疑似出现UFO",
+        "ar": "جسم مجهول يشتبه في أنه يو إف أو قرب قاعدة بحرية في المكسيك"
+      },
+      "summary": {
+        "it": "Un video documenta un presunto oggetto volante non identificato in prossimità di una base navale di sottomarini nucleari.",
+        "en": "A video captures a reported unidentified flying object near a strategic naval submarine facility.",
+        "es": "Un video captura un presunto objeto volador no identificado cerca de una instalación naval estratégica de submarinos.",
+        "pt": "Um vídeo captura um suposto objeto voador não identificado perto de uma instalação naval estratégica de submarinos.",
+        "fr": "Une vidéo capture un objet volant non identifié signalé près d'une installation navale stratégique de sous-marins.",
+        "ru": "Видео фиксирует сообщения о неопознанном летающем объекте рядом со стратегической военно-морской базой подводных лодок.",
+        "zh": "一段视频记录了战略海军潜艇设施附近出现的所谓不明飞行物。",
+        "ar": "يلتقط مقطع فيديو جسماً طائراً مجهولاً تم الإبلاغ عنه بالقرب من منشأة بحرية استراتيجية للغواصات."
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbDBPVGU4aHVzRVN1MlB2QzJMLTRUNVEzQmF4Z3hma0FxUUNyQzU4cFhYbW93WTJsd2lxWFFiN0twZ0x6Z3MtU1dtYnlubEJFamQxdjl2X2ZvUHpIckhqTEdUQmxnU2tzLTVmM1FWUS1OTlpqQm1Jb0pldVJzRFhkQ3l4Um8zb2p0czZkYnV0N0VGdHB1cERKUlBreFNGZVF1TndUcWJPaWMyeXFxeVRHdEQ0SWtzLVJJd3c?oc=5",
+          "title": "VIDEO: Reportan supuesto OVNI cerca de una base naval de submarinos nucleares",
+          "source": "Google News ES"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "aiVerified": true
+    },
+    {
+      "id": "RDT-IDX-qrzk-18",
+      "date": "2026-12-07T20:26:27.000Z",
+      "firstSeen": "2026-12-07T20:26:27.000Z",
+      "lastSeen": "2026-12-07T20:26:27.000Z",
+      "lat": 47.7348,
+      "lng": -122.7095,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "Reddit r/UFOs • r/UAP",
+      "location": "Bangor, USA",
+      "title": {
+        "it": "UFO avvistato vicino a una base di sottomarini",
+        "en": "UFO Sighted Near Submarine Base",
+        "es": "OVNI avistado cerca de base de submarinos",
+        "pt": "OVNI avistado perto de base de submarinos",
+        "fr": "OVNI aperçu près d'une base de sous-marins",
+        "ru": "НЛО замечен возле базы подводных лодок",
+        "zh": "潜艇基地附近发现UFO",
+        "ar": "رصد جسم مجهول قرب قاعدة غواصات"
+      },
+      "summary": {
+        "it": "Una coppia in passeggiata ha notato un oggetto sconosciuto librarsi sopra una base di sottomarini nucleari.",
+        "en": "A couple out for a walk witnessed an unknown object hovering directly over a nuclear submarine base.",
+        "es": "Una pareja que caminaba fue testigo de un objeto desconocido flotando directamente sobre una base de submarinos nucleares.",
+        "pt": "Um casal que passeava testemunhou um objeto desconhecido pairando diretamente sobre uma base de submarinos nucleares.",
+        "fr": "Un couple en promenade a été témoin d'un objet inconnu planant directement au-dessus d'une base de sous-marins nucléaires.",
+        "ru": "Гуляющая пара стала свидетелем того, как неизвестный объект завис прямо над базой атомных подводных лодок.",
+        "zh": "一对散步的夫妇目击到一个不明物体悬停在核潜艇基地正上方。",
+        "ar": "شهد زوجان كانا في نزهة جسماً مجهولاً يحلق مباشرة فوق قاعدة غواصات نووية."
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMjdGZFRFRzVXNTFuSnRESVh2bGdQRHlCWGczMXNubjNWcFBaZVhhSDdGelJpR2d0VWFlMGxhaVNrV05scER4REVYeTF2QUhVTk5VY2Mxck5Kd2RnMkJpWldCaVJIY0dXWHo2UmVxc0VGQWxla19RUHB4YUtjMkNuQ0g0QmZwQi03ZGlDejZwSHNPNWRiNlVkaUZHc3o4UQ?oc=5",
+          "title": "Reddit UAP/UFOs",
+          "source": "Reddit"
         }
       ],
       "checks": {
