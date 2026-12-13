@@ -1,12 +1,12 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-12T22:59:00.237Z",
+  "updatedAt": "2026-12-13T00:01:17.555Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
-    "model": "gemini-flash-lite-latest",
+    "model": "gemini-3.1-flash-lite-preview",
     "analyzedNew": 48,
-    "keptNew": 2,
+    "keptNew": 1,
     "error": null
   },
   "retentionDays": {
@@ -270,6 +270,54 @@
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNUFtX3kxMThJLVVEV2ZnT3lfVTgycTBhUi1wM3laLUxfVjhkX2NDXzJwS2VUUGN1b1lvQWV6S1FIa09BdDJkVXhDUG5LWHE5YkZpT3VJYzBfZHlMNnE0bm1DUERUcnRfVk1tckpGZFI0TVViRWtLX2g3TkQ3OHZyYjJjTlBEWWs?oc=5",
           "title": "Avvistamento di UFO a Bivongi: Una serata indimenticabile",
           "source": "Google News IT"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "aiVerified": true
+    },
+    {
+      "id": "GNEWS-si79-38",
+      "date": "2026-12-09T19:43:51.000Z",
+      "firstSeen": "2026-12-09T19:43:51.000Z",
+      "lastSeen": "2026-12-09T19:43:51.000Z",
+      "lat": 20.6597,
+      "lng": -103.3496,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 1,
+      "channels": "Google News ES",
+      "location": "Jalisco, Mexico",
+      "title": {
+        "it": "Avvistamenti di oggetti sferici in Messico",
+        "en": "Spherical object sightings in Mexico",
+        "es": "Avistamientos de objetos esféricos en México",
+        "pt": "Avistamentos de objetos esféricos no México",
+        "fr": "Observations d'objets sphériques au Mexique",
+        "ru": "Наблюдения сферических объектов в Мексике",
+        "zh": "墨西哥球形物体目击事件",
+        "ar": "مشاهدات أجسام كروية في المكسيك"
+      },
+      "summary": {
+        "it": "Tre distinti avvistamenti di oggetti sferici sono stati documentati in video nella regione di Jalisco durante il 2026.",
+        "en": "Three distinct sightings of spherical objects were documented on video in the Jalisco region during 2026.",
+        "es": "Tres avistamientos distintos de objetos esféricos fueron documentados en video en la región de Jalisco durante 2026.",
+        "pt": "Três avistamentos distintos de objetos esféricos foram documentados em vídeo na região de Jalisco durante 2026.",
+        "fr": "Trois observations distinctes d'objets sphériques ont été documentées en vidéo dans la région de Jalisco en 2026.",
+        "ru": "Три отдельных случая наблюдения сферических объектов были задокументированы на видео в регионе Халиско в 2026 году.",
+        "zh": "2026年期间，哈利斯科地区记录了三起不同的球形物体目击视频。",
+        "ar": "تم توثيق ثلاث مشاهدات متميزة لأجسام كروية بالفيديو في منطقة خاليسكو خلال عام 2026."
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ1Z1ZlQzck1LcWttTTRUS0JVYmhIbjBOVUhlYnZTRjJIdzIzdUE5VWlQeXdwTjhtNTFDU0c0b05FWVFrR05SLS04cWxXTEpzUThpV05YM0JQanVrQjVKSTNlU2pfdENIOE03V1ZvcGlOeUJhZVRaWngwVVNUeWh2UWpjTm03eHNLdWoydU1ocFZheGd6OG8xOGhYbkZRN2pQeG5aZWVVRG8zQ1dlS0Z4V2ZNSHBLZnlhcG9YSTRwV0VXNXh0d1h3dmtPa3hpQQ?oc=5",
+          "title": "OVNIS en forma de esfera: tres aterradores avistamientos captados en video duran",
+          "source": "Google News ES"
         }
       ],
       "checks": {
