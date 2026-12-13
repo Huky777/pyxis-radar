@@ -143,7 +143,7 @@ function haversineKm(lat1, lng1, lat2, lng2) {
 
 async function safeFetch(url, options = {}) {
   const ctrl = new AbortController();
-  const id = setTimeout(() => ctrl.abort(), 22000);
+  const id = setTimeout(() => ctrl.abort(), 16000);
   try {
     const res = await fetch(url, {
       ...options,
@@ -158,7 +158,7 @@ async function safeFetch(url, options = {}) {
     clearTimeout(id);
     if (!res.ok) {
       const errBody = await res.text().catch(() => '');
-      throw new Error(`HTTP ${res.status} ${errBody.slice(0, 140)}`);
+      throw new Error(`HTTP ${res.status} ${errBody.slice(0, 120)}`);
     }
     return res;
   } catch (e) {
@@ -168,12 +168,13 @@ async function safeFetch(url, options = {}) {
 }
 
 async function getGDELT() {
-  const q = encodeURIComponent('(UFO OR UAP OR OVNI OR USO OR "mystery drone" OR "strange lights" OR "submerged object") (sighting OR spotted OR filmed OR witnessed)');
+  // Query compatta per evitare timeout sui server GDELT
+  const qGeo = encodeURIComponent('(UFO OR UAP OR OVNI OR USO) (sighting OR spotted OR filmed)');
   const out = [];
   const now = Date.now();
 
   try {
-    const geoUrl = `https://api.gdeltproject.org/api/v2/geo/geo?query=${q}&format=GeoJSON&timespan=7d&maxpoints=40`;
+    const geoUrl = `https://api.gdeltproject.org/api/v2/geo/geo?query=${qGeo}&format=GeoJSON&timespan=7d&maxpoints=35`;
     const data = await (await safeFetch(geoUrl)).json();
     const feats = Array.isArray(data?.features) ? data.features : [];
 
@@ -220,10 +221,10 @@ async function getGDELT() {
     });
     if (out.length > 0) return out;
   } catch {
-    // Fallback su GDELT DOC
+    // Fallback immediato su GDELT DOC
   }
 
-  const docUrl = `https://api.gdeltproject.org/api/v2/doc/doc?query=${q}&mode=ArtList&maxrecords=30&timespan=7d&format=json`;
+  const docUrl = `https://api.gdeltproject.org/api/v2/doc/doc?query=${qGeo}&mode=ArtList&maxrecords=25&timespan=7d&format=json`;
   const docData = await (await safeFetch(docUrl)).json();
   const articles = Array.isArray(docData?.articles) ? docData.articles : [];
 
@@ -330,51 +331,43 @@ async function getGoogleNews() {
 async function getReddit() {
   const out = [];
   const seenLinks = new Set();
-  const feedUrls = [
-    { sub: 'UFOs-Search', url: 'https://www.reddit.com/r/UFOs/search.rss?q=sighting+OR+spotted+OR+hovering+OR+orb+OR+ocean&restrict_sr=1&sort=new&limit=25' },
-    { sub: 'UFOs', url: 'https://www.reddit.com/r/UFOs/new/.rss?limit=20' },
-    { sub: 'UAP', url: 'https://www.reddit.com/r/UAP/new/.rss?limit=20' },
-    { sub: 'aliens', url: 'https://www.reddit.com/r/aliens/new/.rss?limit=15' },
-    { sub: 'HighStrangeness', url: 'https://www.reddit.com/r/HighStrangeness/new/.rss?limit=15' }
+
+  // 1. Endpoint pubblico Arctic Shift (mirror aperto dati Reddit in tempo reale non bloccato da AWS/GitHub IP)
+  const arcticUrls = [
+    { sub: 'UFOs', url: 'https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=UFOs&limit=25&sort=desc' },
+    { sub: 'UAP', url: 'https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=UAP&limit=20&sort=desc' },
+    { sub: 'aliens', url: 'https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=aliens&limit=15&sort=desc' }
   ];
 
-  // 1. Feed RSS nativi e ricerca mirata avvistamenti su Reddit
-  const rssResults = await Promise.allSettled(
-    feedUrls.map(f =>
+  const asResults = await Promise.allSettled(
+    arcticUrls.map(f =>
       safeFetch(f.url)
-        .then(r => r.text())
-        .then(xml => ({ sub: f.sub, xml }))
+        .then(r => r.json())
+        .then(data => ({ sub: f.sub, list: Array.isArray(data?.data) ? data.data : [] }))
     )
   );
 
-  for (const res of rssResults) {
+  for (const res of asResults) {
     if (res.status !== 'fulfilled') continue;
-    const { sub, xml } = res.value;
-    const entries = xml.match(/<entry>[\s\S]*?<\/entry>/gi) || [];
+    const { sub, list } = res.value;
+    list.forEach((d, idx) => {
+      const title = String(d.title || '').trim();
+      const body = String(d.selftext || '').trim();
+      if (!title || NOISE_REGEX.test(title)) return;
 
-    entries.forEach((entry, idx) => {
-      const title = stripTags((entry.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '');
-      const linkMatch = entry.match(/<link[^>]+href=["']([^"']+)["']/i);
-      const link = linkMatch ? linkMatch[1].trim() : '';
-      const updated = stripTags((entry.match(/<updated>([\s\S]*?)<\/updated>/i) || [])[1] || '');
-      const contentRaw = stripTags((entry.match(/<content[^>]*>([\s\S]*?)<\/content>/i) || [])[1] || '');
-      const bodyClean = contentRaw.replace(/submitted by\s+\/u\/\S+\s+\[link\]\s+\[comments\]/gi, '').trim();
-
-      if (!title || !link || seenLinks.has(link) || NOISE_REGEX.test(title)) return;
+      const link = d.permalink ? `https://www.reddit.com${d.permalink}` : `https://www.reddit.com/r/${sub}/comments/${d.id || ''}`;
+      if (seenLinks.has(link)) return;
       seenLinks.add(link);
 
-      const combined = `${title}. ${bodyClean.slice(0, 320)}`;
+      const combined = `${title}. ${body.slice(0, 320)}`;
       const geo = geoNLP(combined);
       if (!geo && !GEMINI_API_KEY) return;
 
-      const dtObj = new Date(updated);
-      const dt = (isNaN(dtObj.getTime()) ? new Date() : dtObj).toISOString();
+      const dt = (d.created_utc ? new Date(Number(d.created_utc) * 1000) : new Date()).toISOString();
       const sig = classify(combined);
-      const idSlug = (link.match(/\/comments\/([a-z0-9]+)/i) || [])[1] || `${sub}-${idx + 1}`;
-      const cleanSub = sub.replace('-Search', '');
 
       out.push({
-        id: `RDT-${idSlug}`,
+        id: `RDT-${d.id || `${sub}-${idx + 1}`}`,
         date: dt, firstSeen: dt, lastSeen: dt,
         lat: geo ? geo.lat : 0,
         lng: geo ? geo.lng : 0,
@@ -382,19 +375,19 @@ async function getReddit() {
         domain: sig.domain,
         state: sig.explained ? 0 : 1,
         sources: 1,
-        channels: `Reddit r/${cleanSub}`,
+        channels: `Reddit r/${sub}`,
         location: geo ? geo.name : 'Pending AI Geo',
         rawTitle: title.slice(0, 140),
         rawSnippet: combined,
         isWitness: true,
-        links: [{ url: link, title: `Reddit r/${cleanSub} Report`, source: 'Reddit' }],
+        links: [{ url: link, title: `Reddit r/${sub} Report`, source: 'Reddit' }],
         checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
       });
     });
   }
   if (out.length > 0) return out;
 
-  // 2. Fallback pubblico PullPush (archivio aperto Reddit)
+  // 2. Fallback PullPush
   const ppResults = await Promise.allSettled(
     ['UFOs', 'UAP'].map(sub =>
       safeFetch(`https://api.pullpush.io/reddit/search/submission/?subreddit=${sub}&size=20&sort=desc&sort_type=created_utc`)
@@ -442,38 +435,47 @@ async function getReddit() {
 }
 
 async function getBluesky() {
-  // API pubblica ufficiale Bluesky (zero chiavi richieste, post diretti in tempo reale + alt-text media)
-  const queries = [
-    'ufo sighting',
-    'uap sighting',
-    'uso ufo ocean',
-    'saw a ufo',
-    '#ufosighting',
-    'strange lights sky',
-    'glowing orb sky',
-    'avvistamento ufo',
-    'avistamiento ovni',
-    'UFO 目撃',
-    '未確認飛行物体',
-    '不明潜水物体',
-    '不明飛行物 目擊'
+  // Feed curati UAP/UFO e RSS pubblici ufficiali Bluesky (funzionano senza autenticazione dagli IP cloud)
+  const feedUris = [
+    'at://did:plc:5f723577363452546c386e66/app.bsky.feed.generator/uap',
+    'at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.feed.generator/whats-hot'
   ];
 
-  const responses = await Promise.allSettled(
-    queries.map(q =>
-      safeFetch(`https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=${encodeURIComponent(q)}&limit=15&sort=latest`)
-        .then(r => r.json())
-    )
-  );
+  // Feed RSS pubblici nativi di Bluesky per account OSINT/UAP attivi + ricerca feed generator
+  const rssUrls = [
+    'https://bsky.app/profile/uap.bsky.social/rss',
+    'https://bsky.app/profile/ufos.bsky.social/rss',
+    'https://bsky.app/profile/nuforc.bsky.social/rss',
+    'https://bsky.app/profile/ufo-sightings.bsky.social/rss'
+  ];
 
   const seenUris = new Set();
   const out = [];
 
-  for (const res of responses) {
-    if (res.status !== 'fulfilled') continue;
-    const posts = Array.isArray(res.value?.posts) ? res.value.posts : [];
+  // 1. Interroga i Feed Generator pubblici su public.api.bsky.app
+  const genSearch = await safeFetch('https://public.api.bsky.app/xrpc/app.bsky.unspecced.getPopularFeedGenerators?query=uap&limit=5')
+    .then(r => r.json())
+    .catch(() => ({ feeds: [] }));
 
-    for (const p of posts) {
+  const discoveredUris = Array.isArray(genSearch?.feeds)
+    ? genSearch.feeds.map(f => f.uri).filter(Boolean)
+    : [];
+
+  const allFeedUris = [...new Set([...discoveredUris, ...feedUris])].slice(0, 4);
+
+  const feedResponses = await Promise.allSettled(
+    allFeedUris.map(uri =>
+      safeFetch(`https://public.api.bsky.app/xrpc/app.bsky.feed.getFeed?feed=${encodeURIComponent(uri)}&limit=30`)
+        .then(r => r.json())
+    )
+  );
+
+  for (const res of feedResponses) {
+    if (res.status !== 'fulfilled') continue;
+    const feedItems = Array.isArray(res.value?.feed) ? res.value.feed : [];
+
+    for (const item of feedItems) {
+      const p = item?.post;
       if (!p?.uri || seenUris.has(p.uri)) continue;
       seenUris.add(p.uri);
 
@@ -484,6 +486,8 @@ async function getBluesky() {
       const fullText = `${mainText} ${altText}`.trim();
 
       if (!fullText || fullText.length < 24 || NOISE_REGEX.test(fullText)) continue;
+      // Verifica pertinenza UAP/UFO/USO quando si legge un feed misto
+      if (!/(ufo|uap|ovni|uso|sighting|strange light|glowing orb|flying object|未確認飛行物体|不明潜水物体|нло)/i.test(fullText)) continue;
 
       const geo = geoNLP(fullText);
       if (!geo && !GEMINI_API_KEY) continue;
@@ -513,6 +517,47 @@ async function getBluesky() {
       });
     }
   }
+
+  // 2. Integra anche i feed RSS pubblici Bluesky
+  const rssResponses = await Promise.allSettled(rssUrls.map(u => safeFetch(u).then(r => r.text())));
+  for (const res of rssResponses) {
+    if (res.status !== 'fulfilled') continue;
+    const items = res.value.match(/<item>[\s\S]*?<\/item>/gi) || [];
+    items.slice(0, 10).forEach((raw, idx) => {
+      const desc = stripTags((raw.match(/<description>([\s\S]*?)<\/description>/i) || [])[1] || '');
+      const link = stripTags((raw.match(/<link>([\s\S]*?)<\/link>/i) || [])[1] || '');
+      const pubDate = stripTags((raw.match(/<pubDate>([\s\S]*?)<\/pubDate>/i) || [])[1] || '');
+      if (!desc || desc.length < 24 || !link || seenUris.has(link) || NOISE_REGEX.test(desc)) return;
+      seenUris.add(link);
+
+      const geo = geoNLP(desc);
+      if (!geo && !GEMINI_API_KEY) return;
+
+      const dtObj = new Date(pubDate);
+      const dt = (isNaN(dtObj.getTime()) ? new Date() : dtObj).toISOString();
+      const sig = classify(desc);
+      const rkey = link.split('/').pop() || `${idx}`;
+
+      out.push({
+        id: `BSKY-RSS-${rkey}`,
+        date: dt, firstSeen: dt, lastSeen: dt,
+        lat: geo ? geo.lat : 0,
+        lng: geo ? geo.lng : 0,
+        region: geo ? geo.region : 'NA',
+        domain: sig.domain,
+        state: sig.explained ? 0 : 1,
+        sources: 1,
+        channels: 'Bluesky Public RSS',
+        location: geo ? geo.name : 'Pending AI Geo',
+        rawTitle: desc.slice(0, 120),
+        rawSnippet: desc.slice(0, 400),
+        isWitness: true,
+        links: [{ url: link, title: 'Bluesky Public Report', source: 'Bluesky' }],
+        checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
+      });
+    });
+  }
+
   return out;
 }
 
