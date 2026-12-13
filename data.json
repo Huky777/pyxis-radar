@@ -1,12 +1,12 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-13T03:35:48.354Z",
+  "updatedAt": "2026-12-13T05:54:42.735Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
     "model": "gemini-flash-lite-latest",
     "analyzedNew": 48,
-    "keptNew": 0,
+    "keptNew": 1,
     "error": null
   },
   "retentionDays": {
@@ -22,7 +22,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 50
+      "count": 51
     },
     "reddit": {
       "ok": true,
@@ -126,6 +126,54 @@
           "url": "https://mastodon.social/@aliens_isr/117774327075225985",
           "title": "Mastodon Fediverse",
           "source": "Mastodon"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "aiVerified": true
+    },
+    {
+      "id": "GNEWS-i2g9-59",
+      "date": "2026-12-12T03:48:43.000Z",
+      "firstSeen": "2026-12-12T03:48:43.000Z",
+      "lastSeen": "2026-12-12T03:48:43.000Z",
+      "lat": 21.4389,
+      "lng": -158.0001,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "Google News AU",
+      "location": "Oahu and Maui, Hawaii, USA",
+      "title": {
+        "it": "Oggetto luminoso nei cieli delle Hawaii",
+        "en": "Glowing Object Over Hawaiian Islands",
+        "es": "Objeto luminoso sobre islas hawaianas",
+        "pt": "Objeto brilhante sobre as Ilhas Havaianas",
+        "fr": "Objet lumineux au-dessus d'Hawaï",
+        "ru": "Светящийся объект над Гавайями",
+        "zh": "夏威夷群岛上空的发光物体",
+        "ar": "جسم مضيء فوق جزر هاواي"
+      },
+      "summary": {
+        "it": "Un misterioso oggetto luminoso ha illuminato i cieli sopra Oahu e Maui, attirando l'attenzione generale.",
+        "en": "A mysterious glowing object lit up the night skies over Oahu and Maui.",
+        "es": "Un misterioso objeto brillante iluminó los cielos sobre Oahu y Maui.",
+        "pt": "Um objeto brilhante misterioso iluminou os céus sobre Oahu e Maui.",
+        "fr": "Un mystérieux objet lumineux a illuminé le ciel au-dessus d'Oahu et de Maui.",
+        "ru": "Таинственный светящийся объект осветил небо над Оаху и Мауи.",
+        "zh": "一个神秘的发光物体照亮了瓦胡岛和毛伊岛的上空。",
+        "ar": "أضاء جسم غامض مضيء سماء أوهاو وماوي."
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBhUEM3WGkwTldja3NZVE1NQ2NkM2VWX2NlLVRrcU1WNzVtWl9VSjUzRFlDeHNGanZ6RXBIZ2tvbzhrdjMyclRHaFhLd2FJaDI4VFd5MFRXV0w2OHgwamxBclN4dEM0Nkt3Yk9J0gFwQVVfeXFMT05KM1YyYkhmRlNVTTQybS1pdEtBN0w4YU5YcDRkd0lENGV1WndTQVNuOFdJTkV1bEN2bW44MTRxNmRrajh6ZUtRUW1OVTVuTTlMLVNMODFneTExQjkzS0ZEMDl0cWMzRFMtUW4wX3M3Uw?oc=5",
+          "title": "Mysterious glowing object lit up skies over Oahu and Maui",
+          "source": "Google News AU"
         }
       ],
       "checks": {
