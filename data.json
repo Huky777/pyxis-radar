@@ -1,6 +1,6 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-13T21:54:08.604Z",
+  "updatedAt": "2026-12-13T22:56:34.656Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
@@ -17,11 +17,11 @@
   "sources": {
     "reddit": {
       "ok": true,
-      "count": 17
+      "count": 55
     },
     "bluesky": {
       "ok": true,
-      "count": 49
+      "count": 45
     },
     "mastodon": {
       "ok": true,
@@ -34,7 +34,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 46
+      "count": 45
     }
   },
   "events": [
