@@ -1,12 +1,12 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-13T05:54:42.735Z",
+  "updatedAt": "2026-12-13T07:45:31.435Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
     "model": "gemini-flash-lite-latest",
     "analyzedNew": 48,
-    "keptNew": 1,
+    "keptNew": 0,
     "error": null
   },
   "retentionDays": {
@@ -18,11 +18,11 @@
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to"
+      "error": "fetch failed"
     },
     "gnews": {
       "ok": true,
-      "count": 51
+      "count": 48
     },
     "reddit": {
       "ok": true,
@@ -30,7 +30,7 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 31
+      "count": 30
     }
   },
   "events": [
