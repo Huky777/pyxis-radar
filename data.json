@@ -1,6 +1,6 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-13T14:29:35.718Z",
+  "updatedAt": "2026-12-13T15:58:32.031Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
@@ -18,11 +18,11 @@
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "fetch failed"
+      "error": "HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic users should switch to"
     },
     "gnews": {
       "ok": true,
-      "count": 49
+      "count": 50
     },
     "reddit": {
       "ok": true,
