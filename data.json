@@ -1,12 +1,12 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-13T22:56:34.656Z",
+  "updatedAt": "2026-12-13T23:56:27.656Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
-    "model": "gemini-flash-lite-latest",
+    "model": "gemini-3.1-flash-lite-preview",
     "analyzedNew": 52,
-    "keptNew": 0,
+    "keptNew": 1,
     "error": null
   },
   "retentionDays": {
@@ -17,15 +17,15 @@
   "sources": {
     "reddit": {
       "ok": true,
-      "count": 55
+      "count": 56
     },
     "bluesky": {
       "ok": true,
-      "count": 45
+      "count": 43
     },
     "mastodon": {
       "ok": true,
-      "count": 77
+      "count": 78
     },
     "gdelt": {
       "ok": false,
@@ -34,10 +34,59 @@
     },
     "gnews": {
       "ok": true,
-      "count": 45
+      "count": 0
     }
   },
   "events": [
+    {
+      "id": "RDT-1yk6yac",
+      "date": "2026-12-13T22:24:26.000Z",
+      "firstSeen": "2026-12-13T22:24:26.000Z",
+      "lastSeen": "2026-12-13T22:24:26.000Z",
+      "lat": 12.8797,
+      "lng": 121.774,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "Reddit r/UFOs",
+      "location": "Philippines",
+      "title": {
+        "it": "Avvistamento di luci triangolari nelle Filippine",
+        "en": "Triangular lights sighting in the Philippines",
+        "es": "Avistamiento de luces triangulares en Filipinas",
+        "pt": "Avistamento de luzes triangulares nas Filipinas",
+        "fr": "Observation de lumières triangulaires aux Philippines",
+        "ru": "Наблюдение треугольных огней на Филиппинах",
+        "zh": "菲律宾三角灯光目击事件",
+        "ar": "رصد أضواء مثلثة في الفلبين"
+      },
+      "summary": {
+        "it": "Un testimone ha riferito di aver visto tre grandi luci triangolari muoversi insieme nel cielo durante le prime ore del mattino.",
+        "en": "A witness reported seeing three large triangular lights moving together in the sky during the early morning hours.",
+        "es": "Un testigo informó haber visto tres grandes luces triangulares moviéndose juntas en el cielo durante la madrugada.",
+        "pt": "Uma testemunha relatou ter visto três grandes luzes triangulares movendo-se juntas no céu durante as primeiras horas da manhã.",
+        "fr": "Un témoin a rapporté avoir vu trois grandes lumières triangulaires se déplacer ensemble dans le ciel aux premières heures de la matinée.",
+        "ru": "Свидетель сообщил, что видел три больших треугольных огня, движущихся вместе в небе в ранние утренние часы.",
+        "zh": "一名目击者报告称，在清晨时分看到三个巨大的三角形灯光在天空中共同移动。",
+        "ar": "أفاد شاهد برؤية ثلاثة أضواء مثلثة كبيرة تتحرك معاً في السماء خلال ساعات الصباح الباكر."
+      },
+      "links": [
+        {
+          "url": "https://www.reddit.com/r/UFOs/comments/1yk6yac/saw_three_huge_triangular_lights_moving_together/",
+          "title": "Reddit r/UFOs Report",
+          "source": "Reddit"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "isWitness": true,
+      "aiVerified": true
+    },
     {
       "id": "RDT-IDX-qrzk-18",
       "date": "2026-12-13T17:59:49.350Z",
