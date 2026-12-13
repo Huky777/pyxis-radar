@@ -1,6 +1,6 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-13T20:45:33.025Z",
+  "updatedAt": "2026-12-13T21:54:08.604Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
@@ -21,7 +21,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 52
+      "count": 49
     },
     "mastodon": {
       "ok": true,
@@ -30,11 +30,11 @@
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "fetch failed"
+      "error": "HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us"
     },
     "gnews": {
       "ok": true,
-      "count": 45
+      "count": 46
     }
   },
   "events": [
