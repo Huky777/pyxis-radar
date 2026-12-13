@@ -1,10 +1,10 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-13T01:36:24.580Z",
+  "updatedAt": "2026-12-13T03:35:48.354Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
-    "model": "gemini-3.1-flash-lite-preview",
+    "model": "gemini-flash-lite-latest",
     "analyzedNew": 48,
     "keptNew": 0,
     "error": null
@@ -22,7 +22,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 48
+      "count": 50
     },
     "reddit": {
       "ok": true,
@@ -30,7 +30,7 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 32
+      "count": 31
     }
   },
   "events": [
