@@ -1,6 +1,6 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-14T03:28:21.039Z",
+  "updatedAt": "2026-12-14T05:38:08.682Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
@@ -17,11 +17,11 @@
   "sources": {
     "reddit": {
       "ok": true,
-      "count": 17
+      "count": 55
     },
     "bluesky": {
       "ok": true,
-      "count": 42
+      "count": 41
     },
     "mastodon": {
       "ok": true,
@@ -30,7 +30,7 @@
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us"
+      "error": "fetch failed"
     },
     "gnews": {
       "ok": true,
@@ -38,6 +38,59 @@
     }
   },
   "events": [
+    {
+      "id": "GNEWS-gp6g-37",
+      "date": "2026-12-14T05:38:08.681Z",
+      "firstSeen": "2026-12-06T18:30:00.000Z",
+      "lastSeen": "2026-12-14T05:38:08.681Z",
+      "lat": -30.025,
+      "lng": -70.625,
+      "region": "SA",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "Google News ES",
+      "location": "Paihuano, Chile",
+      "title": {
+        "it": "Indagini su avvistamenti UFO a Paihuano",
+        "en": "Investigation into UFO sightings in Paihuano",
+        "es": "Investigación sobre avistamientos ovni en Paihuano",
+        "pt": "Investigação sobre avistamentos de OVNIs em Paihuano",
+        "fr": "Enquête sur des observations d'OVNI à Paihuano",
+        "ru": "Расследование наблюдений НЛО в Пайуано",
+        "zh": "帕伊瓦诺UFO目击事件调查",
+        "ar": "تحقيق في مشاهدات أجسام غامضة في بايهوانو"
+      },
+      "summary": {
+        "it": "Sono in corso indagini locali riguardanti recenti segnalazioni di oggetti volanti non identificati a Paihuano.",
+        "en": "Local investigations are underway regarding recent reports of unidentified flying objects in Paihuano.",
+        "es": "Se están realizando investigaciones locales sobre informes recientes de objetos voladores no identificados en Paihuano.",
+        "pt": "Investigações locais estão em andamento sobre relatos recentes de objetos voadores não identificados em Paihuano.",
+        "fr": "Des enquêtes locales sont en cours concernant des rapports récents d'objets volants non identifiés à Paihuano.",
+        "ru": "Проводятся местные расследования по поводу недавних сообщений о неопознанных летающих объектах в Пайуано.",
+        "zh": "当地正在对帕伊瓦诺近期出现的不明飞行物报告进行调查。",
+        "ar": "تجري تحقيقات محلية بشأن تقارير حديثة عن أجسام طائرة غير محددة الهوية في بايهوانو."
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONC1rT19qLTRZNF9McjItRmJ3Uk1fY0VHRDh4d25BZWlXZ1Y5cmtCWEVoSm5hZ09nS2NyZjF4aEthOEZQSFBDOXNBT0FfVGdqeUF1MkFBd3pYQmZBeFI3TG5MaWZCamV1RFg2UWhVNXlzdlFMWVI1Q19hOFc2ZENDM3JRXzVWS3BiMTlzTVc2STlIS0hQeWxtT3VWY0c2bFYz0gGmAUFVX3lxTE4tX1AwcHdKYUo1UzE1SloyZ0psRzZPTm1NeVUtTjBIWnI5ZnpRdWlCeUkyY1RpZHR6T3pEOXFlaU8ybEoxaENTQjFnUV8xTDYyZ2U2Sm5rWDdpM2xpZDZDR0R3bXpqVVVxSElYalNGQTI1bHZhMEhZdUNKT2NGcFNRTExKcWFpWjhpX3lBaC1SSFJRUXIxeDJHc1JhZjNFUFpfQzNjQWc?oc=5",
+          "title": "Investigando avistamientos de ovnis en Paihuano",
+          "source": "Google News ES"
+        },
+        {
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ0ktV0xlZ1ZiMkt6RHVVWkwzWXhTYWRxWWVGNVM4aDB5RWhZZDVob1JPaTdwYUhSQ3ZHc3JFM0FTSDJZNm5iR3A0bGc3aXl2VXE0NmpHcW1yZ3drZmRQc0RrdUVhWDZ6MHNMb3JINmF4RlNMaWdUNk9RNWV1d2szQmZCWlJrVXMtcjlqYnh0TV8zOFBVeFNmcWZEdnFhUmp0U0ZwRmk2MHZaMnNnZkhZc3VTUmZKTnpMSjlqRWZScjBJbUxDemZCUlN6R1BGd9IB0wFBVV95cUxPdEVWQy1YWW5iRTQ2YnR0TWZpcUNsWHBfOXRBRnhzUUhUdFkyQ1A1X045THZqdnRfNGFPbnlBUW9XR1FlRTZCMTZkSlVvTm11YTAxcDZzaGxLSzB6TVR5dDkxbHNpNEJhenNqQ3lESGU0YjUtS2tyai1oM05DeS1QSTJPSGtIdTA0N3p0RTlSNFFTMElmcjVOYkpEdXg4RmEzY2R0WDVuMWg0QlpjeEY4VTkzZURKbktDTVlfbGphQXlOU0xPUkVmQXlXaHZIc1FVOHpB?oc=5",
+          "title": "Alerta por avistamientos OVNIS en Paihuano: periodista de TVN quedó impactado co",
+          "source": "Google News ES"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "aiVerified": true
+    },
     {
       "id": "RDT-1yk6yac",
       "date": "2026-12-13T22:24:26.000Z",
@@ -1206,54 +1259,6 @@
         {
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbDBPVGU4aHVzRVN1MlB2QzJMLTRUNVEzQmF4Z3hma0FxUUNyQzU4cFhYbW93WTJsd2lxWFFiN0twZ0x6Z3MtU1dtYnlubEJFamQxdjl2X2ZvUHpIckhqTEdUQmxnU2tzLTVmM1FWUS1OTlpqQm1Jb0pldVJzRFhkQ3l4Um8zb2p0czZkYnV0N0VGdHB1cERKUlBreFNGZVF1TndUcWJPaWMyeXFxeVRHdEQ0SWtzLVJJd3c?oc=5",
           "title": "VIDEO: Reportan supuesto OVNI cerca de una base naval de submarinos nucleares",
-          "source": "Google News ES"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "aiVerified": true
-    },
-    {
-      "id": "GNEWS-gp6g-37",
-      "date": "2026-12-06T18:30:00.000Z",
-      "firstSeen": "2026-12-06T18:30:00.000Z",
-      "lastSeen": "2026-12-06T18:30:00.000Z",
-      "lat": -30.025,
-      "lng": -70.625,
-      "region": "SA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "Google News ES",
-      "location": "Paihuano, Chile",
-      "title": {
-        "it": "Indagini su avvistamenti UFO a Paihuano",
-        "en": "Investigation into UFO sightings in Paihuano",
-        "es": "Investigación sobre avistamientos ovni en Paihuano",
-        "pt": "Investigação sobre avistamentos de OVNIs em Paihuano",
-        "fr": "Enquête sur des observations d'OVNI à Paihuano",
-        "ru": "Расследование наблюдений НЛО в Пайуано",
-        "zh": "帕伊瓦诺UFO目击事件调查",
-        "ar": "تحقيق في مشاهدات أجسام غامضة في بايهوانو"
-      },
-      "summary": {
-        "it": "Sono in corso indagini locali riguardanti recenti segnalazioni di oggetti volanti non identificati a Paihuano.",
-        "en": "Local investigations are underway regarding recent reports of unidentified flying objects in Paihuano.",
-        "es": "Se están realizando investigaciones locales sobre informes recientes de objetos voladores no identificados en Paihuano.",
-        "pt": "Investigações locais estão em andamento sobre relatos recentes de objetos voadores não identificados em Paihuano.",
-        "fr": "Des enquêtes locales sont en cours concernant des rapports récents d'objets volants non identifiés à Paihuano.",
-        "ru": "Проводятся местные расследования по поводу недавних сообщений о неопознанных летающих объектах в Пайуано.",
-        "zh": "当地正在对帕伊瓦诺近期出现的不明飞行物报告进行调查。",
-        "ar": "تجري تحقيقات محلية بشأن تقارير حديثة عن أجسام طائرة غير محددة الهوية في بايهوانو."
-      },
-      "links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONC1rT19qLTRZNF9McjItRmJ3Uk1fY0VHRDh4d25BZWlXZ1Y5cmtCWEVoSm5hZ09nS2NyZjF4aEthOEZQSFBDOXNBT0FfVGdqeUF1MkFBd3pYQmZBeFI3TG5MaWZCamV1RFg2UWhVNXlzdlFMWVI1Q19hOFc2ZENDM3JRXzVWS3BiMTlzTVc2STlIS0hQeWxtT3VWY0c2bFYz0gGmAUFVX3lxTE4tX1AwcHdKYUo1UzE1SloyZ0psRzZPTm1NeVUtTjBIWnI5ZnpRdWlCeUkyY1RpZHR6T3pEOXFlaU8ybEoxaENTQjFnUV8xTDYyZ2U2Sm5rWDdpM2xpZDZDR0R3bXpqVVVxSElYalNGQTI1bHZhMEhZdUNKT2NGcFNRTExKcWFpWjhpX3lBaC1SSFJRUXIxeDJHc1JhZjNFUFpfQzNjQWc?oc=5",
-          "title": "Investigando avistamientos de ovnis en Paihuano",
           "source": "Google News ES"
         }
       ],
