@@ -1,12 +1,12 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-14T01:12:59.194Z",
+  "updatedAt": "2026-12-14T03:28:21.039Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
     "model": "gemini-flash-lite-latest",
     "analyzedNew": 52,
-    "keptNew": 0,
+    "keptNew": 1,
     "error": null
   },
   "retentionDays": {
@@ -17,15 +17,15 @@
   "sources": {
     "reddit": {
       "ok": true,
-      "count": 38
+      "count": 17
     },
     "bluesky": {
       "ok": true,
-      "count": 45
+      "count": 42
     },
     "mastodon": {
       "ok": true,
-      "count": 78
+      "count": 79
     },
     "gdelt": {
       "ok": false,
@@ -34,7 +34,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 46
+      "count": 44
     }
   },
   "events": [
@@ -830,6 +830,55 @@
         "sat": "NONE",
         "weather": "CLEAR"
       },
+      "aiVerified": true
+    },
+    {
+      "id": "RDT-1yinjf4",
+      "date": "2026-12-11T21:55:15.000Z",
+      "firstSeen": "2026-12-11T21:55:15.000Z",
+      "lastSeen": "2026-12-11T21:55:15.000Z",
+      "lat": 22.0964,
+      "lng": -159.5261,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "Reddit r/UAP",
+      "location": "Kauai, Hawaii, USA",
+      "title": {
+        "it": "Spirale nel cielo di Kauai",
+        "en": "Spiral cloud formation over Kauai",
+        "es": "Nube espiral sobre Kauai",
+        "pt": "Nuvem em espiral sobre Kauai",
+        "fr": "Nuage en spirale au-dessus de Kauai",
+        "ru": "Спиральное облако над Кауаи",
+        "zh": "卡威夷上空的螺旋云",
+        "ar": "سحابة حلزونية فوق كواي"
+      },
+      "summary": {
+        "it": "Un testimone oculare ha ripreso una insolita formazione nuvolosa a spirale nei cieli di Kauai.",
+        "en": "An eyewitness captured footage of an unusual spiral cloud formation moving across the skies of Kauai.",
+        "es": "Un testigo presencial capturó imágenes de una inusual formación de nube en espiral sobre Kauai.",
+        "pt": "Uma testemunha ocular registrou imagens de uma formação de nuvem espiral incomum sobre Kauai.",
+        "fr": "Un témoin oculaire a filmé une formation nuageuse en spirale inhabituelle dans le ciel de Kauai.",
+        "ru": "Очевидец заснял необычное спиральное облако в небе над Кауаи.",
+        "zh": "目击者拍摄到卡威夷上空出现异常的螺旋云形态。",
+        "ar": "التقط شاهد عيان مقطع فيديو لتشكيل سحابة حلزونية غير معتادة سماء كواي."
+      },
+      "links": [
+        {
+          "url": "https://www.reddit.com/r/UAP/comments/1yinjf4/spiral_cloud_over_kauai/",
+          "title": "Reddit r/UAP Report",
+          "source": "Reddit"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "isWitness": true,
       "aiVerified": true
     },
     {
