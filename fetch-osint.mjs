@@ -1,93 +1,181 @@
-// fetch-osint.mjs — Motore OSINT Globale (Cielo & Mare / USO) + Agente Verificatore IA (Gemini) + 8 Lingue
+/**
+ * PYXIS — Motore OSINT Globale (Cielo & Mare / UAP & USO)
+ * Runtime: Node.js 24 LTS (zero dipendenze esterne)
+ * Fonti live: GDELT 2.0, Google News RSS (13 edizioni globali), Reddit (Arctic Shift / PullPush / RSS),
+ *             Bluesky (ATProto pubblico), Mastodon (Fediverso + mstdn.jp)
+ * Verifica & Traduzione: Google Gemini API (8 lingue, geolocalizzazione anti-redazione, filtro rumore)
+ */
+
 import fs from 'node:fs';
+import path from 'node:path';
 
-const RETENTION_DAYS = {
-  0: 30,   // Eventi Spiegati: 30 giorni
-  1: 60,   // Segnali Isolati: 60 giorni
-  2: 365   // Eventi Aperti: 12 mesi (rinnovati solo su link realmente nuovi)
-};
-const MAX_ARCHIVE_EVENTS = 250;
-const FILTER_VERSION = 2;
-const MS_PER_DAY = 24 * 60 * 60 * 1000;
+const DATA_FILE = path.resolve(process.cwd(), 'data.json');
 const GEMINI_API_KEY = (process.env.GEMINI_API_KEY || '').trim();
-const FALLBACK_GEMINI_MODELS = [
-  'gemini-flash-lite-latest',
-  'gemini-3-flash-preview',
-  'gemini-3.1-flash-lite-preview',
-  'gemini-2.5-flash-lite'
-];
+const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-2.0-flash'];
 
-// Filtro rumore calibrato (Latino + Russo + Giapponese + Cinese + Coreano):
-// blocca politica, file governativi, film/giochi, droni bellici di routine e spam crypto senza scartare avvistamenti reali
-const NOISE_REGEX = /\b(congress|congresso|congreso|congrès|kongress|senate|senato|senado|hearing|subcommittee|bill|legislation|whistleblower|pentagon|pentagono|pentágono|pentagone|aaro|dod|department of defense|declassif\w*|declassificat\w*|desclasific\w*|ufo files|uap files|new files|batch of|19\d{2}|archive|archivio|archivo|arquivo|audio recording\w*|seti|james webb|extraterrestrial life|alien life|vita aliena|vida extraterrestre|podcast|netflix|documentary|documentario|documental|documentaire|dokumentation|movie|película|filme|trailer|box office|novel|comic|video game|merch|alienware|ufo catcher|meme|joke|airdrop|memecoin|crypto|giveaway)\b|\$ufo\b|(?:фильм|сериал|кино|видеоигр|бпла|всу|пво|映画|アニメ|ゲーム|ドラマ|电影|電影|游戏|遊戲|动漫|動漫|영화|애니|게임)/i;
+const MS_PER_DAY = 24 * 60 * 60 * 1000;
+const RETENTION_DAYS = {
+  2: 365, // Eventi Aperti (multi-fonte): 12 mesi
+  1: 60,  // Segnali Isolati: 60 giorni
+  0: 30   // Eventi Spiegati: 30 giorni
+};
+const MAX_STORED_EVENTS = 260;
+const MAX_CANDIDATES_PER_RUN = 28;
+const GEMINI_BATCH_SIZE = 7;
+const CLUSTER_RADIUS_KM = 85;
+const CLUSTER_WINDOW_DAYS = 7;
 
+const USER_AGENT = 'PYXIS-OSINT-Radar/2.5 (+https://pyxis-uap.netlify.app; non-commercial research)';
+
+// ============================================================================
+// FILTRO RUMORE MULTILINGUA (LATINO + RU + JP + ZH + KR + AR)
+// ============================================================================
+const NOISE_REGEX = /\b(congress|congresso|congreso|congrès|kongress|senate|senato|senado|hearing|subcommittee|bill|legislation|whistleblower|pentagon|pentagono|pentágono|pentagone|aaro|dod|department of defense|declassif\w*|declassificat\w*|desclasific\w*|ufo files|uap files|new files|batch of|19\d{2}|archive|archivio|archivo|arquivo|audio recording\w*|seti|james webb|extraterrestrial life|alien life|vita aliena|vida extraterrestre|podcast|netflix|documentary|documentario|documental|documentaire|dokumentation|movie|película|filme|trailer|box office|novel|comic|video game|merch|alienware|ufo catcher|meme|joke|airdrop|memecoin|crypto|giveaway)\b|\$ufo\b|(?:фильм|сериал|кино|видеоигр|бпла|всу|пво|映画|アニメ|ゲーム|ドラマ|电影|電影|游戏|遊戲|动漫|動漫|영화|애니|게임|فيلم|مسلسل|سينما|لعبة فيديو|وثائقي)/i;
+
+// ============================================================================
+// DATABASE GEOGRAFICO GLOBALE (GAZETTEER: CIELO & MARE / USO)
+// ============================================================================
 const GAZETTEER = [
-  // Nord America
-  { keys: ['new jersey', 'toms river', 'atlantic city'], name: 'New Jersey, USA', lat: 40.058, lng: -74.406, region: 'NA' },
-  { keys: ['new york', 'nyc', 'brooklyn', 'manhattan', 'long island'], name: 'New York, USA', lat: 40.713, lng: -74.006, region: 'NA' },
-  { keys: ['los angeles', 'california', 'san diego', 'san francisco', 'socal'], name: 'California, USA', lat: 34.052, lng: -118.244, region: 'NA' },
-  { keys: ['phoenix', 'arizona', 'tucson', 'sedona'], name: 'Arizona, USA', lat: 33.448, lng: -112.074, region: 'NA' },
-  { keys: ['las vegas', 'nevada'], name: 'Nevada, USA', lat: 36.169, lng: -115.139, region: 'NA' },
-  { keys: ['texas', 'austin', 'houston', 'dallas', 'san antonio'], name: 'Texas, USA', lat: 30.267, lng: -97.743, region: 'NA' },
-  { keys: ['florida', 'miami', 'orlando', 'tampa'], name: 'Florida, USA', lat: 27.994, lng: -81.760, region: 'NA' },
-  { keys: ['seattle', 'oregon', 'portland', 'washington state'], name: 'Pacific Northwest, USA', lat: 47.606, lng: -122.332, region: 'NA' },
-  { keys: ['chicago', 'illinois', 'michigan', 'ohio', 'detroit'], name: 'Midwest, USA', lat: 41.878, lng: -87.630, region: 'NA' },
-  { keys: ['colorado', 'denver', 'utah', 'new mexico', 'albuquerque'], name: 'Mountain West, USA', lat: 39.739, lng: -104.990, region: 'NA' },
-  { keys: ['toronto', 'ontario', 'montreal', 'vancouver', 'canada', 'alberta', 'quebec', 'calgary'], name: 'Canada', lat: 43.653, lng: -79.383, region: 'NA' },
-  { keys: ['mexico', 'mexico city', 'tijuana', 'guadalajara', 'monterrey', 'puebla', 'popocatepetl'], name: 'Mexico', lat: 19.433, lng: -99.133, region: 'NA' },
-  // Artico & Antartide
-  { keys: ['alaska', 'anchorage', 'fairbanks'], name: 'Alaska, USA', lat: 64.201, lng: -149.494, region: 'ARCTIC' },
-  { keys: ['svalbard', 'arctic', 'greenland', 'iceland', 'reykjavik'], name: 'Arctic Circle', lat: 74.500, lng: 15.000, region: 'ARCTIC' },
-  { keys: ['antarctica', 'antarctic', 'south pole', 'mcmurdo'], name: 'Antarctica', lat: -65.000, lng: -62.000, region: 'ANTARCTIC' },
   // Europa
-  { keys: ['england', 'manchester', 'scotland', 'suffolk', 'lakenheath', 'wales', 'cornwall', 'birmingham', 'yorkshire', 'largs'], name: 'United Kingdom', lat: 52.486, lng: -1.890, region: 'EU' },
-  { keys: ['ireland', 'dublin', 'cork', 'galway'], name: 'Ireland', lat: 53.350, lng: -6.260, region: 'EU' },
-  { keys: ['milano', 'milan', 'lombardia', 'garda', 'torino', 'turin', 'venezia', 'venice', 'bologna', 'genova'], name: 'Nord Italia', lat: 45.464, lng: 9.190, region: 'EU' },
-  { keys: ['roma', 'rome', 'napoli', 'naples', 'sicilia', 'sicily', 'palermo', 'sardegna', 'firenze'], name: 'Italia', lat: 41.903, lng: 12.496, region: 'EU' },
-  { keys: ['paris', 'france', 'lyon', 'marseille', 'normandy', 'toulouse', 'bordeaux', 'bretagne'], name: 'France', lat: 48.857, lng: 2.352, region: 'EU' },
-  { keys: ['madrid', 'barcelona', 'spain', 'españa', 'valencia', 'canary', 'tenerife', 'sevilla', 'galicia'], name: 'Spain', lat: 40.417, lng: -3.704, region: 'EU' },
-  { keys: ['lisbon', 'lisboa', 'portugal', 'porto', 'azores', 'madeira'], name: 'Portugal', lat: 38.722, lng: -9.139, region: 'EU' },
-  { keys: ['berlin', 'munich', 'münchen', 'germany', 'deutschland', 'ramstein', 'frankfurt', 'hamburg', 'köln'], name: 'Germany', lat: 51.166, lng: 10.452, region: 'EU' },
-  { keys: ['zurich', 'switzerland', 'geneva', 'alps', 'austria', 'vienna', 'wien', 'tirol'], name: 'Alpine Region, EU', lat: 47.377, lng: 8.542, region: 'EU' },
-  { keys: ['amsterdam', 'netherlands', 'holland', 'belgium', 'brussels', 'rotterdam', 'antwerp'], name: 'Benelux, EU', lat: 52.368, lng: 4.904, region: 'EU' },
-  { keys: ['norway', 'oslo', 'hessdalen', 'sweden', 'stockholm', 'finland', 'denmark', 'copenhagen'], name: 'Nordics, EU', lat: 59.914, lng: 10.752, region: 'EU' },
-  { keys: ['poland', 'warsaw', 'krakow', 'greece', 'athens', 'aegean', 'romania', 'ukraine'], name: 'Central/Eastern Europe', lat: 50.064, lng: 19.945, region: 'EU' },
+  { keys: ['rome', 'roma', 'lazio'], name: 'Rome, Italy', lat: 41.902, lng: 12.496, region: 'EU' },
+  { keys: ['milan', 'milano', 'lombardia', 'lombardy', 'garda', 'brescia', 'bergamo', 'verona'], name: 'Northern Italy', lat: 45.464, lng: 9.190, region: 'EU' },
+  { keys: ['turin', 'torino', 'piedmont', 'piemonte', 'genoa', 'genova', 'liguria'], name: 'NW Italy', lat: 45.070, lng: 7.687, region: 'EU' },
+  { keys: ['venice', 'venezia', 'trieste', 'adriatic', 'adriatico', 'bologna', 'florence', 'firenze'], name: 'NE / Central Italy', lat: 44.494, lng: 11.343, region: 'EU' },
+  { keys: ['naples', 'napoli', 'sicily', 'sicilia', 'palermo', 'catania', 'sardinia', 'sardegna', 'calabria', 'puglia', 'bari', 'tyrrhenian', 'tirreno', 'aeolian', 'eolie'], name: 'Southern Italy / Tyrrhenian', lat: 40.852, lng: 14.268, region: 'EU' },
+  { keys: ['london', 'essex', 'kent', 'surrey', 'sussex', 'hampshire', 'cornwall', 'devon', 'bristol', 'english channel'], name: 'Southern England, UK', lat: 51.507, lng: -0.128, region: 'EU' },
+  { keys: ['manchester', 'liverpool', 'leeds', 'yorkshire', 'birmingham', 'wales', 'cardiff', 'irish sea'], name: 'Northern England / Wales, UK', lat: 53.480, lng: -2.242, region: 'EU' },
+  { keys: ['scotland', 'edinburgh', 'glasgow', 'aberdeen', 'largs', 'firth of clyde', 'faslane', 'ayrshire', 'hebrides', 'orkney', 'shetland'], name: 'Scotland, UK', lat: 55.864, lng: -4.252, region: 'EU' },
+  { keys: ['ireland', 'dublin', 'cork', 'galway', 'belfast', 'shannon'], name: 'Ireland', lat: 53.350, lng: -6.260, region: 'EU' },
+  { keys: ['paris', 'lyon', 'marseille', 'toulouse', 'bordeaux', 'nice', 'brittany', 'bretagne', 'normandy', 'normandie', 'corsica', 'corse'], name: 'France', lat: 46.228, lng: 2.214, region: 'EU' },
+  { keys: ['madrid', 'barcelona', 'valencia', 'seville', 'sevilla', 'malaga', 'bilbao', 'galicia', 'canarias', 'canary islands', 'tenerife', 'mallorca', 'ibiza'], name: 'Spain', lat: 40.417, lng: -3.704, region: 'EU' },
+  { keys: ['lisbon', 'lisboa', 'porto', 'algarve', 'azores', 'açores', 'madeira'], name: 'Portugal / Azores', lat: 38.722, lng: -9.139, region: 'EU' },
+  { keys: ['berlin', 'munich', 'münchen', 'hamburg', 'frankfurt', 'cologne', 'köln', 'stuttgart', 'bavaria', 'bayern', 'north sea'], name: 'Germany', lat: 51.166, lng: 10.452, region: 'EU' },
+  { keys: ['switzerland', 'zurich', 'geneva', 'bern', 'austria', 'vienna', 'wien', 'tyrol', 'alps'], name: 'Alpine Region, Europe', lat: 47.377, lng: 8.542, region: 'EU' },
+  { keys: ['netherlands', 'amsterdam', 'rotterdam', 'belgium', 'brussels', 'antwerp', 'luxembourg'], name: 'Benelux, Europe', lat: 52.368, lng: 4.904, region: 'EU' },
+  { keys: ['poland', 'warsaw', 'krakow', 'gdansk', 'czech', 'prague', 'hungary', 'budapest', 'romania', 'bucharest', 'bulgaria', 'sofia', 'black sea'], name: 'Central / Eastern Europe', lat: 50.075, lng: 19.945, region: 'EU' },
+  { keys: ['greece', 'athens', 'thessaloniki', 'crete', 'aegean', 'cyprus', 'malta', 'croatia', 'split', 'zagreb', 'mediterranean'], name: 'Eastern Mediterranean', lat: 37.984, lng: 23.728, region: 'EU' },
+  { keys: ['sweden', 'stockholm', 'gothenburg', 'norway', 'oslo', 'bergen', 'hessdalen', 'denmark', 'copenhagen', 'finland', 'helsinki', 'baltic sea'], name: 'Scandinavia / Baltic', lat: 60.128, lng: 14.643, region: 'EU' },
+
+  // Nord America
+  { keys: ['new jersey', 'new york', 'long island', 'hudson valley', 'connecticut', 'massachusetts', 'boston', 'pennsylvania', 'philadelphia', 'maryland', 'virginia', 'delaware'], name: 'US East Coast', lat: 40.713, lng: -74.006, region: 'NA' },
+  { keys: ['florida', 'miami', 'tampa', 'orlando', 'jacksonville', 'cape canaveral', 'pensacola', 'gulf of mexico', 'bahamas', 'bermuda', 'puerto rico', 'aguadilla'], name: 'Florida / Caribbean', lat: 27.951, lng: -82.457, region: 'NA' },
+  { keys: ['california', 'los angeles', 'san diego', 'san francisco', 'catalina', 'sacramento', 'fresno', 'mojave', 'bakersfield', 'santa barbara', 'malibu'], name: 'California, USA', lat: 34.052, lng: -118.244, region: 'NA' },
+  { keys: ['nevada', 'las vegas', 'reno', 'arizona', 'phoenix', 'tucson', 'sedona', 'new mexico', 'albuquerque', 'roswell', 'utah', 'salt lake', 'skinwalker'], name: 'US Southwest', lat: 35.198, lng: -111.651, region: 'NA' },
+  { keys: ['texas', 'houston', 'dallas', 'austin', 'san antonio', 'el paso', 'stephenville', 'oklahoma', 'louisiana', 'new orleans'], name: 'Texas / Gulf States, USA', lat: 31.969, lng: -99.902, region: 'NA' },
+  { keys: ['washington state', 'seattle', 'tacoma', 'spokane', 'oregon', 'portland', 'idaho', 'montana', 'wyoming', 'colorado', 'denver'], name: 'US Northwest / Rockies', lat: 45.515, lng: -122.679, region: 'NA' },
+  { keys: ['illinois', 'chicago', 'ohio', 'columbus', 'cleveland', 'michigan', 'detroit', 'lake michigan', 'lake huron', 'wisconsin', 'minnesota', 'indiana', 'missouri', 'kansas', 'iowa'], name: 'US Midwest / Great Lakes', lat: 41.878, lng: -87.630, region: 'NA' },
+  { keys: ['georgia', 'atlanta', 'north carolina', 'south carolina', 'tennessee', 'nashville', 'kentucky', 'alabama'], name: 'US Southeast', lat: 33.749, lng: -84.388, region: 'NA' },
+  { keys: ['canada', 'toronto', 'ontario', 'vancouver', 'british columbia', 'montreal', 'quebec', 'calgary', 'alberta', 'edmonton', 'winnipeg', 'nova scotia', 'halifax', 'shag harbour'], name: 'Canada', lat: 45.421, lng: -75.697, region: 'NA' },
+  { keys: ['mexico', 'méxico', 'cdmx', 'monterrey', 'guadalajara', 'tijuana', 'tampico', 'puebla', 'popocatepetl', 'yucatan', 'cancun', 'baja california'], name: 'Mexico', lat: 23.635, lng: -102.553, region: 'NA' },
+
   // Sud America
-  { keys: ['brazil', 'brasil', 'sao paulo', 'são paulo', 'rio de janeiro', 'amazon', 'curitiba', 'porto alegre', 'minas gerais'], name: 'Brazil', lat: -23.551, lng: -46.633, region: 'SA' },
-  { keys: ['argentina', 'buenos aires', 'patagonia', 'cordoba', 'mendoza', 'rosario'], name: 'Argentina', lat: -34.604, lng: -58.382, region: 'SA' },
-  { keys: ['chile', 'santiago', 'atacama', 'peru', 'lima', 'colombia', 'bogota', 'medellin', 'ecuador', 'quito'], name: 'Andes / South America', lat: -23.650, lng: -70.400, region: 'SA' },
-  // Giappone, Corea, Taiwan & Asia-Pacifico
-  { keys: ['japan', 'tokyo', 'osaka', 'okinawa', 'fukushima', 'hokkaido', 'yokohama', 'nagoya', 'kyoto', 'fukuoka', 'sapporo', 'kobe', 'sendai', 'nagasaki', '日本', '東京', '大阪', '沖縄', '北海道', '横浜', '名古屋', '京都', '福岡', '札幌', '神戸', '仙台', '長崎', '神奈川', '千葉', '静岡'], name: 'Japan', lat: 35.676, lng: 139.650, region: 'APAC' },
-  { keys: ['south korea', 'seoul', 'busan', 'incheon', 'jeju', 'daegu', 'taiwan', 'taipei', 'kaohsiung', 'philippines', 'manila', '한국', '서울', '부산', '인천', '제주', '대구', '台灣', '台湾', '台北', '高雄', '台中'], name: 'East Asia', lat: 37.566, lng: 126.978, region: 'APAC' },
-  { keys: ['india', 'mumbai', 'delhi', 'bangalore', 'himalayas', 'chennai'], name: 'India', lat: 20.594, lng: 78.963, region: 'APAC' },
-  { keys: ['australia', 'sydney', 'melbourne', 'perth', 'brisbane', 'new zealand', 'auckland', 'wellington'], name: 'Australia / NZ', lat: -33.869, lng: 151.209, region: 'APAC' },
+  { keys: ['brazil', 'brasil', 'sao paulo', 'são paulo', 'rio de janeiro', 'porto alegre', 'curitiba', 'minas gerais', 'bahia', 'recife', 'fortaleza', 'amazonas', 'manaus', 'colares'], name: 'Brazil', lat: -15.794, lng: -47.883, region: 'SA' },
+  { keys: ['argentina', 'buenos aires', 'cordoba', 'córdoba', 'mendoza', 'rosario', 'bariloche', 'patagonia', 'tierra del fuego', 'ushuaia', 'uruguay', 'montevideo'], name: 'Argentina / Uruguay', lat: -34.604, lng: -58.382, region: 'SA' },
+  { keys: ['chile', 'santiago', 'valparaiso', 'antofagasta', 'atacama', 'concepcion', 'punta arenas'], name: 'Chile', lat: -33.449, lng: -70.669, region: 'SA' },
+  { keys: ['peru', 'perú', 'lima', 'cusco', 'arequipa', 'colombia', 'bogota', 'bogotá', 'medellin', 'cali', 'ecuador', 'quito', 'guayaquil', 'venezuela', 'caracas', 'bolivia'], name: 'Andean South America', lat: -12.046, lng: -77.043, region: 'SA' },
+
+  // Oceania & Pacifico
+  { keys: ['australia', 'sydney', 'melbourne', 'perth', 'brisbane', 'adelaide', 'tasmania', 'new zealand', 'auckland', 'wellington', 'christchurch'], name: 'Australia / NZ', lat: -33.869, lng: 151.209, region: 'APAC' },
   { keys: ['hawaii', 'honolulu', 'maui', 'guam', 'pacific ocean'], name: 'Pacific Ocean', lat: 21.307, lng: -157.858, region: 'APAC' },
-  { keys: ['turkey', 'istanbul', 'ankara', 'dubai', 'persian gulf', 'red sea'], name: 'Middle East / Med', lat: 38.963, lng: 35.243, region: 'APAC' },
-  // Russia, Cina & Mari Orientali (Aereo & Marittimo / USO)
-  { keys: ['moscow', 'москва', 'st petersburg', 'санкт-петербург', 'murmansk', 'мурманск', 'sochi', 'сочи', 'kazan', 'казань', 'kaliningrad', 'калининград', 'barents sea', 'black sea', 'чёрное море', 'черное море', 'баренцево море'], name: 'European Russia / Seas', lat: 55.756, lng: 37.617, region: 'EU' },
-  { keys: ['siberia', 'сибирь', 'novosibirsk', 'новосибирск', 'ekaterinburg', 'екатеринбург', 'irkutsk', 'иркутск', 'baikal', 'байкал', 'ural', 'урал', 'vladivostok', 'владивосток', 'kamchatka', 'камчатка', 'sakhalin', 'сахалин', 'sea of okhotsk', 'охотское море'], name: 'Siberia / Far East Russia', lat: 43.115, lng: 131.885, region: 'APAC' },
-  { keys: ['china', 'beijing', 'shanghai', 'shenzhen', 'guangzhou', 'hong kong', 'chengdu', 'chongqing', 'wuhan', 'hangzhou', 'nanjing', 'tianjin', 'xian', 'qingdao', 'dalian', 'xiamen', 'hainan', 'sanya', '中国', '中國', '北京', '上海', '深圳', '广州', '廣州', '香港', '成都', '重庆', '重慶', '武汉', '武漢', '杭州', '南京', '天津', '西安', '青岛', '青島', '大连', '大連', '厦门', '廈門', '海南', '三亚', '三亞'], name: 'China / Hong Kong', lat: 31.230, lng: 121.474, region: 'APAC' },
-  { keys: ['south china sea', 'east china sea', 'sea of japan', 'yellow sea', 'bohai', 'kuril', '南海', '东海', '東海', '黄海', '黃海', '渤海', '日本海', '台湾海峡', '台灣海峽'], name: 'East Asian Seas (USO)', lat: 26.000, lng: 125.000, region: 'APAC' },
-  // Corridoi Marittimi Occidentali (USO)
-  { keys: ['mediterranean sea', 'mar mediterraneo', 'adriatic', 'tyrrhenian'], name: 'Mediterranean Sea', lat: 37.500, lng: 15.500, region: 'EU' },
-  { keys: ['north sea', 'english channel', 'baltic sea', 'firth of clyde'], name: 'North Sea / Clyde, EU', lat: 55.500, lng: 3.000, region: 'EU' },
-  { keys: ['atlantic ocean', 'bermuda', 'caribbean sea'], name: 'Atlantic Ocean', lat: 28.000, lng: -65.000, region: 'NA' }
+
+  // Africa & Medio Oriente (Aereo & Marittimo / USO)
+  { keys: ['turkey', 'istanbul', 'ankara', 'izmir', 'antalya'], name: 'Turkey / Eastern Med', lat: 38.963, lng: 35.243, region: 'EU' },
+  { keys: ['morocco', 'casablanca', 'rabat', 'marrakech', 'tangier', 'agadir', 'المغرب', 'الدار البيضاء', 'الرباط', 'مراكش', 'طنجة'], name: 'Morocco, North Africa', lat: 33.573, lng: -7.589, region: 'EU' },
+  { keys: ['algeria', 'algiers', 'oran', 'tunisia', 'tunis', 'libya', 'tripoli', 'الجزائر', 'وهران', 'تونس', 'ليبيا', 'طرابلس'], name: 'Maghreb, North Africa', lat: 36.753, lng: 3.059, region: 'EU' },
+  { keys: ['egypt', 'cairo', 'alexandria', 'sinai', 'sharm el sheikh', 'hurghada', 'luxor', 'مصر', 'القاهرة', 'الإسكندرية', 'سيناء', 'شرم الشيخ', 'الغردقة'], name: 'Egypt, North Africa', lat: 30.044, lng: 31.236, region: 'APAC' },
+  { keys: ['south africa', 'johannesburg', 'cape town', 'durban', 'pretoria', 'gqeberha', 'port elizabeth', 'bloemfontein', 'kruger', 'table mountain'], name: 'South Africa', lat: -26.204, lng: 28.047, region: 'APAC' },
+  { keys: ['namibia', 'windhoek', 'walvis bay', 'botswana', 'gaborone', 'zimbabwe', 'harare', 'bulawayo', 'zambia', 'lusaka'], name: 'Southern Africa', lat: -22.559, lng: 17.083, region: 'APAC' },
+  { keys: ['kenya', 'nairobi', 'mombasa', 'tanzania', 'dar es salaam', 'zanzibar', 'ethiopia', 'addis ababa', 'uganda', 'kampala', 'madagascar', 'mauritius', 'reunion'], name: 'East Africa / Indian Ocean', lat: -1.292, lng: 36.822, region: 'APAC' },
+  { keys: ['nigeria', 'lagos', 'abuja', 'ghana', 'accra', 'senegal', 'dakar', 'abidjan', 'ivory coast', 'cameroon', 'douala'], name: 'West Africa', lat: 6.524, lng: 3.379, region: 'APAC' },
+  { keys: ['saudi arabia', 'riyadh', 'jeddah', 'dammam', 'jordan', 'amman', 'lebanon', 'beirut', 'السعودية', 'الرياض', 'جدة', 'الدمام', 'الأردن', 'لبنان', 'بيروت'], name: 'Middle East / Arabian Peninsula', lat: 24.714, lng: 46.675, region: 'APAC' },
+  { keys: ['uae', 'dubai', 'abu dhabi', 'oman', 'muscat', 'qatar', 'doha', 'kuwait', 'persian gulf', 'الإمارات', 'دبي', 'أبوظبي', 'مسقط', 'قطر', 'الدوحة', 'الكويت', 'الخليج العربي'], name: 'Gulf / UAE / Oman', lat: 25.205, lng: 55.271, region: 'APAC' },
+  { keys: ['red sea', 'gulf of aden', 'arabian sea', 'mozambique channel', 'gulf of guinea', 'cape of good hope', 'indian ocean', 'البحر الأحمر', 'خليج عدن', 'بحر العرب'], name: 'African & Arabian Seas (USO)', lat: 18.000, lng: 42.000, region: 'APAC' },
+
+  // Russia, Cina, Giappone, Corea & Mari Orientali (Aereo & Marittimo / USO)
+  { keys: ['moscow', 'москв', 'московск', 'saint petersburg', 'петербург', 'питер', 'казан', 'сочи', 'крым', 'черное море', 'балтийское море'], name: 'Western Russia', lat: 55.756, lng: 37.617, region: 'EU' },
+  { keys: ['siberia', 'сибир', 'новосибирск', 'екатеринбург', 'урал', 'байкал', 'baikal', 'красноярск', 'омск', 'иркутск', 'якути'], name: 'Siberia / Lake Baikal, Russia', lat: 55.008, lng: 82.936, region: 'APAC' },
+  { keys: ['vladivostok', 'владивосток', 'камчатк', 'kamchatka', 'сахалин', 'sakhalin', 'хабаровск', 'охотское море', 'японское море', 'курил'], name: 'Russian Far East / Sea of Okhotsk', lat: 43.116, lng: 131.886, region: 'APAC' },
+  { keys: ['tokyo', '東京', '横浜', '千葉', '埼玉', '神奈川', '静岡', '富士山', '茨城', '福島', '仙台', '東北'], name: 'Eastern Japan / Kanto', lat: 35.676, lng: 139.650, region: 'APAC' },
+  { keys: ['osaka', '大阪', '京都', '神戸', '名古屋', '愛知', '広島', '福岡', '九州', '沖縄', 'okinawa', '四国', '瀬戸内海', '駿河湾', '相模湾'], name: 'Western Japan / Okinawa', lat: 34.694, lng: 135.502, region: 'APAC' },
+  { keys: ['hokkaido', '北海道', '札幌', '日本海', '太平洋'], name: 'Hokkaido / Sea of Japan', lat: 43.062, lng: 141.354, region: 'APAC' },
+  { keys: ['beijing', '北京', '天津', '河北', '沈阳', '哈尔滨', '大连', '青岛', '山东', '渤海', '黄海'], name: 'Northern China / Bohai Sea', lat: 39.904, lng: 116.407, region: 'APAC' },
+  { keys: ['shanghai', '上海', '杭州', '南京', '江苏', '浙江', '苏州', '东海', '東海', '宁波', '武汉', '成都', '重庆', '西安'], name: 'Eastern / Central China', lat: 31.230, lng: 121.474, region: 'APAC' },
+  { keys: ['guangzhou', '广州', '深圳', '香港', 'hong kong', '澳门', '福建', '厦门', '海南', '南海', 'south china sea', '台湾', '台灣', '台北', '臺北', '高雄', '台中', '花蓮', '台湾海峡', '台灣海峽'], name: 'Southern China / Taiwan / SCS', lat: 23.129, lng: 113.264, region: 'APAC' },
+  { keys: ['korea', 'seoul', '서울', '부산', 'busan', '인천', '제주', 'jeju', '대구', '동해', '서해', '남해'], name: 'South Korea / Korean Seas', lat: 37.566, lng: 126.978, region: 'APAC' },
+  { keys: ['india', 'delhi', 'mumbai', 'bangalore', 'chennai', 'kolkata', 'ladakh', 'himalayas', 'philippines', 'manila', 'indonesia', 'jakarta', 'bali', 'singapore', 'malaysia', 'vietnam', 'thailand'], name: 'South / Southeast Asia', lat: 20.594, lng: 78.963, region: 'APAC' },
+
+  // Artico & Antartico
+  { keys: ['alaska', 'anchorage', 'fairbanks', 'yukon', 'svalbard', 'iceland', 'reykjavik', 'greenland', 'murmansk', 'мурманск', 'баренцево море', 'arctic', 'lapland'], name: 'Arctic Sector', lat: 64.838, lng: -147.716, region: 'ARCTIC' },
+  { keys: ['antarctica', 'antarctic', 'mcmurdo', 'south pole', 'drake passage', 'south georgia', 'falklands'], name: 'Antarctic Sector', lat: -75.251, lng: -0.071, region: 'ANTARCTIC' }
 ];
 
-function inferRegion(lat, lng) {
-  if (lat >= 62) return 'ARCTIC';
-  if (lat <= -58) return 'ANTARCTIC';
-  if (lng >= -170 && lng <= -50 && lat >= 12) return 'NA';
-  if (lng >= -90 && lng <= -32 && lat < 12) return 'SA';
-  if (lng >= -25 && lng <= 45 && lat >= 32) return 'EU';
-  return 'APAC';
+// ============================================================================
+// UTILITY DI RETE, XML, CLASSIFICAZIONE & GEOGRAFIA
+// ============================================================================
+async function fetchWithTimeout(url, options = {}, timeoutMs = 11000) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+  try {
+    const headers = {
+      'User-Agent': USER_AGENT,
+      'Accept': options.accept || '*/*',
+      ...(options.headers || {})
+    };
+    const res = await fetch(url, { ...options, headers, signal: ctrl.signal });
+    clearTimeout(timer);
+    return res;
+  } catch (err) {
+    clearTimeout(timer);
+    throw err;
+  }
+}
+
+function decodeXmlEntities(str) {
+  return String(str || '')
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&apos;/g, "'")
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCharCode(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, d) => String.fromCharCode(parseInt(d, 10)))
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function parseRssItems(xmlText) {
+  const items = [];
+  const itemMatches = xmlText.match(/<(?:item|entry)\b[\s\S]*?<\/(?:item|entry)>/gi) || [];
+  for (const block of itemMatches) {
+    const titleMatch = block.match(/<title\b[^>]*>([\s\S]*?)<\/title>/i);
+    const linkTagMatch = block.match(/<link\b[^>]*>([\s\S]*?)<\/link>/i);
+    const linkHrefMatch = block.match(/<link\b[^>]*href=["']([^"']+)["'][^>]*\/?>/i);
+    const descMatch = block.match(/<(?:description|summary|content)\b[^>]*>([\s\S]*?)<\/(?:description|summary|content)>/i);
+    const pubMatch = block.match(/<(?:pubDate|published|updated)\b[^>]*>([\s\S]*?)<\/(?:pubDate|published|updated)>/i);
+
+    const title = decodeXmlEntities(titleMatch ? titleMatch[1] : '');
+    let link = decodeXmlEntities(linkTagMatch ? linkTagMatch[1] : '');
+    if (!link && linkHrefMatch) link = decodeXmlEntities(linkHrefMatch[1]);
+    const description = decodeXmlEntities(descMatch ? descMatch[1] : '');
+    const pubRaw = decodeXmlEntities(pubMatch ? pubMatch[1] : '');
+    const parsedDate = pubRaw ? new Date(pubRaw) : new Date();
+    const date = Number.isFinite(parsedDate.getTime()) ? parsedDate : new Date();
+
+    if (title && link && /^https?:\/\//i.test(link)) {
+      items.push({ title, link, description, date });
+    }
+  }
+  return items;
 }
 
 function classify(text) {
   const low = String(text || '').toLowerCase();
-  const m = low.match(/(starlink|spacex|falcon 9|rocket launch|drone show|weather balloon|meteor|bolide|fireball|debunk|hoax|cgi|fake|flare|aircraft|helicopter|satellite pass|старлинк|метеор|болид|спутник|ракета|スターリンク|流星|火球|隕石|ドローンショー|人工衛星|星链|星鏈|火流星|无人机表演|無人機表演|火箭发射|火箭發射|스타링크|유성|화구|드론쇼)/i);
-  const isSea = /(ocean|sea|maritime|underwater|submerged|uso|navy ship|vessel|coast guard|offshore|submarine|mare|oceano|mer |océan|sous-marin|море|океан|подводн|不明潜水物体|不明潛水物|不明潜水物|海中|海面|海の上|海域|沖合|水下|潜航|潛航|바다|해상|미확인잠수물체)/i.test(low);
-  const isTrans = /(transmedium|emerged from water|into the ocean|entered the sea|uscito dal mare|salió del mar|из воды|в воду|海中から|海へ消え|海中飛出|海中飞出|潛入海中|潜入海中|바다에서 솟아|바다로 들어가)/i.test(low);
+  const m = low.match(/(starlink|spacex|falcon 9|rocket launch|drone show|weather balloon|meteor|bolide|fireball|debunk|hoax|cgi|fake|flare|aircraft|helicopter|satellite pass|старлинк|метеор|болид|спутник|ракета|スターリンク|流星|火球|隕石|ドローンショー|人工衛星|星链|星鏈|火流星|无人机表演|無人機表演|火箭发射|火箭發射|스타링크|유성|화구|드론쇼|ستارلينك|نيزك|شهاب|صاروخ|قمر صناعي|عرض طائرات)/i);
+  const isSea = /(ocean|sea|maritime|underwater|submerged|uso|navy ship|vessel|coast guard|offshore|submarine|mare|oceano|mer |océan|sous-marin|море|океан|подводн|不明潜水物体|不明潛水物|不明潜水物|海中|海面|海の上|海域|沖合|水下|潜航|潛航|바다|해상|미확인잠수물체|البحر|المحيط|تحت الماء|غائص|غواصة|الساحل)/i.test(low);
+  const isTrans = /(transmedium|emerged from water|into the ocean|entered the sea|uscito dal mare|salió del mar|из воды|в воду|海中から|海へ消え|海中飛出|海中飞出|潛入海中|潜入海中|바다에서 솟아|바다로 들어가|خرج من البحر|دخل البحر|من الماء)/i.test(low);
   return {
     explained: Boolean(m),
     cause: m ? m[0] : null,
@@ -101,18 +189,20 @@ function cleanHeadline(rawTitle) {
 
 function geoNLP(text) {
   const raw = String(text || '').toLowerCase();
-  const padded = ` ${raw} `;
-  const hasCjkRegex = /[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/;
+  const padded = ` ${raw.replace(/[.,;:!?()"«»[\]]/g, ' ')} `;
+  const hasCjkOrArabicRegex = /[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\u0600-\u06ff]/;
+  const hasCyrillicRegex = /[\u0400-\u04ff]/;
 
   for (const g of GAZETTEER) {
     for (const k of g.keys) {
-      if (hasCjkRegex.test(k)) {
+      if (hasCjkOrArabicRegex.test(k)) {
         if (raw.includes(k)) return g;
+      } else if (hasCyrillicRegex.test(k)) {
+        // Supporta le declinazioni russe (es. москв -> москва/москве/московской)
+        if (padded.includes(` ${k}`)) return g;
       } else if (
         padded.includes(` ${k} `) ||
-        padded.includes(` ${k},`) ||
-        padded.includes(` ${k}.`) ||
-        padded.includes(`#${k}`)
+        raw.includes(`#${k}`)
       ) {
         return g;
       }
@@ -121,149 +211,92 @@ function geoNLP(text) {
   return null;
 }
 
-function decodeXmlEntities(str) {
-  return String(str || '')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>')
-    .replace(/&amp;/g, '&')
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'");
-}
-
-function stripTags(html) {
-  return decodeXmlEntities(html).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
+function inferRegionFromCoords(lat, lng) {
+  if (lat >= 64) return 'ARCTIC';
+  if (lat <= -60) return 'ANTARCTIC';
+  if (lng >= -170 && lng <= -30) return lat >= 12 ? 'NA' : 'SA';
+  if (lng > -30 && lng <= 45 && lat >= 34) return 'EU';
+  return 'APAC';
 }
 
 function haversineKm(lat1, lng1, lat2, lng2) {
+  const toRad = d => (d * Math.PI) / 180;
   const R = 6371;
-  const dLat = (lat2 - lat1) * Math.PI / 180;
-  const dLng = (lng2 - lng1) * Math.PI / 180;
-  const a = Math.sin(dLat / 2) ** 2 + Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * Math.sin(dLng / 2) ** 2;
+  const dLat = toRad(lat2 - lat1);
+  const dLng = toRad(lng2 - lng1);
+  const a = Math.sin(dLat / 2) ** 2 + Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLng / 2) ** 2;
   return 2 * R * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
 }
 
-async function safeFetch(url, options = {}) {
-  const ctrl = new AbortController();
-  const id = setTimeout(() => ctrl.abort(), 16000);
-  try {
-    const res = await fetch(url, {
-      ...options,
-      signal: ctrl.signal,
-      headers: {
-        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
-        'Accept': 'application/json, application/rss+xml, application/xml, text/xml;q=0.9, */*;q=0.8',
-        'Accept-Language': 'en-US,en;q=0.9,it;q=0.8',
-        ...(options.headers || {})
-      }
-    });
-    clearTimeout(id);
-    if (!res.ok) {
-      const errBody = await res.text().catch(() => '');
-      throw new Error(`HTTP ${res.status} ${errBody.slice(0, 120)}`);
-    }
-    return res;
-  } catch (e) {
-    clearTimeout(id);
-    throw e;
-  }
+function isRecentEnough(dateObj, maxDays = 14) {
+  const ageMs = Date.now() - dateObj.getTime();
+  return Number.isFinite(ageMs) && ageMs >= -MS_PER_DAY && ageMs <= maxDays * MS_PER_DAY;
+}
+
+function makeMultilingualFallback(text) {
+  const clean = String(text || '').trim();
+  return { en: clean, it: clean, es: clean, pt: clean, fr: clean, ru: clean, zh: clean, ar: clean };
 }
 
 // ============================================================================
-// 1. GDELT 2.0 (GEO + FALLBACK DOC)
+// 1. GDELT 2.0 GEO / DOC API
 // ============================================================================
 async function getGDELT() {
-  const qGeo = encodeURIComponent('(UFO OR UAP OR OVNI OR USO) (sighting OR spotted OR filmed)');
-  const out = [];
-  const now = Date.now();
-
+  const items = [];
+  let ok = false;
   try {
-    const geoUrl = `https://api.gdeltproject.org/api/v2/geo/geo?query=${qGeo}&format=GeoJSON&timespan=7d&maxpoints=35`;
-    const data = await (await safeFetch(geoUrl)).json();
-    const feats = Array.isArray(data?.features) ? data.features : [];
+    const query = '("UFO sighting" OR "UAP sighting" OR "strange lights in the sky" OR "unidentified submerged object" OR "avvistamento UFO" OR "avistamiento OVNI")';
+    const url = `https://api.gdeltproject.org/api/v2/geo/geo?query=${encodeURIComponent(query)}&format=GeoJSON&timespan=7d&maxpoints=40`;
+    const res = await fetchWithTimeout(url, { accept: 'application/json' }, 12000);
+    if (res.ok) {
+      const json = await res.json();
+      const feats = Array.isArray(json?.features) ? json.features : [];
+      ok = true;
+      for (let i = 0; i < feats.length; i++) {
+        const f = feats[i];
+        const coords = f?.geometry?.coordinates;
+        if (!Array.isArray(coords) || coords.length < 2) continue;
+        const lng = Number(coords[0]);
+        const lat = Number(coords[1]);
+        if (!Number.isFinite(lat) || !Number.isFinite(lng) || (lat === 0 && lng === 0)) continue;
 
-    feats.forEach((f, idx) => {
-      const coords = f?.geometry?.coordinates;
-      if (!Array.isArray(coords)) return;
-      const lng = Number(coords[0]), lat = Number(coords[1]);
-      if (!isFinite(lat) || !isFinite(lng) || Math.abs(lat) > 81.5) return;
+        const htmlProp = String(f?.properties?.html || '');
+        const linkMatch = htmlProp.match(/href=["']([^"']+)["'][^>]*>([^<]+)</i);
+        const linkUrl = linkMatch ? decodeXmlEntities(linkMatch[1]) : '';
+        const rawTitle = cleanHeadline(linkMatch ? decodeXmlEntities(linkMatch[2]) : String(f?.properties?.name || ''));
+        if (!linkUrl || !rawTitle || NOISE_REGEX.test(rawTitle)) continue;
 
-      const props = f.properties || {};
-      const place = props.name || '';
-      const html = String(props.html || '');
-      const links = [];
-      const re = /<a[^>]+href=["']([^"']+)["'][^>]*>(.*?)<\/a>/gi;
-      let m;
-      while ((m = re.exec(html)) !== null && links.length < 4) {
-        const href = m[1].trim();
-        const title = cleanHeadline(stripTags(m[2]));
-        if (href.startsWith('http') && title) links.push({ url: href, title, source: 'GDELT Press' });
+        const locLabel = decodeXmlEntities(f?.properties?.name || '');
+        const sig = classify(`${rawTitle} ${locLabel}`);
+        const nowIso = new Date().toISOString();
+        items.push({
+          id: `GDELT-${Date.now().toString(36).slice(-4)}-${i + 1}`,
+          date: nowIso, firstSeen: nowIso, lastSeen: nowIso,
+          lat, lng,
+          region: inferRegionFromCoords(lat, lng),
+          domain: sig.domain,
+          state: sig.explained ? 0 : 1,
+          sources: 1,
+          channels: 'GDELT 2.0',
+          rawTitle,
+          rawSnippet: locLabel,
+          location: locLabel || 'Global Press Sector',
+          isWitness: false,
+          langGroup: 'latin',
+          explained: sig.explained,
+          cause: sig.cause,
+          links: [{ source: 'GDELT 2.0', title: rawTitle, url: linkUrl }]
+        });
       }
-      const rawTitle = links[0]?.title || '';
-      if (!rawTitle || NOISE_REGEX.test(rawTitle)) return;
-
-      const sig = classify(`${rawTitle} ${place}`);
-      const count = Math.max(Number(props.count) || 1, links.length, 1);
-      const dt = new Date(now - (idx % 7) * MS_PER_DAY).toISOString();
-
-      out.push({
-        id: `GDELT-${Math.abs(Math.round(lat * 100))}-${Math.abs(Math.round(lng * 100))}-${idx}`,
-        date: dt, firstSeen: dt, lastSeen: dt,
-        lat, lng,
-        region: inferRegion(lat, lng),
-        domain: sig.domain,
-        state: sig.explained ? 0 : (count >= 2 ? 2 : 1),
-        sources: count,
-        channels: 'GDELT 2.0 Press',
-        location: place || `${lat.toFixed(2)}, ${lng.toFixed(2)}`,
-        rawTitle,
-        rawSnippet: rawTitle,
-        isWitness: false,
-        links,
-        checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
-      });
-    });
-    if (out.length > 0) return out;
-  } catch {
-    // Fallback immediato su GDELT DOC
+    }
+  } catch (err) {
+    console.warn('[GDELT] Warning:', err.message);
   }
-
-  const docUrl = `https://api.gdeltproject.org/api/v2/doc/doc?query=${qGeo}&mode=ArtList&maxrecords=25&timespan=7d&format=json`;
-  const docData = await (await safeFetch(docUrl)).json();
-  const articles = Array.isArray(docData?.articles) ? docData.articles : [];
-
-  articles.forEach((art, idx) => {
-    const title = cleanHeadline(art.title || '');
-    const link = String(art.url || '').trim();
-    if (!title || !link || NOISE_REGEX.test(title)) return;
-
-    const geo = geoNLP(title);
-    if (!geo && !GEMINI_API_KEY) return;
-
-    const dt = new Date(now - (idx % 7) * MS_PER_DAY).toISOString();
-    const sig = classify(title);
-    out.push({
-      id: `GDELT-DOC-${Date.now().toString(36).slice(-4)}-${idx + 1}`,
-      date: dt, firstSeen: dt, lastSeen: dt,
-      lat: geo ? geo.lat : 0,
-      lng: geo ? geo.lng : 0,
-      region: geo ? geo.region : 'NA',
-      domain: sig.domain,
-      state: sig.explained ? 0 : 1,
-      sources: 1,
-      channels: 'GDELT 2.0 Press',
-      location: geo ? geo.name : 'Pending AI Geo',
-      rawTitle: title.slice(0, 140),
-      rawSnippet: title,
-      isWitness: false,
-      links: [{ url: link, title: title.slice(0, 80), source: art.domain || 'GDELT Press' }],
-      checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
-    });
-  });
-  return out;
+  return { ok, items };
 }
 
 // ============================================================================
-// 2. GOOGLE NEWS RSS (11 EDIZIONI: LATINO + RU + JP + ZH-CN + ZH-TW + KR)
+// 2. GOOGLE NEWS RSS (13 EDIZIONI: LATINO + RU + JP + ZH + KR + AFRICA/MENA)
 // ============================================================================
 function buildGoogleNewsUrl(query, hl, gl, ceid) {
   return `https://news.google.com/rss/search?q=${encodeURIComponent(query)}&hl=${hl}&gl=${gl}&ceid=${ceid}`;
@@ -281,277 +314,262 @@ async function getGoogleNews() {
     { url: buildGoogleNewsUrl('(UFO OR 未確認飛行物体 OR 不明潜水物体 OR 謎の光 OR 発光体) (目撃 OR 撮影 OR 上空 OR 夜空 OR 海) -映画 -アニメ -ゲーム when:7d', 'ja', 'JP', 'JP:ja'), label: 'Google News JP', langGroup: 'east' },
     { url: buildGoogleNewsUrl('(UFO OR 不明飞行物 OR 不明潜水物 OR 神秘光点) (目击 OR 拍到 OR 上空 OR 海域) -电影 -游戏 when:7d', 'zh-CN', 'CN', 'CN:zh-Hans'), label: 'Google News ZH/CN', langGroup: 'east' },
     { url: buildGoogleNewsUrl('(UFO OR 不明飛行物 OR 不明潛水物 OR 神秘光點) (目擊 OR 拍到 OR 上空 OR 海域) -電影 -遊戲 when:7d', 'zh-TW', 'TW', 'TW:zh-Hant'), label: 'Google News ZH/TW', langGroup: 'east' },
-    { url: buildGoogleNewsUrl('(UFO OR 미확인비행물체 OR 미확인잠수물체) (목격 OR 촬영 OR 바다) -영화 -게임 when:7d', 'ko', 'KR', 'KR:ko'), label: 'Google News KR', langGroup: 'east' }
+    { url: buildGoogleNewsUrl('(UFO OR 미확인비행물체 OR 미확인잠수물체) (목격 OR 촬영 OR 바다) -영화 -게임 when:7d', 'ko', 'KR', 'KR:ko'), label: 'Google News KR', langGroup: 'east' },
+    { url: buildGoogleNewsUrl('(UFO OR UAP OR USO OR "strange lights" OR "mystery lights") (sighting OR spotted OR filmed OR sky OR sea OR coast) -Pentagon -Congress -files -movie when:7d', 'en-ZA', 'ZA', 'ZA:en'), label: 'Google News ZA/Africa', langGroup: 'afmena' },
+    { url: buildGoogleNewsUrl('("جسم غريب" OR "أضواء غريبة" OR "جسم طائر مجهول" OR "أطباق طائرة" OR "جسم مضيء") (رصد OR شوهد OR سماء OR بحر OR فيديو) -فيلم -مسلسل when:7d', 'ar', 'EG', 'EG:ar'), label: 'Google News AR/MENA', langGroup: 'afmena' }
   ];
 
-  const feedResults = await Promise.allSettled(
-    feeds.map(f => safeFetch(f.url).then(r => r.text()).then(xml => ({ xml, label: f.label, langGroup: f.langGroup })))
-  );
-  const seenLinks = new Set();
-  const buckets = [];
+  const items = [];
+  let okCount = 0;
 
-  for (const res of feedResults) {
-    if (res.status !== 'fulfilled') continue;
-    const { xml, label, langGroup } = res.value;
-    const items = xml.match(/<item>[\s\S]*?<\/item>/gi) || [];
-    const bucket = [];
+  await Promise.all(feeds.map(async (feed, fIdx) => {
+    try {
+      const res = await fetchWithTimeout(feed.url, { accept: 'application/rss+xml, application/xml, text/xml' }, 10000);
+      if (!res.ok) return;
+      const xml = await res.text();
+      const parsed = parseRssItems(xml).slice(0, 10);
+      okCount++;
 
-    items.slice(0, 6).forEach((raw, idx) => {
-      const fullTitle = stripTags((raw.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '');
-      const title = cleanHeadline(fullTitle);
-      const link = stripTags((raw.match(/<link>([\s\S]*?)<\/link>/i) || [])[1] || '');
-      if (!title || !link || seenLinks.has(link) || NOISE_REGEX.test(title)) return;
-      seenLinks.add(link);
+      parsed.forEach((entry, idx) => {
+        if (!isRecentEnough(entry.date, 10)) return;
+        const rawTitle = cleanHeadline(entry.title);
+        const rawSnippet = entry.description.slice(0, 320);
+        const fullText = `${rawTitle} ${rawSnippet}`;
+        if (!rawTitle || NOISE_REGEX.test(fullText)) return;
 
-      const pubDate = stripTags((raw.match(/<pubDate>([\s\S]*?)<\/pubDate>/i) || [])[1] || '');
-      const descRaw = stripTags((raw.match(/<description>([\s\S]*?)<\/description>/i) || [])[1] || '');
-      const descClean = cleanHeadline(descRaw);
-      const combinedText = descClean && descClean.toLowerCase() !== title.toLowerCase()
-        ? `${title}. ${descClean}`
-        : title;
+        const geo = geoNLP(fullText);
+        const sig = classify(fullText);
+        const dt = entry.date.toISOString();
 
-      const geo = geoNLP(combinedText);
-      if (!geo && !GEMINI_API_KEY) return;
-
-      const dtObj = new Date(pubDate);
-      const dt = (isNaN(dtObj.getTime()) ? new Date() : dtObj).toISOString();
-      const sig = classify(combinedText);
-      bucket.push({
-        id: `GNEWS-${Date.now().toString(36).slice(-4)}-${buckets.length + 1}-${idx + 1}`,
-        date: dt, firstSeen: dt, lastSeen: dt,
-        lat: geo ? geo.lat : 0,
-        lng: geo ? geo.lng : 0,
-        region: geo ? geo.region : (langGroup === 'east' ? 'APAC' : 'NA'),
-        domain: sig.domain,
-        state: sig.explained ? 0 : 1,
-        sources: 1,
-        channels: label,
-        langGroup,
-        location: geo ? geo.name : 'Pending AI Geo',
-        rawTitle: title.slice(0, 140),
-        rawSnippet: combinedText.slice(0, 420),
-        isWitness: false,
-        links: [{ url: link, title: title.slice(0, 80), source: label }],
-        checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
+        items.push({
+          id: `GNEWS-${Date.now().toString(36).slice(-4)}-${fIdx + 1}-${idx + 1}`,
+          date: dt, firstSeen: dt, lastSeen: dt,
+          lat: geo ? geo.lat : 0,
+          lng: geo ? geo.lng : 0,
+          region: geo ? geo.region : (feed.langGroup === 'latin' ? 'NA' : 'APAC'),
+          domain: sig.domain,
+          state: sig.explained ? 0 : 1,
+          sources: 1,
+          channels: feed.label.toUpperCase(),
+          rawTitle,
+          rawSnippet,
+          location: geo ? geo.name : '',
+          isWitness: false,
+          langGroup: feed.langGroup,
+          explained: sig.explained,
+          cause: sig.cause,
+          links: [{ source: feed.label, title: rawTitle, url: entry.link }]
+        });
       });
-    });
-
-    if (bucket.length > 0) buckets.push(bucket);
-  }
-
-  // Rotazione round-robin tra i feed per visibilità equilibrata a tutte le lingue
-  const out = [];
-  let added = true;
-  while (added) {
-    added = false;
-    for (const b of buckets) {
-      if (b.length > 0) {
-        out.push(b.shift());
-        added = true;
-      }
+    } catch (err) {
+      console.warn(`[GNEWS ${feed.label}] Warning:`, err.message);
     }
-  }
-  return out;
+  }));
+
+  return { ok: okCount > 0, items };
 }
 
 // ============================================================================
-// 3. REDDIT (MULTI-ENDPOINT ANTI-BLOCCO: ARCTIC SHIFT + PULLPUSH + RSS)
+// 3. REDDIT ANTI-BLOCCO (ARCTIC SHIFT + PULLPUSH + RSS FALLBACK, ANONIMIZZATO)
 // ============================================================================
+function normalizeRedditPost(p, sub, idx) {
+  const title = cleanHeadline(p.title || '');
+  const selftext = String(p.selftext || p.description || '').replace(/\s+/g, ' ').trim().slice(0, 360);
+  const fullText = `${title} ${selftext}`;
+  if (!title || NOISE_REGEX.test(fullText)) return null;
+
+  const createdSec = Number(p.created_utc || 0);
+  const dtObj = createdSec > 0 ? new Date(createdSec * 1000) : (p.date instanceof Date ? p.date : new Date());
+  if (!isRecentEnough(dtObj, 10)) return null;
+
+  const permalink = p.permalink
+    ? (p.permalink.startsWith('http') ? p.permalink : `https://www.reddit.com${p.permalink}`)
+    : (p.link || '');
+  if (!permalink) return null;
+
+  const geo = geoNLP(fullText);
+  const sig = classify(fullText);
+  const dt = dtObj.toISOString();
+  const isWitness = /\b(i saw|we saw|i filmed|i recorded|just saw|spotted|my video|sighting|overhead|outside my|tonight|last night)\b/i.test(fullText);
+
+  return {
+    id: `REDDIT-${Date.now().toString(36).slice(-4)}-${sub.slice(0, 3).toUpperCase()}-${idx + 1}`,
+    date: dt, firstSeen: dt, lastSeen: dt,
+    lat: geo ? geo.lat : 0,
+    lng: geo ? geo.lng : 0,
+    region: geo ? geo.region : 'NA',
+    domain: sig.domain,
+    state: sig.explained ? 0 : 1,
+    sources: 1,
+    channels: `REDDIT r/${sub}`,
+    rawTitle: title,
+    rawSnippet: selftext,
+    location: geo ? geo.name : '',
+    isWitness,
+    langGroup: 'latin',
+    explained: sig.explained,
+    cause: sig.cause,
+    // GDPR: zero username salvati, solo link pubblico al thread
+    links: [{ source: `Reddit r/${sub}`, title, url: permalink }]
+  };
+}
+
 async function getReddit() {
-  const out = [];
-  const seenIds = new Set();
-  const subs = ['UFOs', 'UAP', 'aliens', 'HighStrangeness'];
+  const subs = ['UFOs', 'UAP', 'UFOB', 'HighStrangeness', 'Skydentify'];
+  const items = [];
+  const seenUrls = new Set();
+  let ok = false;
 
-  function pushRedditPost({ idSlug, sub, title, body, link, dtIso }) {
-    if (!title || !link || NOISE_REGEX.test(title)) return;
-    const dedupKey = idSlug || link;
-    if (seenIds.has(dedupKey)) return;
-    seenIds.add(dedupKey);
+  for (const sub of subs) {
+    let subFetched = false;
 
-    const combined = body ? `${title}. ${body.slice(0, 320)}` : title;
-    const geo = geoNLP(combined);
-    if (!geo && !GEMINI_API_KEY) return;
+    // 1. Arctic Shift API (non bloccata dagli IP datacenter GitHub)
+    try {
+      const url = `https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=${encodeURIComponent(sub)}&limit=15&sort=desc`;
+      const res = await fetchWithTimeout(url, { accept: 'application/json' }, 9000);
+      if (res.ok) {
+        const json = await res.json();
+        const rows = Array.isArray(json?.data) ? json.data : [];
+        if (rows.length > 0) {
+          ok = true;
+          subFetched = true;
+          rows.forEach((p, idx) => {
+            const norm = normalizeRedditPost(p, sub, idx);
+            if (norm && !seenUrls.has(norm.links[0].url)) {
+              seenUrls.add(norm.links[0].url);
+              items.push(norm);
+            }
+          });
+        }
+      }
+    } catch (err) {}
 
-    const sig = classify(combined);
-    out.push({
-      id: `RDT-${idSlug || Date.now().toString(36).slice(-5)}`,
-      date: dtIso, firstSeen: dtIso, lastSeen: dtIso,
-      lat: geo ? geo.lat : 0,
-      lng: geo ? geo.lng : 0,
-      region: geo ? geo.region : 'NA',
-      domain: sig.domain,
-      state: sig.explained ? 0 : 1,
-      sources: 1,
-      channels: `Reddit r/${sub}`,
-      location: geo ? geo.name : 'Pending AI Geo',
-      rawTitle: title.slice(0, 140),
-      rawSnippet: combined.slice(0, 420),
-      isWitness: true,
-      links: [{ url: link, title: `Reddit r/${sub} Report`, source: 'Reddit' }],
-      checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
-    });
-  }
+    // 2. Fallback PullPush API
+    if (!subFetched) {
+      try {
+        const url = `https://api.pullpush.io/reddit/search/submission/?subreddit=${encodeURIComponent(sub)}&size=12&sort=desc`;
+        const res = await fetchWithTimeout(url, { accept: 'application/json' }, 9000);
+        if (res.ok) {
+          const json = await res.json();
+          const rows = Array.isArray(json?.data) ? json.data : [];
+          if (rows.length > 0) {
+            ok = true;
+            subFetched = true;
+            rows.forEach((p, idx) => {
+              const norm = normalizeRedditPost(p, sub, idx);
+              if (norm && !seenUrls.has(norm.links[0].url)) {
+                seenUrls.add(norm.links[0].url);
+                items.push(norm);
+              }
+            });
+          }
+        }
+      } catch (err) {}
+    }
 
-  // 1. Arctic Shift API (mirror aperto Reddit affidabile anche da IP GitHub Actions)
-  const arcticResults = await Promise.allSettled(
-    subs.map(sub =>
-      safeFetch(`https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=${sub}&limit=18&sort=desc`)
-        .then(r => r.json())
-        .then(data => ({ sub, list: Array.isArray(data?.data) ? data.data : [] }))
-    )
-  );
-  for (const res of arcticResults) {
-    if (res.status !== 'fulfilled') continue;
-    const { sub, list } = res.value;
-    list.forEach(d => {
-      const title = String(d?.title || '').trim();
-      const body = String(d?.selftext || '').replace(/\[removed\]|\[deleted\]/gi, '').trim();
-      const idSlug = String(d?.id || '').trim();
-      const link = d?.permalink
-        ? (String(d.permalink).startsWith('http') ? d.permalink : `https://www.reddit.com${d.permalink}`)
-        : (idSlug ? `https://www.reddit.com/r/${sub}/comments/${idSlug}/` : '');
-      const ts = Number(d?.created_utc);
-      const dtIso = (isFinite(ts) && ts > 0 ? new Date(ts * 1000) : new Date()).toISOString();
-      pushRedditPost({ idSlug, sub, title, body, link, dtIso });
-    });
-  }
-
-  // 2. Fallback PullPush se Arctic Shift restituisce pochi risultati
-  if (out.length < 15) {
-    const ppResults = await Promise.allSettled(
-      ['UFOs', 'UAP'].map(sub =>
-        safeFetch(`https://api.pullpush.io/reddit/search/submission/?subreddit=${sub}&size=20&sort=desc&sort_type=created_utc`)
-          .then(r => r.json())
-          .then(data => ({ sub, list: Array.isArray(data?.data) ? data.data : [] }))
-      )
-    );
-    for (const res of ppResults) {
-      if (res.status !== 'fulfilled') continue;
-      const { sub, list } = res.value;
-      list.forEach(d => {
-        const title = String(d?.title || '').trim();
-        const body = String(d?.selftext || '').replace(/\[removed\]|\[deleted\]/gi, '').trim();
-        const idSlug = String(d?.id || '').trim();
-        const link = d?.permalink ? `https://www.reddit.com${d.permalink}` : (idSlug ? `https://www.reddit.com/r/${sub}/comments/${idSlug}/` : '');
-        const ts = Number(d?.created_utc);
-        const dtIso = (isFinite(ts) && ts > 0 ? new Date(ts * 1000) : new Date()).toISOString();
-        pushRedditPost({ idSlug, sub, title, body, link, dtIso });
-      });
+    // 3. Fallback RSS pubblico Reddit
+    if (!subFetched) {
+      try {
+        const url = `https://www.reddit.com/r/${encodeURIComponent(sub)}/new/.rss?limit=10`;
+        const res = await fetchWithTimeout(url, { accept: 'application/atom+xml, application/xml, text/xml' }, 8000);
+        if (res.ok) {
+          const xml = await res.text();
+          const parsed = parseRssItems(xml);
+          if (parsed.length > 0) {
+            ok = true;
+            parsed.forEach((entry, idx) => {
+              const norm = normalizeRedditPost(entry, sub, idx);
+              if (norm && !seenUrls.has(norm.links[0].url)) {
+                seenUrls.add(norm.links[0].url);
+                items.push(norm);
+              }
+            });
+          }
+        }
+      } catch (err) {}
     }
   }
 
-  // 3. Fallback RSS diretto Reddit se gli archivi aperti non rispondono
-  if (out.length === 0) {
-    const rssUrls = [
-      { sub: 'UFOs', url: 'https://www.reddit.com/r/UFOs/new/.rss?limit=20' },
-      { sub: 'UAP', url: 'https://www.reddit.com/r/UAP/new/.rss?limit=20' }
-    ];
-    const rssResults = await Promise.allSettled(
-      rssUrls.map(f => safeFetch(f.url).then(r => r.text()).then(xml => ({ sub: f.sub, xml })))
-    );
-    for (const res of rssResults) {
-      if (res.status !== 'fulfilled') continue;
-      const { sub, xml } = res.value;
-      const entries = xml.match(/<entry>[\s\S]*?<\/entry>/gi) || [];
-      entries.forEach((entry, idx) => {
-        const title = stripTags((entry.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '');
-        const linkMatch = entry.match(/<link[^>]+href=["']([^"']+)["']/i);
-        const link = linkMatch ? linkMatch[1].trim() : '';
-        const updated = stripTags((entry.match(/<updated>([\s\S]*?)<\/updated>/i) || [])[1] || '');
-        const contentRaw = stripTags((entry.match(/<content[^>]*>([\s\S]*?)<\/content>/i) || [])[1] || '');
-        const body = contentRaw.replace(/submitted by\s+\/u\/\S+\s+\[link\]\s+\[comments\]/gi, '').trim();
-        const dtObj = new Date(updated);
-        const dtIso = (isNaN(dtObj.getTime()) ? new Date() : dtObj).toISOString();
-        const idSlug = (link.match(/\/comments\/([a-z0-9]+)/i) || [])[1] || `${sub}-${idx + 1}`;
-        pushRedditPost({ idSlug, sub, title, body, link, dtIso });
-      });
-    }
-  }
-
-  return out;
+  return { ok, items };
 }
 
 // ============================================================================
-// 4. BLUESKY (FEED GENERATORI PUBBLICI SENZA LOGIN + FALLBACK SEARCH MULTILINGUA)
+// 4. BLUESKY PUBBLICO (AUTO-DISCOVERY FEED CURATI + RICERCA MULTILINGUA)
 // ============================================================================
+function extractBskyPostItem(post, idx, tagLabel) {
+  const text = String(post?.record?.text || '').replace(/\s+/g, ' ').trim();
+  if (!text || text.length < 20 || NOISE_REGEX.test(text)) return null;
+
+  const dtObj = post?.record?.createdAt ? new Date(post.record.createdAt) : new Date();
+  if (!isRecentEnough(dtObj, 10)) return null;
+
+  const did = post?.author?.did || '';
+  const rkey = String(post?.uri || '').split('/').pop() || '';
+  if (!did || !rkey) return null;
+  // Usa il DID anonimo nell'URL per evitare di salvare handle/username privati
+  const postUrl = `https://bsky.app/profile/${did}/post/${rkey}`;
+
+  const geo = geoNLP(text);
+  const sig = classify(text);
+  const dt = dtObj.toISOString();
+  const shortTitle = text.length > 110 ? `${text.slice(0, 107)}...` : text;
+  const isWitness = /\b(i saw|we saw|just saw|spotted|filmed|over my|sighting|avvistat|目撃|拍到|заметили|شوهد)\b/i.test(text);
+
+  return {
+    id: `BSKY-${Date.now().toString(36).slice(-4)}-${idx + 1}`,
+    date: dt, firstSeen: dt, lastSeen: dt,
+    lat: geo ? geo.lat : 0,
+    lng: geo ? geo.lng : 0,
+    region: geo ? geo.region : 'NA',
+    domain: sig.domain,
+    state: sig.explained ? 0 : 1,
+    sources: 1,
+    channels: 'BLUESKY PUBLIC',
+    rawTitle: shortTitle,
+    rawSnippet: text.slice(0, 360),
+    location: geo ? geo.name : '',
+    isWitness,
+    langGroup: 'latin',
+    explained: sig.explained,
+    cause: sig.cause,
+    links: [{ source: `Bluesky (${tagLabel})`, title: shortTitle, url: postUrl }]
+  };
+}
+
 async function getBluesky() {
-  const seenUris = new Set();
-  const out = [];
+  const items = [];
+  const seenUrls = new Set();
+  let ok = false;
 
-  function pushBlueskyPost(post) {
-    if (!post?.uri || seenUris.has(post.uri)) return;
-    seenUris.add(post.uri);
-
-    const mainText = String(post.record?.text || '').trim();
-    const altText = Array.isArray(post.embed?.images)
-      ? post.embed.images.map(img => img?.alt || '').filter(Boolean).join(' ')
-      : String(post.embed?.alt || '');
-    const fullText = `${mainText} ${altText}`.trim();
-
-    if (!fullText || fullText.length < 24 || NOISE_REGEX.test(fullText)) return;
-
-    const geo = geoNLP(fullText);
-    if (!geo && !GEMINI_API_KEY) return;
-
-    const dtObj = post.record?.createdAt ? new Date(post.record.createdAt) : new Date();
-    const dt = (isNaN(dtObj.getTime()) ? new Date() : dtObj).toISOString();
-    const sig = classify(fullText);
-    const rkey = String(post.uri).split('/').pop() || Date.now().toString(36);
-    const handle = post.author?.handle || '';
-    const webUrl = handle ? `https://bsky.app/profile/${handle}/post/${rkey}` : 'https://bsky.app';
-
-    out.push({
-      id: `BSKY-${rkey}`,
-      date: dt, firstSeen: dt, lastSeen: dt,
-      lat: geo ? geo.lat : 0,
-      lng: geo ? geo.lng : 0,
-      region: geo ? geo.region : 'NA',
-      domain: sig.domain,
-      state: sig.explained ? 0 : 1,
-      sources: 1,
-      channels: 'Bluesky Witness Feed',
-      location: geo ? geo.name : 'Pending AI Geo',
-      rawTitle: (mainText || fullText).slice(0, 120),
-      rawSnippet: fullText.slice(0, 400),
-      isWitness: true,
-      links: [{ url: webUrl, title: 'Bluesky Public Report', source: 'Bluesky' }],
-      checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
-    });
-  }
-
-  // 1. Auto-discovery dei feed pubblici curati UAP/UFO su Bluesky (funziona senza autenticazione da GitHub Actions)
-  const feedUris = new Set();
-  const discoveryRes = await Promise.allSettled([
-    safeFetch('https://public.api.bsky.app/xrpc/app.bsky.unspecced.getPopularFeedGenerators?query=ufo&limit=5').then(r => r.json()),
-    safeFetch('https://public.api.bsky.app/xrpc/app.bsky.unspecced.getPopularFeedGenerators?query=uap&limit=5').then(r => r.json())
-  ]);
-  for (const res of discoveryRes) {
-    if (res.status !== 'fulfilled') continue;
-    const feeds = Array.isArray(res.value?.feeds) ? res.value.feeds : [];
-    feeds.forEach(f => {
-      const desc = `${f?.displayName || ''} ${f?.description || ''}`;
-      if (f?.uri && /\b(ufo|uap|ovni|uso|sighting|skywatch)\b/i.test(desc)) {
-        feedUris.add(f.uri);
+  // 1. Auto-discovery dei feed curati pubblici UAP/UFO (non richiede login)
+  try {
+    const discUrl = 'https://public.api.bsky.app/xrpc/app.bsky.unspecced.getPopularFeedGenerators?query=uap&limit=4';
+    const discRes = await fetchWithTimeout(discUrl, { accept: 'application/json' }, 8000);
+    if (discRes.ok) {
+      const discJson = await discRes.json();
+      const feeds = Array.isArray(discJson?.feeds) ? discJson.feeds : [];
+      for (const f of feeds.slice(0, 3)) {
+        if (!f?.uri) continue;
+        try {
+          const feedUrl = `https://public.api.bsky.app/xrpc/app.bsky.feed.getFeed?feed=${encodeURIComponent(f.uri)}&limit=15`;
+          const fRes = await fetchWithTimeout(feedUrl, { accept: 'application/json' }, 8000);
+          if (!fRes.ok) continue;
+          const fJson = await fRes.json();
+          const posts = Array.isArray(fJson?.feed) ? fJson.feed : [];
+          if (posts.length > 0) ok = true;
+          posts.forEach((row, idx) => {
+            const item = extractBskyPostItem(row?.post, items.length + idx, f.displayName || 'UAP Feed');
+            if (item && !seenUrls.has(item.links[0].url)) {
+              seenUrls.add(item.links[0].url);
+              items.push(item);
+            }
+          });
+        } catch (err) {}
       }
-    });
-  }
-
-  const targetFeeds = [...feedUris].slice(0, 5);
-  if (targetFeeds.length > 0) {
-    const feedCalls = await Promise.allSettled(
-      targetFeeds.map(uri =>
-        safeFetch(`https://public.api.bsky.app/xrpc/app.bsky.feed.getFeed?feed=${encodeURIComponent(uri)}&limit=25`)
-          .then(r => r.json())
-      )
-    );
-    for (const res of feedCalls) {
-      if (res.status !== 'fulfilled') continue;
-      const items = Array.isArray(res.value?.feed) ? res.value.feed : [];
-      items.forEach(it => pushBlueskyPost(it?.post));
     }
-  }
+  } catch (err) {}
 
-  // 2. Integrazione con ricerca diretta multilingue (EN, IT, ES, JP, ZH, RU, USO) se disponibile
+  // 2. Integrazione con ricerca diretta multilingue (EN, IT, ES, JP, ZH, RU, AR, AF, USO)
   const queries = [
     'ufo sighting',
     'uap sighting',
@@ -559,108 +577,114 @@ async function getBluesky() {
     'strange lights sky',
     'avvistamento ufo',
     'avistamiento ovni',
+    'ufo south africa',
+    'أضواء غريبة سماء',
     'UFO 目撃',
     '不明潜水物体',
     '不明飛行物 目擊',
     'НЛО заметили'
   ];
-  const searchCalls = await Promise.allSettled(
-    queries.map(q =>
-      safeFetch(`https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=${encodeURIComponent(q)}&limit=10&sort=latest`)
-        .then(r => r.json())
-    )
-  );
-  for (const res of searchCalls) {
-    if (res.status !== 'fulfilled') continue;
-    const posts = Array.isArray(res.value?.posts) ? res.value.posts : [];
-    posts.forEach(p => pushBlueskyPost(p));
-  }
 
-  return out.slice(0, 65);
+  await Promise.all(queries.map(async (q) => {
+    try {
+      const url = `https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=${encodeURIComponent(q)}&limit=8&sort=latest`;
+      const res = await fetchWithTimeout(url, { accept: 'application/json' }, 8000);
+      if (!res.ok) return;
+      const json = await res.json();
+      const posts = Array.isArray(json?.posts) ? json.posts : [];
+      if (posts.length > 0) ok = true;
+      posts.forEach((post, idx) => {
+        const item = extractBskyPostItem(post, items.length + idx, 'Search');
+        if (item && !seenUrls.has(item.links[0].url)) {
+          seenUrls.add(item.links[0].url);
+          items.push(item);
+        }
+      });
+    } catch (err) {}
+  }));
+
+  return { ok, items };
 }
 
 // ============================================================================
-// 5. MASTODON FEDIVERSE (GLOBALE + USO + ISTANZA GIAPPONESE)
+// 5. MASTODON / FEDIVERSO (OCCIDENTALE + ISTANZA GIAPPONESE mstdn.jp)
 // ============================================================================
 async function getMastodon() {
-  const tagUrls = [
-    'https://mastodon.social/api/v1/timelines/tag/uap?limit=25',
-    'https://mastodon.social/api/v1/timelines/tag/ufo?limit=25',
-    'https://mastodon.social/api/v1/timelines/tag/uso?limit=20',
-    'https://mastodon.social/api/v1/timelines/tag/ufosighting?limit=20',
-    'https://mastodon.social/api/v1/timelines/tag/ovni?limit=20',
-    'https://mas.to/api/v1/timelines/tag/uap?limit=20',
-    'https://mstdn.jp/api/v1/timelines/tag/ufo?limit=15'
+  const endpoints = [
+    { instance: 'mastodon.social', tag: 'uap' },
+    { instance: 'mastodon.social', tag: 'ufo' },
+    { instance: 'mastodon.social', tag: 'uso' },
+    { instance: 'mastodon.social', tag: 'ovni' },
+    { instance: 'mstdn.social', tag: 'uap' },
+    { instance: 'mstdn.jp', tag: 'ufo' }
   ];
-  const responses = await Promise.allSettled(tagUrls.map(u => safeFetch(u).then(r => r.json())));
+
+  const items = [];
   const seenUrls = new Set();
-  const out = [];
+  let ok = false;
 
-  for (const res of responses) {
-    if (res.status !== 'fulfilled' || !Array.isArray(res.value)) continue;
-    for (const p of res.value) {
-      const dedupKey = p?.url || p?.id;
-      if (!dedupKey || seenUrls.has(dedupKey)) continue;
-      seenUrls.add(dedupKey);
+  await Promise.all(endpoints.map(async (ep) => {
+    try {
+      const url = `https://${ep.instance}/api/v1/timelines/tag/${encodeURIComponent(ep.tag)}?limit=12`;
+      const res = await fetchWithTimeout(url, { accept: 'application/json' }, 8000);
+      if (!res.ok) return;
+      const statuses = await res.json();
+      if (!Array.isArray(statuses)) return;
+      ok = true;
 
-      const text = stripTags(p.content || '');
-      if (!text || text.length < 25 || NOISE_REGEX.test(text)) continue;
-      const geo = geoNLP(text);
-      if (!geo && !GEMINI_API_KEY) continue;
+      statuses.forEach((st, idx) => {
+        const text = decodeXmlEntities(st?.content || '');
+        const postUrl = st?.url || st?.uri || '';
+        if (!text || text.length < 25 || !postUrl || seenUrls.has(postUrl) || NOISE_REGEX.test(text)) return;
 
-      const dtObj = p.created_at ? new Date(p.created_at) : new Date();
-      const dt = (isNaN(dtObj.getTime()) ? new Date() : dtObj).toISOString();
-      const sig = classify(text);
+        const dtObj = st?.created_at ? new Date(st.created_at) : new Date();
+        if (!isRecentEnough(dtObj, 10)) return;
 
-      out.push({
-        id: `MAST-${p.id}`,
-        date: dt, firstSeen: dt, lastSeen: dt,
-        lat: geo ? geo.lat : 0,
-        lng: geo ? geo.lng : 0,
-        region: geo ? geo.region : 'EU',
-        domain: sig.domain,
-        state: sig.explained ? 0 : 1,
-        sources: 1,
-        channels: 'Mastodon #UAP/#UFO/#USO',
-        location: geo ? geo.name : 'Pending AI Geo',
-        rawTitle: text.slice(0, 120),
-        rawSnippet: text.slice(0, 360),
-        isWitness: true,
-        links: p.url ? [{ url: p.url, title: 'Mastodon Fediverse', source: 'Mastodon' }] : [],
-        checks: { adsb: 'PENDING', ais: 'NONE', sat: sig.explained && /starlink|spacex|satellite/i.test(sig.cause || '') ? `MATCH: ${sig.cause}` : 'NONE', weather: sig.explained ? `TEXT: ${sig.cause}` : 'CLEAR' }
+        seenUrls.add(postUrl);
+        const geo = geoNLP(text);
+        const sig = classify(text);
+        const dt = dtObj.toISOString();
+        const shortTitle = text.length > 110 ? `${text.slice(0, 107)}...` : text;
+        const isWitness = /\b(i saw|we saw|just saw|spotted|filmed|sighting|avvistat|目撃)\b/i.test(text);
+
+        items.push({
+          id: `MSTD-${Date.now().toString(36).slice(-4)}-${items.length + idx + 1}`,
+          date: dt, firstSeen: dt, lastSeen: dt,
+          lat: geo ? geo.lat : 0,
+          lng: geo ? geo.lng : 0,
+          region: geo ? geo.region : (ep.instance === 'mstdn.jp' ? 'APAC' : 'EU'),
+          domain: sig.domain,
+          state: sig.explained ? 0 : 1,
+          sources: 1,
+          channels: `MASTODON (${ep.instance})`,
+          rawTitle: shortTitle,
+          rawSnippet: text.slice(0, 360),
+          location: geo ? geo.name : '',
+          isWitness,
+          langGroup: ep.instance === 'mstdn.jp' ? 'east' : 'latin',
+          explained: sig.explained,
+          cause: sig.cause,
+          // GDPR: nessun username salvato
+          links: [{ source: `Mastodon #${ep.tag}`, title: shortTitle, url: postUrl }]
+        });
       });
-    }
-  }
-  return out;
+    } catch (err) {}
+  }));
+
+  return { ok, items };
 }
 
 // ============================================================================
-// 6. AGENTE VERIFICATORE IA CON AUTO-DISCOVERY MODELLO ATTIVO SULLA CHIAVE
+// AGENTE VERIFICATORE IA (GOOGLE GEMINI API — GEOLOCALIZZAZIONE + 8 LINGUE)
 // ============================================================================
-async function discoverAvailableFlashModels() {
-  try {
-    const url = `https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(GEMINI_API_KEY)}`;
-    const res = await safeFetch(url);
-    const data = await res.json();
-    const list = Array.isArray(data?.models) ? data.models : [];
-    const flashModels = list
-      .filter(m => Array.isArray(m.supportedGenerationMethods) && m.supportedGenerationMethods.includes('generateContent'))
-      .map(m => String(m.name || '').replace(/^models\//, ''))
-      .filter(name => /gemini/i.test(name) && /flash/i.test(name) && !/image|audio|tts|exp|omni/i.test(name))
-      .sort((a, b) => b.localeCompare(a));
-    return [...new Set([...flashModels, ...FALLBACK_GEMINI_MODELS])];
-  } catch {
-    return FALLBACK_GEMINI_MODELS;
-  }
-}
+async function callGeminiJson(prompt) {
+  const openFenceRegex = /^\x60{3}(?:json)?\s*/i;
+  const closeFenceRegex = /\x60{3}\s*$/i;
 
-async function callGeminiWithFallback(prompt) {
-  const candidateModels = await discoverAvailableFlashModels();
-  let lastErr = null;
-  for (const model of candidateModels) {
+  for (const model of GEMINI_MODELS) {
     try {
       const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(GEMINI_API_KEY)}`;
-      const res = await safeFetch(endpoint, {
+      const res = await fetchWithTimeout(endpoint, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -670,257 +694,197 @@ async function callGeminiWithFallback(prompt) {
             responseMimeType: 'application/json'
           }
         })
-      });
+      }, 30000);
+
+      if (!res.ok) {
+        const errBody = await res.text().catch(() => '');
+        console.warn(`[GEMINI ${model}] HTTP ${res.status}: ${errBody.slice(0, 160)}`);
+        continue;
+      }
+
       const data = await res.json();
-      const rawText = String(data?.candidates?.[0]?.content?.parts?.[0]?.text || '[]')
-        .replace(/^```(?:json)?\s*/i, '')
-        .replace(/\s*```$/i, '')
-        .trim();
-      return { model, decisions: JSON.parse(rawText) };
+      const rawText = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
+      const cleaned = rawText.replace(openFenceRegex, '').replace(closeFenceRegex, '').trim();
+      const parsed = JSON.parse(cleaned);
+      return { model, parsed };
     } catch (err) {
-      lastErr = err;
-      console.warn(`Model ${model} failed: ${err.message}`);
+      console.warn(`[GEMINI ${model}] Error:`, err.message);
     }
   }
-  throw lastErr || new Error('All Gemini models failed');
+  return null;
 }
 
-function normalizeMultilangField(obj, fallbackText) {
-  const langs = ['it', 'en', 'es', 'pt', 'fr', 'ru', 'zh', 'ar'];
-  const base = (obj && typeof obj === 'object' && (obj.en || obj.it)) ? (obj.en || obj.it) : fallbackText;
-  const out = {};
-  for (const code of langs) {
-    out[code] = (obj && typeof obj[code] === 'string' && obj[code].trim()) ? obj[code].trim() : base;
-  }
-  return out;
-}
-
-async function verifyBatchWithGemini(candidates) {
-  if (!GEMINI_API_KEY || candidates.length === 0) {
-    return { usedAI: false, model: null, verified: candidates.filter(c => c.lat !== 0 || c.lng !== 0).map(finalizeWithoutAI) };
-  }
-
-  const batch = candidates.slice(0, 52).map((c, idx) => ({
+async function verifyBatchWithGemini(batch) {
+  const inputPayload = batch.map((item, idx) => ({
     idx,
-    source: c.channels,
-    type: c.isWitness ? 'DIRECT_WITNESS_SOCIAL' : 'LOCAL_NEWS',
-    text: c.rawSnippet.slice(0, 400)
+    source: item.channels,
+    date: item.date,
+    title: item.rawTitle,
+    snippet: item.rawSnippet
   }));
 
-  const prompt = `You are PYXIS, a strict OSINT geolocation and verification agent for RECENT aerial (UAP) and maritime/underwater (USO) sighting reports worldwide.
-Analyze each candidate in the JSON array below and decide whether it describes a REAL, RECENT physical sky or sea/underwater sighting at a specific geographic location.
+  const prompt = `You are the OSINT Geolocation & Fact-Checking Agent for PYXIS (a Sky & Sea UAP/USO radar).
+Analyze each item in the JSON array below and return a JSON object: {"results": [ ... ]}.
 
-CRITICAL GEOLOCATION & REJECTION RULES:
-1. PRIORITIZE DIRECT EYEWITNESS REPORTS ("DIRECT_WITNESS_SOCIAL" from Reddit, Bluesky, Mastodon) where someone describes seeing/filming anomalous lights or objects in the sky or in the sea/ocean. Also keep LOCAL_NEWS ONLY when it describes an actual recent eyewitness sighting in a specific town, coast, or sea sector.
-2. REJECT (keep: false) if it is:
-   - Pentagon/government file releases, declassifications, Congress hearings, scientific/NASA studies, podcasts, movies, memes, or opinions.
-   - Routine military drone warfare news (e.g. Ukraine/Russia FPV/Shahed war drones) unless clearly described as an unidentified anomalous aerial/submerged phenomenon.
-   - Historical cases (anything before 2025, e.g. 1952 Washington, Roswell, Rendlesham, 1997 Phoenix Lights).
-   - Missing a specific local sighting location (city, town, village, beach, sea, strait, island, mountain, or local area).
-3. NEVER USE PUBLISHER HEADQUARTERS OR GENERIC CAPITALS: Newspapers in Washington DC, New York, London, Moscow, Beijing, Seoul, or Tokyo frequently report news from elsewhere. NEVER assign a capital city or generic country center unless the text explicitly states the eyewitness sighting occurred in that specific city/sea. If ambiguous or country-wide only, set "keep": false.
-4. PRIVACY & COPYRIGHT RULE: Never include social media usernames/handles. Write an original, neutral, factual title (max 75 chars) and summary (1-2 concise neutral sentences, max 190 chars) WITHOUT copying phrasing from the source.
-5. Translate BOTH title and summary accurately into all 8 languages: it, en, es, pt, fr, ru, zh, ar.
-6. Classify state: 0 = conventional cause mentioned (Starlink, SpaceX, drone show, balloon, aircraft, meteor, hoax/debunk), 1 = single unconfirmed report, 2 = multiple witnesses/sources reported in the same area with no conventional cause.
-7. Classify domain: "air", "sea" (maritime/underwater/USO), or "transmedium" (entering/exiting water).
+STRICT RULES:
+1. KEEP ONLY REAL, RECENT EYEWITNESS SIGHTINGS OR ANOMALOUS AERIAL/MARITIME REPORTS (sky UAP, sea/underwater USO, transmedium, strange lights, mystery drones over specific cities/coasts/seas).
+   Set "keep": false for: politics, Congress/Senate hearings, Pentagon/AARO announcements, historical/old archives, movies/TV/games, science/astrobiology news, podcasts, memes, routine war/military drone combat news, or posts with no identifiable real-world location.
+2. GEOLOCATION ACCURACY: Extract the EXACT sighting city, town, region, lake, or sea mentioned in the text and provide realistic decimal coordinates ("lat", "lng") for that sighting location.
+3. NEVER USE PUBLISHER HEADQUARTERS OR GENERIC CAPITALS: Newspapers in Washington DC, New York, London, Moscow, Beijing, Seoul, Tokyo, Cairo, Johannesburg, or Riyadh frequently report news from elsewhere. NEVER assign a capital city or generic country center unless the text explicitly states the eyewitness sighting occurred in that specific city/sea. If ambiguous or country-wide only, set "keep": false.
+4. CLASSIFY DOMAIN & CAUSE:
+   - "domain": "air", "sea" (maritime/underwater/USO), or "transmedium" (air-to-water or water-to-air).
+   - "explained": true ONLY if the report identifies a conventional cause (Starlink, SpaceX/rocket launch, meteor/bolide, weather balloon, drone show, flare, aircraft, hoax/CGI/debunk); otherwise false.
+   - "cause": short conventional cause string if explained is true, else null.
+5. REGION CODE: Must be one of: "EU", "NA", "SA", "APAC", "ARCTIC", "ANTARCTIC".
+6. ORIGINAL NEUTRAL SUMMARIES IN 8 LANGUAGES (NO COPYRIGHT COPYING):
+   For every kept item, write a short neutral original headline (max 90 chars) in "title" and a neutral 1-2 sentence factual summary (max 240 chars) in "summary" for ALL 8 keys: "en", "it", "es", "pt", "fr", "ru", "zh", "ar". Never copy publisher text verbatim. Never include private usernames.
 
-Return ONLY a valid JSON array of objects with this exact schema:
-[
-  {
-    "idx": 0,
-    "keep": true,
-    "locationName": "Exact Sighting City/Sea/Area, Country",
-    "lat": 45.822,
-    "lng": 10.785,
-    "state": 1,
-    "domain": "air",
-    "cause": null,
-    "title": { "it": "", "en": "", "es": "", "pt": "", "fr": "", "ru": "", "zh": "", "ar": "" },
-    "summary": { "it": "", "en": "", "es": "", "pt": "", "fr": "", "ru": "", "zh": "", "ar": "" }
-  }
-]
-
-CANDIDATES:
-${JSON.stringify(batch)}`;
-
-  try {
-    const { model, decisions } = await callGeminiWithFallback(prompt);
-    if (!Array.isArray(decisions)) throw new Error('Invalid AI JSON');
-
-    const verified = [];
-    for (const dec of decisions) {
-      if (!dec || dec.keep !== true || typeof dec.idx !== 'number') continue;
-      const orig = candidates[dec.idx];
-      if (!orig) continue;
-      const lat = Number(dec.lat);
-      const lng = Number(dec.lng);
-      if (!isFinite(lat) || !isFinite(lng) || Math.abs(lat) > 81.5 || Math.abs(lng) > 180) continue;
-      if (Math.abs(lat) < 0.01 && Math.abs(lng) < 0.01) continue;
-
-      const locName = String(dec.locationName || orig.location).trim();
-      const titleEn = String(dec.title?.en || orig.rawTitle);
-      if (NOISE_REGEX.test(titleEn) || NOISE_REGEX.test(locName)) continue;
-      if (/^(usa|united states|russia|china|japan|korea|worldwide|global|unknown|earth)$/i.test(locName)) continue;
-
-      const st = [0, 1, 2].includes(Number(dec.state)) ? Number(dec.state) : orig.state;
-      const dom = ['air', 'sea', 'transmedium'].includes(dec.domain) ? dec.domain : orig.domain;
-
-      verified.push({
-        id: orig.id,
-        date: orig.date,
-        firstSeen: orig.firstSeen,
-        lastSeen: orig.lastSeen,
-        lat,
-        lng,
-        region: inferRegion(lat, lng),
-        domain: dom,
-        state: st,
-        sources: orig.sources,
-        channels: orig.channels,
-        location: locName.slice(0, 80),
-        title: normalizeMultilangField(dec.title, orig.rawTitle),
-        summary: normalizeMultilangField(dec.summary, orig.rawTitle),
-        links: orig.links,
-        checks: {
-          adsb: 'PENDING',
-          ais: 'NONE',
-          sat: dec.cause && /starlink|spacex|satellite|rocket/i.test(String(dec.cause)) ? `MATCH: ${dec.cause}` : 'NONE',
-          weather: dec.cause ? `AI: ${String(dec.cause).slice(0, 32)}` : 'CLEAR'
-        },
-        isWitness: Boolean(orig.isWitness),
-        aiVerified: true
-      });
-    }
-    return { usedAI: true, model, verified, analyzed: batch.length };
-  } catch (err) {
-    console.warn('Gemini verifier failed, falling back to rules:', err.message);
-    return { usedAI: false, model: null, error: err.message, verified: candidates.filter(c => c.lat !== 0 || c.lng !== 0).map(finalizeWithoutAI) };
-  }
+For each item return:
+{
+  "idx": number,
+  "keep": boolean,
+  "location": "City/Area, Country or Sea Name",
+  "lat": number,
+  "lng": number,
+  "region": "EU|NA|SA|APAC|ARCTIC|ANTARCTIC",
+  "domain": "air|sea|transmedium",
+  "explained": boolean,
+  "cause": string|null,
+  "title": {"en":"...","it":"...","es":"...","pt":"...","fr":"...","ru":"...","zh":"...","ar":"..."},
+  "summary": {"en":"...","it":"...","es":"...","pt":"...","fr":"...","ru":"...","zh":"...","ar":"..."}
 }
 
-function finalizeWithoutAI(c) {
-  return {
-    id: c.id,
-    date: c.date,
-    firstSeen: c.firstSeen,
-    lastSeen: c.lastSeen,
-    lat: c.lat,
-    lng: c.lng,
-    region: c.region,
-    domain: c.domain,
-    state: c.state,
-    sources: c.sources,
-    channels: c.channels,
-    location: c.location,
-    title: c.rawTitle,
-    summary: `OSINT report indexed via ${c.channels} near ${c.location}.`,
-    links: c.links,
-    checks: c.checks,
-    isWitness: Boolean(c.isWitness),
-    aiVerified: false
-  };
-}
+ITEMS:
+${JSON.stringify(inputPayload)}`;
 
-// ============================================================================
-// 7. ARCHIVIO, DEDUPLICAZIONE, PRIORITÀ MULTILINGUA & ESECUZIONE
-// ============================================================================
-function loadPreviousArchive() {
-  try {
-    if (!fs.existsSync('data.json')) return { filterVersion: 0, events: [] };
-    const parsed = JSON.parse(fs.readFileSync('data.json', 'utf8'));
-    if (!Array.isArray(parsed?.events)) return { filterVersion: 0, events: [] };
-    return {
-      filterVersion: Number(parsed?.filterVersion || 1),
-      events: parsed.events.map(ev => ({
-        ...ev,
-        firstSeen: ev.firstSeen || ev.date || new Date().toISOString(),
-        lastSeen: ev.lastSeen || ev.date || new Date().toISOString(),
-        links: Array.isArray(ev.links) ? ev.links : []
-      }))
+  const res = await callGeminiJson(prompt);
+  if (!res || !Array.isArray(res.parsed?.results)) return { model: null, verified: [] };
+
+  const verified = [];
+  for (const dec of res.parsed.results) {
+    if (!dec || !dec.keep) continue;
+    const orig = batch[dec.idx];
+    if (!orig) continue;
+
+    const lat = Number(dec.lat);
+    const lng = Number(dec.lng);
+    if (!Number.isFinite(lat) || !Number.isFinite(lng) || lat < -85 || lat > 85 || lng < -180 || lng > 180) continue;
+    if (Math.abs(lat) < 0.01 && Math.abs(lng) < 0.01) continue;
+
+    const locName = String(dec.location || orig.location || '').trim();
+    const titleEn = String(dec.title?.en || orig.rawTitle);
+    if (!locName || NOISE_REGEX.test(titleEn) || NOISE_REGEX.test(locName)) continue;
+    if (/^(usa|united states|russia|china|japan|korea|africa|south africa|egypt|saudi arabia|worldwide|global|unknown|earth)$/i.test(locName)) continue;
+
+    const validRegions = new Set(['EU', 'NA', 'SA', 'APAC', 'ARCTIC', 'ANTARCTIC']);
+    const region = validRegions.has(dec.region) ? dec.region : inferRegionFromCoords(lat, lng);
+    const domain = ['air', 'sea', 'transmedium'].includes(dec.domain) ? dec.domain : orig.domain;
+    const isExplained = Boolean(dec.explained || orig.explained);
+    const causeText = dec.cause || orig.cause || null;
+
+    const normalizeLangMap = (obj, fallbackStr) => {
+      const fb = String(fallbackStr || '').trim();
+      const base = (obj && typeof obj === 'object') ? obj : {};
+      const en = String(base.en || fb).trim();
+      return {
+        en,
+        it: String(base.it || en).trim(),
+        es: String(base.es || en).trim(),
+        pt: String(base.pt || en).trim(),
+        fr: String(base.fr || en).trim(),
+        ru: String(base.ru || en).trim(),
+        zh: String(base.zh || en).trim(),
+        ar: String(base.ar || en).trim()
+      };
     };
-  } catch {
-    return { filterVersion: 0, events: [] };
-  }
-}
 
-function mergeAndExpireEvents(previousArchive, verifiedIncoming, aiIsActive, previousFilterVersion) {
-  const nowIso = new Date().toISOString();
-  const nowMs = Date.now();
-  const archive = (previousFilterVersion === FILTER_VERSION ? previousArchive : [])
-    .filter(e => (!aiIsActive || e.aiVerified === true))
-    .filter(e => {
-      const t = typeof e.title === 'string' ? e.title : (e.title?.en || '');
-      return !NOISE_REGEX.test(t) && !NOISE_REGEX.test(String(e.location || ''));
-    })
-    .map(e => ({ ...e, links: [...(e.links || [])] }));
-
-  for (const item of verifiedIncoming) {
-    const itemLinks = Array.isArray(item.links) ? item.links : [];
-    const itemMs = new Date(item.date).getTime();
-
-    const existing = archive.find(e => {
-      const sameUrl = itemLinks.some(lk => e.links.some(ex => ex.url === lk.url));
-      if (sameUrl) return true;
-      const eMs = new Date(e.lastSeen || e.date).getTime();
-      return Math.abs(eMs - itemMs) <= 14 * MS_PER_DAY && haversineKm(e.lat, e.lng, item.lat, item.lng) <= 85;
+    verified.push({
+      id: `PYX-${Date.now().toString(36).slice(-4).toUpperCase()}-${Math.random().toString(36).slice(2, 5).toUpperCase()}`,
+      date: orig.date,
+      firstSeen: orig.firstSeen,
+      lastSeen: orig.lastSeen,
+      lat: Number(lat.toFixed(4)),
+      lng: Number(lng.toFixed(4)),
+      region,
+      domain,
+      state: isExplained ? 0 : 1,
+      sources: 1,
+      channels: orig.channels,
+      location: locName,
+      title: normalizeLangMap(dec.title, orig.rawTitle),
+      summary: normalizeLangMap(dec.summary, orig.rawSnippet || orig.rawTitle),
+      links: orig.links,
+      checks: {
+        adsb: 'PENDING',
+        ais: 'NONE',
+        sat: causeText && /starlink|spacex|rocket|satellite|meteor|bolide/i.test(causeText) ? `MATCH: ${causeText}` : 'NONE',
+        weather: isExplained && causeText ? `AI: ${causeText}` : 'CLEAR'
+      },
+      notes: isExplained && causeText
+        ? [{ author: 'PYXIS-AI', badge: 'VERIFIER', text: `Conventional explanation identified: ${causeText}.` }]
+        : [],
+      aiVerified: true
     });
-
-    if (existing) {
-      const genuinelyNewLinks = itemLinks.filter(lk => !existing.links.some(ex => ex.url === lk.url));
-      if (genuinelyNewLinks.length > 0) {
-        for (const lk of genuinelyNewLinks) {
-          if (existing.links.length < 12) existing.links.push(lk);
-        }
-        existing.sources = Math.max(existing.sources + genuinelyNewLinks.length, existing.links.length);
-        existing.lastSeen = nowIso;
-        existing.date = nowIso;
-        if (item.channels && !existing.channels.includes(item.channels.split(' ')[0])) {
-          existing.channels = `${existing.channels} • ${item.channels}`;
-        }
-        if (item.state === 0) {
-          existing.state = 0;
-          existing.checks = item.checks || existing.checks;
-        } else if (existing.state !== 0 && existing.sources >= 2) {
-          existing.state = 2;
-        }
-      }
-    } else {
-      archive.push({
-        ...item,
-        firstSeen: item.firstSeen || item.date || nowIso,
-        lastSeen: item.lastSeen || item.date || nowIso
-      });
-    }
   }
 
-  const active = archive.filter(ev => {
-    const maxDays = RETENTION_DAYS[ev.state] ?? 60;
-    const refMs = new Date(ev.lastSeen || ev.date).getTime();
-    if (!isFinite(refMs)) return false;
-    return (nowMs - refMs) <= maxDays * MS_PER_DAY;
-  });
-
-  active.sort((a, b) => new Date(b.lastSeen || b.date).getTime() - new Date(a.lastSeen || a.date).getTime());
-  return active.slice(0, MAX_ARCHIVE_EVENTS);
+  return { model: res.model, verified };
 }
 
+function rulesFallbackVerify(candidates) {
+  const verified = [];
+  for (const orig of candidates) {
+    if (!orig.location || (orig.lat === 0 && orig.lng === 0)) continue;
+    verified.push({
+      id: `PYX-${Date.now().toString(36).slice(-4).toUpperCase()}-${Math.random().toString(36).slice(2, 5).toUpperCase()}`,
+      date: orig.date,
+      firstSeen: orig.firstSeen,
+      lastSeen: orig.lastSeen,
+      lat: Number(orig.lat.toFixed(4)),
+      lng: Number(orig.lng.toFixed(4)),
+      region: orig.region || inferRegionFromCoords(orig.lat, orig.lng),
+      domain: orig.domain || 'air',
+      state: orig.explained ? 0 : 1,
+      sources: 1,
+      channels: orig.channels,
+      location: orig.location,
+      title: makeMultilingualFallback(orig.rawTitle),
+      summary: makeMultilingualFallback(orig.rawSnippet || orig.rawTitle),
+      links: orig.links,
+      checks: {
+        adsb: 'PENDING',
+        ais: 'NONE',
+        sat: orig.cause && /starlink|spacex|rocket|satellite/i.test(orig.cause) ? `MATCH: ${orig.cause}` : 'NONE',
+        weather: orig.explained && orig.cause ? `RULE: ${orig.cause}` : 'CLEAR'
+      },
+      notes: [],
+      aiVerified: false
+    });
+  }
+  return verified;
+}
+
+// ============================================================================
+// PRIORITIZZAZIONE & INTERLEAVING EQUILIBRATO (LATINO + RU/ASIA + AFRICA/MENA)
+// ============================================================================
 function geoPriorityScore(item) {
   let score = 0;
   if (item.isWitness) score += 6;
   if (item.lat !== 0 || item.lng !== 0) score += 5;
   const txt = `${item.rawTitle} ${item.rawSnippet}`;
 
-  // Segnali di testimonianza / ripresa (Latino + Russo + Giapponese + Cinese + Coreano)
+  // Segnali di testimonianza / ripresa (Latino + Russo + Giapponese + Cinese + Coreano + Arabo)
   const hasSightingCue =
     /\b(i saw|we saw|i filmed|just saw|spotted|filmed|witnessed|sighting|avvistat\w*|avistad\w*|observé|gesichtet|video|footage)\b/i.test(txt) ||
-    /(?:заметили|сняли|очевидц|наблюдали|видео|в небе|над морем|подводн|目撃|撮影|動画|上空|夜空|海上|海中|不明潜水物体|未確認飛行物体|謎の光|目擊|目击|拍到|拍攝|拍摄|影片|視頻|视频|海域|不明飛行物|不明飞行物|不明潛水物|不明潜水物|목격|촬영|영상|상공|바다)/i.test(txt);
+    /(?:заметили|сняли|очевидц|наблюдали|видео|в небе|над морем|подводн|目撃|撮影|動画|上空|夜空|海上|海中|不明潜水物体|未確認飛行物体|謎の光|目擊|目击|拍到|拍攝|拍摄|影片|視頻|视频|海域|不明飛行物|不明飞行物|不明潛水物|不明潜水物|목격|촬영|영상|상공|바다|رصد|شوهد|شاهد|تصوير|فيديو|في السماء|فوق البحر|أضواء غريبة|جسم غريب|جسم مضيء)/i.test(txt);
   if (hasSightingCue) score += 3;
 
-  // Segnali di località specifica (Latino + Russo + Giapponese + Cinese + Coreano)
+  // Segnali di località specifica (Latino + Russo + Giapponese + Cinese + Coreano + Arabo)
   const hasGeoCue =
     /\b(in|near|over|above|off|at|sopra|vicino|a|en|cerca de|sobre|em|perto de|près de|au-dessus)\s+[A-ZÀ-Ü][a-zà-ü]{2,}/u.test(txt) ||
     /(?:в|над|под|около|рядом с|в небе над|в районе)\s+[А-ЯЁ][а-яё]{2,}/u.test(txt) ||
     /[\u4e00-\u9fff]{1,4}(?:県|都|府|道|省|市|區|区|縣|县|町|村|鎮|镇|島|岛|灣|湾|海|沖|海峽|海峡|港)/.test(txt) ||
-    /[\uac00-\ud7af]{2,4}(?:시|도|군|구|섬|해상|앞바다)/.test(txt);
+    /[\uac00-\ud7af]{2,4}(?:시|도|군|구|섬|해상|앞바다)/.test(txt) ||
+    /(?:في|فوق|قرب|بسماء|سماء|ساحل|شاطئ|مدينة|محافظة|منطقة)\s+[\u0600-\u06FF]{3,}/.test(txt);
   if (hasGeoCue) score += 3;
 
   return score;
@@ -932,84 +896,217 @@ function interleaveFreshCandidates(listsBySource, knownUrls) {
   const sortQueue = list => list.filter(isFresh).sort((a, b) => geoPriorityScore(b) - geoPriorityScore(a));
 
   const gnewsAll = listsBySource[4] || [];
-  const gnewsLatin = sortQueue(gnewsAll.filter(item => item.langGroup !== 'east'));
+  const gnewsLatin = sortQueue(gnewsAll.filter(item => item.langGroup === 'latin' || !item.langGroup));
   const gnewsEast = sortQueue(gnewsAll.filter(item => item.langGroup === 'east'));
+  const gnewsAfMena = sortQueue(gnewsAll.filter(item => item.langGroup === 'afmena'));
 
-  // 0: reddit, 1: bluesky, 2: mastodon, 3: gdelt, 4: gnewsLatin, 5: gnewsEast (RU/JP/ZH/KR)
+  // 0: reddit, 1: bluesky, 2: mastodon, 3: gdelt, 4: gnewsLatin, 5: gnewsEast (RU/JP/ZH/KR), 6: gnewsAfMena (ZA/AR)
   const queues = [
     sortQueue(listsBySource[0] || []),
     sortQueue(listsBySource[1] || []),
     sortQueue(listsBySource[2] || []),
     sortQueue(listsBySource[3] || []),
     gnewsLatin,
-    gnewsEast
+    gnewsEast,
+    gnewsAfMena
   ];
 
-  // Priorità invariata su testimoni diretti e lingue latine + corsia dedicata RU/JP/ZH/KR
-  const schedule = [0, 1, 2, 4, 0, 1, 3, 5, 4];
+  // Priorità invariata su testimoni diretti e lingue latine + corsie dedicate RU/Asia e Africa/MENA
+  const schedule = [0, 1, 2, 4, 0, 1, 3, 5, 4, 6];
   const interleaved = [];
+  const seenLocal = new Set();
   let added = true;
-  while (added) {
+
+  while (added && interleaved.length < MAX_CANDIDATES_PER_RUN * 2) {
     added = false;
     for (const idx of schedule) {
       const q = queues[idx];
-      if (q && q.length > 0) {
-        interleaved.push(q.shift());
-        added = true;
+      while (q && q.length > 0) {
+        const candidate = q.shift();
+        const url = candidate.links?.[0]?.url;
+        if (url && !seenLocal.has(url)) {
+          seenLocal.add(url);
+          interleaved.push(candidate);
+          added = true;
+          break;
+        }
       }
     }
   }
   return interleaved;
 }
 
-async function run() {
-  const prev = loadPreviousArchive();
-  const previousArchive = prev.filterVersion === FILTER_VERSION ? prev.events : [];
-  const knownUrls = new Set();
-  previousArchive
-    .filter(ev => ev.aiVerified === true)
-    .forEach(ev => (ev.links || []).forEach(lk => { if (lk?.url) knownUrls.add(lk.url); }));
-
-  const results = await Promise.allSettled([getReddit(), getBluesky(), getMastodon(), getGDELT(), getGoogleNews()]);
-  const names = ['reddit', 'bluesky', 'mastodon', 'gdelt', 'gnews'];
-  const sources = {};
-  const listsBySource = [];
-
-  results.forEach((r, i) => {
-    const key = names[i];
-    if (r.status === 'fulfilled') {
-      sources[key] = { ok: true, count: r.value.length };
-      listsBySource.push(r.value);
-    } else {
-      sources[key] = { ok: false, count: 0, error: String(r.reason?.message || 'err') };
-      listsBySource.push([]);
-    }
-  });
-
-  // Priorità massima alle testimonianze dirette: Reddit, Bluesky e Mastodon + corsie equilibrate Latino & RU/JP/ZH/KR
-  const freshCandidates = interleaveFreshCandidates(listsBySource, knownUrls);
-
-  const aiResult = await verifyBatchWithGemini(freshCandidates);
-  const mergedEvents = mergeAndExpireEvents(previousArchive, aiResult.verified, aiResult.usedAI, prev.filterVersion);
-
-  const payload = {
-    filterVersion: FILTER_VERSION,
-    updatedAt: new Date().toISOString(),
-    aiVerifier: {
-      enabled: Boolean(GEMINI_API_KEY),
-      usedInRun: aiResult.usedAI,
-      model: aiResult.model || null,
-      analyzedNew: aiResult.analyzed || 0,
-      keptNew: aiResult.verified.length,
-      error: aiResult.error || null
-    },
-    retentionDays: RETENTION_DAYS,
-    sources,
-    events: mergedEvents
-  };
-
-  fs.writeFileSync('data.json', JSON.stringify(payload, null, 2));
-  console.log(`Saved ${payload.events.length} events (AI used: ${aiResult.usedAI}, model: ${aiResult.model}, fresh: ${freshCandidates.length} -> kept: ${aiResult.verified.length})`);
+// ============================================================================
+// PERSISTENZA, CLUSTERING SPAZIO-TEMPORALE (85 KM / 7 GIORNI) & RETENTION
+// ============================================================================
+function loadExistingData() {
+  try {
+    if (!fs.existsSync(DATA_FILE)) return [];
+    const raw = fs.readFileSync(DATA_FILE, 'utf8');
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed?.events) ? parsed.events : [];
+  } catch (err) {
+    console.warn('[DATA] Could not parse existing data.json, starting fresh:', err.message);
+    return [];
+  }
 }
 
-run();
+function mergeAndClusterEvents(existingEvents, newEvents) {
+  const nowMs = Date.now();
+
+  // 1. Filtra i vecchi eventi secondo la finestra di conservazione (30g / 60g / 12m)
+  const retained = existingEvents.filter(ev => {
+    const dt = new Date(ev.lastSeen || ev.date || 0);
+    const ageDays = (nowMs - dt.getTime()) / MS_PER_DAY;
+    const maxDays = RETENTION_DAYS[ev.state] ?? 60;
+    return Number.isFinite(ageDays) && ageDays <= maxDays && Number.isFinite(ev.lat) && Number.isFinite(ev.lng);
+  });
+
+  const existingUrls = new Set();
+  retained.forEach(ev => (ev.links || []).forEach(lk => lk?.url && existingUrls.add(lk.url)));
+
+  // 2. Unisce i nuovi eventi per prossimità geografica (<= 85 km) e temporale (<= 7 giorni)
+  for (const incoming of newEvents) {
+    const incomingUrl = incoming.links?.[0]?.url;
+    if (incomingUrl && existingUrls.has(incomingUrl)) continue;
+    if (incomingUrl) existingUrls.add(incomingUrl);
+
+    const incTime = new Date(incoming.lastSeen || incoming.date).getTime();
+    let matchedCluster = null;
+
+    for (const cluster of retained) {
+      const clTime = new Date(cluster.lastSeen || cluster.date).getTime();
+      const diffDays = Math.abs(incTime - clTime) / MS_PER_DAY;
+      if (diffDays > CLUSTER_WINDOW_DAYS) continue;
+      const distKm = haversineKm(cluster.lat, cluster.lng, incoming.lat, incoming.lng);
+      if (distKm <= CLUSTER_RADIUS_KM) {
+        matchedCluster = cluster;
+        break;
+      }
+    }
+
+    if (matchedCluster) {
+      const mergedLinks = Array.isArray(matchedCluster.links) ? [...matchedCluster.links] : [];
+      for (const lk of (incoming.links || [])) {
+        if (lk?.url && !mergedLinks.some(m => m.url === lk.url)) mergedLinks.push(lk);
+      }
+      matchedCluster.links = mergedLinks.slice(0, 12);
+      matchedCluster.sources = Math.max(matchedCluster.sources || 1, matchedCluster.links.length);
+
+      // Aggiorna canali senza duplicati
+      const chSet = new Set(
+        `${matchedCluster.channels || ''}, ${incoming.channels || ''}`
+          .split(',')
+          .map(s => s.trim())
+          .filter(Boolean)
+      );
+      matchedCluster.channels = Array.from(chSet).slice(0, 4).join(', ');
+
+      // Aggiorna timestamp più recente
+      if (incTime > new Date(matchedCluster.lastSeen || matchedCluster.date).getTime()) {
+        matchedCluster.lastSeen = incoming.lastSeen || incoming.date;
+        matchedCluster.date = matchedCluster.lastSeen;
+      }
+
+      // Evoluzione dominio (transmedium > sea > air)
+      if (incoming.domain === 'transmedium') matchedCluster.domain = 'transmedium';
+      else if (incoming.domain === 'sea' && matchedCluster.domain === 'air') matchedCluster.domain = 'sea';
+
+      // Evoluzione stato: Spiegato (0) prevale; altrimenti >= 2 fonti promuove a Evento Aperto (2)
+      if (incoming.state === 0 || matchedCluster.state === 0) {
+        matchedCluster.state = 0;
+        if (incoming.checks?.sat && incoming.checks.sat !== 'NONE') matchedCluster.checks.sat = incoming.checks.sat;
+        if (incoming.checks?.weather && incoming.checks.weather !== 'CLEAR') matchedCluster.checks.weather = incoming.checks.weather;
+      } else if (matchedCluster.sources >= 2) {
+        matchedCluster.state = 2;
+      }
+
+      if (incoming.aiVerified) matchedCluster.aiVerified = true;
+    } else {
+      retained.push(incoming);
+    }
+  }
+
+  // 3. Ordina per data più recente e limita la dimensione del file JSON
+  retained.sort((a, b) => new Date(b.lastSeen || b.date).getTime() - new Date(a.lastSeen || a.date).getTime());
+  return retained.slice(0, MAX_STORED_EVENTS);
+}
+
+// ============================================================================
+// ESECUZIONE PRINCIPALE
+// ============================================================================
+async function run() {
+  console.log('[PYXIS] Starting live OSINT fetch pipeline...');
+  const existingEvents = loadExistingData();
+  const knownUrls = new Set();
+  existingEvents.forEach(ev => (ev.links || []).forEach(lk => lk?.url && knownUrls.add(lk.url)));
+  console.log(`[PYXIS] Loaded ${existingEvents.length} existing events (${knownUrls.size} known URLs).`);
+
+  // Acquisizione parallela di tutte e 5 le fonti OSINT
+  const [gdeltRes, gnewsRes, redditRes, bskyRes, mstdRes] = await Promise.all([
+    getGDELT(),
+    getGoogleNews(),
+    getReddit(),
+    getBluesky(),
+    getMastodon()
+  ]);
+
+  console.log(`[PYXIS] Sources raw count -> GDELT:${gdeltRes.items.length} | GNEWS:${gnewsRes.items.length} | REDDIT:${redditRes.items.length} | BSKY:${bskyRes.items.length} | MASTODON:${mstdRes.items.length}`);
+
+  // Interleaving equilibrato (Testimoni + Latino + RU/Asia + Africa/MENA)
+  const freshCandidates = interleaveFreshCandidates(
+    [redditRes.items, bskyRes.items, mstdRes.items, gdeltRes.items, gnewsRes.items],
+    knownUrls
+  ).slice(0, MAX_CANDIDATES_PER_RUN);
+
+  console.log(`[PYXIS] Fresh candidates queued for verification: ${freshCandidates.length}`);
+
+  let verifiedNew = [];
+  let aiEnabled = false;
+  let usedModel = 'rules';
+
+  if (GEMINI_API_KEY && freshCandidates.length > 0) {
+    for (let i = 0; i < freshCandidates.length; i += GEMINI_BATCH_SIZE) {
+      const batch = freshCandidates.slice(i, i + GEMINI_BATCH_SIZE);
+      const { model, verified } = await verifyBatchWithGemini(batch);
+      if (model) {
+        aiEnabled = true;
+        usedModel = model;
+      }
+      verifiedNew.push(...verified);
+    }
+    console.log(`[PYXIS] Gemini AI (${usedModel}) verified & kept: ${verifiedNew.length}/${freshCandidates.length}`);
+  } else if (!GEMINI_API_KEY && freshCandidates.length > 0) {
+    console.warn('[PYXIS] GEMINI_API_KEY not set — falling back to local gazetteer rules.');
+    verifiedNew = rulesFallbackVerify(freshCandidates);
+  } else if (GEMINI_API_KEY) {
+    aiEnabled = true;
+    usedModel = GEMINI_MODELS[0];
+  }
+
+  const finalEvents = mergeAndClusterEvents(existingEvents, verifiedNew);
+
+  const payload = {
+    updatedAt: new Date().toISOString(),
+    aiVerifier: {
+      enabled: aiEnabled,
+      model: usedModel
+    },
+    sources: {
+      gdelt: { ok: gdeltRes.ok, count: gdeltRes.items.length },
+      gnews: { ok: gnewsRes.ok, count: gnewsRes.items.length },
+      reddit: { ok: redditRes.ok, count: redditRes.items.length },
+      bluesky: { ok: bskyRes.ok, count: bskyRes.items.length },
+      mastodon: { ok: mstdRes.ok, count: mstdRes.items.length }
+    },
+    events: finalEvents
+  };
+
+  fs.writeFileSync(DATA_FILE, JSON.stringify(payload, null, 2), 'utf8');
+  console.log(`[PYXIS] Saved data.json with ${finalEvents.length} total events.`);
+}
+
+run().catch(err => {
+  console.error('[PYXIS] Fatal pipeline error:', err);
+  process.exit(1);
+});
