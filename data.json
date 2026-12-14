@@ -1,6 +1,6 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-14T10:21:57.875Z",
+  "updatedAt": "2026-12-14T10:30:50.982Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
@@ -17,11 +17,11 @@
   "sources": {
     "reddit": {
       "ok": true,
-      "count": 66
+      "count": 49
     },
     "bluesky": {
       "ok": true,
-      "count": 55
+      "count": 54
     },
     "mastodon": {
       "ok": true,
@@ -30,11 +30,11 @@
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us"
+      "error": "fetch failed"
     },
     "gnews": {
       "ok": true,
-      "count": 47
+      "count": 53
     }
   },
   "events": [
