@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T10:52:19.089Z",
+  "updatedAt": "2026-12-14T11:00:06.640Z",
   "aiVerifier": {
     "enabled": false,
     "model": "rules"
@@ -11,11 +11,11 @@
     },
     "gnews": {
       "ok": true,
-      "count": 99
+      "count": 100
     },
     "reddit": {
       "ok": true,
-      "count": 49
+      "count": 23
     },
     "bluesky": {
       "ok": true,
@@ -374,55 +374,6 @@
       "links": [
         {
           "url": "https://www.reddit.com/r/UFOs/comments/1yjmodm/stationary_white_flashing_light_hovered_over/",
-          "title": "Reddit r/UFOs Report",
-          "source": "Reddit"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "isWitness": true,
-      "aiVerified": true
-    },
-    {
-      "id": "RDT-1yjmnk2",
-      "date": "2026-12-13T04:54:01.000Z",
-      "firstSeen": "2026-12-13T04:54:01.000Z",
-      "lastSeen": "2026-12-13T04:54:01.000Z",
-      "lat": 34.1287,
-      "lng": -33.1417,
-      "region": "APAC",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "Reddit r/UFOs",
-      "location": "Clark County, Arkansas, USA",
-      "title": {
-        "it": "Sfera in formazione a Clark County",
-        "en": "Orbs in Triangle Formation, Arkansas",
-        "es": "Orbes en formación triangular en Arkansas",
-        "pt": "Orbes em formação triangular no Arkansas",
-        "fr": "Orbes en formation triangulaire dans l'Arkansas",
-        "ru": "Сферы в треугольном построении в Арканзасе",
-        "zh": "阿肯色州呈三角形排列的光球",
-        "ar": "كرات في تكوين مثلث في أركنساس"
-      },
-      "summary": {
-        "it": "Tre sfere incandescenti in rotazione disposte in formazione triangolare sono state viste fluttuare sopra la contea di Clark.",
-        "en": "Three glowing, rotating orbs arranged in a triangular formation were reported floating over Clark County.",
-        "es": "Tres orbes incandescentes en rotación dispuestos en formación triangular fueron vistos flotando sobre el condado de Clark.",
-        "pt": "Três orbes incandescentes em rotação dispostos em formação triangular foram vistos flutuando sobre o Condado de Clark.",
-        "fr": "Trois orbes incandescents en rotation disposés en formation triangulaire ont été aperçus en train de flotter au-dessus du comté de Clark.",
-        "ru": "Три светящихся вращающихся шара, расположенных в форме треугольника, были замечены парящими над округом Кларк.",
-        "zh": "据报道，三个发光的旋转光球呈三角形排列在克拉克县上空漂浮。",
-        "ar": "تم الإبلاغ عن ثلاث كرات متوهجة دوارة مرتبة في تشكيل مثلث تحلق فوق مقاطعة كلارك."
-      },
-      "links": [
-        {
-          "url": "https://www.reddit.com/r/UFOs/comments/1yjmnk2/three_burning_orbs_rotating_in_triangle_formation/",
           "title": "Reddit r/UFOs Report",
           "source": "Reddit"
         }
