@@ -1,6 +1,6 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-14T05:38:08.682Z",
+  "updatedAt": "2026-12-14T07:58:03.502Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
@@ -17,24 +17,24 @@
   "sources": {
     "reddit": {
       "ok": true,
-      "count": 55
+      "count": 31
     },
     "bluesky": {
       "ok": true,
-      "count": 41
+      "count": 40
     },
     "mastodon": {
       "ok": true,
-      "count": 79
+      "count": 77
     },
     "gdelt": {
       "ok": false,
       "count": 0,
-      "error": "fetch failed"
+      "error": "This operation was aborted"
     },
     "gnews": {
       "ok": true,
-      "count": 44
+      "count": 46
     }
   },
   "events": [
@@ -921,6 +921,55 @@
       "links": [
         {
           "url": "https://www.reddit.com/r/UAP/comments/1yinjf4/spiral_cloud_over_kauai/",
+          "title": "Reddit r/UAP Report",
+          "source": "Reddit"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "isWitness": true,
+      "aiVerified": true
+    },
+    {
+      "id": "RDT-1yim6si",
+      "date": "2026-12-11T20:55:37.000Z",
+      "firstSeen": "2026-12-11T20:55:37.000Z",
+      "lastSeen": "2026-12-11T20:55:37.000Z",
+      "lat": 38.5976,
+      "lng": -80.4549,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "Reddit r/UAP",
+      "location": "West Virginia, USA",
+      "title": {
+        "it": "Oggetto non identificato filmato in West Virginia",
+        "en": "Unidentified object filmed during West Virginia shutdown",
+        "es": "Objeto no identificado grabado en Virginia Occidental",
+        "pt": "Objeto não identificado filmado na Virgínia Ocidental",
+        "fr": "Objet non identifié filmé en Virginie-Occidentale",
+        "ru": "Неопознанный объект, снятый в Западной Виргинии",
+        "zh": "西弗吉尼亚州拍摄的不明物体",
+        "ar": "جسم مجهول تم تصويره في ويست فرجينيا"
+      },
+      "summary": {
+        "it": "Un testimone ha ripreso un oggetto insolito nel cielo della Virginia Occidentale durante una restrizione del traffico aereo.",
+        "en": "An eyewitness recorded an unusual object in the sky over West Virginia during an airspace ground stop.",
+        "es": "Un testigo grabó un objeto inusual en el cielo de Virginia Occidental durante un cese de vuelos.",
+        "pt": "Uma testemunha registrou um objeto incomum no céu da Virgínia Ocidental durante uma paralisação aérea.",
+        "fr": "Un témoin a enregistré un objet inhabituel dans le ciel de Virginie-Occidentale lors d'une interdiction de vol.",
+        "ru": "Очевидец снял необычный объект в небе над Западной Виргинией во время остановки полетов.",
+        "zh": "目击者在西弗吉尼亚州禁飞期间拍摄到天空中有一个不寻常的物体。",
+        "ar": "سجل شاهد عيان جسماً غير معتاد في سماء ويست فرجينيا أثناء توقف حركة الطيران."
+      },
+      "links": [
+        {
+          "url": "https://www.reddit.com/r/UAP/comments/1yim6si/video_taken_during_1113_faa_shutdown/",
           "title": "Reddit r/UAP Report",
           "source": "Reddit"
         }
