@@ -1,12 +1,12 @@
 {
   "filterVersion": 2,
-  "updatedAt": "2026-12-13T23:56:27.656Z",
+  "updatedAt": "2026-12-14T01:12:59.194Z",
   "aiVerifier": {
     "enabled": true,
     "usedInRun": true,
-    "model": "gemini-3.1-flash-lite-preview",
+    "model": "gemini-flash-lite-latest",
     "analyzedNew": 52,
-    "keptNew": 1,
+    "keptNew": 0,
     "error": null
   },
   "retentionDays": {
@@ -17,11 +17,11 @@
   "sources": {
     "reddit": {
       "ok": true,
-      "count": 56
+      "count": 38
     },
     "bluesky": {
       "ok": true,
-      "count": 43
+      "count": 45
     },
     "mastodon": {
       "ok": true,
@@ -34,7 +34,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 0
+      "count": 46
     }
   },
   "events": [
