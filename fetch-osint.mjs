@@ -219,6 +219,56 @@ function inferRegionFromCoords(lat, lng) {
   return 'APAC';
 }
 
+function hasConsistentCountryCoords(locName, lat, lng) {
+  const s = String(locName || '').toLowerCase();
+  if (!s) return true;
+
+  // Se non è esplicitamente un mare/oceano, verifica la coerenza con i principali Paesi/macro-aree
+  const isMarine = /\b(sea|ocean|gulf|bay|channel|strait|maritime|offshore|coast|atlantic|pacific|arctic|antarctic)\b/i.test(s);
+  if (isMarine) return true;
+
+  if (/\b(united states|usa|u\.s\.a\.|america)\b/i.test(s) && !/\b(south america|latin america|central america)\b/i.test(s)) {
+    const inContiguousUs = lat >= 24.0 && lat <= 49.6 && lng >= -125.0 && lng <= -66.5;
+    const inAlaska = lat >= 51.0 && lat <= 71.6 && lng >= -170.0 && lng <= -129.0;
+    const inHawaii = lat >= 18.5 && lat <= 22.6 && lng >= -161.0 && lng <= -154.5;
+    if (!inContiguousUs && !inAlaska && !inHawaii) return false;
+  }
+
+  if (/\b(italy|italia)\b/i.test(s)) {
+    if (lat < 36.2 || lat > 47.2 || lng < 6.4 || lng > 18.8) return false;
+  }
+
+  if (/\b(united kingdom|uk|britain|england|scotland|wales)\b/i.test(s)) {
+    if (lat < 49.8 || lat > 61.0 || lng < -8.8 || lng > 2.2) return false;
+  }
+
+  if (/\b(france|francia)\b/i.test(s)) {
+    if (lat < 41.2 || lat > 51.3 || lng < -5.5 || lng > 9.8) return false;
+  }
+
+  if (/\b(spain|españa|espana|spagna)\b/i.test(s)) {
+    if (lat < 27.5 || lat > 44.0 || lng < -18.3 || lng > 4.5) return false;
+  }
+
+  if (/\b(germany|deutschland|germania)\b/i.test(s)) {
+    if (lat < 47.2 || lat > 55.2 || lng < 5.7 || lng > 15.2) return false;
+  }
+
+  if (/\b(japan|giappone)\b/i.test(s)) {
+    if (lat < 24.0 || lat > 46.0 || lng < 122.8 || lng > 149.0) return false;
+  }
+
+  if (/\b(brazil|brasil|brasile)\b/i.test(s)) {
+    if (lat < -34.0 || lat > 5.5 || lng < -74.0 || lng > -34.5) return false;
+  }
+
+  if (/\b(australia)\b/i.test(s)) {
+    if (lat < -44.0 || lat > -10.0 || lng < 112.0 || lng > 154.5) return false;
+  }
+
+  return true;
+}
+
 function haversineKm(lat1, lng1, lat2, lng2) {
   const toRad = d => (d * Math.PI) / 180;
   const R = 6371;
@@ -775,6 +825,7 @@ ${JSON.stringify(inputPayload)}`;
     const titleEn = String(dec.title?.en || orig.rawTitle);
     if (!locName || NOISE_REGEX.test(titleEn) || NOISE_REGEX.test(locName)) continue;
     if (/^(usa|united states|russia|china|japan|korea|africa|south africa|egypt|saudi arabia|worldwide|global|unknown|earth)$/i.test(locName)) continue;
+    if (!hasConsistentCountryCoords(locName, lat, lng)) continue;
 
     const validRegions = new Set(['EU', 'NA', 'SA', 'APAC', 'ARCTIC', 'ANTARCTIC']);
     const region = validRegions.has(dec.region) ? dec.region : inferRegionFromCoords(lat, lng);
@@ -954,12 +1005,12 @@ function loadExistingData() {
 function mergeAndClusterEvents(existingEvents, newEvents) {
   const nowMs = Date.now();
 
-  // 1. Filtra i vecchi eventi secondo la finestra di conservazione (30g / 60g / 12m)
+  // 1. Filtra i vecchi eventi secondo la finestra di conservazione (30g / 60g / 12m) e la coerenza geo
   const retained = existingEvents.filter(ev => {
     const dt = new Date(ev.lastSeen || ev.date || 0);
     const ageDays = (nowMs - dt.getTime()) / MS_PER_DAY;
     const maxDays = RETENTION_DAYS[ev.state] ?? 60;
-    return Number.isFinite(ageDays) && ageDays <= maxDays && Number.isFinite(ev.lat) && Number.isFinite(ev.lng);
+    return Number.isFinite(ageDays) && ageDays <= maxDays && Number.isFinite(ev.lat) && Number.isFinite(ev.lng) && hasConsistentCountryCoords(ev.location, ev.lat, ev.lng);
   });
 
   const existingUrls = new Set();
