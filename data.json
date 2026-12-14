@@ -1,40 +1,29 @@
 {
-  "filterVersion": 2,
-  "updatedAt": "2026-12-14T10:30:50.982Z",
+  "updatedAt": "2026-12-14T10:52:19.089Z",
   "aiVerifier": {
-    "enabled": true,
-    "usedInRun": true,
-    "model": "gemini-flash-lite-latest",
-    "analyzedNew": 52,
-    "keptNew": 0,
-    "error": null
-  },
-  "retentionDays": {
-    "0": 30,
-    "1": 60,
-    "2": 365
+    "enabled": false,
+    "model": "rules"
   },
   "sources": {
+    "gdelt": {
+      "ok": false,
+      "count": 0
+    },
+    "gnews": {
+      "ok": true,
+      "count": 99
+    },
     "reddit": {
       "ok": true,
       "count": 49
     },
     "bluesky": {
       "ok": true,
-      "count": 54
+      "count": 20
     },
     "mastodon": {
       "ok": true,
-      "count": 88
-    },
-    "gdelt": {
-      "ok": false,
-      "count": 0,
-      "error": "fetch failed"
-    },
-    "gnews": {
-      "ok": true,
-      "count": 53
+      "count": 39
     }
   },
   "events": [
