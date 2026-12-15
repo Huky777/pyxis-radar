@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:29:39.321Z",
+  "updatedAt": "2026-12-15T13:04:37.678Z",
   "aiVerifier": {
     "enabled": false,
     "model": "rules"
@@ -15,7 +15,7 @@
     },
     "reddit": {
       "ok": true,
-      "count": 34
+      "count": 51
     },
     "bluesky": {
       "ok": true,
@@ -26,7 +26,311 @@
       "count": 38
     }
   },
+  "rejectedCache": {},
   "events": [
+    {
+      "id": "GNEWS-t2qi-3",
+      "date": "2026-12-15T11:10:03.139Z",
+      "firstSeen": "2026-12-09T17:54:55.000Z",
+      "lastSeen": "2026-12-15T11:10:03.139Z",
+      "lat": 31.4638,
+      "lng": -100.4433,
+      "region": "NA",
+      "domain": "sea",
+      "state": 2,
+      "sources": 3,
+      "channels": "Google News RSS, REDDIT r/UFOB, BLUESKY PUBLIC",
+      "location": "San Angelo, USA",
+      "title": {
+        "it": "Luci misteriose nei cieli di San Angelo",
+        "en": "Mysterious Lights Spotted Over San Angelo",
+        "es": "Luces misteriosas avistadas sobre San Angelo",
+        "pt": "Luzes misteriosas avistadas sobre San Angelo",
+        "fr": "Lumières mystérieuses aperçues au-dessus de San Angelo",
+        "ru": "Загадочные огни замечены над Сан-Анджело",
+        "zh": "圣安赫洛上空出现神秘光芒",
+        "ar": "رصد أضواء غامضة فوق سان أنجيلو"
+      },
+      "summary": {
+        "it": "I residenti di San Angelo hanno segnalato la presenza di insolite luci in movimento nel cielo notturno locale.",
+        "en": "Residents of San Angelo reported observing unusual moving lights in the local night sky.",
+        "es": "Residentes de San Angelo informaron haber observado luces inusuales en movimiento en el cielo nocturno local.",
+        "pt": "Moradores de San Angelo relataram ter observado luzes incomuns em movimento no céu noturno local.",
+        "fr": "Des habitants de San Angelo ont signalé avoir observé des lumières inhabituelles se déplaçant dans le ciel nocturne local.",
+        "ru": "Жители Сан-Анджело сообщили о наблюдении необычных движущихся огней в ночном небе.",
+        "zh": "圣安赫洛居民报告在当地夜空中观察到不寻常的移动光点。",
+        "ar": "أبلغ سكان سان أنجيلو عن رصد أضواء متحركة غير معتادة في سماء الليل المحلية."
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNai1xUmg0Q0dmVHlsZXpDTzVCdFMwZGJ2ZkNkOGx0NGYzU3p6ZUpfV1dRdGRYRU5FUHFUWjJQMXhOSGYzUVpaSnlEOVdTekhCNDFieXo1d1RoVXRoSWNYWkVVbzU3eDFNWF9VSHVYVFoyOE8xaHd0elhfZC03M292N25PLW5TSnlzSy03OXRqV21sTDB6U3NBQk1EeDduOWhEb0VaSXZzWFYxMkN3Rk9pbDdKYjJUaDhvUzA4bjMwdDdWcVZ5OW5nLWVuZC1LUlJRdTV4bm43OA?oc=5",
+          "title": "San Angelo looks up and asks: What are those lights?",
+          "source": "Google News"
+        },
+        {
+          "source": "Reddit r/UFOB",
+          "title": "Daytime UFO Sighting Near Leakey Texas In ‘78 Or ‘79",
+          "url": "https://www.reddit.com/r/UFOB/comments/1yk70ci/daytime_ufo_sighting_near_leakey_texas_in_78_or_79/"
+        },
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "A See-Through UFO at an Oregon Window, Rocks in the Texas Dark and Saudi Arabia's Mystery Circles | Believe...",
+          "url": "https://bsky.app/profile/did:plc:xl4t6log7dir5jjaooeyk2xp/post/3n4pctn7n5w2v"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-R9D9-4KG",
+      "date": "2026-12-15T10:29:33.264Z",
+      "firstSeen": "2026-12-15T10:29:33.264Z",
+      "lastSeen": "2026-12-15T10:29:33.264Z",
+      "lat": -12.046,
+      "lng": -77.043,
+      "region": "SA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Andean South America",
+      "title": {
+        "en": "🛸 Transmission intercepted... Currently broadcasting: Cusco - Montezuma 👽 Tune in now: https://nyeug.com ...",
+        "it": "🛸 Transmission intercepted... Currently broadcasting: Cusco - Montezuma 👽 Tune in now: https://nyeug.com ...",
+        "es": "🛸 Transmission intercepted... Currently broadcasting: Cusco - Montezuma 👽 Tune in now: https://nyeug.com ...",
+        "pt": "🛸 Transmission intercepted... Currently broadcasting: Cusco - Montezuma 👽 Tune in now: https://nyeug.com ...",
+        "fr": "🛸 Transmission intercepted... Currently broadcasting: Cusco - Montezuma 👽 Tune in now: https://nyeug.com ...",
+        "ru": "🛸 Transmission intercepted... Currently broadcasting: Cusco - Montezuma 👽 Tune in now: https://nyeug.com ...",
+        "zh": "🛸 Transmission intercepted... Currently broadcasting: Cusco - Montezuma 👽 Tune in now: https://nyeug.com ...",
+        "ar": "🛸 Transmission intercepted... Currently broadcasting: Cusco - Montezuma 👽 Tune in now: https://nyeug.com ..."
+      },
+      "summary": {
+        "en": "🛸 Transmission intercepted... Currently broadcasting: Cusco - Montezuma 👽 Tune in now: https://nyeug.com #NowPlaying #ArtBell #UFO #HighStrangeness #C2CAM",
+        "it": "🛸 Transmission intercepted... Currently broadcasting: Cusco - Montezuma 👽 Tune in now: https://nyeug.com #NowPlaying #ArtBell #UFO #HighStrangeness #C2CAM",
+        "es": "🛸 Transmission intercepted... Currently broadcasting: Cusco - Montezuma 👽 Tune in now: https://nyeug.com #NowPlaying #ArtBell #UFO #HighStrangeness #C2CAM",
+        "pt": "🛸 Transmission intercepted... Currently broadcasting: Cusco - Montezuma 👽 Tune in now: https://nyeug.com #NowPlaying #ArtBell #UFO #HighStrangeness #C2CAM",
+        "fr": "🛸 Transmission intercepted... Currently broadcasting: Cusco - Montezuma 👽 Tune in now: https://nyeug.com #NowPlaying #ArtBell #UFO #HighStrangeness #C2CAM",
+        "ru": "🛸 Transmission intercepted... Currently broadcasting: Cusco - Montezuma 👽 Tune in now: https://nyeug.com #NowPlaying #ArtBell #UFO #HighStrangeness #C2CAM",
+        "zh": "🛸 Transmission intercepted... Currently broadcasting: Cusco - Montezuma 👽 Tune in now: https://nyeug.com #NowPlaying #ArtBell #UFO #HighStrangeness #C2CAM",
+        "ar": "🛸 Transmission intercepted... Currently broadcasting: Cusco - Montezuma 👽 Tune in now: https://nyeug.com #NowPlaying #ArtBell #UFO #HighStrangeness #C2CAM"
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "🛸 Transmission intercepted... Currently broadcasting: Cusco - Montezuma 👽 Tune in now: https://nyeug.com ...",
+          "url": "https://bsky.app/profile/did:plc:dnuwbt3jtkej3icm2bfftb6n/post/3n4palaifuf2l"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": false
+    },
+    {
+      "id": "PYX-R9D9-C9U",
+      "date": "2026-12-15T09:09:33.000Z",
+      "firstSeen": "2026-12-15T09:09:33.000Z",
+      "lastSeen": "2026-12-15T09:09:33.000Z",
+      "lat": 41.878,
+      "lng": -87.63,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "REDDIT r/Skydentify",
+      "location": "US Midwest / Great Lakes",
+      "title": {
+        "en": "Bizarre event captured in Missouri 2018",
+        "it": "Bizarre event captured in Missouri 2018",
+        "es": "Bizarre event captured in Missouri 2018",
+        "pt": "Bizarre event captured in Missouri 2018",
+        "fr": "Bizarre event captured in Missouri 2018",
+        "ru": "Bizarre event captured in Missouri 2018",
+        "zh": "Bizarre event captured in Missouri 2018",
+        "ar": "Bizarre event captured in Missouri 2018"
+      },
+      "summary": {
+        "en": "Missouri 2018, just recently rediscovered the strangest thing I’ve ever filmed. However it was the first time ever using that camera. Apologies for my being distracted and mesmerized. Anyone ever seen something like this?",
+        "it": "Missouri 2018, just recently rediscovered the strangest thing I’ve ever filmed. However it was the first time ever using that camera. Apologies for my being distracted and mesmerized. Anyone ever seen something like this?",
+        "es": "Missouri 2018, just recently rediscovered the strangest thing I’ve ever filmed. However it was the first time ever using that camera. Apologies for my being distracted and mesmerized. Anyone ever seen something like this?",
+        "pt": "Missouri 2018, just recently rediscovered the strangest thing I’ve ever filmed. However it was the first time ever using that camera. Apologies for my being distracted and mesmerized. Anyone ever seen something like this?",
+        "fr": "Missouri 2018, just recently rediscovered the strangest thing I’ve ever filmed. However it was the first time ever using that camera. Apologies for my being distracted and mesmerized. Anyone ever seen something like this?",
+        "ru": "Missouri 2018, just recently rediscovered the strangest thing I’ve ever filmed. However it was the first time ever using that camera. Apologies for my being distracted and mesmerized. Anyone ever seen something like this?",
+        "zh": "Missouri 2018, just recently rediscovered the strangest thing I’ve ever filmed. However it was the first time ever using that camera. Apologies for my being distracted and mesmerized. Anyone ever seen something like this?",
+        "ar": "Missouri 2018, just recently rediscovered the strangest thing I’ve ever filmed. However it was the first time ever using that camera. Apologies for my being distracted and mesmerized. Anyone ever seen something like this?"
+      },
+      "links": [
+        {
+          "source": "Reddit r/Skydentify",
+          "title": "Bizarre event captured in Missouri 2018",
+          "url": "https://www.reddit.com/r/Skydentify/comments/1ylc02l/bizarre_event_captured_in_missouri_2018/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": false
+    },
+    {
+      "id": "PYX-R9D8-RPZ",
+      "date": "2026-12-15T07:02:07.000Z",
+      "firstSeen": "2026-12-15T07:02:07.000Z",
+      "lastSeen": "2026-12-15T07:02:07.000Z",
+      "lat": 60.128,
+      "lng": 14.643,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Scandinavia / Baltic",
+      "title": {
+        "en": "A Moose Fought Norway for a Title (11 Photos) A granite inukshuk in Vancouver, Montreal’s stacked Habitat 6...",
+        "it": "A Moose Fought Norway for a Title (11 Photos) A granite inukshuk in Vancouver, Montreal’s stacked Habitat 6...",
+        "es": "A Moose Fought Norway for a Title (11 Photos) A granite inukshuk in Vancouver, Montreal’s stacked Habitat 6...",
+        "pt": "A Moose Fought Norway for a Title (11 Photos) A granite inukshuk in Vancouver, Montreal’s stacked Habitat 6...",
+        "fr": "A Moose Fought Norway for a Title (11 Photos) A granite inukshuk in Vancouver, Montreal’s stacked Habitat 6...",
+        "ru": "A Moose Fought Norway for a Title (11 Photos) A granite inukshuk in Vancouver, Montreal’s stacked Habitat 6...",
+        "zh": "A Moose Fought Norway for a Title (11 Photos) A granite inukshuk in Vancouver, Montreal’s stacked Habitat 6...",
+        "ar": "A Moose Fought Norway for a Title (11 Photos) A granite inukshuk in Vancouver, Montreal’s stacked Habitat 6..."
+      },
+      "summary": {
+        "en": "A Moose Fought Norway for a Title (11 Photos) A granite inukshuk in Vancouver, Montreal’s stacked Habitat 67, a UFO landing pad in Alberta, a giant goose in Wawa and a moose that fought Norway for a title: more of Canada’s oddest landmarks and public art. A Moose Fought Norway for a Title (11…",
+        "it": "A Moose Fought Norway for a Title (11 Photos) A granite inukshuk in Vancouver, Montreal’s stacked Habitat 67, a UFO landing pad in Alberta, a giant goose in Wawa and a moose that fought Norway for a title: more of Canada’s oddest landmarks and public art. A Moose Fought Norway for a Title (11…",
+        "es": "A Moose Fought Norway for a Title (11 Photos) A granite inukshuk in Vancouver, Montreal’s stacked Habitat 67, a UFO landing pad in Alberta, a giant goose in Wawa and a moose that fought Norway for a title: more of Canada’s oddest landmarks and public art. A Moose Fought Norway for a Title (11…",
+        "pt": "A Moose Fought Norway for a Title (11 Photos) A granite inukshuk in Vancouver, Montreal’s stacked Habitat 67, a UFO landing pad in Alberta, a giant goose in Wawa and a moose that fought Norway for a title: more of Canada’s oddest landmarks and public art. A Moose Fought Norway for a Title (11…",
+        "fr": "A Moose Fought Norway for a Title (11 Photos) A granite inukshuk in Vancouver, Montreal’s stacked Habitat 67, a UFO landing pad in Alberta, a giant goose in Wawa and a moose that fought Norway for a title: more of Canada’s oddest landmarks and public art. A Moose Fought Norway for a Title (11…",
+        "ru": "A Moose Fought Norway for a Title (11 Photos) A granite inukshuk in Vancouver, Montreal’s stacked Habitat 67, a UFO landing pad in Alberta, a giant goose in Wawa and a moose that fought Norway for a title: more of Canada’s oddest landmarks and public art. A Moose Fought Norway for a Title (11…",
+        "zh": "A Moose Fought Norway for a Title (11 Photos) A granite inukshuk in Vancouver, Montreal’s stacked Habitat 67, a UFO landing pad in Alberta, a giant goose in Wawa and a moose that fought Norway for a title: more of Canada’s oddest landmarks and public art. A Moose Fought Norway for a Title (11…",
+        "ar": "A Moose Fought Norway for a Title (11 Photos) A granite inukshuk in Vancouver, Montreal’s stacked Habitat 67, a UFO landing pad in Alberta, a giant goose in Wawa and a moose that fought Norway for a title: more of Canada’s oddest landmarks and public art. A Moose Fought Norway for a Title (11…"
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "A Moose Fought Norway for a Title (11 Photos) A granite inukshuk in Vancouver, Montreal’s stacked Habitat 6...",
+          "url": "https://bsky.app/profile/did:plc:dm23ygqhglasejxum6fqjnip/post/3n4ouyckbul2g"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": false
+    },
+    {
+      "id": "PYX-R9D8-NIW",
+      "date": "2026-12-14T18:59:49.000Z",
+      "firstSeen": "2026-12-14T18:59:49.000Z",
+      "lastSeen": "2026-12-14T18:59:49.000Z",
+      "lat": 35.198,
+      "lng": -111.651,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "REDDIT r/HighStrangeness",
+      "location": "US Southwest",
+      "title": {
+        "en": "Help with poltergeist/ufo experiences",
+        "it": "Help with poltergeist/ufo experiences",
+        "es": "Help with poltergeist/ufo experiences",
+        "pt": "Help with poltergeist/ufo experiences",
+        "fr": "Help with poltergeist/ufo experiences",
+        "ru": "Help with poltergeist/ufo experiences",
+        "zh": "Help with poltergeist/ufo experiences",
+        "ar": "Help with poltergeist/ufo experiences"
+      },
+      "summary": {
+        "en": "My finance’s parents live on a ranch in Oaxaca, Mexico. It seems like a Skinwalker Ranch situation. Last night her mom had an experience that I think was an abduction. Everyone who visits has an experience. From lights in the sky to glowing disembodied heads to portals opening. The town calls the mountains nearby “Devil Mountain.” They say they see strange o",
+        "it": "My finance’s parents live on a ranch in Oaxaca, Mexico. It seems like a Skinwalker Ranch situation. Last night her mom had an experience that I think was an abduction. Everyone who visits has an experience. From lights in the sky to glowing disembodied heads to portals opening. The town calls the mountains nearby “Devil Mountain.” They say they see strange o",
+        "es": "My finance’s parents live on a ranch in Oaxaca, Mexico. It seems like a Skinwalker Ranch situation. Last night her mom had an experience that I think was an abduction. Everyone who visits has an experience. From lights in the sky to glowing disembodied heads to portals opening. The town calls the mountains nearby “Devil Mountain.” They say they see strange o",
+        "pt": "My finance’s parents live on a ranch in Oaxaca, Mexico. It seems like a Skinwalker Ranch situation. Last night her mom had an experience that I think was an abduction. Everyone who visits has an experience. From lights in the sky to glowing disembodied heads to portals opening. The town calls the mountains nearby “Devil Mountain.” They say they see strange o",
+        "fr": "My finance’s parents live on a ranch in Oaxaca, Mexico. It seems like a Skinwalker Ranch situation. Last night her mom had an experience that I think was an abduction. Everyone who visits has an experience. From lights in the sky to glowing disembodied heads to portals opening. The town calls the mountains nearby “Devil Mountain.” They say they see strange o",
+        "ru": "My finance’s parents live on a ranch in Oaxaca, Mexico. It seems like a Skinwalker Ranch situation. Last night her mom had an experience that I think was an abduction. Everyone who visits has an experience. From lights in the sky to glowing disembodied heads to portals opening. The town calls the mountains nearby “Devil Mountain.” They say they see strange o",
+        "zh": "My finance’s parents live on a ranch in Oaxaca, Mexico. It seems like a Skinwalker Ranch situation. Last night her mom had an experience that I think was an abduction. Everyone who visits has an experience. From lights in the sky to glowing disembodied heads to portals opening. The town calls the mountains nearby “Devil Mountain.” They say they see strange o",
+        "ar": "My finance’s parents live on a ranch in Oaxaca, Mexico. It seems like a Skinwalker Ranch situation. Last night her mom had an experience that I think was an abduction. Everyone who visits has an experience. From lights in the sky to glowing disembodied heads to portals opening. The town calls the mountains nearby “Devil Mountain.” They say they see strange o"
+      },
+      "links": [
+        {
+          "source": "Reddit r/HighStrangeness",
+          "title": "Help with poltergeist/ufo experiences",
+          "url": "https://www.reddit.com/r/HighStrangeness/comments/1ykv1e6/help_with_poltergeistufo_experiences/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": false
+    },
+    {
+      "id": "PYX-R9D8-Q6M",
+      "date": "2026-12-14T17:29:15.000Z",
+      "firstSeen": "2026-12-14T17:29:15.000Z",
+      "lastSeen": "2026-12-14T17:29:15.000Z",
+      "lat": 39.904,
+      "lng": 116.407,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS ZH/CN",
+      "location": "Northern China / Bohai Sea",
+      "title": {
+        "en": "曾在黄海上空拍到“神秘六芒星” 五角大厦第9度解密UFO档案",
+        "it": "曾在黄海上空拍到“神秘六芒星” 五角大厦第9度解密UFO档案",
+        "es": "曾在黄海上空拍到“神秘六芒星” 五角大厦第9度解密UFO档案",
+        "pt": "曾在黄海上空拍到“神秘六芒星” 五角大厦第9度解密UFO档案",
+        "fr": "曾在黄海上空拍到“神秘六芒星” 五角大厦第9度解密UFO档案",
+        "ru": "曾在黄海上空拍到“神秘六芒星” 五角大厦第9度解密UFO档案",
+        "zh": "曾在黄海上空拍到“神秘六芒星” 五角大厦第9度解密UFO档案",
+        "ar": "曾在黄海上空拍到“神秘六芒星” 五角大厦第9度解密UFO档案"
+      },
+      "summary": {
+        "en": "曾在黄海上空拍到“神秘六芒星” 五角大厦第9度解密UFO档案 &nbsp;&nbsp; 文学城",
+        "it": "曾在黄海上空拍到“神秘六芒星” 五角大厦第9度解密UFO档案 &nbsp;&nbsp; 文学城",
+        "es": "曾在黄海上空拍到“神秘六芒星” 五角大厦第9度解密UFO档案 &nbsp;&nbsp; 文学城",
+        "pt": "曾在黄海上空拍到“神秘六芒星” 五角大厦第9度解密UFO档案 &nbsp;&nbsp; 文学城",
+        "fr": "曾在黄海上空拍到“神秘六芒星” 五角大厦第9度解密UFO档案 &nbsp;&nbsp; 文学城",
+        "ru": "曾在黄海上空拍到“神秘六芒星” 五角大厦第9度解密UFO档案 &nbsp;&nbsp; 文学城",
+        "zh": "曾在黄海上空拍到“神秘六芒星” 五角大厦第9度解密UFO档案 &nbsp;&nbsp; 文学城",
+        "ar": "曾在黄海上空拍到“神秘六芒星” 五角大厦第9度解密UFO档案 &nbsp;&nbsp; 文学城"
+      },
+      "links": [
+        {
+          "source": "Google News ZH/CN",
+          "title": "曾在黄海上空拍到“神秘六芒星” 五角大厦第9度解密UFO档案",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43OFE2YmUtd1ZvZ1NEOW1LcXQwR25VSmJ0ZVlyX2lDNnFvbU42VXJ5VWRCUEwtcEFJNHoyaERwTTQ2Uk5weTNFSElLaEwtTDJxQzZ0akJmWG1zS3cwVjh6VmNhdlVGaVplQUV1M0N6NDBIcUE?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": false
+    },
     {
       "id": "GNEWS-gp6f-29",
       "date": "2026-12-14T09:59:26.011Z",
@@ -734,6 +1038,55 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-R9D8-PXE",
+      "date": "2026-12-12T18:20:20.591Z",
+      "firstSeen": "2026-12-12T18:20:20.591Z",
+      "lastSeen": "2026-12-12T18:20:20.591Z",
+      "lat": 40.713,
+      "lng": -74.006,
+      "region": "NA",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "MASTODON (mastodon.social)",
+      "location": "US East Coast",
+      "title": {
+        "en": "The Aircraft’s Camera Failed, and the Crew Couldn’t Identify What They Saw Three crew members reported seei...",
+        "it": "The Aircraft’s Camera Failed, and the Crew Couldn’t Identify What They Saw Three crew members reported seei...",
+        "es": "The Aircraft’s Camera Failed, and the Crew Couldn’t Identify What They Saw Three crew members reported seei...",
+        "pt": "The Aircraft’s Camera Failed, and the Crew Couldn’t Identify What They Saw Three crew members reported seei...",
+        "fr": "The Aircraft’s Camera Failed, and the Crew Couldn’t Identify What They Saw Three crew members reported seei...",
+        "ru": "The Aircraft’s Camera Failed, and the Crew Couldn’t Identify What They Saw Three crew members reported seei...",
+        "zh": "The Aircraft’s Camera Failed, and the Crew Couldn’t Identify What They Saw Three crew members reported seei...",
+        "ar": "The Aircraft’s Camera Failed, and the Crew Couldn’t Identify What They Saw Three crew members reported seei..."
+      },
+      "summary": {
+        "en": "The Aircraft’s Camera Failed, and the Crew Couldn’t Identify What They Saw Three crew members reported seeing an object over Virginia move from left to right, rise vertically, and disappear. The FAA released only the report. https:// aliens.co.il/en/official/faa-u ap-d007-skywatch-incident-report-virginia-2023?utm_source=mastodon&utm_medium=social # UAP # UF",
+        "it": "The Aircraft’s Camera Failed, and the Crew Couldn’t Identify What They Saw Three crew members reported seeing an object over Virginia move from left to right, rise vertically, and disappear. The FAA released only the report. https:// aliens.co.il/en/official/faa-u ap-d007-skywatch-incident-report-virginia-2023?utm_source=mastodon&utm_medium=social # UAP # UF",
+        "es": "The Aircraft’s Camera Failed, and the Crew Couldn’t Identify What They Saw Three crew members reported seeing an object over Virginia move from left to right, rise vertically, and disappear. The FAA released only the report. https:// aliens.co.il/en/official/faa-u ap-d007-skywatch-incident-report-virginia-2023?utm_source=mastodon&utm_medium=social # UAP # UF",
+        "pt": "The Aircraft’s Camera Failed, and the Crew Couldn’t Identify What They Saw Three crew members reported seeing an object over Virginia move from left to right, rise vertically, and disappear. The FAA released only the report. https:// aliens.co.il/en/official/faa-u ap-d007-skywatch-incident-report-virginia-2023?utm_source=mastodon&utm_medium=social # UAP # UF",
+        "fr": "The Aircraft’s Camera Failed, and the Crew Couldn’t Identify What They Saw Three crew members reported seeing an object over Virginia move from left to right, rise vertically, and disappear. The FAA released only the report. https:// aliens.co.il/en/official/faa-u ap-d007-skywatch-incident-report-virginia-2023?utm_source=mastodon&utm_medium=social # UAP # UF",
+        "ru": "The Aircraft’s Camera Failed, and the Crew Couldn’t Identify What They Saw Three crew members reported seeing an object over Virginia move from left to right, rise vertically, and disappear. The FAA released only the report. https:// aliens.co.il/en/official/faa-u ap-d007-skywatch-incident-report-virginia-2023?utm_source=mastodon&utm_medium=social # UAP # UF",
+        "zh": "The Aircraft’s Camera Failed, and the Crew Couldn’t Identify What They Saw Three crew members reported seeing an object over Virginia move from left to right, rise vertically, and disappear. The FAA released only the report. https:// aliens.co.il/en/official/faa-u ap-d007-skywatch-incident-report-virginia-2023?utm_source=mastodon&utm_medium=social # UAP # UF",
+        "ar": "The Aircraft’s Camera Failed, and the Crew Couldn’t Identify What They Saw Three crew members reported seeing an object over Virginia move from left to right, rise vertically, and disappear. The FAA released only the report. https:// aliens.co.il/en/official/faa-u ap-d007-skywatch-incident-report-virginia-2023?utm_source=mastodon&utm_medium=social # UAP # UF"
+      },
+      "links": [
+        {
+          "source": "Mastodon #uap",
+          "title": "The Aircraft’s Camera Failed, and the Crew Couldn’t Identify What They Saw Three crew members reported seei...",
+          "url": "https://mastodon.social/@aliens_isr/117774720734243030"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "RULE: aircraft"
+      },
+      "notes": [],
+      "aiVerified": false
+    },
+    {
       "id": "MAST-117774327075225985",
       "date": "2026-12-12T16:40:13.832Z",
       "firstSeen": "2026-12-12T16:40:13.832Z",
@@ -977,6 +1330,55 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-R9D8-4KL",
+      "date": "2026-12-11T03:05:12.000Z",
+      "firstSeen": "2026-12-11T03:05:12.000Z",
+      "lastSeen": "2026-12-11T03:05:12.000Z",
+      "lat": 20.594,
+      "lng": 78.963,
+      "region": "APAC",
+      "domain": "sea",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS AR/MENA",
+      "location": "South / Southeast Asia",
+      "title": {
+        "en": "تبول رجل مسن دماً لأن... ثعبان البحر كان في مثانته.",
+        "it": "تبول رجل مسن دماً لأن... ثعبان البحر كان في مثانته.",
+        "es": "تبول رجل مسن دماً لأن... ثعبان البحر كان في مثانته.",
+        "pt": "تبول رجل مسن دماً لأن... ثعبان البحر كان في مثانته.",
+        "fr": "تبول رجل مسن دماً لأن... ثعبان البحر كان في مثانته.",
+        "ru": "تبول رجل مسن دماً لأن... ثعبان البحر كان في مثانته.",
+        "zh": "تبول رجل مسن دماً لأن... ثعبان البحر كان في مثانته.",
+        "ar": "تبول رجل مسن دماً لأن... ثعبان البحر كان في مثانته."
+      },
+      "summary": {
+        "en": "تبول رجل مسن دماً لأن... ثعبان البحر كان في مثانته. &nbsp;&nbsp; Vietnam.vn",
+        "it": "تبول رجل مسن دماً لأن... ثعبان البحر كان في مثانته. &nbsp;&nbsp; Vietnam.vn",
+        "es": "تبول رجل مسن دماً لأن... ثعبان البحر كان في مثانته. &nbsp;&nbsp; Vietnam.vn",
+        "pt": "تبول رجل مسن دماً لأن... ثعبان البحر كان في مثانته. &nbsp;&nbsp; Vietnam.vn",
+        "fr": "تبول رجل مسن دماً لأن... ثعبان البحر كان في مثانته. &nbsp;&nbsp; Vietnam.vn",
+        "ru": "تبول رجل مسن دماً لأن... ثعبان البحر كان في مثانته. &nbsp;&nbsp; Vietnam.vn",
+        "zh": "تبول رجل مسن دماً لأن... ثعبان البحر كان في مثانته. &nbsp;&nbsp; Vietnam.vn",
+        "ar": "تبول رجل مسن دماً لأن... ثعبان البحر كان في مثانته. &nbsp;&nbsp; Vietnam.vn"
+      },
+      "links": [
+        {
+          "source": "Google News AR/MENA",
+          "title": "تبول رجل مسن دماً لأن... ثعبان البحر كان في مثانته.",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQllxTHZWSUJMQnpXd3BONG1rRTRnbG5EVVhDYmMzV2c4MEFIOWpkeU5pNVk3Z0N1QUNZMEZsNkhUSG5HYTNBa3RCUmtSRktEWno1WWt6RWdxZ3poazBpZTE4MzJkRmxXNTRiTGttYlZudFluLVdWTWpBc25EQkVjUjlUdw?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": false
+    },
+    {
       "id": "GNEWS-tp6u-42",
       "date": "2026-12-11T02:31:48.000Z",
       "firstSeen": "2026-12-11T02:31:48.000Z",
@@ -1023,6 +1425,55 @@
         "weather": "CLEAR"
       },
       "aiVerified": true
+    },
+    {
+      "id": "PYX-R9D8-RQ4",
+      "date": "2026-12-10T20:06:37.000Z",
+      "firstSeen": "2026-12-10T20:06:37.000Z",
+      "lastSeen": "2026-12-10T20:06:37.000Z",
+      "lat": 51.507,
+      "lng": -0.128,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS UK",
+      "location": "Southern England, UK",
+      "title": {
+        "en": "Pilot seriously injured after plane crashes and overturns in Essex",
+        "it": "Pilot seriously injured after plane crashes and overturns in Essex",
+        "es": "Pilot seriously injured after plane crashes and overturns in Essex",
+        "pt": "Pilot seriously injured after plane crashes and overturns in Essex",
+        "fr": "Pilot seriously injured after plane crashes and overturns in Essex",
+        "ru": "Pilot seriously injured after plane crashes and overturns in Essex",
+        "zh": "Pilot seriously injured after plane crashes and overturns in Essex",
+        "ar": "Pilot seriously injured after plane crashes and overturns in Essex"
+      },
+      "summary": {
+        "en": "Pilot seriously injured after plane crashes and overturns in Essex &nbsp;&nbsp; Thurrock Gazette",
+        "it": "Pilot seriously injured after plane crashes and overturns in Essex &nbsp;&nbsp; Thurrock Gazette",
+        "es": "Pilot seriously injured after plane crashes and overturns in Essex &nbsp;&nbsp; Thurrock Gazette",
+        "pt": "Pilot seriously injured after plane crashes and overturns in Essex &nbsp;&nbsp; Thurrock Gazette",
+        "fr": "Pilot seriously injured after plane crashes and overturns in Essex &nbsp;&nbsp; Thurrock Gazette",
+        "ru": "Pilot seriously injured after plane crashes and overturns in Essex &nbsp;&nbsp; Thurrock Gazette",
+        "zh": "Pilot seriously injured after plane crashes and overturns in Essex &nbsp;&nbsp; Thurrock Gazette",
+        "ar": "Pilot seriously injured after plane crashes and overturns in Essex &nbsp;&nbsp; Thurrock Gazette"
+      },
+      "links": [
+        {
+          "source": "Google News UK",
+          "title": "Pilot seriously injured after plane crashes and overturns in Essex",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZUlaUURKd2IzM3VHeTZnLXJzSnh2MnVOcFZpM2t5NGNYb09zdjFaMkhnVXF3NlpOZWE2YWRzNVNzaEtHR090MnRtLXVtSTVUREVyUDBjQ05GenB0XzJPMXB5TXduLVd3OEdPNTRua0V5RkxxYW8zR1g2TmxZdHZ2OEd5X3VYMHhLRWxaNzZ5VmFhdWUwbVlIbUhrTGVqbVJCLVE?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": false
     },
     {
       "id": "GNEWS-gp6e-33",
@@ -1121,43 +1572,43 @@
       "aiVerified": true
     },
     {
-      "id": "GNEWS-t2qi-3",
-      "date": "2026-12-09T17:54:55.000Z",
-      "firstSeen": "2026-12-09T17:54:55.000Z",
-      "lastSeen": "2026-12-09T17:54:55.000Z",
-      "lat": 31.4638,
-      "lng": -100.4433,
+      "id": "PYX-R9D8-W28",
+      "date": "2026-12-09T03:11:32.000Z",
+      "firstSeen": "2026-12-09T03:11:32.000Z",
+      "lastSeen": "2026-12-09T03:11:32.000Z",
+      "lat": 23.635,
+      "lng": -102.553,
       "region": "NA",
       "domain": "air",
       "state": 1,
       "sources": 1,
-      "channels": "Google News RSS",
-      "location": "San Angelo, USA",
+      "channels": "GOOGLE NEWS ES",
+      "location": "Mexico",
       "title": {
-        "it": "Luci misteriose nei cieli di San Angelo",
-        "en": "Mysterious Lights Spotted Over San Angelo",
-        "es": "Luces misteriosas avistadas sobre San Angelo",
-        "pt": "Luzes misteriosas avistadas sobre San Angelo",
-        "fr": "Lumières mystérieuses aperçues au-dessus de San Angelo",
-        "ru": "Загадочные огни замечены над Сан-Анджело",
-        "zh": "圣安赫洛上空出现神秘光芒",
-        "ar": "رصد أضواء غامضة فوق سان أنجيلو"
+        "en": "Captan aterrador OVNI triangular acercándose a un avión en pleno vuelo | IMÁGENES FUERTES",
+        "it": "Captan aterrador OVNI triangular acercándose a un avión en pleno vuelo | IMÁGENES FUERTES",
+        "es": "Captan aterrador OVNI triangular acercándose a un avión en pleno vuelo | IMÁGENES FUERTES",
+        "pt": "Captan aterrador OVNI triangular acercándose a un avión en pleno vuelo | IMÁGENES FUERTES",
+        "fr": "Captan aterrador OVNI triangular acercándose a un avión en pleno vuelo | IMÁGENES FUERTES",
+        "ru": "Captan aterrador OVNI triangular acercándose a un avión en pleno vuelo | IMÁGENES FUERTES",
+        "zh": "Captan aterrador OVNI triangular acercándose a un avión en pleno vuelo | IMÁGENES FUERTES",
+        "ar": "Captan aterrador OVNI triangular acercándose a un avión en pleno vuelo | IMÁGENES FUERTES"
       },
       "summary": {
-        "it": "I residenti di San Angelo hanno segnalato la presenza di insolite luci in movimento nel cielo notturno locale.",
-        "en": "Residents of San Angelo reported observing unusual moving lights in the local night sky.",
-        "es": "Residentes de San Angelo informaron haber observado luces inusuales en movimiento en el cielo nocturno local.",
-        "pt": "Moradores de San Angelo relataram ter observado luzes incomuns em movimento no céu noturno local.",
-        "fr": "Des habitants de San Angelo ont signalé avoir observé des lumières inhabituelles se déplaçant dans le ciel nocturne local.",
-        "ru": "Жители Сан-Анджело сообщили о наблюдении необычных движущихся огней в ночном небе.",
-        "zh": "圣安赫洛居民报告在当地夜空中观察到不寻常的移动光点。",
-        "ar": "أبلغ سكان سان أنجيلو عن رصد أضواء متحركة غير معتادة في سماء الليل المحلية."
+        "en": "Captan aterrador OVNI triangular acercándose a un avión en pleno vuelo | IMÁGENES FUERTES &nbsp;&nbsp; El Heraldo de México",
+        "it": "Captan aterrador OVNI triangular acercándose a un avión en pleno vuelo | IMÁGENES FUERTES &nbsp;&nbsp; El Heraldo de México",
+        "es": "Captan aterrador OVNI triangular acercándose a un avión en pleno vuelo | IMÁGENES FUERTES &nbsp;&nbsp; El Heraldo de México",
+        "pt": "Captan aterrador OVNI triangular acercándose a un avión en pleno vuelo | IMÁGENES FUERTES &nbsp;&nbsp; El Heraldo de México",
+        "fr": "Captan aterrador OVNI triangular acercándose a un avión en pleno vuelo | IMÁGENES FUERTES &nbsp;&nbsp; El Heraldo de México",
+        "ru": "Captan aterrador OVNI triangular acercándose a un avión en pleno vuelo | IMÁGENES FUERTES &nbsp;&nbsp; El Heraldo de México",
+        "zh": "Captan aterrador OVNI triangular acercándose a un avión en pleno vuelo | IMÁGENES FUERTES &nbsp;&nbsp; El Heraldo de México",
+        "ar": "Captan aterrador OVNI triangular acercándose a un avión en pleno vuelo | IMÁGENES FUERTES &nbsp;&nbsp; El Heraldo de México"
       },
       "links": [
         {
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNai1xUmg0Q0dmVHlsZXpDTzVCdFMwZGJ2ZkNkOGx0NGYzU3p6ZUpfV1dRdGRYRU5FUHFUWjJQMXhOSGYzUVpaSnlEOVdTekhCNDFieXo1d1RoVXRoSWNYWkVVbzU3eDFNWF9VSHVYVFoyOE8xaHd0elhfZC03M292N25PLW5TSnlzSy03OXRqV21sTDB6U3NBQk1EeDduOWhEb0VaSXZzWFYxMkN3Rk9pbDdKYjJUaDhvUzA4bjMwdDdWcVZ5OW5nLWVuZC1LUlJRdTV4bm43OA?oc=5",
-          "title": "San Angelo looks up and asks: What are those lights?",
-          "source": "Google News"
+          "source": "Google News ES",
+          "title": "Captan aterrador OVNI triangular acercándose a un avión en pleno vuelo | IMÁGENES FUERTES",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdlJ1LS1EZFNMc19QcHZiYWNfaGRuU09ZUmlzd3hLZm5LZGtrZ3VkcjdBUzhEajU2QTB5QWJLYzJ4Tm9kUUhUMTNfTXNnTndpb2tuRmFLNkJNeVVNRVZWa1M0R1BiZXdYaWcxX3BiVTVRVHNLal9JRFh1czNSRHZLdjV3UDJvZXZRYzFqVmJRdDJmY2tId1BYazFIZFFXOHFabWR0NTZCbEZsNlVxb2xKREVxRUN4TmcyTTdRN2xnTXg4SWhPR2ZDd0pTVmhKV1c1Q2FMeVNxbE05ZERrTmRzX3Vva1l1RDQ?oc=5"
         }
       ],
       "checks": {
@@ -1166,7 +1617,8 @@
         "sat": "NONE",
         "weather": "CLEAR"
       },
-      "aiVerified": true
+      "notes": [],
+      "aiVerified": false
     },
     {
       "id": "GNEWS-gp6g-35",
