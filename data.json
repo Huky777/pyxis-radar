@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-15T13:22:02.760Z",
+  "updatedAt": "2026-12-15T13:55:17.839Z",
   "aiVerifier": {
     "enabled": true,
-    "model": "gemini-3.1-flash-lite"
+    "model": "gemini-3.6-flash"
   },
   "sources": {
     "gdelt": {
@@ -11,11 +11,11 @@
     },
     "gnews": {
       "ok": true,
-      "count": 83
+      "count": 84
     },
     "reddit": {
       "ok": true,
-      "count": 39
+      "count": 45
     },
     "bluesky": {
       "ok": true,
@@ -27,6 +27,13 @@
     }
   },
   "rejectedCache": {
+    "dc8fa787e221": 1797342899054,
+    "1159b957e328": 1797342899054,
+    "8a0022ca66d3": 1797342899054,
+    "f3535ad9080b": 1797342899054,
+    "1738ac8c20ef": 1797342899054,
+    "e7814cc151f7": 1797342899054,
+    "cccad96bf179": 1797342899054,
     "7f63bc5261f5": 1797340861257,
     "30498fac0474": 1797340861257,
     "cff287f98b96": 1797340861257,
@@ -153,6 +160,55 @@
         "sat": "NONE",
         "weather": "CLEAR"
       },
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-KF66-74N",
+      "date": "2026-12-15T08:05:51.000Z",
+      "firstSeen": "2026-12-15T08:05:51.000Z",
+      "lastSeen": "2026-12-15T08:05:51.000Z",
+      "lat": 53.7594,
+      "lng": -8.2439,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS US",
+      "location": "County Roscommon, Ireland",
+      "title": {
+        "en": "UFO Mystery Featured in County Roscommon",
+        "it": "Mistero UFO nella Contea di Roscommon",
+        "es": "Misterio OVNI en el Condado de Roscommon",
+        "pt": "Mistério UAP no Condado de Roscommon",
+        "fr": "Mystère OVNI dans le comté de Roscommon",
+        "ru": "Загадочный НЛО в графстве Роскоммон",
+        "zh": "爱尔兰罗斯康芒郡出现不明飞行物谜团",
+        "ar": "لغز طباق طائرة مجهولة في مقاطعة روسكومون"
+      },
+      "summary": {
+        "en": "Local reports detail an unresolved aerial anomaly sighting in County Roscommon, Ireland, highlighted in a new regional television coverage.",
+        "it": "Rapporti locali descrivono l'avvistamento di un'anomalia aerea non risolta nella Contea di Roscommon, in Irlanda.",
+        "es": "Informes locales detallan el avistamiento de una anomalía aérea sin resolver en el condado de Roscommon, Irlanda.",
+        "pt": "Relatórios locais detalham o avistamento de uma anomalia aérea não resolvida no Condado de Roscommon, Irlanda.",
+        "fr": "Des rapports locaux détaillent l'observation d'une anomalie aérienne non résolue dans le comté de Roscommon, en Irlande.",
+        "ru": "Местные сообщения описывают нераскрытое наблюдение аномального явления в небе над графством Роскоммон, Ирландия.",
+        "zh": "爱尔兰罗斯康芒郡报告了一起未解的空中异常现象目击事件。",
+        "ar": "تفصل التقارير المحلية مشاهدة ظاهرة جوية غريبة غير مفسرة في مقاطعة روسكومون، أيرلندا."
+      },
+      "links": [
+        {
+          "source": "Google News US",
+          "title": "UFO mystery in County Roscommon to feature in new RTÉ programme this week",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSUpQTXRUQXE1aUJpVW1BMllqak51dEh4Um9fUG1TQ1NzNnF3OGdFUEJzVGhxRTRKZlhMbHRQT1Eyd2ZoTFY2dldRUW5HSnhES0FWNmdNR3lQSEFuQmF1elA2ZmtfdGdMRGZJNzRzMG1DMXRRWkNjcFh0b3BwZnRqejhuZ0hlZ0xRd2xrdS16U2VIcHY0OVJDc240cUZlYnNuZElST2ViTklmRjA2d2xXRkVBZXQ2c2piRThoNTRmSnFWdDlxcDl4am1neVRNUQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
       "aiVerified": true
     },
     {
@@ -322,16 +378,16 @@
     },
     {
       "id": "RDT-1yk6yac",
-      "date": "2026-12-13T22:24:26.000Z",
+      "date": "2026-12-14T09:28:50.000Z",
       "firstSeen": "2026-12-13T22:24:26.000Z",
-      "lastSeen": "2026-12-13T22:24:26.000Z",
+      "lastSeen": "2026-12-14T09:28:50.000Z",
       "lat": 12.8797,
       "lng": 121.774,
       "region": "APAC",
       "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "Reddit r/UFOs",
+      "state": 2,
+      "sources": 2,
+      "channels": "Reddit r/UFOs, REDDIT r/UFOB",
       "location": "Philippines",
       "title": {
         "it": "Avvistamento di luci triangolari nelle Filippine",
@@ -358,6 +414,11 @@
           "url": "https://www.reddit.com/r/UFOs/comments/1yk6yac/saw_three_huge_triangular_lights_moving_together/",
           "title": "Reddit r/UFOs Report",
           "source": "Reddit"
+        },
+        {
+          "source": "Reddit r/UFOB",
+          "title": "Three unusual lights in a triangular formation",
+          "url": "https://www.reddit.com/r/UFOB/comments/1ykiuxp/three_unusual_lights_in_a_triangular_formation/"
         }
       ],
       "checks": {
@@ -420,6 +481,60 @@
         "sat": "NONE",
         "weather": "CLEAR"
       },
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-7P06-XQS",
+      "date": "2026-12-13T17:51:05.000Z",
+      "firstSeen": "2026-12-13T03:03:46.000Z",
+      "lastSeen": "2026-12-13T17:51:05.000Z",
+      "lat": 33.5902,
+      "lng": 130.4017,
+      "region": "APAC",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "GOOGLE NEWS JP",
+      "location": "Fukuoka, Japan",
+      "title": {
+        "en": "Numerous Mysterious Lights Reported in Night Sky Over Fukuoka",
+        "it": "Numerose luci misteriose avvistate nel cielo notturno di Fukuoka",
+        "es": "Reportan múltiples luces misteriosas en el cielo nocturno de Fukuoka",
+        "pt": "Múltiplas luzes misteriosas relatadas no céu noturno de Fukuoka",
+        "fr": "De nombreuses lumières mystérieuses observées dans le ciel nocturne de Fukuoka",
+        "ru": "Многочисленные таинственные огни замечены в ночном небе над Фукуокой",
+        "zh": "福冈夜空出现无数神秘光点引发关注",
+        "ar": "رصد أضواء غريبة متعددة في سماء مدينة فوكوكا ليلاً"
+      },
+      "summary": {
+        "en": "A local report details sightings of numerous mysterious lights floating in the night sky above Fukuoka City, Japan.",
+        "it": "Un rapporto locale descrive l'avvistamento di numerose luci misteriose fluttuanti nel cielo notturno sopra la città di Fukuoka, in Giappone.",
+        "es": "Un informe local detalla el avistamiento de múltiples luces misteriosas flotando en el cielo nocturno sobre la ciudad de Fukuoka, Japón.",
+        "pt": "Um relato local detalha avistamentos de inúmeras luzes misteriosas flutuando no céu noturno sobre a cidade de Fukuoka, no Japão.",
+        "fr": "Un article local rapporte l'observation de nombreuses lumières mystérieuses flottant dans le ciel nocturne au-dessus de la ville de Fukuoka, au Japon.",
+        "ru": "Местное издание сообщает о наблюдениях многочисленных таинственных огней, парящих в ночном небе над японским городом Фукуока.",
+        "zh": "日本福冈市夜空中被目击到有无数神秘光点悬浮和飞行，引发关注。",
+        "ar": "يتناول تقرير محلي تفاصيل مشاهدة أضواء غامضة عديدة تحلق في سماء مدينة فوكوكا باليابان خلال الليل."
+      },
+      "links": [
+        {
+          "source": "Google News JP",
+          "title": "画像10 / 14＞福岡の夜空に浮かぶ無数の光！未知との遭遇!!“UFOを呼べる男”に会いに行ってみた",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TekZwdW90SzJHbFEySGxWazZiTW1wRnFjUjdvU2JfNWh6cXpMcFQtdEtBTE9GaGVFekRhNTZfWUF6Z1lkTmhXV3MzcXluZUlMZC16dWdhZG91NnVMR2hscTNEUXhKM3NCZFhmYWplTGVlb096bWJqNUNxVEg?oc=5"
+        },
+        {
+          "source": "Google News JP",
+          "title": "＜画像5 / 14＞福岡の夜空に浮かぶ無数の光！未知との遭遇!!“UFOを呼べる男”に会いに行ってみた",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XTldQclBZRzRoV1J3VElHNXVscWkwMlNfSy1wTm9sUm9CRm9kLWRHRktMVXQ2azZCMGh1MnlGQ3VyR2hZeURCZXJvVDlHZTRuZ1VKb0lXTHV4UVJxVkhRU0RoWU1KdE81R3VrVlp5LXJJTThPa3VLREdUVQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
       "aiVerified": true
     },
     {
@@ -768,55 +883,6 @@
         "weather": "CLEAR"
       },
       "isWitness": true,
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-7P06-XQS",
-      "date": "2026-12-13T03:03:46.000Z",
-      "firstSeen": "2026-12-13T03:03:46.000Z",
-      "lastSeen": "2026-12-13T03:03:46.000Z",
-      "lat": 33.5902,
-      "lng": 130.4017,
-      "region": "APAC",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "GOOGLE NEWS JP",
-      "location": "Fukuoka, Japan",
-      "title": {
-        "en": "Numerous Mysterious Lights Reported in Night Sky Over Fukuoka",
-        "it": "Numerose luci misteriose avvistate nel cielo notturno di Fukuoka",
-        "es": "Reportan múltiples luces misteriosas en el cielo nocturno de Fukuoka",
-        "pt": "Múltiplas luzes misteriosas relatadas no céu noturno de Fukuoka",
-        "fr": "De nombreuses lumières mystérieuses observées dans le ciel nocturne de Fukuoka",
-        "ru": "Многочисленные таинственные огни замечены в ночном небе над Фукуокой",
-        "zh": "福冈夜空出现无数神秘光点引发关注",
-        "ar": "رصد أضواء غريبة متعددة في سماء مدينة فوكوكا ليلاً"
-      },
-      "summary": {
-        "en": "A local report details sightings of numerous mysterious lights floating in the night sky above Fukuoka City, Japan.",
-        "it": "Un rapporto locale descrive l'avvistamento di numerose luci misteriose fluttuanti nel cielo notturno sopra la città di Fukuoka, in Giappone.",
-        "es": "Un informe local detalla el avistamiento de múltiples luces misteriosas flotando en el cielo nocturno sobre la ciudad de Fukuoka, Japón.",
-        "pt": "Um relato local detalha avistamentos de inúmeras luzes misteriosas flutuando no céu noturno sobre a cidade de Fukuoka, no Japão.",
-        "fr": "Un article local rapporte l'observation de nombreuses lumières mystérieuses flottant dans le ciel nocturne au-dessus de la ville de Fukuoka, au Japon.",
-        "ru": "Местное издание сообщает о наблюдениях многочисленных таинственных огней, парящих в ночном небе над японским городом Фукуока.",
-        "zh": "日本福冈市夜空中被目击到有无数神秘光点悬浮和飞行，引发关注。",
-        "ar": "يتناول تقرير محلي تفاصيل مشاهدة أضواء غامضة عديدة تحلق في سماء مدينة فوكوكا باليابان خلال الليل."
-      },
-      "links": [
-        {
-          "source": "Google News JP",
-          "title": "画像10 / 14＞福岡の夜空に浮かぶ無数の光！未知との遭遇!!“UFOを呼べる男”に会いに行ってみた",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TekZwdW90SzJHbFEySGxWazZiTW1wRnFjUjdvU2JfNWh6cXpMcFQtdEtBTE9GaGVFekRhNTZfWUF6Z1lkTmhXV3MzcXluZUlMZC16dWdhZG91NnVMR2hscTNEUXhKM3NCZFhmYWplTGVlb096bWJqNUNxVEg?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
       "aiVerified": true
     },
     {
