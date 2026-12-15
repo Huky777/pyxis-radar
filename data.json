@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-15T13:55:17.839Z",
+  "updatedAt": "2026-12-15T14:35:02.259Z",
   "aiVerifier": {
     "enabled": true,
-    "model": "gemini-3.6-flash"
+    "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
@@ -11,22 +11,29 @@
     },
     "gnews": {
       "ok": true,
-      "count": 84
+      "count": 26
     },
     "reddit": {
       "ok": true,
-      "count": 45
+      "count": 49
     },
     "bluesky": {
       "ok": true,
-      "count": 27
+      "count": 34
     },
     "mastodon": {
       "ok": true,
-      "count": 38
+      "count": 39
     }
   },
   "rejectedCache": {
+    "220b0d62b69e": 1797345291639,
+    "a52c275eaced": 1797345291639,
+    "7ec8f34da19a": 1797345291639,
+    "ac2af8c2b691": 1797345291639,
+    "997b5eeadb1e": 1797345291639,
+    "685b1976a772": 1797345291639,
+    "bf173dd7115a": 1797345291639,
     "dc8fa787e221": 1797342899054,
     "1159b957e328": 1797342899054,
     "8a0022ca66d3": 1797342899054,
@@ -50,6 +57,104 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-29132CEE",
+      "date": "2026-12-15T13:25:51.893Z",
+      "firstSeen": "2026-12-15T13:25:51.893Z",
+      "lastSeen": "2026-12-15T13:25:51.893Z",
+      "lat": 4.5709,
+      "lng": -74.2973,
+      "region": "SA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Colombia",
+      "title": {
+        "en": "UAP Sighting with Glowing Bottom in Colombia",
+        "it": "Avvistamento UAP con fondo luminoso in Colombia",
+        "es": "Avistamiento de UAP con fondo brillante en Colombia",
+        "pt": "Avistamento de UAP com fundo brilhante na Colômbia",
+        "fr": "Observation d'un UAP avec un fond lumineux en Colombie",
+        "ru": "Наблюдение НАЯ со светящимся дном в Колумбии",
+        "zh": "哥伦比亚出现带有发光底部的UAP目击事件",
+        "ar": "مشاهدة ظاهرة جوية غير محددة ذات قاعدة متوهجة في كولومبيا"
+      },
+      "summary": {
+        "en": "A family in Colombia filmed an unidentified aerial object characterized by a glowing underside.",
+        "it": "Una famiglia in Colombia ha filmato un oggetto aereo non identificato caratterizzato da una parte inferiore luminosa.",
+        "es": "Una familia en Colombia filmó un objeto aéreo no identificado caracterizado por una parte inferior brillante.",
+        "pt": "Uma família na Colômbia filmou um objeto aéreo não identificado caracterizado por uma parte inferior brilhante.",
+        "fr": "Une famille en Colombie a filmé un objet aérien non identifié caractérisé par une face inférieure lumineuse.",
+        "ru": "Семья в Колумбии сняла на видео неопознанный воздушный объект, отличающийся светящейся нижней частью.",
+        "zh": "哥伦比亚的一个家庭拍摄到了一个以底部发光为特征的未识别空中物体。",
+        "ar": "قامت عائلة في كولومبيا بتصوير جسم جوي غير محدد يتميز بجانب سفلي متوهج."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "Family Films UFO with 'GLOWING BOTTOM' in Colombia! #UFO #UAP #OVNI #ColombiaUFO www.youtube.com/watch?v=TK...",
+          "url": "https://bsky.app/profile/did:plc:zfwaia2acjz2m4tttvcwku6a/post/3n4pkgig6l224"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-F0F670F6",
+      "date": "2026-12-15T13:25:03.182Z",
+      "firstSeen": "2026-12-15T13:25:03.182Z",
+      "lastSeen": "2026-12-15T13:25:03.182Z",
+      "lat": -35.6751,
+      "lng": -71.543,
+      "region": "SA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Chile",
+      "title": {
+        "en": "UAP Sighting with Green Lights in Chile",
+        "it": "Avvistamento UAP con luci verdi in Cile",
+        "es": "Avistamiento de UAP con luces verdes en Chile",
+        "pt": "Avistamento de UAP com luzes verdes no Chile",
+        "fr": "Observation d'un UAP avec des lumières vertes au Chili",
+        "ru": "Наблюдение НАЯ с зелеными огнями в Чили",
+        "zh": "智利出现带有绿光的UAP目击事件",
+        "ar": "مشاهدة ظاهرة جوية غير محددة بأضواء خضراء في تشيلي"
+      },
+      "summary": {
+        "en": "Witnesses in Chile reported an unidentified aerial phenomenon featuring green lights arranged in a straight line.",
+        "it": "Testimoni in Cile hanno segnalato un fenomeno aereo non identificato caratterizzato da luci verdi disposte in linea retta.",
+        "es": "Testigos en Chile informaron de un fenómeno aéreo no identificado con luces verdes dispuestas en línea recta.",
+        "pt": "Testemunhas no Chile relataram um fenômeno aéreo não identificado com luzes verdes dispostas em linha reta.",
+        "fr": "Des témoins au Chili ont signalé un phénomène aérien non identifié présentant des lumières vertes disposées en ligne droite.",
+        "ru": "Очевидцы в Чили сообщили о неопознанном воздушном явлении с зелеными огнями, расположенными в прямую линию.",
+        "zh": "智利目击者报告称，出现了一种带有排列成直线的绿光的未识别空中现象。",
+        "ar": "أبلغ شهود في تشيلي عن ظاهرة جوية غير محددة تتميز بأضواء خضراء مرتبة في خط مستقيم."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "Sighting in Chile of UFO with GREEN LIGHTS in a Straight Line! #UFO #UAP #OVNI #ChileUFO www.youtube.com/wa...",
+          "url": "https://bsky.app/profile/did:plc:zfwaia2acjz2m4tttvcwku6a/post/3n4pkezxnac24"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-7P05-57M",
       "date": "2026-12-15T13:18:26.000Z",
@@ -1420,6 +1525,55 @@
         "sat": "NONE",
         "weather": "CLEAR"
       },
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-1E457F70",
+      "date": "2026-12-09T12:18:59.000Z",
+      "firstSeen": "2026-12-09T12:18:59.000Z",
+      "lastSeen": "2026-12-09T12:18:59.000Z",
+      "lat": 39.0392,
+      "lng": 127.446,
+      "region": "APAC",
+      "domain": "sea",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS PT",
+      "location": "East Coast, North Korea",
+      "title": {
+        "en": "Unidentified Object Launched off North Korean Coast",
+        "it": "Oggetto non identificato lanciato al largo della costa nordcoreana",
+        "es": "Objeto no identificado lanzado frente a la costa de Corea del Norte",
+        "pt": "Objeto não identificado lançado ao largo da costa da Coreia do Norte",
+        "fr": "Objet non identifié lancé au large de la côte nord-coréenne",
+        "ru": "Неопознанный объект запущен у побережья Северной Кореи",
+        "zh": "朝鲜海岸附近发射不明物体",
+        "ar": "إطلاق جسم غير محدد قبالة ساحل كوريا الشمالية"
+      },
+      "summary": {
+        "en": "Reports indicate an unidentified object was launched into the sea off the east coast of North Korea.",
+        "it": "I rapporti indicano che un oggetto non identificato è stato lanciato in mare al largo della costa orientale della Corea del Nord.",
+        "es": "Los informes indican que un objeto no identificado fue lanzado al mar frente a la costa este de Corea del Norte.",
+        "pt": "Relatórios indicam que um objeto não identificado foi lançado ao mar ao largo da costa leste da Coreia do Norte.",
+        "fr": "Des rapports indiquent qu'un objet non identifié a été lancé en mer au large de la côte est de la Corée du Nord.",
+        "ru": "Сообщается, что неопознанный объект был запущен в море у восточного побережья Северной Кореи.",
+        "zh": "报告显示，朝鲜东海岸附近海域发射了一个不明物体。",
+        "ar": "تشير التقارير إلى إطلاق جسم غير محدد في البحر قبالة الساحل الشرقي لكوريا الشمالية."
+      },
+      "links": [
+        {
+          "source": "Google News PT",
+          "title": "A Coreia do Norte lançou inesperadamente um objeto não identificado no mar, ao largo da sua costa leste.",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTJfcGlwemJFWVViYVBueU1ZNFBfMmNRUzl5eXZNMmIxYlRpSzZseE9PRE1JdVZhRXE1MzZNT2gzNklSNWRqZ0t4OFVhLW02eXJEeXlqQTR1T0JJT2c0UmMwTmtqUHdBd3lpX1h5RmxfaFFmX1ZnUzVTWVhqOFdVQTZaa3N6cUJpbl9JUlMtNVBsNzVucWdydlo5WQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "SECTOR WATCH",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
       "aiVerified": true
     },
     {
