@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-15T20:58:43.387Z",
+  "updatedAt": "2026-12-15T22:09:11.159Z",
   "aiVerifier": {
-    "enabled": true,
-    "model": "gemini-3.1-flash-lite"
+    "enabled": false,
+    "model": "rules"
   },
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 22
+      "count": 20
     },
     "gnews": {
       "ok": true,
-      "count": 24
+      "count": 22
     },
     "reddit": {
       "ok": true,
-      "count": 70
+      "count": 43
     },
     "bluesky": {
       "ok": true,
-      "count": 33
+      "count": 37
     },
     "mastodon": {
       "ok": true,
-      "count": 40
+      "count": 41
     }
   },
   "rejectedCache": {
