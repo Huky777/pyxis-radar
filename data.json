@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T09:51:00.324Z",
+  "updatedAt": "2026-12-15T11:29:39.321Z",
   "aiVerifier": {
     "enabled": false,
     "model": "rules"
@@ -15,11 +15,11 @@
     },
     "reddit": {
       "ok": true,
-      "count": 60
+      "count": 34
     },
     "bluesky": {
       "ok": true,
-      "count": 32
+      "count": 31
     },
     "mastodon": {
       "ok": true,
