@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:52:43.565Z",
+  "updatedAt": "2026-12-15T15:28:59.107Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -15,7 +15,7 @@
     },
     "reddit": {
       "ok": true,
-      "count": 44
+      "count": 56
     },
     "bluesky": {
       "ok": true,
@@ -23,10 +23,18 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 40
+      "count": 41
     }
   },
   "rejectedCache": {
+    "3a74529144f4": 1797348526902,
+    "b26919e44ccb": 1797348526902,
+    "5f7b51334dad": 1797348526902,
+    "8f7a34c039de": 1797348526902,
+    "abd9d40e9af9": 1797348526902,
+    "6d8840880c20": 1797348526902,
+    "5dacc2eeb702": 1797348526902,
+    "914454cace85": 1797348526902,
     "79134bde01e3": 1797346358309,
     "778b552806bb": 1797346358309,
     "7ed18258c551": 1797346358309,
@@ -741,6 +749,55 @@
           "source": "Google News JP",
           "title": "＜画像5 / 14＞福岡の夜空に浮かぶ無数の光！未知との遭遇!!“UFOを呼べる男”に会いに行ってみた",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XTldQclBZRzRoV1J3VElHNXVscWkwMlNfSy1wTm9sUm9CRm9kLWRHRktMVXQ2azZCMGh1MnlGQ3VyR2hZeURCZXJvVDlHZTRuZ1VKb0lXTHV4UVJxVkhRU0RoWU1KdE81R3VrVlp5LXJJTThPa3VLREdUVQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-AA989545",
+      "date": "2026-12-13T17:21:13.000Z",
+      "firstSeen": "2026-12-13T17:21:13.000Z",
+      "lastSeen": "2026-12-13T17:21:13.000Z",
+      "lat": 45.4215,
+      "lng": -75.6972,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "REDDIT r/Skydentify",
+      "location": "Ottawa, Ontario, Canada",
+      "title": {
+        "en": "Stationary Light Observed Over Ottawa, Canada",
+        "it": "Luce stazionaria osservata sopra Ottawa, Canada",
+        "es": "Luz estacionaria observada sobre Ottawa, Canadá",
+        "pt": "Luz estacionária observada sobre Ottawa, Canadá",
+        "fr": "Lumière stationnaire observée au-dessus d'Ottawa, Canada",
+        "ru": "Стационарный свет, замеченный над Оттавой, Канада",
+        "zh": "在加拿大渥太华上空观察到的静止光点",
+        "ar": "ضوء ثابت تمت ملاحظته فوق أوتاوا، كندا"
+      },
+      "summary": {
+        "en": "A witness in Ottawa reported a stationary light that fluctuated in brightness. The object appeared to be positioned behind clouds, with light reflecting off the cloud cover.",
+        "it": "Un testimone a Ottawa ha segnalato una luce stazionaria che variava in luminosità. L'oggetto sembrava posizionato dietro le nuvole, con la luce che si rifletteva sulla copertura nuvolosa.",
+        "es": "Un testigo en Ottawa informó sobre una luz estacionaria que fluctuaba en brillo. El objeto parecía estar posicionado detrás de las nubes, con luz reflejándose en la capa nubosa.",
+        "pt": "Uma testemunha em Ottawa relatou uma luz estacionária que flutuava em brilho. O objeto parecia estar posicionado atrás das nuvens, com a luz refletindo na cobertura de nuvens.",
+        "fr": "Un témoin à Ottawa a signalé une lumière stationnaire dont la luminosité fluctuait. L'objet semblait être positionné derrière les nuages, la lumière se reflétant sur la couverture nuageuse.",
+        "ru": "Свидетель в Оттаве сообщил о стационарном источнике света, яркость которого колебалась. Объект, по-видимому, находился за облаками, а свет отражался от облачного покрова.",
+        "zh": "渥太华的一名目击者报告称，发现一个亮度波动的静止光点。该物体似乎位于云层后方，光线在云层上产生反射。",
+        "ar": "أبلغ شاهد في أوتاوا عن ضوء ثابت تذبذب في سطوعه. بدا أن الجسم يقع خلف السحب، مع انعكاس الضوء على الغطاء السحابي."
+      },
+      "links": [
+        {
+          "source": "Reddit r/Skydentify",
+          "title": "Stationary light that gets brighter and darker in irregular pattern?",
+          "url": "https://www.reddit.com/r/Skydentify/comments/1yk03cy/stationary_light_that_gets_brighter_and_darker_in/"
         }
       ],
       "checks": {
