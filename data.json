@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-15T19:08:49.886Z",
+  "updatedAt": "2026-12-15T20:58:43.387Z",
   "aiVerifier": {
-    "enabled": false,
-    "model": "rules"
+    "enabled": true,
+    "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 22
     },
     "gnews": {
       "ok": true,
-      "count": 22
+      "count": 24
     },
     "reddit": {
       "ok": true,
-      "count": 43
+      "count": 70
     },
     "bluesky": {
       "ok": true,
-      "count": 30
+      "count": 33
     },
     "mastodon": {
       "ok": true,
@@ -27,6 +27,14 @@
     }
   },
   "rejectedCache": {
+    "fe87e1ec966c": 1797368318661,
+    "c9c980f4edf3": 1797368318661,
+    "4bebdf42bc15": 1797368318661,
+    "f782b1465020": 1797368318661,
+    "d69cc3162030": 1797368318661,
+    "0bdb1c48599c": 1797368318661,
+    "647c57b6d128": 1797368318661,
+    "c5d78b1e49a9": 1797368318661,
     "e04f039a6eb0": 1797354863432,
     "8f7e4f71e2d8": 1797354863432,
     "b918170cae2f": 1797354863432,
@@ -186,8 +194,8 @@
       "lng": 56.25,
       "region": "APAC",
       "domain": "sea",
-      "state": 1,
-      "sources": 1,
+      "state": 2,
+      "sources": 2,
       "channels": "GOOGLE NEWS PT",
       "location": "Strait of Hormuz",
       "title": {
@@ -215,6 +223,11 @@
           "source": "Google News PT",
           "title": "Navio do Catar é atingido por objeto não identificado no Estreito de Ormuz",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU0FkZkZVbHJ6R3RBempXR0N6ZjEzV3R2b0Q2VXlkdnF4anQ0UHhXeGc5bGotWUFYVlVIS256MzlOWXJvU2lmNWFUTV9VUVI5OUVIQjF5cHF6NDBzN2wxaXI2ZGZ6NmJTNzNpS2RaNXpBNlBOei16SWFMWk5aejVxNk82UmZQXzd6TF9zdi0zM0FlQW44aWlaS211X3Q2R2hzRmJxdkx0Qm90V3JrZ0RNdng2N3luSVpWQ3c?oc=5"
+        },
+        {
+          "source": "Google News PT",
+          "title": "Navio-tanque do Qatar atingido por objeto não identificado no estreito de Ormuz",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVERoY3VSQ3R0OVphSy14aklpQ0Y0WFpJanIySzVvTGFGWE91dTE4amFpNTF6Sk01S3poVS1ST2g3dWpiWkltMmlXdlpNWDQ1VHRodWQxY2dISDBOd3VKdDhUQ0docGpfbVJ0NXJtWDB0YXlpSnhydjRsRWNTUm5XSFZXNWpLakEwNXZHa09XYVk4bXVtYjd1MTF0NGhXVVpPN0JHeENaWWZ6TGRqejVpMw?oc=5"
         }
       ],
       "checks": {
