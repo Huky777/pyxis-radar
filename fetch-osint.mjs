@@ -337,21 +337,58 @@ function hashUrl(url) {
 }
 
 // ============================================================================
-// 1. GDELT 2.0 GEO / DOC API
+// 1. GDELT 2.0 GEO + DOC API FALLBACK (CON GESTIONE RATE-LIMIT 5s)
 // ============================================================================
+async function fetchGdeltJsonWithRetry(url) {
+  const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const res = await fetchWithTimeout(url, { accept: 'application/json' }, 12000);
+      const rawText = await res.text();
+      const isRateLimited =
+        res.status === 429 ||
+        /limit requests|too many requests|please limit/i.test(rawText);
+
+      if (isRateLimited && attempt === 0) {
+        // GDELT impone max 1 richiesta ogni 5 secondi per IP
+        await sleep(5500);
+        continue;
+      }
+
+      if (!res.ok) return null;
+      const trimmed = rawText.trim();
+      if (!trimmed.startsWith('{') && !trimmed.startsWith('[')) return null;
+      return JSON.parse(trimmed);
+    } catch (err) {
+      if (attempt === 0) await sleep(2000);
+    }
+  }
+  return null;
+}
+
+function parseGdeltCompactDate(seendate) {
+  const m = String(seendate || '').match(/^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z$/);
+  if (!m) return new Date();
+  const d = new Date(`${m[1]}-${m[2]}-${m[3]}T${m[4]}:${m[5]}:${m[6]}Z`);
+  return Number.isFinite(d.getTime()) ? d : new Date();
+}
+
 async function getGDELT() {
   const items = [];
+  const seenUrls = new Set();
   let ok = false;
+
+  // 1A. Tentativo primario: GDELT 2.0 GEO API (timespan in minuti: 10080 = 7 giorni)
   try {
-    const query = '("UFO sighting" OR "UAP sighting" OR "strange lights in the sky" OR "unidentified submerged object" OR "avvistamento UFO" OR "avistamiento OVNI")';
-    const url = `https://api.gdeltproject.org/api/v2/geo/geo?query=${encodeURIComponent(query)}&format=GeoJSON&timespan=7d&maxpoints=40`;
-    const res = await fetchWithTimeout(url, { accept: 'application/json' }, 12000);
-    if (res.ok) {
-      const json = await res.json();
-      const feats = Array.isArray(json?.features) ? json.features : [];
+    const geoQuery = '("UFO sighting" OR "UAP sighting" OR "strange lights" OR "unidentified submerged object" OR "avvistamento UFO" OR "avistamiento OVNI")';
+    const geoUrl = `https://api.gdeltproject.org/api/v2/geo/geo?query=${encodeURIComponent(geoQuery)}&format=GeoJSON&timespan=10080&maxpoints=35`;
+    const json = await fetchGdeltJsonWithRetry(geoUrl);
+
+    if (json && Array.isArray(json.features)) {
       ok = true;
-      for (let i = 0; i < feats.length; i++) {
-        const f = feats[i];
+      for (let i = 0; i < json.features.length; i++) {
+        const f = json.features[i];
         const coords = f?.geometry?.coordinates;
         if (!Array.isArray(coords) || coords.length < 2) continue;
         const lng = Number(coords[0]);
@@ -362,8 +399,9 @@ async function getGDELT() {
         const linkMatch = htmlProp.match(/href=["']([^"']+)["'][^>]*>([^<]+)</i);
         const linkUrl = linkMatch ? decodeXmlEntities(linkMatch[1]) : '';
         const rawTitle = cleanHeadline(linkMatch ? decodeXmlEntities(linkMatch[2]) : String(f?.properties?.name || ''));
-        if (!linkUrl || !rawTitle || NOISE_REGEX.test(rawTitle)) continue;
+        if (!linkUrl || seenUrls.has(linkUrl) || !rawTitle || NOISE_REGEX.test(rawTitle)) continue;
 
+        seenUrls.add(linkUrl);
         const locLabel = decodeXmlEntities(f?.properties?.name || '');
         const sig = classify(`${rawTitle} ${locLabel}`);
         const nowIso = new Date().toISOString();
@@ -388,8 +426,57 @@ async function getGDELT() {
       }
     }
   } catch (err) {
-    console.warn('[GDELT] Warning:', err.message);
+    console.warn('[GDELT GEO] Warning:', err.message);
   }
+
+  // 1B. Paracadute automatico: GDELT 2.0 DOC API (ArtList) se GEO è sovraccarico o vuoto
+  if (items.length === 0) {
+    try {
+      const docQuery = '("UFO sighting" OR "UAP sighting" OR "strange lights in the sky" OR "unidentified submerged object")';
+      const docUrl = `https://api.gdeltproject.org/api/v2/doc/doc?query=${encodeURIComponent(docQuery)}&mode=ArtList&format=json&maxrecords=25&timespan=7d&sort=DateDesc`;
+      const docJson = await fetchGdeltJsonWithRetry(docUrl);
+
+      if (docJson && Array.isArray(docJson.articles)) {
+        ok = true;
+        docJson.articles.forEach((art, idx) => {
+          const linkUrl = String(art?.url || '').trim();
+          const rawTitle = cleanHeadline(decodeXmlEntities(art?.title || ''));
+          if (!linkUrl || seenUrls.has(linkUrl) || !rawTitle || NOISE_REGEX.test(rawTitle)) return;
+
+          const dtObj = parseGdeltCompactDate(art?.seendate);
+          if (!isRecentEnough(dtObj, 10)) return;
+
+          seenUrls.add(linkUrl);
+          const geo = geoNLP(rawTitle);
+          const sig = classify(rawTitle);
+          const dt = dtObj.toISOString();
+
+          items.push({
+            id: `GDELT-DOC-${Date.now().toString(36).slice(-4)}-${idx + 1}`,
+            date: dt, firstSeen: dt, lastSeen: dt,
+            lat: geo ? geo.lat : 0,
+            lng: geo ? geo.lng : 0,
+            region: geo ? geo.region : 'NA',
+            domain: sig.domain,
+            state: sig.explained ? 0 : 1,
+            sources: 1,
+            channels: 'GDELT 2.0',
+            rawTitle,
+            rawSnippet: String(art?.sourcecountry || '').trim(),
+            location: geo ? geo.name : '',
+            isWitness: false,
+            langGroup: 'latin',
+            explained: sig.explained,
+            cause: sig.cause,
+            links: [{ source: 'GDELT 2.0', title: rawTitle, url: linkUrl }]
+          });
+        });
+      }
+    } catch (err) {
+      console.warn('[GDELT DOC] Warning:', err.message);
+    }
+  }
+
   return { ok, items };
 }
 
