@@ -8,10 +8,11 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 
 const DATA_FILE = path.resolve(process.cwd(), 'data.json');
 const GEMINI_API_KEY = (process.env.GEMINI_API_KEY || '').trim();
-const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-2.0-flash'];
+const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.0-flash'];
 
 const MS_PER_DAY = 24 * 60 * 60 * 1000;
 const RETENTION_DAYS = {
@@ -20,8 +21,10 @@ const RETENTION_DAYS = {
   0: 30   // Eventi Spiegati: 30 giorni
 };
 const MAX_STORED_EVENTS = 260;
-const MAX_CANDIDATES_PER_RUN = 28;
-const GEMINI_BATCH_SIZE = 7;
+const MAX_CANDIDATES_PER_RUN = 14; // 1 solo batch mirato per ora (<= 24 chiamate Gemini/giorno)
+const GEMINI_BATCH_SIZE = 14;
+const REJECTED_TTL_DAYS = 10;      // Memoria scorrevole link già scartati (non tocca i pin)
+const MAX_REJECTED_HASHES = 500;
 const CLUSTER_RADIUS_KM = 85;
 const CLUSTER_WINDOW_DAYS = 7;
 
@@ -286,6 +289,10 @@ function isRecentEnough(dateObj, maxDays = 14) {
 function makeMultilingualFallback(text) {
   const clean = String(text || '').trim();
   return { en: clean, it: clean, es: clean, pt: clean, fr: clean, ru: clean, zh: clean, ar: clean };
+}
+
+function hashUrl(url) {
+  return crypto.createHash('sha256').update(String(url || '').trim()).digest('hex').slice(0, 12);
 }
 
 // ============================================================================
@@ -941,9 +948,11 @@ function geoPriorityScore(item) {
   return score;
 }
 
-function interleaveFreshCandidates(listsBySource, knownUrls) {
+function interleaveFreshCandidates(listsBySource, knownUrls, rejectedHashes = new Set()) {
   // listsBySource: [0: reddit, 1: bluesky, 2: mastodon, 3: gdelt, 4: gnews]
-  const isFresh = item => Array.isArray(item.links) && item.links.some(lk => lk.url && !knownUrls.has(lk.url));
+  const isFresh = item =>
+    Array.isArray(item.links) &&
+    item.links.some(lk => lk.url && !knownUrls.has(lk.url) && !rejectedHashes.has(hashUrl(lk.url)));
   const sortQueue = list => list.filter(isFresh).sort((a, b) => geoPriorityScore(b) - geoPriorityScore(a));
 
   const gnewsAll = listsBySource[4] || [];
@@ -992,14 +1001,34 @@ function interleaveFreshCandidates(listsBySource, knownUrls) {
 // ============================================================================
 function loadExistingData() {
   try {
-    if (!fs.existsSync(DATA_FILE)) return [];
+    if (!fs.existsSync(DATA_FILE)) return { events: [], rejectedCache: {} };
     const raw = fs.readFileSync(DATA_FILE, 'utf8');
     const parsed = JSON.parse(raw);
-    return Array.isArray(parsed?.events) ? parsed.events : [];
+    const events = Array.isArray(parsed?.events) ? parsed.events : [];
+    const nowMs = Date.now();
+    const ttlMs = REJECTED_TTL_DAYS * MS_PER_DAY;
+    const rawCache = (parsed?.rejectedCache && typeof parsed.rejectedCache === 'object') ? parsed.rejectedCache : {};
+    const rejectedCache = {};
+    for (const [h, ts] of Object.entries(rawCache)) {
+      if (typeof ts === 'number' && Number.isFinite(ts) && (nowMs - ts) <= ttlMs) {
+        rejectedCache[h] = ts;
+      }
+    }
+    return { events, rejectedCache };
   } catch (err) {
     console.warn('[DATA] Could not parse existing data.json, starting fresh:', err.message);
-    return [];
+    return { events: [], rejectedCache: {} };
   }
+}
+
+function pruneRejectedCache(cacheObj) {
+  const nowMs = Date.now();
+  const ttlMs = REJECTED_TTL_DAYS * MS_PER_DAY;
+  const entries = Object.entries(cacheObj || {})
+    .filter(([, ts]) => typeof ts === 'number' && Number.isFinite(ts) && (nowMs - ts) <= ttlMs)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, MAX_REJECTED_HASHES);
+  return Object.fromEntries(entries);
 }
 
 function mergeAndClusterEvents(existingEvents, newEvents) {
@@ -1088,10 +1117,11 @@ function mergeAndClusterEvents(existingEvents, newEvents) {
 // ============================================================================
 async function run() {
   console.log('[PYXIS] Starting live OSINT fetch pipeline...');
-  const existingEvents = loadExistingData();
+  const { events: existingEvents, rejectedCache } = loadExistingData();
   const knownUrls = new Set();
   existingEvents.forEach(ev => (ev.links || []).forEach(lk => lk?.url && knownUrls.add(lk.url)));
-  console.log(`[PYXIS] Loaded ${existingEvents.length} existing events (${knownUrls.size} known URLs).`);
+  const rejectedHashes = new Set(Object.keys(rejectedCache));
+  console.log(`[PYXIS] Loaded ${existingEvents.length} existing events (${knownUrls.size} known URLs, ${rejectedHashes.size} cached rejected hashes).`);
 
   // Acquisizione parallela di tutte e 5 le fonti OSINT
   const [gdeltRes, gnewsRes, redditRes, bskyRes, mstdRes] = await Promise.all([
@@ -1104,10 +1134,11 @@ async function run() {
 
   console.log(`[PYXIS] Sources raw count -> GDELT:${gdeltRes.items.length} | GNEWS:${gnewsRes.items.length} | REDDIT:${redditRes.items.length} | BSKY:${bskyRes.items.length} | MASTODON:${mstdRes.items.length}`);
 
-  // Interleaving equilibrato (Testimoni + Latino + RU/Asia + Africa/MENA)
+  // Interleaving equilibrato (Testimoni + Latino + RU/Asia + Africa/MENA) escludendo link già accettati o scartati
   const freshCandidates = interleaveFreshCandidates(
     [redditRes.items, bskyRes.items, mstdRes.items, gdeltRes.items, gnewsRes.items],
-    knownUrls
+    knownUrls,
+    rejectedHashes
   ).slice(0, MAX_CANDIDATES_PER_RUN);
 
   console.log(`[PYXIS] Fresh candidates queued for verification: ${freshCandidates.length}`);
@@ -1115,6 +1146,7 @@ async function run() {
   let verifiedNew = [];
   let aiEnabled = false;
   let usedModel = 'rules';
+  const nowMs = Date.now();
 
   if (GEMINI_API_KEY && freshCandidates.length > 0) {
     for (let i = 0; i < freshCandidates.length; i += GEMINI_BATCH_SIZE) {
@@ -1123,10 +1155,24 @@ async function run() {
       if (model) {
         aiEnabled = true;
         usedModel = model;
+        verifiedNew.push(...verified);
+
+        // Memorizza gli hash dei soli link effettivamente scartati da Gemini (evita di riprocessarli per 10 giorni)
+        const keptUrls = new Set();
+        verified.forEach(ev => (ev.links || []).forEach(lk => lk?.url && keptUrls.add(lk.url)));
+        for (const cand of batch) {
+          const url = cand.links?.[0]?.url;
+          if (url && !keptUrls.has(url)) {
+            rejectedCache[hashUrl(url)] = nowMs;
+          }
+        }
+      } else {
+        // Fallback anti-blocco se Gemini è temporaneamente in quota 429/offline (non segna i link come scartati)
+        console.warn('[PYXIS] Gemini temporarily unavailable for batch — applying local gazetteer fallback.');
+        verifiedNew.push(...rulesFallbackVerify(batch));
       }
-      verifiedNew.push(...verified);
     }
-    console.log(`[PYXIS] Gemini AI (${usedModel}) verified & kept: ${verifiedNew.length}/${freshCandidates.length}`);
+    console.log(`[PYXIS] Verification (${aiEnabled ? usedModel : 'rules-fallback'}) kept: ${verifiedNew.length}/${freshCandidates.length}`);
   } else if (!GEMINI_API_KEY && freshCandidates.length > 0) {
     console.warn('[PYXIS] GEMINI_API_KEY not set — falling back to local gazetteer rules.');
     verifiedNew = rulesFallbackVerify(freshCandidates);
@@ -1136,6 +1182,7 @@ async function run() {
   }
 
   const finalEvents = mergeAndClusterEvents(existingEvents, verifiedNew);
+  const prunedRejectedCache = pruneRejectedCache(rejectedCache);
 
   const payload = {
     updatedAt: new Date().toISOString(),
@@ -1150,11 +1197,12 @@ async function run() {
       bluesky: { ok: bskyRes.ok, count: bskyRes.items.length },
       mastodon: { ok: mstdRes.ok, count: mstdRes.items.length }
     },
+    rejectedCache: prunedRejectedCache,
     events: finalEvents
   };
 
   fs.writeFileSync(DATA_FILE, JSON.stringify(payload, null, 2), 'utf8');
-  console.log(`[PYXIS] Saved data.json with ${finalEvents.length} total events.`);
+  console.log(`[PYXIS] Saved data.json with ${finalEvents.length} total events (${Object.keys(prunedRejectedCache).length} rejected hashes cached).`);
 }
 
 run().catch(err => {
