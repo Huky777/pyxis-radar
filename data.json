@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-15T13:17:24.439Z",
+  "updatedAt": "2026-12-15T13:22:02.760Z",
   "aiVerifier": {
     "enabled": true,
-    "model": "gemini-3.6-flash"
+    "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
@@ -11,11 +11,11 @@
     },
     "gnews": {
       "ok": true,
-      "count": 75
+      "count": 83
     },
     "reddit": {
       "ok": true,
-      "count": 35
+      "count": 39
     },
     "bluesky": {
       "ok": true,
@@ -27,6 +27,14 @@
     }
   },
   "rejectedCache": {
+    "7f63bc5261f5": 1797340861257,
+    "30498fac0474": 1797340861257,
+    "cff287f98b96": 1797340861257,
+    "f0624486aac1": 1797340861257,
+    "8ddc726f6568": 1797340861257,
+    "49e700f6c8d1": 1797340861257,
+    "68096a00f070": 1797340861257,
+    "529e7de60977": 1797340861257,
     "0642ba4094e1": 1797340586268,
     "879022f62173": 1797340586268,
     "f5e37cadbd31": 1797340586268,
@@ -35,6 +43,60 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-7P05-57M",
+      "date": "2026-12-15T13:18:26.000Z",
+      "firstSeen": "2026-12-09T13:42:33.000Z",
+      "lastSeen": "2026-12-15T13:18:26.000Z",
+      "lat": 19.3371,
+      "lng": -99.566,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "GOOGLE NEWS ES, REDDIT r/HighStrangeness",
+      "location": "Toluca, Mexico",
+      "title": {
+        "en": "Unidentified Flying Objects Filmed Near Toluca Airport",
+        "it": "Oggetti volanti non identificati filmati vicino all'Aeroporto di Toluca",
+        "es": "Captan supuestos OVNIs volando cerca del Aeropuerto de Toluca",
+        "pt": "Supostos OVNIs são filmados voando perto do Aeroporto de Toluca",
+        "fr": "Des OVNIs présumés filmés près de l'aéroport de Toluca",
+        "ru": "Предполагаемые НЛО сняты на видео недалеко от аэропорта Толука",
+        "zh": "托卢卡机场附近拍到疑似不明飞行物",
+        "ar": "تصوير أجسام طائرة مجهولة بالقرب من مطار تولوكا"
+      },
+      "summary": {
+        "en": "Witnesses recorded video showing mysterious unidentified aerial objects maneuvering near Toluca International Airport in Mexico.",
+        "it": "I testimoni hanno registrato video che mostrano misteriosi oggetti aerei non identificati in manovra vicino all'Aeroporto Internazionale di Toluca in Messico.",
+        "es": "Testigos grabaron video que muestra misteriosos objetos aéreos no identificados maniobrando cerca del Aeropuerto Internacional de Toluca en México.",
+        "pt": "Testemunhas gravaram vídeos mostrando misteriosos objetos aéreos não identificados manobrando perto do Aeroporto Internacional de Toluca, no México.",
+        "fr": "Des témoins ont filmé de mystérieux objets aériens non identifiés manœuvrant près de l'aéroport international de Toluca au Mexique.",
+        "ru": "Очевидцы сняли видео, на котором запечатлены таинственные неопознанные воздушные объекты, маневрирующие в районе международного аэропорта Толука в Мексике.",
+        "zh": "目击者拍摄的视频显示，墨西哥托卢卡国际机场附近有神秘的不明飞行物在飞行。",
+        "ar": "سجل شهود عيان مقطع فيديو يظهر أجساماً جوية غريبة ومجهولة التحلّق بالقرب من مطار تولوكا الدولي في المكسيك."
+      },
+      "links": [
+        {
+          "source": "Google News ES",
+          "title": "Captan supuestos OVNIS volando cerca del Aeropuerto de Toluca | VIDEO",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWNBXzl6S3hlZ0tfX1lZS01Ob0pQZkl4MDkzMXRSeElxcXh1N0E1ZEllb3hLS3BzNEg5TVNEV0l5SmhKaTZSMnpTaGE0RkFMa0QxUDd1S1NDMU4tNWZhTUU1YU12bHczcEhSZml5TDNxbDZYT09BR29NZTExekFGa3ptZmVmdEp2dExmSXFsS2tWT1VxT1ZHOXA4TWU5R21YbF9UYnkxQVRqcTVPcEItWEhJRVk2TkFpalVMSWcwMEdVUmIzQk4zeFhBcFk?oc=5"
+        },
+        {
+          "source": "Reddit r/HighStrangeness",
+          "title": "UFO mystery over Mexico: at least 15 glowing objects spotted near Toluca Airport in daylight, leaving witnesses searching for an explanation",
+          "url": "https://www.reddit.com/r/HighStrangeness/comments/1ylg43b/ufo_mystery_over_mexico_at_least_15_glowing/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "GNEWS-t2qi-3",
       "date": "2026-12-15T11:10:03.139Z",
@@ -369,9 +431,9 @@
       "lng": 5.2333,
       "region": "EU",
       "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "Bluesky Witness Feed",
+      "state": 2,
+      "sources": 2,
+      "channels": "Bluesky Witness Feed, REDDIT r/Skydentify",
       "location": "Zeist, Utrecht, Netherlands",
       "title": {
         "it": "Avvistamento di UFO a Zeist",
@@ -398,6 +460,11 @@
           "url": "https://bsky.app/profile/lightf1ow.com/post/3n4klor2aud26",
           "title": "Bluesky Public Report",
           "source": "Bluesky"
+        },
+        {
+          "source": "Reddit r/Skydentify",
+          "title": "Weird Light Over Utrecht",
+          "url": "https://www.reddit.com/r/Skydentify/comments/1yjok8k/weird_light_over_utrecht/"
         }
       ],
       "checks": {
@@ -1287,55 +1354,6 @@
         "sat": "NONE",
         "weather": "CLEAR"
       },
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-7P05-57M",
-      "date": "2026-12-09T13:42:33.000Z",
-      "firstSeen": "2026-12-09T13:42:33.000Z",
-      "lastSeen": "2026-12-09T13:42:33.000Z",
-      "lat": 19.3371,
-      "lng": -99.566,
-      "region": "NA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "GOOGLE NEWS ES",
-      "location": "Toluca, Mexico",
-      "title": {
-        "en": "Unidentified Flying Objects Filmed Near Toluca Airport",
-        "it": "Oggetti volanti non identificati filmati vicino all'Aeroporto di Toluca",
-        "es": "Captan supuestos OVNIs volando cerca del Aeropuerto de Toluca",
-        "pt": "Supostos OVNIs são filmados voando perto do Aeroporto de Toluca",
-        "fr": "Des OVNIs présumés filmés près de l'aéroport de Toluca",
-        "ru": "Предполагаемые НЛО сняты на видео недалеко от аэропорта Толука",
-        "zh": "托卢卡机场附近拍到疑似不明飞行物",
-        "ar": "تصوير أجسام طائرة مجهولة بالقرب من مطار تولوكا"
-      },
-      "summary": {
-        "en": "Witnesses recorded video showing mysterious unidentified aerial objects maneuvering near Toluca International Airport in Mexico.",
-        "it": "I testimoni hanno registrato video che mostrano misteriosi oggetti aerei non identificati in manovra vicino all'Aeroporto Internazionale di Toluca in Messico.",
-        "es": "Testigos grabaron video que muestra misteriosos objetos aéreos no identificados maniobrando cerca del Aeropuerto Internacional de Toluca en México.",
-        "pt": "Testemunhas gravaram vídeos mostrando misteriosos objetos aéreos não identificados manobrando perto do Aeroporto Internacional de Toluca, no México.",
-        "fr": "Des témoins ont filmé de mystérieux objets aériens non identifiés manœuvrant près de l'aéroport international de Toluca au Mexique.",
-        "ru": "Очевидцы сняли видео, на котором запечатлены таинственные неопознанные воздушные объекты, маневрирующие в районе международного аэропорта Толука в Мексике.",
-        "zh": "目击者拍摄的视频显示，墨西哥托卢卡国际机场附近有神秘的不明飞行物在飞行。",
-        "ar": "سجل شهود عيان مقطع فيديو يظهر أجساماً جوية غريبة ومجهولة التحلّق بالقرب من مطار تولوكا الدولي في المكسيك."
-      },
-      "links": [
-        {
-          "source": "Google News ES",
-          "title": "Captan supuestos OVNIS volando cerca del Aeropuerto de Toluca | VIDEO",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWNBXzl6S3hlZ0tfX1lZS01Ob0pQZkl4MDkzMXRSeElxcXh1N0E1ZEllb3hLS3BzNEg5TVNEV0l5SmhKaTZSMnpTaGE0RkFMa0QxUDd1S1NDMU4tNWZhTUU1YU12bHczcEhSZml5TDNxbDZYT09BR29NZTExekFGa3ptZmVmdEp2dExmSXFsS2tWT1VxT1ZHOXA4TWU5R21YbF9UYnkxQVRqcTVPcEItWEhJRVk2TkFpalVMSWcwMEdVUmIzQk4zeFhBcFk?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
       "aiVerified": true
     },
     {
