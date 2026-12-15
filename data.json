@@ -1,32 +1,39 @@
 {
-  "updatedAt": "2026-12-15T14:35:02.259Z",
+  "updatedAt": "2026-12-15T14:52:43.565Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 22
     },
     "gnews": {
       "ok": true,
-      "count": 26
+      "count": 25
     },
     "reddit": {
       "ok": true,
-      "count": 49
+      "count": 44
     },
     "bluesky": {
       "ok": true,
-      "count": 34
+      "count": 35
     },
     "mastodon": {
       "ok": true,
-      "count": 39
+      "count": 40
     }
   },
   "rejectedCache": {
+    "79134bde01e3": 1797346358309,
+    "778b552806bb": 1797346358309,
+    "7ed18258c551": 1797346358309,
+    "d1d7c8d9068e": 1797346358309,
+    "89a7025a031e": 1797346358309,
+    "c04e13606228": 1797346358309,
+    "0bde0b7fe8d7": 1797346358309,
     "220b0d62b69e": 1797345291639,
     "a52c275eaced": 1797345291639,
     "7ec8f34da19a": 1797345291639,
@@ -210,6 +217,109 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-D499DD3B",
+      "date": "2026-12-15T13:02:29.000Z",
+      "firstSeen": "2026-12-15T13:02:29.000Z",
+      "lastSeen": "2026-12-15T13:02:29.000Z",
+      "lat": 37.2089,
+      "lng": -93.2923,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GDELT 2.0",
+      "location": "Springfield, Missouri, USA",
+      "title": {
+        "en": "UFO Sighting Reported in Springfield, Missouri",
+        "it": "Avvistamento UFO segnalato a Springfield, Missouri",
+        "es": "Avistamiento de OVNI reportado en Springfield, Missouri",
+        "pt": "Avistamento de OVNI relatado em Springfield, Missouri",
+        "fr": "Observation d'OVNI signalée à Springfield, Missouri",
+        "ru": "Сообщение о наблюдении НЛО в Спрингфилде, Миссури",
+        "zh": "密苏里州斯普林菲尔德报告不明飞行物目击事件",
+        "ar": "تم الإبلاغ عن مشاهدة جسم غامض في سبرينغفيلد، ميسوري"
+      },
+      "summary": {
+        "en": "An eyewitness in Springfield, Missouri, reported observing an object that exhibited flight characteristics similar to a stealth bomber, though they believe it was not a conventional aircraft.",
+        "it": "Un testimone a Springfield, Missouri, ha riferito di aver osservato un oggetto con caratteristiche di volo simili a un bombardiere stealth, sebbene ritenga non fosse un velivolo convenzionale.",
+        "es": "Un testigo en Springfield, Missouri, informó haber observado un objeto con características de vuelo similares a un bombardero furtivo, aunque cree que no era una aeronave convencional.",
+        "pt": "Uma testemunha em Springfield, Missouri, relatou ter observado um objeto com características de voo semelhantes a um bombardeiro furtivo, embora acredite que não fosse uma aeronave convencional.",
+        "fr": "Un témoin à Springfield, dans le Missouri, a rapporté avoir observé un objet présentant des caractéristiques de vol similaires à un bombardier furtif, bien qu'il pense qu'il ne s'agissait pas d'un aéronef conventionnel.",
+        "ru": "Очевидец в Спрингфилде, штат Миссури, сообщил о наблюдении объекта, чьи летные характеристики напоминали бомбардировщик-невидимку, хотя он уверен, что это не был обычный самолет.",
+        "zh": "密苏里州斯普林菲尔德的一名目击者报告称，观察到一个飞行特征类似于隐形轰炸机的物体，尽管他们认为那不是常规飞机。",
+        "ar": "أبلغ شاهد عيان في سبرينغفيلد، ميسوري، عن رصد جسم أظهر خصائص طيران مشابهة لقاذفة شبح، على الرغم من اعتقاده بأنه لم يكن طائرة تقليدية."
+      },
+      "links": [
+        {
+          "source": "GDELT 2.0",
+          "title": "Missouri UFO Sighting Looked Just Like a Stealth Bomber",
+          "url": "https://ksisradio.com/ixp/463/p/springfield-missouri-stealth-ufo/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-KF66-74N",
+      "date": "2026-12-15T12:46:50.000Z",
+      "firstSeen": "2026-12-15T08:05:51.000Z",
+      "lastSeen": "2026-12-15T12:46:50.000Z",
+      "lat": 53.7594,
+      "lng": -8.2439,
+      "region": "EU",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "GOOGLE NEWS US, GDELT 2.0",
+      "location": "County Roscommon, Ireland",
+      "title": {
+        "en": "UFO Mystery Featured in County Roscommon",
+        "it": "Mistero UFO nella Contea di Roscommon",
+        "es": "Misterio OVNI en el Condado de Roscommon",
+        "pt": "Mistério UAP no Condado de Roscommon",
+        "fr": "Mystère OVNI dans le comté de Roscommon",
+        "ru": "Загадочный НЛО в графстве Роскоммон",
+        "zh": "爱尔兰罗斯康芒郡出现不明飞行物谜团",
+        "ar": "لغز طباق طائرة مجهولة في مقاطعة روسكومون"
+      },
+      "summary": {
+        "en": "Local reports detail an unresolved aerial anomaly sighting in County Roscommon, Ireland, highlighted in a new regional television coverage.",
+        "it": "Rapporti locali descrivono l'avvistamento di un'anomalia aerea non risolta nella Contea di Roscommon, in Irlanda.",
+        "es": "Informes locales detallan el avistamiento de una anomalía aérea sin resolver en el condado de Roscommon, Irlanda.",
+        "pt": "Relatórios locais detalham o avistamento de uma anomalia aérea não resolvida no Condado de Roscommon, Irlanda.",
+        "fr": "Des rapports locaux détaillent l'observation d'une anomalie aérienne non résolue dans le comté de Roscommon, en Irlande.",
+        "ru": "Местные сообщения описывают нераскрытое наблюдение аномального явления в небе над графством Роскоммон, Ирландия.",
+        "zh": "爱尔兰罗斯康芒郡报告了一起未解的空中异常现象目击事件。",
+        "ar": "تفصل التقارير المحلية مشاهدة ظاهرة جوية غريبة غير مفسرة في مقاطعة روسكومون، أيرلندا."
+      },
+      "links": [
+        {
+          "source": "Google News US",
+          "title": "UFO mystery in County Roscommon to feature in new RTÉ programme this week",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSUpQTXRUQXE1aUJpVW1BMllqak51dEh4Um9fUG1TQ1NzNnF3OGdFUEJzVGhxRTRKZlhMbHRQT1Eyd2ZoTFY2dldRUW5HSnhES0FWNmdNR3lQSEFuQmF1elA2ZmtfdGdMRGZJNzRzMG1DMXRRWkNjcFh0b3BwZnRqejhuZ0hlZ0xRd2xrdS16U2VIcHY0OVJDc240cUZlYnNuZElST2ViTklmRjA2d2xXRkVBZXQ2c2piRThoNTRmSnFWdDlxcDl4am1neVRNUQ?oc=5"
+        },
+        {
+          "source": "GDELT 2.0",
+          "title": "Astronomer attempts to predict when and where UFOs will appear above lake near Boyle",
+          "url": "https://www.westmeathexaminer.ie/2026/12/15/astronomer-attempts-to-predict-when-and-where-ufos-will-appear-above-lake-near-boyle/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "GNEWS-t2qi-3",
       "date": "2026-12-15T11:10:03.139Z",
       "firstSeen": "2026-12-09T17:54:55.000Z",
@@ -268,55 +378,6 @@
       "aiVerified": true
     },
     {
-      "id": "PYX-KF66-74N",
-      "date": "2026-12-15T08:05:51.000Z",
-      "firstSeen": "2026-12-15T08:05:51.000Z",
-      "lastSeen": "2026-12-15T08:05:51.000Z",
-      "lat": 53.7594,
-      "lng": -8.2439,
-      "region": "EU",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "GOOGLE NEWS US",
-      "location": "County Roscommon, Ireland",
-      "title": {
-        "en": "UFO Mystery Featured in County Roscommon",
-        "it": "Mistero UFO nella Contea di Roscommon",
-        "es": "Misterio OVNI en el Condado de Roscommon",
-        "pt": "Mistério UAP no Condado de Roscommon",
-        "fr": "Mystère OVNI dans le comté de Roscommon",
-        "ru": "Загадочный НЛО в графстве Роскоммон",
-        "zh": "爱尔兰罗斯康芒郡出现不明飞行物谜团",
-        "ar": "لغز طباق طائرة مجهولة في مقاطعة روسكومون"
-      },
-      "summary": {
-        "en": "Local reports detail an unresolved aerial anomaly sighting in County Roscommon, Ireland, highlighted in a new regional television coverage.",
-        "it": "Rapporti locali descrivono l'avvistamento di un'anomalia aerea non risolta nella Contea di Roscommon, in Irlanda.",
-        "es": "Informes locales detallan el avistamiento de una anomalía aérea sin resolver en el condado de Roscommon, Irlanda.",
-        "pt": "Relatórios locais detalham o avistamento de uma anomalia aérea não resolvida no Condado de Roscommon, Irlanda.",
-        "fr": "Des rapports locaux détaillent l'observation d'une anomalie aérienne non résolue dans le comté de Roscommon, en Irlande.",
-        "ru": "Местные сообщения описывают нераскрытое наблюдение аномального явления в небе над графством Роскоммон, Ирландия.",
-        "zh": "爱尔兰罗斯康芒郡报告了一起未解的空中异常现象目击事件。",
-        "ar": "تفصل التقارير المحلية مشاهدة ظاهرة جوية غريبة غير مفسرة في مقاطعة روسكومون، أيرلندا."
-      },
-      "links": [
-        {
-          "source": "Google News US",
-          "title": "UFO mystery in County Roscommon to feature in new RTÉ programme this week",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSUpQTXRUQXE1aUJpVW1BMllqak51dEh4Um9fUG1TQ1NzNnF3OGdFUEJzVGhxRTRKZlhMbHRQT1Eyd2ZoTFY2dldRUW5HSnhES0FWNmdNR3lQSEFuQmF1elA2ZmtfdGdMRGZJNzRzMG1DMXRRWkNjcFh0b3BwZnRqejhuZ0hlZ0xRd2xrdS16U2VIcHY0OVJDc240cUZlYnNuZElST2ViTklmRjA2d2xXRkVBZXQ2c2piRThoNTRmSnFWdDlxcDl4am1neVRNUQ?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
       "id": "PYX-7P06-DOB",
       "date": "2026-12-15T02:24:15.000Z",
       "firstSeen": "2026-12-15T02:24:15.000Z",
@@ -354,6 +415,55 @@
           "source": "Reddit r/Skydentify",
           "title": "Weird Sighting In NC 11/24",
           "url": "https://www.reddit.com/r/Skydentify/comments/1yl53pk/weird_sighting_in_nc_1124/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-655748EE",
+      "date": "2026-12-14T20:19:39.000Z",
+      "firstSeen": "2026-12-14T20:19:39.000Z",
+      "lastSeen": "2026-12-14T20:19:39.000Z",
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "REDDIT r/Skydentify",
+      "location": "London, United Kingdom",
+      "title": {
+        "en": "Unidentified Aerial Object Reported Over London",
+        "it": "Oggetto aereo non identificato segnalato sopra Londra",
+        "es": "Objeto aéreo no identificado reportado sobre Londres",
+        "pt": "Objeto aéreo não identificado relatado sobre Londres",
+        "fr": "Objet aérien non identifié signalé au-dessus de Londres",
+        "ru": "Неопознанный воздушный объект замечен над Лондоном",
+        "zh": "伦敦上空报告不明飞行物体",
+        "ar": "تم الإبلاغ عن جسم جوي مجهول الهوية فوق لندن"
+      },
+      "summary": {
+        "en": "A witness reported observing an unidentified object in the sky while traveling on the Westway elevated road in London.",
+        "it": "Un testimone ha riferito di aver osservato un oggetto non identificato nel cielo mentre viaggiava sulla strada sopraelevata Westway a Londra.",
+        "es": "Un testigo informó haber observado un objeto no identificado en el cielo mientras viajaba por la carretera elevada Westway en Londres.",
+        "pt": "Uma testemunha relatou ter observado um objeto não identificado no céu enquanto viajava na estrada elevada Westway em Londres.",
+        "fr": "Un témoin a rapporté avoir observé un objet non identifié dans le ciel alors qu'il circulait sur la route surélevée Westway à Londres.",
+        "ru": "Очевидец сообщил о наблюдении неопознанного объекта в небе во время движения по эстакаде Уэствуэй в Лондоне.",
+        "zh": "一名目击者报告称，在伦敦韦斯特韦高架公路上行驶时，观察到天空中有一个不明物体。",
+        "ar": "أبلغ شاهد عن رصد جسم مجهول الهوية في السماء أثناء سفره على طريق ويستواي المرتفع في لندن."
+      },
+      "links": [
+        {
+          "source": "Reddit r/Skydentify",
+          "title": "I’m in London, on the elevated westway on the left- WHAT IS THIS IN THE SKY",
+          "url": "https://www.reddit.com/r/Skydentify/comments/1ykx28u/im_in_london_on_the_elevated_westway_on_the_left/"
         }
       ],
       "checks": {
