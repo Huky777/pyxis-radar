@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T15:28:59.107Z",
+  "updatedAt": "2026-12-15T17:14:30.188Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 22
+      "count": 23
     },
     "gnews": {
       "ok": true,
-      "count": 25
+      "count": 20
     },
     "reddit": {
       "ok": true,
@@ -19,14 +19,21 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 35
+      "count": 30
     },
     "mastodon": {
       "ok": true,
-      "count": 41
+      "count": 40
     }
   },
   "rejectedCache": {
+    "e04f039a6eb0": 1797354863432,
+    "8f7e4f71e2d8": 1797354863432,
+    "b918170cae2f": 1797354863432,
+    "8136b41d4af4": 1797354863432,
+    "da244e2e1c5a": 1797354863432,
+    "118bff711c26": 1797354863432,
+    "547c3e8bef69": 1797354863432,
     "3a74529144f4": 1797348526902,
     "b26919e44ccb": 1797348526902,
     "5f7b51334dad": 1797348526902,
@@ -164,6 +171,55 @@
       "checks": {
         "adsb": "PENDING",
         "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-C5802279",
+      "date": "2026-12-15T13:24:17.000Z",
+      "firstSeen": "2026-12-15T13:24:17.000Z",
+      "lastSeen": "2026-12-15T13:24:17.000Z",
+      "lat": 26.5667,
+      "lng": 56.25,
+      "region": "APAC",
+      "domain": "sea",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS PT",
+      "location": "Strait of Hormuz",
+      "title": {
+        "en": "Qatari Vessel Struck by Unidentified Object in Strait of Hormuz",
+        "it": "Nave del Qatar colpita da un oggetto non identificato nello Stretto di Hormuz",
+        "es": "Buque catarí golpeado por un objeto no identificado en el Estrecho de Ormuz",
+        "pt": "Navio do Catar atingido por objeto não identificado no Estreito de Ormuz",
+        "fr": "Un navire qatari heurté par un objet non identifié dans le détroit d'Ormuz",
+        "ru": "Катарское судно столкнулось с неопознанным объектом в Ормузском проливе",
+        "zh": "卡塔尔船只在霍尔木兹海峡被不明物体撞击",
+        "ar": "سفينة قطرية تتعرض للاصطدام بجسم مجهول في مضيق هرمز"
+      },
+      "summary": {
+        "en": "Reports indicate a Qatari vessel was struck by an unidentified object while navigating the Strait of Hormuz.",
+        "it": "I rapporti indicano che una nave del Qatar è stata colpita da un oggetto non identificato mentre navigava nello Stretto di Hormuz.",
+        "es": "Los informes indican que un buque catarí fue golpeado por un objeto no identificado mientras navegaba por el Estrecho de Ormuz.",
+        "pt": "Relatórios indicam que um navio do Catar foi atingido por um objeto não identificado enquanto navegava no Estreito de Ormuz.",
+        "fr": "Des rapports indiquent qu'un navire qatari a été heurté par un objet non identifié alors qu'il naviguait dans le détroit d'Ormuz.",
+        "ru": "По сообщениям, катарское судно столкнулось с неопознанным объектом во время прохождения через Ормузский пролив.",
+        "zh": "据报道，一艘卡塔尔船只在通过霍尔木兹海峡时被不明物体撞击。",
+        "ar": "تشير التقارير إلى أن سفينة قطرية تعرضت للاصطدام بجسم مجهول أثناء عبورها مضيق هرمز."
+      },
+      "links": [
+        {
+          "source": "Google News PT",
+          "title": "Navio do Catar é atingido por objeto não identificado no Estreito de Ormuz",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU0FkZkZVbHJ6R3RBempXR0N6ZjEzV3R2b0Q2VXlkdnF4anQ0UHhXeGc5bGotWUFYVlVIS256MzlOWXJvU2lmNWFUTV9VUVI5OUVIQjF5cHF6NDBzN2wxaXI2ZGZ6NmJTNzNpS2RaNXpBNlBOei16SWFMWk5aejVxNk82UmZQXzd6TF9zdi0zM0FlQW44aWlaS211X3Q2R2hzRmJxdkx0Qm90V3JrZ0RNdng2N3luSVpWQ3c?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "SECTOR WATCH",
         "sat": "NONE",
         "weather": "CLEAR"
       },
@@ -810,6 +866,60 @@
       "aiVerified": true
     },
     {
+      "id": "BSKY-3n4jcx5oa6k2h",
+      "date": "2026-12-13T17:16:02.000Z",
+      "firstSeen": "2026-12-13T01:56:02.681Z",
+      "lastSeen": "2026-12-13T17:16:02.000Z",
+      "lat": 43.6532,
+      "lng": -79.3832,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "Bluesky Witness Feed, REDDIT r/Skydentify",
+      "location": "Southern Ontario, Canada",
+      "title": {
+        "it": "Avvistamento notturno in Ontario",
+        "en": "Night Sighting in Southern Ontario",
+        "es": "Avistamiento nocturno en el sur de Ontario",
+        "pt": "Avistamento noturno no sul de Ontário",
+        "fr": "Observation nocturne dans le sud de l'Ontario",
+        "ru": "Ночное наблюдение на юге Онтарио",
+        "zh": "安大略省南部夜间目击事件",
+        "ar": "رصد ليلي في جنوب أونتاريو"
+      },
+      "summary": {
+        "it": "Un testimone oculare ha ripreso dal proprio giardino nel sud dell'Ontario un oggetto luminoso insolito che mostrava improvvisi aumenti di potenza.",
+        "en": "An eyewitness recorded an unusual luminous object showing a sudden burst of power from a backyard in Southern Ontario.",
+        "es": "Un testigo presencial grabó un objeto luminoso inusual que mostró un repentino aumento de potencia desde el patio trasero en el sur de Ontario.",
+        "pt": "Uma testemunha ocular gravou um objeto luminoso incomum exibindo um súbito aumento de potência de um quintal no sul de Ontário.",
+        "fr": "Un témoin oculaire a filmé un objet lumineux inhabituel affichant un regain de puissance soudain depuis un jardin dans le sud de l'Ontario.",
+        "ru": "Очевидец снял во дворе на юге Онтарио необычный светящийся объект, продемонстрировавший внезапную вспышку мощности.",
+        "zh": "目击者在安大略省南部的一个后院记录下一个异常的发光物体，该物体显示出突然的能量增强。",
+        "ar": "سجل شاهد عيان جسماً مضيئاً غير معتي يظهر زيادة مفاجئة في الطاقة من الفناء الخلفي في جنوب أونتاريو."
+      },
+      "links": [
+        {
+          "url": "https://bsky.app/profile/jiulioconsiglio.bsky.social/post/3n4jcx5oa6k2h",
+          "title": "Bluesky Public Report",
+          "source": "Bluesky"
+        },
+        {
+          "source": "Reddit r/Skydentify",
+          "title": "Stationary light that is getting brighter and darker in an irregular pattern?",
+          "url": "https://www.reddit.com/r/Skydentify/comments/1yjzyy1/stationary_light_that_is_getting_brighter_and/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "isWitness": true,
+      "aiVerified": true
+    },
+    {
       "id": "BSKY-3n4klor2aud26",
       "date": "2026-12-13T14:05:03.993Z",
       "firstSeen": "2026-12-13T14:05:03.993Z",
@@ -1146,55 +1256,6 @@
           "url": "https://www.reddit.com/r/UFOs/comments/1yjmjp9/glowing_white_crescentshaped_cloud_with_bright/",
           "title": "Reddit r/UFOs Report",
           "source": "Reddit"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "isWitness": true,
-      "aiVerified": true
-    },
-    {
-      "id": "BSKY-3n4jcx5oa6k2h",
-      "date": "2026-12-13T01:56:02.681Z",
-      "firstSeen": "2026-12-13T01:56:02.681Z",
-      "lastSeen": "2026-12-13T01:56:02.681Z",
-      "lat": 43.6532,
-      "lng": -79.3832,
-      "region": "NA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "Bluesky Witness Feed",
-      "location": "Southern Ontario, Canada",
-      "title": {
-        "it": "Avvistamento notturno in Ontario",
-        "en": "Night Sighting in Southern Ontario",
-        "es": "Avistamiento nocturno en el sur de Ontario",
-        "pt": "Avistamento noturno no sul de Ontário",
-        "fr": "Observation nocturne dans le sud de l'Ontario",
-        "ru": "Ночное наблюдение на юге Онтарио",
-        "zh": "安大略省南部夜间目击事件",
-        "ar": "رصد ليلي في جنوب أونتاريو"
-      },
-      "summary": {
-        "it": "Un testimone oculare ha ripreso dal proprio giardino nel sud dell'Ontario un oggetto luminoso insolito che mostrava improvvisi aumenti di potenza.",
-        "en": "An eyewitness recorded an unusual luminous object showing a sudden burst of power from a backyard in Southern Ontario.",
-        "es": "Un testigo presencial grabó un objeto luminoso inusual que mostró un repentino aumento de potencia desde el patio trasero en el sur de Ontario.",
-        "pt": "Uma testemunha ocular gravou um objeto luminoso incomum exibindo um súbito aumento de potência de um quintal no sul de Ontário.",
-        "fr": "Un témoin oculaire a filmé un objet lumineux inhabituel affichant un regain de puissance soudain depuis un jardin dans le sud de l'Ontario.",
-        "ru": "Очевидец снял во дворе на юге Онтарио необычный светящийся объект, продемонстрировавший внезапную вспышку мощности.",
-        "zh": "目击者在安大略省南部的一个后院记录下一个异常的发光物体，该物体显示出突然的能量增强。",
-        "ar": "سجل شاهد عيان جسماً مضيئاً غير معتي يظهر زيادة مفاجئة في الطاقة من الفناء الخلفي في جنوب أونتاريو."
-      },
-      "links": [
-        {
-          "url": "https://bsky.app/profile/jiulioconsiglio.bsky.social/post/3n4jcx5oa6k2h",
-          "title": "Bluesky Public Report",
-          "source": "Bluesky"
         }
       ],
       "checks": {
