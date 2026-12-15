@@ -12,7 +12,7 @@ import crypto from 'node:crypto';
 
 const DATA_FILE = path.resolve(process.cwd(), 'data.json');
 const GEMINI_API_KEY = (process.env.GEMINI_API_KEY || '').trim();
-const GEMINI_MODELS = ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.0-flash'];
+const GEMINI_MODELS = ['gemini-3.5-flash-lite', 'gemini-3.8-flash', 'gemini-3.6-flash', 'gemini-3.1-flash-lite'];
 
 const MS_PER_DAY = 24 * 60 * 60 * 1000;
 const RETENTION_DAYS = {
@@ -21,19 +21,19 @@ const RETENTION_DAYS = {
   0: 30   // Eventi Spiegati: 30 giorni
 };
 const MAX_STORED_EVENTS = 260;
-const MAX_CANDIDATES_PER_RUN = 14; // 1 solo batch mirato per ora (<= 24 chiamate Gemini/giorno)
-const GEMINI_BATCH_SIZE = 14;
+const MAX_CANDIDATES_PER_RUN = 10; // 1 solo batch mirato per ora (<= 24 chiamate Gemini/giorno)
+const GEMINI_BATCH_SIZE = 10;
 const REJECTED_TTL_DAYS = 10;      // Memoria scorrevole link già scartati (non tocca i pin)
 const MAX_REJECTED_HASHES = 500;
 const CLUSTER_RADIUS_KM = 85;
 const CLUSTER_WINDOW_DAYS = 7;
 
-const USER_AGENT = 'PYXIS-OSINT-Radar/2.5 (+https://pyxis-uap.netlify.app; non-commercial research)';
+const USER_AGENT = 'PYXIS-OSINT-Radar/3.0 (+https://pyxis-uap.netlify.app; non-commercial research)';
 
 // ============================================================================
 // FILTRO RUMORE MULTILINGUA (LATINO + RU + JP + ZH + KR + AR)
 // ============================================================================
-const NOISE_REGEX = /\b(congress|congresso|congreso|congrès|kongress|senate|senato|senado|hearing|subcommittee|bill|legislation|whistleblower|pentagon|pentagono|pentágono|pentagone|aaro|dod|department of defense|declassif\w*|declassificat\w*|desclasific\w*|ufo files|uap files|new files|batch of|19\d{2}|archive|archivio|archivo|arquivo|audio recording\w*|seti|james webb|extraterrestrial life|alien life|vita aliena|vida extraterrestre|podcast|netflix|documentary|documentario|documental|documentaire|dokumentation|movie|película|filme|trailer|box office|novel|comic|video game|merch|alienware|ufo catcher|meme|joke|airdrop|memecoin|crypto|giveaway)\b|\$ufo\b|(?:фильм|сериал|кино|видеоигр|бпла|всу|пво|映画|アニメ|ゲーム|ドラマ|电影|電影|游戏|遊戲|动漫|動漫|영화|애니|게임|فيلم|مسلسل|سينما|لعبة فيديو|وثائقي)/i;
+const NOISE_REGEX = /\b(congress|congresso|congreso|congrès|kongress|senate|senato|senado|hearing|subcommittee|bill|legislation|whistleblower|pentagon|pentagono|pentágono|pentagone|aaro|dod|department of defense|declassif\w*|declassificat\w*|desclasific\w*|ufo files|uap files|new files|batch of|19\d{2}|archive|archivio|archivo|arquivo|audio recording\w*|seti|james webb|extraterrestrial life|alien life|vita aliena|vida extraterrestre|podcast|netflix|documentary|documentario|documental|documentaire|dokumentation|movie|película|filme|trailer|box office|novel|comic|video game|merch|alienware|ufo catcher|meme|joke|airdrop|memecoin|crypto|giveaway)\b|\$ufo\b|(?:пентагон|рассекреч|архив|конгресс|сенат|фильм|сериал|кино|видеоигр|бпла|всу|пво|ペンタゴン|機密解除|公文書|映画|アニメ|ゲーム|ドラマ|五角大楼|五角大厦|解密|档案|檔案|国防部|國防部|电影|電影|游戏|遊戲|动漫|動漫|펜타곤|기밀해제|영화|애니|게임|بنتاغون|پنتاغون|رفع السرية|وثائق|أرشيف|فيلم|مسلسل|سينما|لعبة فيديو|وثائقي)/i;
 
 // ============================================================================
 // DATABASE GEOGRAFICO GLOBALE (GAZETTEER: CIELO & MARE / USO)
@@ -136,6 +136,7 @@ async function fetchWithTimeout(url, options = {}, timeoutMs = 11000) {
 function decodeXmlEntities(str) {
   return String(str || '')
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+    .replace(/&nbsp;|&#160;/gi, ' ')
     .replace(/&amp;/g, '&')
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
@@ -267,6 +268,46 @@ function hasConsistentCountryCoords(locName, lat, lng) {
 
   if (/\b(australia)\b/i.test(s)) {
     if (lat < -44.0 || lat > -10.0 || lng < 112.0 || lng > 154.5) return false;
+  }
+
+  if (/\b(china|cina)\b/i.test(s)) {
+    if (lat < 18.0 || lat > 53.6 || lng < 73.5 || lng > 135.2) return false;
+  }
+
+  if (/\b(russia)\b/i.test(s)) {
+    if (lat < 41.0 || lat > 82.0 || lng < 19.5 || lng > 180.0) return false;
+  }
+
+  if (/\b(south korea|korea|corea)\b/i.test(s)) {
+    if (lat < 33.0 || lat > 39.0 || lng < 124.5 || lng > 131.0) return false;
+  }
+
+  if (/\b(india)\b/i.test(s)) {
+    if (lat < 6.5 || lat > 36.0 || lng < 68.0 || lng > 97.5) return false;
+  }
+
+  if (/\b(south africa|sudafrica)\b/i.test(s)) {
+    if (lat < -35.0 || lat > -22.0 || lng < 16.3 || lng > 33.0) return false;
+  }
+
+  if (/\b(egypt|egitto)\b/i.test(s)) {
+    if (lat < 21.8 || lat > 31.8 || lng < 24.5 || lng > 36.9) return false;
+  }
+
+  if (/\b(canada)\b/i.test(s)) {
+    if (lat < 41.6 || lat > 83.2 || lng < -141.0 || lng > -52.5) return false;
+  }
+
+  if (/\b(mexico|méxico|messico)\b/i.test(s)) {
+    if (lat < 14.5 || lat > 32.8 || lng < -118.5 || lng > -86.6) return false;
+  }
+
+  if (/\b(argentina)\b/i.test(s)) {
+    if (lat < -55.2 || lat > -21.7 || lng < -73.6 || lng > -53.6) return false;
+  }
+
+  if (/\b(chile|cile)\b/i.test(s)) {
+    if (lat < -56.0 || lat > -17.4 || lng < -76.0 || lng > -66.4) return false;
   }
 
   return true;
@@ -748,14 +789,15 @@ async function callGeminiJson(prompt) {
           contents: [{ parts: [{ text: prompt }] }],
           generationConfig: {
             temperature: 0.1,
-            responseMimeType: 'application/json'
+            responseMimeType: 'application/json',
+            thinkingConfig: { thinkingLevel: 'low' }
           }
         })
-      }, 30000);
+      }, 50000);
 
       if (!res.ok) {
         const errBody = await res.text().catch(() => '');
-        console.warn(`[GEMINI ${model}] HTTP ${res.status}: ${errBody.slice(0, 160)}`);
+        console.warn(`[GEMINI ${model}] HTTP ${res.status}: ${errBody.slice(0, 180)}`);
         continue;
       }
 
@@ -785,22 +827,32 @@ Analyze each item in the JSON array below and return a JSON object: {"results": 
 
 STRICT RULES:
 1. KEEP ONLY REAL, RECENT EYEWITNESS SIGHTINGS OR ANOMALOUS AERIAL/MARITIME REPORTS (sky UAP, sea/underwater USO, transmedium, strange lights, mystery drones over specific cities/coasts/seas).
-   Set "keep": false for: politics, Congress/Senate hearings, Pentagon/AARO announcements, historical/old archives, movies/TV/games, science/astrobiology news, podcasts, memes, routine war/military drone combat news, or posts with no identifiable real-world location.
-2. GEOLOCATION ACCURACY: Extract the EXACT sighting city, town, region, lake, or sea mentioned in the text and provide realistic decimal coordinates ("lat", "lng") for that sighting location.
-3. NEVER USE PUBLISHER HEADQUARTERS OR GENERIC CAPITALS: Newspapers in Washington DC, New York, London, Moscow, Beijing, Seoul, Tokyo, Cairo, Johannesburg, or Riyadh frequently report news from elsewhere. NEVER assign a capital city or generic country center unless the text explicitly states the eyewitness sighting occurred in that specific city/sea. If ambiguous or country-wide only, set "keep": false.
-4. CLASSIFY DOMAIN & CAUSE:
+   Set "keep": false for: politics, Congress/Senate hearings, Pentagon/AARO/DoD announcements or declassified files, historical/old archives, movies/TV/games, science/astrobiology news, podcasts, memes, routine war/military drone combat news, or posts with no identifiable real-world sighting location.
+2. GEOLOCATION OF THE ACTUAL SIGHTING (NEVER THE PUBLISHER OR CAPITAL):
+   Extract the EXACT city, town, mountain, lake, coast, or sea where witnesses saw/filmed the object and provide accurate decimal coordinates ("lat", "lng") for THAT sighting spot.
+   CRITICAL: A Chinese, Russian, Japanese, Korean, Arabic, Spanish, or US news outlet often reports a sighting that happened in another city or another country (e.g., a Chinese newspaper reporting a sighting in Chile or California). ALWAYS geolocate where the SIGHTING occurred, NEVER the newsroom city or country capital. If no specific sighting location is stated, set "keep": false.
+3. CLASSIFY DOMAIN & CAUSE:
    - "domain": "air", "sea" (maritime/underwater/USO), or "transmedium" (air-to-water or water-to-air).
    - "explained": true ONLY if the report identifies a conventional cause (Starlink, SpaceX/rocket launch, meteor/bolide, weather balloon, drone show, flare, aircraft, hoax/CGI/debunk); otherwise false.
    - "cause": short conventional cause string if explained is true, else null.
-5. REGION CODE: Must be one of: "EU", "NA", "SA", "APAC", "ARCTIC", "ANTARCTIC".
-6. ORIGINAL NEUTRAL SUMMARIES IN 8 LANGUAGES (NO COPYRIGHT COPYING):
-   For every kept item, write a short neutral original headline (max 90 chars) in "title" and a neutral 1-2 sentence factual summary (max 240 chars) in "summary" for ALL 8 keys: "en", "it", "es", "pt", "fr", "ru", "zh", "ar". Never copy publisher text verbatim. Never include private usernames.
+4. REGION CODE: Must be one of: "EU", "NA", "SA", "APAC", "ARCTIC", "ANTARCTIC".
+5. MANDATORY TRANSLATION INTO ALL 8 LANGUAGES (NO UNTRANSLATED SOURCE TEXT):
+   Regardless of whether the input is in Chinese, Japanese, Korean, Russian, Arabic, Spanish, Portuguese, French, Italian, or English, you MUST write an original, neutral headline (max 90 chars) in "title" and a neutral 1-2 sentence factual summary (max 240 chars) in "summary" genuinely translated into EVERY SINGLE ONE of these 8 languages:
+   - "en": English
+   - "it": Italian
+   - "es": Spanish
+   - "pt": Portuguese
+   - "fr": French
+   - "ru": Russian
+   - "zh": Simplified Chinese
+   - "ar": Arabic
+   Never leave non-English text inside "en", "it", "es", "pt", or "fr". Never copy publisher text verbatim. Never include private usernames.
 
 For each item return:
 {
   "idx": number,
   "keep": boolean,
-  "location": "City/Area, Country or Sea Name",
+  "location": "Specific Sighting City/Sea, Country (in English)",
   "lat": number,
   "lng": number,
   "region": "EU|NA|SA|APAC|ARCTIC|ANTARCTIC",
@@ -817,6 +869,7 @@ ${JSON.stringify(inputPayload)}`;
   const res = await callGeminiJson(prompt);
   if (!res || !Array.isArray(res.parsed?.results)) return { model: null, verified: [] };
 
+  const nonLatinScriptRegex = /[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\u0400-\u04ff\u0600-\u06ff]/;
   const verified = [];
   for (const dec of res.parsed.results) {
     if (!dec || !dec.keep) continue;
@@ -829,7 +882,14 @@ ${JSON.stringify(inputPayload)}`;
     if (Math.abs(lat) < 0.01 && Math.abs(lng) < 0.01) continue;
 
     const locName = String(dec.location || orig.location || '').trim();
-    const titleEn = String(dec.title?.en || orig.rawTitle);
+    const titleEn = String(dec.title?.en || '').trim();
+    const titleIt = String(dec.title?.it || '').trim();
+    const summaryEn = String(dec.summary?.en || '').trim();
+
+    // Scarta se mancano traduzioni reali o se in EN/IT sono rimasti caratteri non latini (CN/JP/KR/RU/AR)
+    if (!titleEn || !titleIt || !summaryEn) continue;
+    if (nonLatinScriptRegex.test(titleEn) || nonLatinScriptRegex.test(titleIt) || nonLatinScriptRegex.test(summaryEn)) continue;
+
     if (!locName || NOISE_REGEX.test(titleEn) || NOISE_REGEX.test(locName)) continue;
     if (/^(usa|united states|russia|china|japan|korea|africa|south africa|egypt|saudi arabia|worldwide|global|unknown|earth)$/i.test(locName)) continue;
     if (!hasConsistentCountryCoords(locName, lat, lng)) continue;
@@ -869,8 +929,8 @@ ${JSON.stringify(inputPayload)}`;
       sources: 1,
       channels: orig.channels,
       location: locName,
-      title: normalizeLangMap(dec.title, orig.rawTitle),
-      summary: normalizeLangMap(dec.summary, orig.rawSnippet || orig.rawTitle),
+      title: normalizeLangMap(dec.title, titleEn),
+      summary: normalizeLangMap(dec.summary, summaryEn),
       links: orig.links,
       checks: {
         adsb: 'PENDING',
@@ -1030,12 +1090,12 @@ function pruneRejectedCache(cacheObj) {
     .slice(0, MAX_REJECTED_HASHES);
   return Object.fromEntries(entries);
 }
-
-function mergeAndClusterEvents(existingEvents, newEvents) {
+function mergeAndClusterEvents(existingEvents, newEvents, requireAiVerified = false) {
   const nowMs = Date.now();
 
-  // 1. Filtra i vecchi eventi secondo la finestra di conservazione (30g / 60g / 12m) e la coerenza geo
+  // 1. Filtra i vecchi eventi secondo la finestra di conservazione (30g / 60g / 12m), coerenza geo e verifica IA
   const retained = existingEvents.filter(ev => {
+    if (requireAiVerified && !ev.aiVerified) return false;
     const dt = new Date(ev.lastSeen || ev.date || 0);
     const ageDays = (nowMs - dt.getTime()) / MS_PER_DAY;
     const maxDays = RETENTION_DAYS[ev.state] ?? 60;
@@ -1167,12 +1227,11 @@ async function run() {
           }
         }
       } else {
-        // Fallback anti-blocco se Gemini è temporaneamente in quota 429/offline (non segna i link come scartati)
-        console.warn('[PYXIS] Gemini temporarily unavailable for batch — applying local gazetteer fallback.');
-        verifiedNew.push(...rulesFallbackVerify(batch));
+        // Non inserisce mai pin grezzi non tradotti o geolocalizzati solo per parole chiave
+        console.warn('[PYXIS] Gemini unavailable for batch — skipping unverified fallback to preserve translation & geolocation quality.');
       }
     }
-    console.log(`[PYXIS] Verification (${aiEnabled ? usedModel : 'rules-fallback'}) kept: ${verifiedNew.length}/${freshCandidates.length}`);
+    console.log(`[PYXIS] Verification (${aiEnabled ? usedModel : 'offline'}) kept: ${verifiedNew.length}/${freshCandidates.length}`);
   } else if (!GEMINI_API_KEY && freshCandidates.length > 0) {
     console.warn('[PYXIS] GEMINI_API_KEY not set — falling back to local gazetteer rules.');
     verifiedNew = rulesFallbackVerify(freshCandidates);
@@ -1181,7 +1240,7 @@ async function run() {
     usedModel = GEMINI_MODELS[0];
   }
 
-  const finalEvents = mergeAndClusterEvents(existingEvents, verifiedNew);
+  const finalEvents = mergeAndClusterEvents(existingEvents, verifiedNew, Boolean(GEMINI_API_KEY));
   const prunedRejectedCache = pruneRejectedCache(rejectedCache);
 
   const payload = {
