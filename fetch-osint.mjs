@@ -1,450 +1,509 @@
-// ============================================================================
-// PYXIS // MOTORE OSINT GLOBALE (CIELO & MARE / UAP & USO)
-// Eseguito ogni ora da GitHub Actions su Node.js 24 LTS (zero dipendenze npm)
-// ============================================================================
-
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 
+// ============================================================================
+// CONFIGURAZIONE PIPELINE OSINT PYXIS (0 DIPENDENZE ESTERNE — NODE.JS 24 ESM)
+// ============================================================================
 const DATA_FILE = path.resolve(process.cwd(), 'data.json');
-const MS_PER_DAY = 24 * 60 * 60 * 1000;
-
-// Retention differenziata per stato (in giorni):
-// 0 = Evento Spiegato (30g) | 1 = Segnale Isolato (60g) | 2 = Evento Aperto (12 mesi)
-const RETENTION_DAYS = { 0: 30, 1: 60, 2: 365 };
-const CLUSTER_RADIUS_KM = 85;
-const CLUSTER_WINDOW_DAYS = 7;
-const MAX_STORED_EVENTS = 260;
-
-// Memoria scorrevole anti-ripetizione per link scartati da Gemini (max 500 hash / 10 giorni)
-const REJECTED_TTL_DAYS = 10;
-const MAX_REJECTED_CACHE = 500;
-
-// Configurazione Agente Verificatore IA (Google Gemini 3 API, 1 solo batch mirato/ora)
-const GEMINI_API_KEY = (process.env.GEMINI_API_KEY || '').trim();
+const GEMINI_API_KEY = String(process.env.GEMINI_API_KEY || '').trim();
 const GEMINI_MODELS = [
   'gemini-3.1-flash-lite',
   'gemini-3.8-flash',
   'gemini-3.5-flash-lite'
 ];
-const GEMINI_BATCH_SIZE = 10;
+
+const MS_PER_DAY = 24 * 60 * 60 * 1000;
+const RETENTION_DAYS = {
+  0: 30,  // Eventi Spiegati (giada): 30 giorni
+  1: 60,  // Segnali Isolati (arancioni): 60 giorni
+  2: 365  // Eventi Aperti (rossi): 12 mesi
+};
+
+const CLUSTER_RADIUS_KM = 85;
+const CLUSTER_WINDOW_DAYS = 7;
+const MAX_STORED_EVENTS = 260;
 const MAX_CANDIDATES_PER_RUN = 10;
+const GEMINI_BATCH_SIZE = 10;
+const REJECTED_TTL_DAYS = 10;
+const MAX_REJECTED_CACHE = 500;
 
-const USER_AGENT = 'PYXIS-OSINT-Radar/3.1 (+https://pyxis-uap.netlify.app; non-commercial research)';
+// Filtro anti-rumore multilingua (evita falsi positivi su "hearing", "bill", "novel", "1930 hours")
+const NOISE_REGEX = new RegExp(
+  [
+    '\\b(congressional hearing|senate hearing|house hearing|subcommittee|pentagon report|aaro report|dod report|white house|classified files|declassified files|ufo files|ufo archive|foia release|whistleblower testimony)\\b',
+    '\\b(movie|film|trailer|netflix|hulu|disney\\+|box office|sci-fi|video game|playstation|xbox|steam|podcast|youtube channel|book review|merch|meme|shirt|halloween|april fools)\\b',
+    '\\b(exoplanet|james webb|jwst|biosignature|astrobiology|seti signal|mars rover|fossil|dinosaur|ancient aliens)\\b',
+    '\\b(ukraine|donetsk|kharkiv|kursk|gaza|hamas|hezbollah|houthi|shahed|kamikaze drone|fpv drone|airstrike|missile strike|artillery)\\b',
+    '\\b(file desecretati|archivi ufo|pentagono desecreta|documentario|film fantascienza|videogioco)\\b',
+    '\\b(archivos desclasificados|documentos desclasificados|película|videojuego)\\b',
+    '(?:五角大厦|五角大楼|解密.*UFO|UFO.*档案|档案.*解密|机密文件|電影|电影|遊戲|游戏)',
+    '(?:ペンタゴン.*機密|UFO.*機密文書|映画|ゲーム)',
+    '(?:Пентагон.*рассекретил|архив.*НЛО|фильм|видеоигра)',
+    '(?:البنتاغون.*وثائق|ملفات.*سرية|فيلم|لعبة فيديو)'
+  ].join('|'),
+  'i'
+);
 
-// ============================================================================
-// FILTRO RUMORE MULTILINGUA (LATINO + RU + JP + ZH + KR + AR)
-// ============================================================================
-const NOISE_REGEX = /\b(congress|congresso|congreso|congrès|kongress|senate|senato|senado|(?:congressional|senate|uap|ufo)\s+hearing|subcommittee|(?:uap|ufo|defense|disclosure)\s+bill|legislation|whistleblower|pentagon|pentagono|pentágono|pentagone|aaro|dod|department of defense|declassif\w*|declassificat\w*|desclasific\w*|ufo files|uap files|new (?:ufo|uap|classified|declassified) files|batch of (?:files|documents|records)|(?:in|from|since|year)\s+19\d{2}|archive|archivio|archivo|arquivo|audio recording\w*|seti|james webb|extraterrestrial life|alien life|vita aliena|vida extraterrestre|podcast|netflix|documentary|documentario|documental|documentaire|dokumentation|movie|película|filme|(?:movie|film|official|new)\s+trailer|box office|(?:sci-fi|science fiction|ufo|alien)\s+novel|comic|video game|merch|alienware|ufo catcher|meme|joke|airdrop|memecoin|crypto|giveaway)\b|\$ufo\b|(?:пентагон|рассекреч|архив|конгресс|сенат|фильм|сериал|кино|видеоигр|бпла|всу|пво|ペンタゴン|機密解除|公文書|映画|アニメ|ゲーム|ドラマ|五角大楼|五角大厦|解密|档案|檔案|国防部|國防部|电影|電影|游戏|遊戲|动漫|動漫|펜타곤|기밀해제|영화|애니|게임|بنتاغون|پنتاغون|رفع السرية|وثائق|أرشيف|فيلم|مسلسل|سينما|لعبة فيديو|وثائقي)/i;
-
-// ============================================================================
-// DATABASE GEOGRAFICO GLOBALE (GAZETTEER: CIELO & MARE / USO)
-// ============================================================================
+// Dizionario geografico compatto di supporto (escluse chiavi ambigue come nice/split/kent/jordan/georgia/sofia/cork/reunion)
 const GAZETTEER = [
   // Europa
-  { keys: ['rome', 'roma', 'lazio'], name: 'Rome, Italy', lat: 41.902, lng: 12.496, region: 'EU' },
-  { keys: ['milan', 'milano', 'lombardia', 'lombardy', 'garda', 'brescia', 'bergamo', 'verona'], name: 'Northern Italy', lat: 45.464, lng: 9.190, region: 'EU' },
-  { keys: ['turin', 'torino', 'piedmont', 'piemonte', 'genoa', 'genova', 'liguria'], name: 'NW Italy', lat: 45.070, lng: 7.687, region: 'EU' },
-  { keys: ['venice', 'venezia', 'trieste', 'adriatic', 'adriatico', 'bologna', 'florence', 'firenze'], name: 'NE / Central Italy', lat: 44.494, lng: 11.343, region: 'EU' },
-  { keys: ['naples', 'napoli', 'sicily', 'sicilia', 'palermo', 'catania', 'sardinia', 'sardegna', 'calabria', 'puglia', 'bari', 'tyrrhenian', 'tirreno', 'aeolian', 'eolie', 'lampedusa'], name: 'Southern Italy / Tyrrhenian', lat: 40.852, lng: 14.268, region: 'EU' },
-  { keys: ['london', 'essex', 'kent, uk', 'surrey', 'sussex', 'hampshire', 'cornwall', 'devon', 'bristol', 'english channel'], name: 'Southern England, UK', lat: 51.507, lng: -0.128, region: 'EU' },
-  { keys: ['manchester', 'liverpool', 'leeds', 'yorkshire', 'birmingham', 'wales', 'cardiff', 'irish sea'], name: 'Northern England / Wales, UK', lat: 53.480, lng: -2.242, region: 'EU' },
-  { keys: ['scotland', 'edinburgh', 'glasgow', 'aberdeen', 'largs', 'firth of clyde', 'faslane', 'ayrshire', 'hebrides', 'orkney', 'shetland'], name: 'Scotland, UK', lat: 55.864, lng: -4.252, region: 'EU' },
-  { keys: ['ireland', 'dublin', 'county cork', 'galway', 'belfast', 'shannon'], name: 'Ireland', lat: 53.350, lng: -6.260, region: 'EU' },
-  { keys: ['paris', 'lyon', 'marseille', 'toulouse', 'bordeaux', 'nice, france', 'brittany', 'bretagne', 'normandy', 'normandie', 'corsica', 'corse'], name: 'France', lat: 46.228, lng: 2.214, region: 'EU' },
-  { keys: ['madrid', 'barcelona', 'valencia', 'seville', 'sevilla', 'malaga', 'bilbao', 'galicia', 'canarias', 'canary islands', 'tenerife', 'mallorca', 'ibiza'], name: 'Spain', lat: 40.417, lng: -3.704, region: 'EU' },
-  { keys: ['lisbon', 'lisboa', 'porto', 'algarve', 'azores', 'açores', 'madeira'], name: 'Portugal / Azores', lat: 38.722, lng: -9.139, region: 'EU' },
-  { keys: ['berlin', 'munich', 'münchen', 'hamburg', 'frankfurt', 'cologne', 'köln', 'stuttgart', 'bavaria', 'bayern', 'north sea'], name: 'Germany', lat: 51.166, lng: 10.452, region: 'EU' },
-  { keys: ['switzerland', 'zurich', 'geneva', 'bern', 'austria', 'vienna', 'wien', 'tyrol', 'alps'], name: 'Alpine Region, Europe', lat: 47.377, lng: 8.542, region: 'EU' },
-  { keys: ['netherlands', 'amsterdam', 'rotterdam', 'belgium', 'brussels', 'antwerp', 'luxembourg'], name: 'Benelux, Europe', lat: 52.368, lng: 4.904, region: 'EU' },
-  { keys: ['poland', 'warsaw', 'krakow', 'gdansk', 'czech', 'prague', 'hungary', 'budapest', 'romania', 'bucharest', 'bulgaria', 'sofia, bulgaria', 'black sea'], name: 'Central / Eastern Europe', lat: 50.075, lng: 19.945, region: 'EU' },
-  { keys: ['greece', 'athens', 'thessaloniki', 'crete', 'aegean', 'cyprus', 'malta', 'croatia', 'split, croatia', 'zagreb', 'mediterranean'], name: 'Eastern Mediterranean', lat: 37.984, lng: 23.728, region: 'EU' },
-  { keys: ['sweden', 'stockholm', 'gothenburg', 'norway', 'oslo', 'bergen', 'hessdalen', 'denmark', 'copenhagen', 'finland', 'helsinki', 'baltic sea'], name: 'Scandinavia / Baltic', lat: 60.128, lng: 14.643, region: 'EU' },
+  { keys: ['rome', 'roma'], name: 'Rome, Italy', lat: 41.9028, lng: 12.4964, region: 'EU' },
+  { keys: ['milan', 'milano'], name: 'Milan, Italy', lat: 45.4642, lng: 9.1900, region: 'EU' },
+  { keys: ['naples', 'napoli'], name: 'Naples, Italy', lat: 40.8518, lng: 14.2681, region: 'EU' },
+  { keys: ['turin', 'torino'], name: 'Turin, Italy', lat: 45.0703, lng: 7.6869, region: 'EU' },
+  { keys: ['sicily', 'sicilia', 'palermo', 'catania'], name: 'Sicily, Italy', lat: 37.5999, lng: 14.0154, region: 'EU' },
+  { keys: ['sardinia', 'sardegna', 'cagliari'], name: 'Sardinia, Italy', lat: 40.1209, lng: 9.0129, region: 'EU' },
+  { keys: ['lampedusa'], name: 'Lampedusa, Italy', lat: 35.5090, lng: 12.6050, region: 'EU' },
+  { keys: ['london'], name: 'London, UK', lat: 51.5072, lng: -0.1276, region: 'EU' },
+  { keys: ['manchester'], name: 'Manchester, UK', lat: 53.4808, lng: -2.2426, region: 'EU' },
+  { keys: ['edinburgh', 'glasgow', 'scotland'], name: 'Scotland, UK', lat: 55.9533, lng: -3.1883, region: 'EU' },
+  { keys: ['dublin'], name: 'Dublin, Ireland', lat: 53.3498, lng: -6.2603, region: 'EU' },
+  { keys: ['paris'], name: 'Paris, France', lat: 48.8566, lng: 2.3522, region: 'EU' },
+  { keys: ['marseille', 'lyon', 'toulouse'], name: 'Southern France', lat: 43.2965, lng: 5.3698, region: 'EU' },
+  { keys: ['madrid'], name: 'Madrid, Spain', lat: 40.4168, lng: -3.7038, region: 'EU' },
+  { keys: ['barcelona'], name: 'Barcelona, Spain', lat: 41.3874, lng: 2.1686, region: 'EU' },
+  { keys: ['lisbon', 'lisboa'], name: 'Lisbon, Portugal', lat: 38.7223, lng: -9.1393, region: 'EU' },
+  { keys: ['berlin'], name: 'Berlin, Germany', lat: 52.5200, lng: 13.4050, region: 'EU' },
+  { keys: ['munich', 'münchen'], name: 'Munich, Germany', lat: 48.1351, lng: 11.5820, region: 'EU' },
+  { keys: ['amsterdam'], name: 'Amsterdam, Netherlands', lat: 52.3676, lng: 4.9041, region: 'EU' },
+  { keys: ['brussels', 'bruxelles'], name: 'Brussels, Belgium', lat: 50.8503, lng: 4.3517, region: 'EU' },
+  { keys: ['zurich', 'zürich', 'geneva'], name: 'Switzerland', lat: 47.3769, lng: 8.5417, region: 'EU' },
+  { keys: ['vienna', 'wien'], name: 'Vienna, Austria', lat: 48.2082, lng: 16.3738, region: 'EU' },
+  { keys: ['warsaw', 'warszawa'], name: 'Warsaw, Poland', lat: 52.2297, lng: 21.0122, region: 'EU' },
+  { keys: ['stockholm'], name: 'Stockholm, Sweden', lat: 59.3293, lng: 18.0686, region: 'EU' },
+  { keys: ['oslo', 'hessdalen'], name: 'Norway', lat: 59.9139, lng: 10.7522, region: 'EU' },
+  { keys: ['helsinki'], name: 'Helsinki, Finland', lat: 60.1699, lng: 24.9384, region: 'EU' },
+  { keys: ['athens', 'aegean'], name: 'Athens, Greece', lat: 37.9838, lng: 23.7275, region: 'EU' },
+  { keys: ['istanbul', 'ankara'], name: 'Istanbul, Turkey', lat: 41.0082, lng: 28.9784, region: 'EU' },
+  { keys: ['reykjavik', 'iceland'], name: 'Reykjavik, Iceland', lat: 64.1466, lng: -21.9426, region: 'EU' },
 
   // Nord America
-  { keys: ['new jersey', 'new york', 'long island', 'hudson valley', 'connecticut', 'massachusetts', 'boston', 'pennsylvania', 'philadelphia', 'maryland', 'virginia', 'delaware'], name: 'US East Coast', lat: 40.713, lng: -74.006, region: 'NA' },
-  { keys: ['florida', 'miami', 'tampa', 'orlando', 'jacksonville', 'cape canaveral', 'pensacola', 'gulf of mexico', 'bahamas', 'bermuda', 'puerto rico', 'aguadilla'], name: 'Florida / Caribbean', lat: 27.951, lng: -82.457, region: 'NA' },
-  { keys: ['california', 'los angeles', 'san diego', 'san francisco', 'catalina', 'sacramento', 'fresno', 'mojave', 'bakersfield', 'santa barbara', 'malibu'], name: 'California, USA', lat: 34.052, lng: -118.244, region: 'NA' },
-  { keys: ['nevada', 'las vegas', 'reno', 'arizona', 'phoenix', 'tucson', 'sedona', 'new mexico', 'albuquerque', 'roswell', 'utah', 'salt lake', 'skinwalker'], name: 'US Southwest', lat: 35.198, lng: -111.651, region: 'NA' },
-  { keys: ['texas', 'houston', 'dallas', 'austin', 'san antonio', 'el paso', 'stephenville', 'oklahoma', 'louisiana', 'new orleans'], name: 'Texas / Gulf States, USA', lat: 31.969, lng: -99.902, region: 'NA' },
-  { keys: ['washington state', 'seattle', 'tacoma', 'spokane', 'oregon', 'portland', 'idaho', 'montana', 'wyoming', 'colorado', 'denver'], name: 'US Northwest / Rockies', lat: 45.515, lng: -122.679, region: 'NA' },
-  { keys: ['illinois', 'chicago', 'ohio', 'columbus', 'cleveland', 'michigan', 'detroit', 'lake michigan', 'lake huron', 'wisconsin', 'minnesota', 'indiana', 'missouri', 'kansas', 'iowa'], name: 'US Midwest / Great Lakes', lat: 41.878, lng: -87.630, region: 'NA' },
-  { keys: ['georgia, usa', 'atlanta', 'north carolina', 'south carolina', 'tennessee', 'nashville', 'kentucky', 'alabama'], name: 'US Southeast', lat: 33.749, lng: -84.388, region: 'NA' },
-  { keys: ['canada', 'toronto', 'ontario', 'vancouver', 'british columbia', 'montreal', 'quebec', 'calgary', 'alberta', 'nova scotia', 'halifax', 'shag harbour'], name: 'Canada', lat: 45.421, lng: -75.697, region: 'NA' },
-  { keys: ['mexico city', 'cdmx', 'guadalajara', 'monterrey', 'tijuana', 'baja california', 'cancun', 'yucatan', 'popocatepetl', 'puebla', 'veracruz', 'tampico'], name: 'Mexico', lat: 19.433, lng: -99.133, region: 'NA' },
+  { keys: ['new york', 'manhattan', 'brooklyn', 'long island'], name: 'New York, USA', lat: 40.7128, lng: -74.0060, region: 'NA' },
+  { keys: ['new jersey', 'newark', 'morristown'], name: 'New Jersey, USA', lat: 40.0583, lng: -74.4057, region: 'NA' },
+  { keys: ['los angeles', 'catalina island', 'malibu'], name: 'Los Angeles, USA', lat: 34.0522, lng: -118.2437, region: 'NA' },
+  { keys: ['san diego', 'coronado'], name: 'San Diego, USA', lat: 32.7157, lng: -117.1611, region: 'NA' },
+  { keys: ['san francisco', 'oakland', 'silicon valley'], name: 'San Francisco, USA', lat: 37.7749, lng: -122.4194, region: 'NA' },
+  { keys: ['phoenix', 'tucson', 'sedona', 'arizona'], name: 'Phoenix, Arizona, USA', lat: 33.4484, lng: -112.0740, region: 'NA' },
+  { keys: ['las vegas', 'nevada', 'area 51'], name: 'Las Vegas, Nevada, USA', lat: 36.1699, lng: -115.1398, region: 'NA' },
+  { keys: ['albuquerque', 'roswell', 'santa fe', 'new mexico'], name: 'New Mexico, USA', lat: 35.0844, lng: -106.6504, region: 'NA' },
+  { keys: ['miami', 'tampa', 'orlando', 'florida'], name: 'Florida, USA', lat: 27.6648, lng: -81.5158, region: 'NA' },
+  { keys: ['houston', 'dallas', 'austin', 'san antonio', 'texas'], name: 'Texas, USA', lat: 31.9686, lng: -99.9018, region: 'NA' },
+  { keys: ['chicago', 'illinois'], name: 'Chicago, USA', lat: 41.8781, lng: -87.6298, region: 'NA' },
+  { keys: ['seattle', 'tacoma', 'puget sound'], name: 'Seattle, Washington, USA', lat: 47.6062, lng: -122.3321, region: 'NA' },
+  { keys: ['denver', 'boulder', 'colorado'], name: 'Denver, Colorado, USA', lat: 39.7392, lng: -104.9903, region: 'NA' },
+  { keys: ['boston', 'massachusetts'], name: 'Boston, USA', lat: 42.3601, lng: -71.0589, region: 'NA' },
+  { keys: ['philadelphia', 'pennsylvania'], name: 'Philadelphia, USA', lat: 39.9526, lng: -75.1652, region: 'NA' },
+  { keys: ['anchorage', 'fairbanks', 'alaska'], name: 'Anchorage, Alaska, USA', lat: 61.2181, lng: -149.9003, region: 'NA' },
+  { keys: ['puerto rico', 'aguadilla', 'san juan'], name: 'Puerto Rico, USA', lat: 18.2208, lng: -66.5901, region: 'NA' },
+  { keys: ['toronto', 'ontario'], name: 'Toronto, Canada', lat: 43.6532, lng: -79.3832, region: 'NA' },
+  { keys: ['vancouver', 'british columbia'], name: 'Vancouver, Canada', lat: 49.2827, lng: -123.1207, region: 'NA' },
+  { keys: ['montreal', 'quebec'], name: 'Montreal, Canada', lat: 45.5017, lng: -73.5673, region: 'NA' },
+  { keys: ['mexico city', 'ciudad de méxico', 'cdmx', 'popocatepetl'], name: 'Mexico City, Mexico', lat: 19.4326, lng: -99.1332, region: 'NA' },
+  { keys: ['tijuana', 'monterrey', 'guadalajara', 'tampico'], name: 'Mexico', lat: 25.6866, lng: -100.3161, region: 'NA' },
 
   // Sud America
-  { keys: ['brazil', 'brasil', 'sao paulo', 'são paulo', 'rio de janeiro', 'porto alegre', 'curitiba', 'belo horizonte', 'salvador', 'recife', 'amazonas', 'manaus', 'colares'], name: 'Brazil', lat: -15.793, lng: -47.883, region: 'SA' },
-  { keys: ['argentina', 'buenos aires', 'cordoba', 'córdoba', 'mendoza', 'rosario', 'bariloche', 'patagonia', 'ushuaia', 'la pampa'], name: 'Argentina', lat: -34.604, lng: -58.382, region: 'SA' },
-  { keys: ['chile', 'santiago', 'valparaiso', 'atacama', 'antofagasta', 'concepcion', 'la serena', 'punta arenas'], name: 'Chile', lat: -33.449, lng: -70.669, region: 'SA' },
-  { keys: ['peru', 'perú', 'lima', 'cusco', 'arequipa', 'iquitos', 'nazca', 'colombia', 'bogota', 'bogotá', 'medellin', 'cali', 'cartagena', 'ecuador', 'quito', 'guayaquil', 'uruguay', 'montevideo'], name: 'Andean / South America', lat: -12.046, lng: -77.043, region: 'SA' },
+  { keys: ['são paulo', 'sao paulo'], name: 'Sao Paulo, Brazil', lat: -23.5505, lng: -46.6333, region: 'SA' },
+  { keys: ['rio de janeiro'], name: 'Rio de Janeiro, Brazil', lat: -22.9068, lng: -43.1729, region: 'SA' },
+  { keys: ['porto alegre', 'curitiba', 'florianópolis'], name: 'Southern Brazil', lat: -30.0346, lng: -51.2177, region: 'SA' },
+  { keys: ['buenos aires', 'córdoba', 'mendoza', 'patagonia'], name: 'Buenos Aires, Argentina', lat: -34.6037, lng: -58.3816, region: 'SA' },
+  { keys: ['santiago', 'valparaíso', 'atacama'], name: 'Santiago, Chile', lat: -33.4489, lng: -70.6693, region: 'SA' },
+  { keys: ['lima', 'cusco', 'arequipa'], name: 'Lima, Peru', lat: -12.0464, lng: -77.0428, region: 'SA' },
+  { keys: ['bogotá', 'bogota', 'medellín', 'medellin'], name: 'Bogota, Colombia', lat: 4.7110, lng: -74.0721, region: 'SA' },
 
-  // Russia & Eurasia
-  { keys: ['moscow', 'москва', 'московск', 'saint petersburg', 'санкт-петербург', 'ленинградск', 'казань', 'нижний новгород', 'сочи', 'краснодар', 'ростов-на-дону'], name: 'Western Russia', lat: 55.756, lng: 37.617, region: 'EU' },
-  { keys: ['ural', 'урал', 'екатеринбург', 'челябинск', 'пермь', 'новосибирск', 'сибирь', 'siberia', 'байкал', 'baikal', 'иркутск', 'красноярск', 'омск'], name: 'Urals / Siberia, Russia', lat: 55.008, lng: 82.936, region: 'APAC' },
-  { keys: ['владивосток', 'vladivostok', 'камчатка', 'kamchatka', 'сахалин', 'sakhalin', 'хабаровск', 'якутск', 'охотское море', 'sea of okhotsk'], name: 'Russian Far East', lat: 43.115, lng: 131.886, region: 'APAC' },
-
-  // Asia Orientale, Sud-Est Asiatico, India & Oceania
-  { keys: ['tokyo', '東京', 'yokohama', '横浜', 'osaka', '大阪', 'kyoto', '京都', 'nagoya', '名古屋', 'fukuoka', '福岡', 'sapporo', '札幌', 'hokkaido', '北海道', 'okinawa', '沖縄', 'fukushima', '福島', 'sendai', '仙台', 'sea of japan', '日本海'], name: 'Japan', lat: 35.676, lng: 139.650, region: 'APAC' },
-  { keys: ['beijing', '北京', 'tianjin', '天津', 'bohai', '渤海', 'qingdao', '青岛', 'yellow sea', '黄海', 'shanghai', '上海', 'hangzhou', '杭州', 'nanjing', '南京', 'shenzhen', '深圳', 'guangzhou', '广州', 'hong kong', '香港', 'chengdu', '成都', 'chongqing', '重庆', 'xian', '西安', 'wuhan', '武汉', 'harbin', '哈尔滨', 'xinjiang', '新疆', 'south china sea', '南海'], name: 'China', lat: 31.230, lng: 121.474, region: 'APAC' },
-  { keys: ['taiwan', '台灣', '臺灣', 'taipei', '台北', '臺北', 'kaohsiung', '高雄', 'taichung', '台中', 'taiwan strait', '台灣海峽'], name: 'Taiwan', lat: 25.033, lng: 121.565, region: 'APAC' },
-  { keys: ['seoul', '서울', 'busan', '부산', 'incheon', '인천', 'jeju', '제주', 'daegu', '대구', 'daejeon', '대전', 'pyongyang', '평양'], name: 'Korean Peninsula', lat: 37.566, lng: 126.978, region: 'APAC' },
-  { keys: ['india', 'delhi', 'mumbai', 'bangalore', 'bengaluru', 'chennai', 'kolkata', 'hyderabad', 'pune', 'ladakh', 'kashmir', 'himalayas', 'arabian sea', 'bay of bengal'], name: 'India', lat: 20.594, lng: 78.963, region: 'APAC' },
-  { keys: ['philippines', 'manila', 'cebu', 'indonesia', 'jakarta', 'bali', 'singapore', 'malaysia', 'kuala lumpur', 'thailand', 'bangkok', 'vietnam', 'hanoi', 'ho chi minh'], name: 'Southeast Asia', lat: 10.823, lng: 106.630, region: 'APAC' },
-  { keys: ['australia', 'sydney', 'melbourne', 'brisbane', 'perth', 'adelaide', 'canberra', 'darwin', 'tasmania', 'tasman sea', 'new zealand', 'auckland', 'wellington', 'christchurch', 'kaikoura'], name: 'Australia / New Zealand', lat: -33.869, lng: 151.209, region: 'APAC' },
-  { keys: ['hawaii', 'honolulu', 'oahu', 'maui', 'kauai'], name: 'Hawaii / Central Pacific', lat: 21.307, lng: -157.858, region: 'APAC' },
-  { keys: ['guam', 'mariana islands'], name: 'Guam / Western Pacific', lat: 13.444, lng: 144.794, region: 'APAC' },
-
-  // Africa & Medio Oriente
-  { keys: ['south africa', 'johannesburg', 'cape town', 'pretoria', 'durban', 'port elizabeth', 'bloemfontein', 'namibia', 'windhoek', 'botswana', 'zimbabwe', 'harare'], name: 'Southern Africa', lat: -26.204, lng: 28.047, region: 'APAC' },
-  { keys: ['egypt', 'cairo', 'alexandria', 'giza', 'sinai', 'red sea', 'مصر', 'القاهرة', 'الإسكندرية', 'البحر الأحمر'], name: 'Egypt / Red Sea', lat: 30.044, lng: 31.236, region: 'APAC' },
-  { keys: ['morocco', 'casablanca', 'rabat', 'marrakech', 'tangier', 'algeria', 'algiers', 'tunisia', 'tunis', 'المغرب', 'الدار البيضاء', 'الجزائر', 'تونس'], name: 'Maghreb / North Africa', lat: 33.573, lng: -7.590, region: 'EU' },
-  { keys: ['kenya', 'nairobi', 'mombasa', 'tanzania', 'dar es salaam', 'zanzibar', 'ethiopia', 'addis ababa', 'uganda', 'kampala', 'madagascar', 'mauritius', 'reunion island'], name: 'East Africa / Indian Ocean', lat: -1.292, lng: 36.822, region: 'APAC' },
-  { keys: ['nigeria', 'lagos', 'abuja', 'ghana', 'accra', 'senegal', 'dakar', 'abidjan', 'ivory coast', 'cameroon', 'douala'], name: 'West Africa', lat: 6.524, lng: 3.379, region: 'APAC' },
-  { keys: ['saudi arabia', 'riyadh', 'jeddah', 'dammam', 'amman', 'lebanon', 'beirut', 'dubai', 'abu dhabi', 'qatar', 'doha', 'oman', 'muscat', 'persian gulf', 'السعودية', 'الرياض', 'جدة', 'الدمام', 'الأردن', 'لبنان', 'بيروت', 'دبي', 'أبوظبي'], name: 'Middle East / Arabian Peninsula', lat: 24.714, lng: 46.675, region: 'APAC' },
-
-  // Regioni Polari
-  { keys: ['alaska', 'anchorage', 'fairbanks', 'juneau', 'bering sea', 'yukon', 'nunavut', 'greenland', 'iceland', 'reykjavik', 'svalbard', 'tromso', 'tromsø', 'murmansk', 'мурманск', 'arctic'], name: 'Arctic Sector', lat: 69.649, lng: 18.955, region: 'ARCTIC' },
-  { keys: ['antarctica', 'antarctic', 'mcmurdo', 'south pole', 'drake passage', 'southern ocean', 'antartide', 'antártida'], name: 'Antarctic Sector', lat: -77.841, lng: 166.686, region: 'ANTARCTIC' }
+  // Asia-Pacifico, Russia, MENA & Africa
+  { keys: ['honolulu', 'maui', 'oahu', 'hawaii'], name: 'Hawaii, USA', lat: 21.3069, lng: -157.8583, region: 'APAC' },
+  { keys: ['guam', 'hagatna'], name: 'Guam, USA', lat: 13.4443, lng: 144.7937, region: 'APAC' },
+  { keys: ['tokyo', '東京', 'yokohama', 'chiba'], name: 'Tokyo, Japan', lat: 35.6762, lng: 139.6503, region: 'APAC' },
+  { keys: ['osaka', '大阪', 'kyoto', '京都'], name: 'Osaka, Japan', lat: 34.6937, lng: 135.5023, region: 'APAC' },
+  { keys: ['sapporo', 'hokkaido', '北海道'], name: 'Hokkaido, Japan', lat: 43.0618, lng: 141.3545, region: 'APAC' },
+  { keys: ['okinawa', '沖縄', 'fukuoka', '福岡'], name: 'Okinawa, Japan', lat: 26.2124, lng: 127.6809, region: 'APAC' },
+  { keys: ['seoul', '서울', 'busan', '부산', 'jeju', '제주'], name: 'Seoul, South Korea', lat: 37.5665, lng: 126.9780, region: 'APAC' },
+  { keys: ['beijing', '北京'], name: 'Beijing, China', lat: 39.9042, lng: 116.4074, region: 'APAC' },
+  { keys: ['shanghai', '上海'], name: 'Shanghai, China', lat: 31.2304, lng: 121.4737, region: 'APAC' },
+  { keys: ['shenzhen', '深圳', 'guangzhou', '广州', 'hong kong', '香港'], name: 'Guangdong / Hong Kong', lat: 22.3193, lng: 114.1694, region: 'APAC' },
+  { keys: ['taipei', '台北', '臺北', 'kaohsiung', '高雄'], name: 'Taipei, Taiwan', lat: 25.0330, lng: 121.5654, region: 'APAC' },
+  { keys: ['moscow', 'москва'], name: 'Moscow, Russia', lat: 55.7558, lng: 37.6173, region: 'EU' },
+  { keys: ['saint petersburg', 'санкт-петербург'], name: 'Saint Petersburg, Russia', lat: 59.9311, lng: 30.3609, region: 'EU' },
+  { keys: ['novosibirsk', 'новосибирск', 'ekaterinburg', 'екатеринбург', 'siberia', 'сибирь'], name: 'Siberia, Russia', lat: 55.0084, lng: 82.9357, region: 'APAC' },
+  { keys: ['vladivostok', 'владивосток', 'kamchatka', 'камчатка'], name: 'Russian Far East', lat: 43.1155, lng: 131.8855, region: 'APAC' },
+  { keys: ['sydney', 'melbourne', 'brisbane', 'perth'], name: 'Sydney, Australia', lat: -33.8688, lng: 151.2093, region: 'APAC' },
+  { keys: ['auckland', 'wellington', 'christchurch'], name: 'Auckland, New Zealand', lat: -36.8509, lng: 174.7645, region: 'APAC' },
+  { keys: ['mumbai', 'delhi', 'bengaluru', 'bangalore'], name: 'India', lat: 19.0760, lng: 72.8777, region: 'APAC' },
+  { keys: ['cape town', 'johannesburg', 'durban', 'pretoria'], name: 'South Africa', lat: -33.9249, lng: 18.4241, region: 'APAC' },
+  { keys: ['cairo', 'القاهرة', 'alexandria', 'الإسكندرية'], name: 'Cairo, Egypt', lat: 30.0444, lng: 31.2357, region: 'APAC' },
+  { keys: ['riyadh', 'الرياض', 'dubai', 'دبي', 'jeddah', 'جدة'], name: 'Arabian Peninsula', lat: 24.7136, lng: 46.6753, region: 'APAC' },
+  { keys: ['svalbard', 'tromsø', 'tromso', 'murmansk', 'мурманск'], name: 'Arctic Circle', lat: 78.2232, lng: 15.6267, region: 'ARCTIC' },
+  { keys: ['antarctica', 'mcmurdo', 'south pole'], name: 'Antarctica', lat: -77.8419, lng: 166.6863, region: 'ANTARCTIC' }
 ];
 
 // ============================================================================
-// UTILITY DI RETE, XML/HTML, CLASSIFICAZIONE & GEOGRAFIA
+// UTILITY DI RETE, PARSING XML/HTML, NORMALIZZAZIONE & GEOGRAFIA
 // ============================================================================
-const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-async function fetchWithTimeout(url, options = {}, timeoutMs = 11000) {
-  const { accept, headers: extraHeaders, ...restOptions } = options;
-  const headers = {
-    'User-Agent': USER_AGENT,
-    'Accept': accept || '*/*',
-    ...(extraHeaders || {})
+async function fetchWithTimeout(url, optionsOrHeaders = {}, timeoutMs = 12000) {
+  const isFetchOptions =
+    optionsOrHeaders &&
+    typeof optionsOrHeaders === 'object' &&
+    ('method' in optionsOrHeaders || 'body' in optionsOrHeaders || 'headers' in optionsOrHeaders);
+
+  const extraHeaders = isFetchOptions
+    ? (optionsOrHeaders.headers || {})
+    : (optionsOrHeaders || {});
+
+  const fetchOpts = isFetchOptions
+    ? { ...optionsOrHeaders }
+    : { method: 'GET' };
+
+  fetchOpts.headers = {
+    'User-Agent': 'PYXIS-OSINT-Radar/2.0 (+https://github.com/Huky777/pyxis-radar)',
+    ...extraHeaders
   };
-  // AbortSignal.timeout copre sia gli header sia la lettura completa del body (text/json)
-  return fetch(url, { ...restOptions, headers, signal: AbortSignal.timeout(timeoutMs) });
+  // AbortSignal.timeout copre sia gli header sia la lettura completa del body
+  fetchOpts.signal = AbortSignal.timeout(timeoutMs);
+  return fetch(url, fetchOpts);
 }
 
-const RX_CDATA = new RegExp('\\x3c!\\[CDATA\\[([\\s\\S]*?)\\]\\]\\x3e', 'g');
-const RX_HTML_TAGS = new RegExp('\\x3c[^>]+\\x3e', 'g');
-const ENTITY_MAP = {
-  nbsp: ' ',
-  lt: '<',
-  gt: '>',
-  quot: '"',
-  apos: "'",
-  amp: '&'
-};
-
-function decodeEntitiesOnce(str) {
-  return String(str || '').replace(
-    /&(?:#x([0-9a-f]+)|#(\d+)|(nbsp|lt|gt|quot|apos|amp));/gi,
-    (match, hex, dec, named) => {
-      if (hex) {
-        const cp = parseInt(hex, 16);
-        return (Number.isFinite(cp) && cp >= 0 && cp <= 0x10FFFF) ? String.fromCodePoint(cp) : ' ';
-      }
-      if (dec) {
-        const cp = parseInt(dec, 10);
-        return (Number.isFinite(cp) && cp >= 0 && cp <= 0x10FFFF) ? String.fromCodePoint(cp) : ' ';
-      }
-      return ENTITY_MAP[named.toLowerCase()] ?? match;
-    }
-  );
-}
-
-// Decodifica pulita per URL, date e valori XML scalari (singolo passaggio, non tocca eventuali caratteri URL)
 function decodeXmlEntities(str) {
-  return decodeEntitiesOnce(String(str || '').replace(RX_CDATA, '$1'))
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-// Converte descrizioni RSS (es. Google News con &lt;a href=...&gt;) e HTML Mastodon in testo semplice
-function htmlToPlainText(str) {
-  const unwrapped = String(str || '').replace(RX_CDATA, '$1');
-  const decodedOnce = decodeEntitiesOnce(unwrapped);
-  const withoutTags = decodedOnce.replace(RX_HTML_TAGS, ' ');
-  return decodeEntitiesOnce(withoutTags)
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-function parseRssItems(xmlText) {
-  const items = [];
-  const rxBlock = new RegExp('\\x3c(?:item|entry)\\b[\\s\\S]*?\\x3c\\/(?:item|entry)\\x3e', 'gi');
-  const rxTitle = new RegExp('\\x3ctitle\\b[^>]*\\x3e([\\s\\S]*?)\\x3c\\/title\\x3e', 'i');
-  const rxLinkTag = new RegExp('\\x3clink\\b[^>]*\\x3e([\\s\\S]*?)\\x3c\\/link\\x3e', 'i');
-  const rxLinkHref = new RegExp('\\x3clink\\b[^>]*href\\s*=\\s*(?:\\x22|\\x27)([^\\x22\\x27\\s>]+)(?:\\x22|\\x27)[^>]*\\/?\\x3e', 'i');
-  const rxDesc = new RegExp('\\x3c(?:description|summary|content)\\b[^>]*\\x3e([\\s\\S]*?)\\x3c\\/(?:description|summary|content)\\x3e', 'i');
-  const rxPub = new RegExp('\\x3c(?:pubDate|published|updated)\\b[^>]*\\x3e([\\s\\S]*?)\\x3c\\/(?:pubDate|published|updated)\\x3e', 'i');
-
-  const itemMatches = xmlText.match(rxBlock) || [];
-  for (const block of itemMatches) {
-    const titleMatch = block.match(rxTitle);
-    const linkTagMatch = block.match(rxLinkTag);
-    const linkHrefMatch = block.match(rxLinkHref);
-    const descMatch = block.match(rxDesc);
-    const pubMatch = block.match(rxPub);
-
-    const title = htmlToPlainText(titleMatch ? titleMatch[1] : '');
-    let link = decodeXmlEntities(linkTagMatch ? linkTagMatch[1] : '');
-    if (!/^https?:\/\//i.test(link) && linkHrefMatch) {
-      link = decodeXmlEntities(linkHrefMatch[1]);
-    }
-    const description = htmlToPlainText(descMatch ? descMatch[1] : '');
-    const pubRaw = decodeXmlEntities(pubMatch ? pubMatch[1] : '');
-    if (!pubRaw) continue;
-    const parsedDate = new Date(pubRaw);
-    if (!Number.isFinite(parsedDate.getTime())) continue;
-
-    if (title && link && /^https?:\/\//i.test(link)) {
-      items.push({ title, link, description, date: parsedDate });
-    }
-  }
-  return items;
-}
-
-function classify(text) {
-  const raw = String(text || '');
-  const low = raw.toLowerCase();
-
-  // Cause convenzionali inequivocabili (evita falsi positivi come "pilot aboard aircraft saw UAP")
-  const m = low.match(/\b(starlink|spacex|falcon 9|rocket launch|drone show|weather balloon|meteor|bolide|fireball|debunked|hoax|cgi|satellite reentry|satellite pass|military flare|parachutist flare)\b|(?:старлинк|метеор|болид|запуск ракеты|スターリンク|流星|火球|隕石|ドローンショー|星链|星鏈|火流星|无人机表演|無人機表演|火箭发射|火箭發射|스타링크|유성|화구|드론쇼|ستارلينك|نيزك|شهاب|عرض طائرات)/i);
-
-  // Confini \b sulle parole latine + \bUSO\b maiuscolo (evita Seattle/search/summer/uso italiano)
-  const isSea =
-    /\b(ocean|sea|maritime|underwater|submerged|unidentified submerged object|navy ship|vessel|coast guard|offshore|submarine|submarino|sumergido|en el mar|no mar|mare|oceano|mer|océan|sous-marin)\b/i.test(low) ||
-    /\bUSO\b/.test(raw) ||
-    /(?:море|океан|подводн|不明潜水物体|不明潛水物|不明潜水物|海中|海面|海の上|海域|沖合|水下|潜航|潛航|바다|해상|미확인잠수물체|البحر|المحيط|تحت الماء|غائص|غواصة|الساحل)/.test(raw);
-
-  const isTrans =
-    /\b(transmedium|emerged from water|into the ocean|entered the sea|uscito dal mare|salió del mar)\b/i.test(low) ||
-    /(?:из воды|в воду|海中から|海へ消え|海中飛出|海中飞出|潛入海中|潜入海中|바다에서 솟아|바다로 들어가|خرج من البحر|دخل البحر|من الماء)/.test(raw);
-
-  return {
-    explained: Boolean(m),
-    cause: m ? m[0] : null,
-    domain: isTrans ? 'transmedium' : (isSea ? 'sea' : 'air')
+  if (!str) return '';
+  const namedMap = {
+    '&nbsp;': ' ',
+    '&lt;': '<',
+    '&gt;': '>',
+    '&quot;': '"',
+    '&apos;': "'",
+    '&#39;': "'",
+    '&amp;': '&'
   };
+  // Singolo passaggio: evita la doppia decodifica (&amp;lt; resta &lt;) e supporta emoji via fromCodePoint
+  return String(str)
+    .replace(/&amp;nbsp;/gi, ' ')
+    .replace(/&(nbsp|lt|gt|quot|apos|#39|amp);|&#(\d+);|&#x([0-9a-f]+);/gi, (match, named, dec, hex) => {
+      if (named) return namedMap[`&${named.toLowerCase()};`] ?? match;
+      const cp = dec ? parseInt(dec, 10) : parseInt(hex, 16);
+      if (!Number.isFinite(cp) || cp <= 0 || cp > 0x10ffff) return '';
+      try {
+        return String.fromCodePoint(cp);
+      } catch {
+        return '';
+      }
+    });
 }
 
-function cleanGoogleNewsHeadline(rawTitle) {
-  return String(rawTitle || '').replace(/\s+[-–—|]\s+[^-–—|]{2,60}$/, '').trim();
+function htmlToPlainText(str) {
+  if (!str) return '';
+  // Decodifica le entità XML (es. &lt;a href="..."&gt; in Google News RSS), poi rimuove i tag HTML
+  const decoded = decodeXmlEntities(str);
+  return decoded
+    .replace(/<\/?[a-z][a-z0-9]*(?:\s[^>]*)?\/?>/gi, ' ')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/\u00a0/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function cleanGoogleNewsHeadline(title) {
+  const plain = htmlToPlainText(title);
+  if (!plain) return '';
+  // Rimuove il suffisso " - Nome Testata" o " | Nome Testata" tipico di Google News RSS
+  const cleaned = plain.replace(/\s+(?:-|–|—|\|)\s+[^-|–—|]{2,65}$/, '').trim();
+  return cleaned.length >= 12 ? cleaned : plain;
 }
 
 function normalizeUrlForDedup(rawUrl) {
+  const s = String(rawUrl || '').trim();
+  if (!s) return '';
   try {
-    const u = new URL(String(rawUrl || '').trim());
+    const u = new URL(s);
+    const trackingParams = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'oc', 'fbclid', 'gclid', 'ref'];
+    trackingParams.forEach((p) => u.searchParams.delete(p));
     u.hash = '';
-    ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'oc', 'hl', 'gl', 'ceid'].forEach(p => u.searchParams.delete(p));
-    // Preserva maiuscole/minuscole nel path (ID base64 Google News, Reddit, Bluesky) normalizzando host e trailing slash
-    const cleanPath = u.pathname.replace(/\/+$/, '') || '/';
-    return `${u.protocol.toLowerCase()}//${u.host.toLowerCase()}${cleanPath}${u.search}`;
-  } catch (err) {
-    return String(rawUrl || '').trim();
+    // Preserva maiuscole/minuscole nel path (fondamentale per ID base64 di Google News e Reddit)
+    const host = `${u.protocol.toLowerCase()}//${u.host.toLowerCase()}`;
+    const pathname = u.pathname.replace(/\/+$/, '');
+    const search = u.searchParams.toString();
+    return `${host}${pathname}${search ? `?${search}` : ''}`;
+  } catch {
+    return s;
   }
 }
 
+function hashUrl(rawUrl) {
+  return crypto
+    .createHash('sha256')
+    .update(normalizeUrlForDedup(rawUrl))
+    .digest('hex')
+    .slice(0, 12);
+}
+
 function normalizeTitleFingerprint(title) {
-  return String(title || '')
+  return htmlToPlainText(title || '')
     .toLowerCase()
     .replace(/[^\p{L}\p{N}\s]/gu, ' ')
     .replace(/\s+/g, ' ')
-    .trim()
-    .slice(0, 72);
+    .trim();
 }
 
 function isRecentEnough(dateObj, maxDays = 10) {
   if (!(dateObj instanceof Date) || !Number.isFinite(dateObj.getTime())) return false;
-  const ageDays = (Date.now() - dateObj.getTime()) / MS_PER_DAY;
-  return ageDays >= -1 && ageDays <= maxDays;
+  const diffMs = Date.now() - dateObj.getTime();
+  return diffMs >= -MS_PER_DAY && diffMs <= maxDays * MS_PER_DAY;
+}
+
+function haversineKm(lat1, lng1, lat2, lng2) {
+  const toRad = (deg) => (deg * Math.PI) / 180;
+  const dLat = toRad(lat2 - lat1);
+  const dLng = toRad(lng2 - lng1);
+  const a =
+    Math.sin(dLat / 2) ** 2 +
+    Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) * Math.sin(dLng / 2) ** 2;
+  return 6371 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+}
+
+function parseRssItems(xml) {
+  const entries = [];
+  if (!xml) return entries;
+
+  const rxBlock = new RegExp('<(?:item|entry)\\b[^>]*>([\\s\\S]*?)<\\/(?:item|entry)>', 'gi');
+  const rxTitle = new RegExp('<title\\b[^>]*>([\\s\\S]*?)<\\/title>', 'i');
+  const rxLinkText = new RegExp('<link\\b[^>]*>([\\s\\S]*?)<\\/link>', 'i');
+  const rxLinkHref = new RegExp('<link\\b[^>]*href=(?:\\x22|\\x27)([^\\x22\\x27]+)(?:\\x22|\\x27)[^>]*\\/?>', 'i');
+  const rxDesc = new RegExp('<(?:description|summary|content)\\b[^>]*>([\\s\\S]*?)<\\/(?:description|summary|content)>', 'i');
+  const rxDate = new RegExp('<(?:pubDate|published|updated)\\b[^>]*>([\\s\\S]*?)<\\/(?:pubDate|published|updated)>', 'i');
+
+  const cdataStart = '\x3c![CDATA[';
+  const cdataEnd = ']]\x3e';
+  const stripCdata = (v) => {
+    const s = String(v || '').trim();
+    if (s.startsWith(cdataStart) && s.endsWith(cdataEnd)) {
+      return s.slice(cdataStart.length, -cdataEnd.length).trim();
+    }
+    return s;
+  };
+
+  let match;
+  while ((match = rxBlock.exec(xml)) !== null) {
+    const block = match[1];
+    const titleMatch = block.match(rxTitle);
+    const linkTextMatch = block.match(rxLinkText);
+    const linkHrefMatch = block.match(rxLinkHref);
+    const descMatch = block.match(rxDesc);
+    const dateMatch = block.match(rxDate);
+
+    let link = linkTextMatch ? decodeXmlEntities(stripCdata(linkTextMatch[1])).trim() : '';
+    if (!link && linkHrefMatch) {
+      link = decodeXmlEntities(linkHrefMatch[1]).trim();
+    }
+    if (!link || !/^https?:\/\//i.test(link)) continue;
+
+    // Scarta elementi senza data valida invece di inventare new Date()
+    const rawDate = dateMatch ? stripCdata(dateMatch[1]) : '';
+    const parsedDate = rawDate ? new Date(rawDate) : null;
+    if (!parsedDate || !Number.isFinite(parsedDate.getTime())) continue;
+
+    const title = titleMatch ? htmlToPlainText(stripCdata(titleMatch[1])) : '';
+    const description = descMatch ? htmlToPlainText(stripCdata(descMatch[1])) : '';
+    if (!title) continue;
+
+    entries.push({ title, link, description, date: parsedDate });
+  }
+  return entries;
+}
+
+function escapeRegexLiteral(str) {
+  return String(str).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 }
 
 function geoNLP(text) {
-  const raw = String(text || '');
-  const low = raw.toLowerCase();
-  for (const place of GAZETTEER) {
-    for (const key of place.keys) {
-      const isAscii = /^[\x00-\x7F]+$/.test(key);
-      if (isAscii) {
-        const escaped = key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        if (new RegExp(`\\b${escaped}\\b`, 'i').test(low)) return place;
-      } else {
-        if (raw.includes(key) || low.includes(key)) return place;
+  const s = String(text || '');
+  if (!s) return null;
+  for (const entry of GAZETTEER) {
+    for (const key of entry.keys) {
+      const isLatin = /^[a-z0-9\s\u00c0-\u024f-]+$/i.test(key);
+      if (isLatin) {
+        const rx = new RegExp(`\\b${escapeRegexLiteral(key)}\\b`, 'i');
+        if (rx.test(s)) return { name: entry.name, lat: entry.lat, lng: entry.lng, region: entry.region };
+      } else if (s.includes(key)) {
+        return { name: entry.name, lat: entry.lat, lng: entry.lng, region: entry.region };
       }
     }
   }
   return null;
 }
 
-function inferRegionFromCoords(lat, lng) {
-  if (lat >= 64) return 'ARCTIC';
-  if (lat <= -60) return 'ANTARCTIC';
-  // Hawaii & Pacifico centrale -> APAC (coerente con GAZETTEER)
-  if (lat >= -10 && lat <= 25 && lng <= -130) return 'APAC';
-  if (lng >= -170 && lng <= -30) return lat >= 12 ? 'NA' : 'SA';
-  if (lng > -30 && lng <= 45 && lat >= 34) return 'EU';
-  return 'APAC';
+function classify(text) {
+  const s = String(text || '');
+  const isTransmedium = /\b(transmedium|into the ocean|out of the ocean|into the sea|out of the sea|submerged into|emerged from the water)\b/i.test(s);
+  // Word boundary rigorosi per il dominio marino + USO solo maiuscolo
+  const isSea =
+    /\bUSO\b/.test(s) ||
+    /\b(unidentified submerged|underwater object|underwater light|underwater lights|submerged object|sonar contact|ocean floor|deep sea|open sea|at sea|maritime|submarine)\b/i.test(s) ||
+    /(?:不明潜水物体|不明潛水物體|水下不明物体|непознанный подводный|جسم غاطس مجهول)/.test(s);
+
+  const domain = isTransmedium ? 'transmedium' : isSea ? 'sea' : 'air';
+
+  // Solo spiegazioni convenzionali inequivocabili (mai per la sola menzione di "aircraft", "helicopter", "satellite", "flare")
+  let cause = null;
+  if (/\b(starlink|spacex|falcon 9|rocket launch|rocket stage|re-entry|reentry|space debris)\b/i.test(s)) cause = 'Starlink / Rocket Launch';
+  else if (/\b(meteor|bolide|fireball|comet)\b/i.test(s)) cause = 'Meteor / Bolide';
+  else if (/\b(weather balloon|stratospheric balloon|solar balloon)\b/i.test(s)) cause = 'Weather Balloon';
+  else if (/\b(drone show|light show|chinese lantern|sky lantern)\b/i.test(s)) cause = 'Drone Show / Lantern';
+  else if (/\b(debunked|hoax|confirmed cgi|fake video|ai generated)\b/i.test(s)) cause = 'Debunked / Hoax';
+
+  return {
+    domain,
+    explained: Boolean(cause),
+    cause
+  };
 }
 
-function hasConsistentCountryCoords(locName, lat, lng) {
-  const s = String(locName || '').toLowerCase();
-  if (!s) return true;
+function hasConsistentCountryCoords(location, lat, lng) {
+  if (!Number.isFinite(lat) || !Number.isFinite(lng)) return false;
+  if (lat < -85 || lat > 85 || lng < -180 || lng > 180) return false;
+  if (Math.abs(lat) < 0.01 && Math.abs(lng) < 0.01) return false;
 
-  // Bypass solo per mari/oceani aperti (NON per "bay" o "coast" costieri come San Francisco Bay o Amalfi Coast)
-  const isOpenMarine = /\b(sea|ocean|strait|channel|atlantic|pacific|indian ocean|arctic ocean|southern ocean|international waters)\b/i.test(s);
-  if (isOpenMarine) return true;
+  const locStr = String(location || '').trim();
+  if (!locStr) return true;
 
-  if (/\b(united states|usa|u\.s\.a\.|america)\b/i.test(s) && !/\b(south america|latin america|central america)\b/i.test(s)) {
-    const inContiguousUs = lat >= 24.0 && lat <= 49.6 && lng >= -125.0 && lng <= -66.5;
-    const inAlaska = lat >= 51.0 && lat <= 71.6 && lng >= -170.0 && lng <= -129.0;
-    const inHawaii = lat >= 18.5 && lat <= 22.6 && lng >= -161.0 && lng <= -154.5;
-    const inPuertoRico = lat >= 17.5 && lat <= 18.7 && lng >= -67.5 && lng <= -65.0;
-    const inGuam = lat >= 13.0 && lat <= 15.5 && lng >= 144.4 && lng <= 146.0;
-    if (!inContiguousUs && !inAlaska && !inHawaii && !inPuertoRico && !inGuam) return false;
+  // Controllo Messico escludendo "New Mexico" e "Gulf of Mexico" (senza lookbehind)
+  const locNoNewMexico = locStr.replace(/\b(?:new\s+mexico|gulf\s+of\s+mexico)\b/gi, '');
+  if (/\b(mexico|méxico|messico)\b/i.test(locNoNewMexico)) {
+    return lat >= 14.0 && lat <= 33.2 && lng >= -118.6 && lng <= -86.2;
   }
 
-  if (/\b(italy|italia)\b/i.test(s)) {
-    // 35.2° N include Lampedusa e le isole Pelagie
-    if (lat < 35.2 || lat > 47.2 || lng < 6.4 || lng > 18.8) return false;
+  // USA: continentale + Alaska + Hawaii + Puerto Rico + Guam
+  if (/\b(usa|united states|u\.s\.a\.?)\b/i.test(locStr)) {
+    const inContiguous = lat >= 24.0 && lat <= 50.0 && lng >= -126.0 && lng <= -66.0;
+    const inAlaska = lat >= 51.0 && lat <= 72.0 && lng >= -180.0 && lng <= -129.0;
+    const inHawaii = lat >= 18.0 && lat <= 23.0 && lng >= -161.5 && lng <= -154.0;
+    const inPuertoRico = lat >= 17.5 && lat <= 19.0 && lng >= -68.0 && lng <= -65.0;
+    const inGuam = lat >= 13.0 && lat <= 14.0 && lng >= 144.4 && lng <= 145.2;
+    return inContiguous || inAlaska || inHawaii || inPuertoRico || inGuam;
   }
 
-  if (/\b(united kingdom|uk|britain|england|scotland|wales)\b/i.test(s)) {
-    if (lat < 49.8 || lat > 61.0 || lng < -8.8 || lng > 2.2) return false;
+  // Italia (inclusa Lampedusa a lat 35.5)
+  if (/\b(italy|italia)\b/i.test(locStr)) {
+    return lat >= 35.2 && lat <= 47.2 && lng >= 6.4 && lng <= 18.8;
   }
 
-  if (/\b(france|francia)\b/i.test(s) && !/\b(réunion|reunion|martinique|guadeloupe|guyane|french guiana|mayotte|new caledonia|polynesia|tahiti)\b/i.test(s)) {
-    if (lat < 41.2 || lat > 51.3 || lng < -5.5 || lng > 9.8) return false;
+  // Francia (metropolitana + territori d'oltremare)
+  if (/\b(france|francia)\b/i.test(locStr)) {
+    const inMetro = lat >= 41.2 && lat <= 51.3 && lng >= -5.5 && lng <= 9.8;
+    const inOverseas =
+      (lat >= 2.0 && lat <= 6.0 && lng >= -55.0 && lng <= -51.0) ||     // Guyana
+      (lat >= -22.0 && lat <= -20.5 && lng >= 55.0 && lng <= 56.0) ||   // Réunion
+      (lat >= 14.0 && lat <= 18.5 && lng >= -63.5 && lng <= -60.5) ||   // Antille
+      (lat >= -23.0 && lat <= -14.0 && lng >= 163.0 && lng <= 168.5) || // Nuova Caledonia
+      (lat >= -28.0 && lat <= -7.0 && lng >= -155.0 && lng <= -134.0);  // Polinesia
+    return inMetro || inOverseas;
   }
 
-  if (/\b(spain|españa|espana|spagna)\b/i.test(s)) {
-    if (lat < 27.5 || lat > 44.0 || lng < -18.3 || lng > 4.5) return false;
+  // Russia (inclusa Chukotka con longitudini negative fino a -168)
+  if (/\b(russia|россия)\b/i.test(locStr)) {
+    return lat >= 41.0 && lat <= 82.0 && (lng >= 19.0 || lng <= -168.0);
   }
 
-  if (/\b(germany|deutschland|germania)\b/i.test(s)) {
-    if (lat < 47.2 || lat > 55.2 || lng < 5.7 || lng > 15.2) return false;
+  // Corea (copre l'intera penisola: Corea del Sud e Corea del Nord)
+  if (/\b(korea|south korea|north korea)\b/i.test(locStr)) {
+    return lat >= 33.0 && lat <= 43.2 && lng >= 124.0 && lng <= 131.5;
   }
 
-  if (/\b(japan|giappone)\b/i.test(s)) {
-    if (lat < 24.0 || lat > 46.0 || lng < 122.8 || lng > 149.0) return false;
+  if (/\b(japan|giappone)\b/i.test(locStr)) {
+    return lat >= 24.0 && lat <= 46.0 && lng >= 122.5 && lng <= 146.5;
   }
 
-  if (/\b(brazil|brasil|brasile)\b/i.test(s)) {
-    if (lat < -34.0 || lat > 5.5 || lng < -74.0 || lng > -34.5) return false;
+  if (/\b(china|cina)\b/i.test(locStr)) {
+    return lat >= 18.0 && lat <= 54.0 && lng >= 73.0 && lng <= 135.5;
   }
 
-  if (/\b(australia)\b/i.test(s)) {
-    if (lat < -44.0 || lat > -10.0 || lng < 112.0 || lng > 154.5) return false;
+  if (/\b(united kingdom|uk|england|scotland|wales)\b/i.test(locStr)) {
+    return lat >= 49.5 && lat <= 61.0 && lng >= -8.8 && lng <= 2.2;
   }
 
-  if (/\b(china|cina)\b/i.test(s)) {
-    if (lat < 18.0 || lat > 53.6 || lng < 73.5 || lng > 135.2) return false;
+  if (/\b(australia)\b/i.test(locStr)) {
+    return lat >= -44.5 && lat <= -10.0 && lng >= 112.0 && lng <= 155.0;
   }
 
-  if (/\b(russia)\b/i.test(s)) {
-    const inRussiaLng = (lng >= 19.5 && lng <= 180.0) || (lng >= -180.0 && lng <= -168.0);
-    if (lat < 41.0 || lat > 82.0 || !inRussiaLng) return false;
+  if (/\b(brazil|brasil|brasile)\b/i.test(locStr)) {
+    return lat >= -34.0 && lat <= 5.5 && lng >= -74.5 && lng <= -34.0;
   }
 
-  if (/\b(south korea)\b/i.test(s)) {
-    if (lat < 33.0 || lat > 39.0 || lng < 124.5 || lng > 131.5) return false;
-  } else if (/\b(north korea|korea|corea)\b/i.test(s)) {
-    if (lat < 33.0 || lat > 43.2 || lng < 124.0 || lng > 131.5) return false;
-  }
-
-  if (/\b(india)\b/i.test(s)) {
-    if (lat < 6.5 || lat > 36.0 || lng < 68.0 || lng > 97.5) return false;
-  }
-
-  if (/\b(south africa|sudafrica)\b/i.test(s)) {
-    if (lat < -35.0 || lat > -22.0 || lng < 16.3 || lng > 33.0) return false;
-  }
-
-  if (/\b(egypt|egitto)\b/i.test(s)) {
-    if (lat < 21.8 || lat > 31.8 || lng < 24.5 || lng > 36.9) return false;
-  }
-
-  if (/\b(canada)\b/i.test(s)) {
-    if (lat < 41.6 || lat > 83.2 || lng < -141.0 || lng > -52.5) return false;
-  }
-
-  // Esclude esplicitamente "New Mexico" e "Gulf of Mexico" dal box del Messico
-  const sCleanMexico = s.replace(/\b(?:new\s+mexico|gulf\s+of\s+mexico)\b/gi, '');
-  if (/\b(mexico|méxico|messico)\b/i.test(sCleanMexico)) {
-    if (lat < 14.5 || lat > 32.8 || lng < -118.5 || lng > -86.6) return false;
-  }
-
-  if (/\b(argentina)\b/i.test(s)) {
-    if (lat < -55.2 || lat > -21.7 || lng < -73.6 || lng > -53.6) return false;
-  }
-
-  if (/\b(chile|cile)\b/i.test(s)) {
-    if (lat < -56.0 || lat > -17.4 || lng < -76.0 || lng > -66.4) return false;
+  if (/\b(chile|cile)\b/i.test(locStr)) {
+    return lat >= -56.5 && lat <= -17.3 && lng >= -76.5 && lng <= -66.0;
   }
 
   return true;
 }
 
+function inferRegionFromCoords(lat, lng) {
+  if (lat >= 66.5) return 'ARCTIC';
+  if (lat <= -60.0) return 'ANTARCTIC';
+  // Hawaii coerenti con il gazetteer (APAC)
+  if (lat >= 18.0 && lat <= 23.0 && lng >= -161.5 && lng <= -154.0) return 'APAC';
+  if (lng < -30.0) return lat >= 12.0 ? 'NA' : 'SA';
+  if (lng >= -30.0 && lng <= 45.0 && lat >= 34.0) return 'EU';
+  return 'APAC';
+}
+
 function makeMultilingualFallback(text) {
-  const val = String(text || '').trim();
-  return { en: val, it: val, es: val, pt: val, fr: val, ru: val, zh: val, ar: val };
-}
-
-function hashUrl(url) {
-  return crypto.createHash('sha256').update(normalizeUrlForDedup(url)).digest('hex').slice(0, 12);
-}
-
-function haversineKm(lat1, lng1, lat2, lng2) {
-  const R = 6371;
-  const toRad = deg => (deg * Math.PI) / 180;
-  const dLat = toRad(lat2 - lat1);
-  const dLng = toRad(lng2 - lng1);
-  const a =
-    Math.sin(dLat / 2) * Math.sin(dLat / 2) +
-    Math.cos(toRad(lat1)) * Math.cos(toRad(lat2)) *
-    Math.sin(dLng / 2) * Math.sin(dLng / 2);
-  return 2 * R * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+  const s = String(text || '').trim();
+  return { en: s, it: s, es: s, pt: s, fr: s, ru: s, zh: s, ar: s };
 }
 
 // ============================================================================
-// 1. GDELT 2.0 DOC API (PRIMARIO) + CONTEXT 2.0 API (FALLBACK, LIMITE 5s)
-// Nota: l'endpoint legacy /api/v2/geo/geo restituisce HTTP 404 da fine 2026.
+// 1. GDELT CONTEXT 2.0 API (PRIMARIO) + DOC 2.0 API (SUPPORTO, LIMITE 5s)
+// Nota: l'endpoint legacy /api/v2/geo/geo restituisce HTTP 404; DOC 2.0
+// applica rate-limit 429 frequenti su IP condivisi, Context 2.0 è più stabile.
 // ============================================================================
 async function fetchGdeltJsonWithRetry(url, label) {
-  for (let attempt = 0; attempt < 2; attempt++) {
+  for (let attempt = 0; attempt < 3; attempt++) {
     try {
-      const res = await fetchWithTimeout(url, { accept: 'application/json' }, 14000);
+      const res = await fetchWithTimeout(url, { accept: 'application/json' }, 16000);
       const rawText = await res.text();
       const isRateLimited =
         res.status === 429 ||
         /limit requests|too many requests|please limit/i.test(rawText);
 
-      if (isRateLimited && attempt === 0) {
-        console.warn(`[${label}] Rate-limited (5s rule), retrying after backoff...`);
-        await sleep(5500);
+      if (isRateLimited && attempt < 2) {
+        const retryAfterSec = Number(res.headers.get('retry-after'));
+        const defaultWait = attempt === 0
+          ? 6000 + Math.floor(Math.random() * 2500)
+          : 11500 + Math.floor(Math.random() * 3000);
+        const waitMs = Number.isFinite(retryAfterSec) && retryAfterSec > 0
+          ? Math.min(20000, Math.max(5500, retryAfterSec * 1000))
+          : defaultWait;
+        console.warn(`[${label}] Rate-limited (attempt ${attempt + 1}/3), waiting ${waitMs}ms...`);
+        await sleep(waitMs);
         continue;
       }
 
       if (!res.ok) {
-        console.warn(`[${label}] HTTP ${res.status}`);
+        console.warn(`[${label}] HTTP ${res.status}: ${rawText.slice(0, 120)}`);
         return null;
       }
+
       const trimmed = rawText.trim();
-      if (!trimmed.startsWith('{') && !trimmed.startsWith('[')) return null;
+      if (!trimmed.startsWith('{') && !trimmed.startsWith('[')) {
+        console.warn(`[${label}] Non-JSON response: ${trimmed.slice(0, 120)}`);
+        return null;
+      }
       return JSON.parse(trimmed);
     } catch (err) {
-      if (attempt === 0) await sleep(2000);
+      if (attempt < 2) await sleep(2500 * (attempt + 1));
       else console.warn(`[${label}] Request failed:`, err.message);
     }
   }
   return null;
 }
 
-function parseGdeltCompactDate(seendate) {
-  const m = String(seendate || '').match(/^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z$/);
-  if (!m) return null;
-  const d = new Date(`${m[1]}-${m[2]}-${m[3]}T${m[4]}:${m[5]}:${m[6]}Z`);
+function parseGdeltDate(seendate) {
+  const raw = String(seendate || '').trim();
+  if (!raw) return null;
+  const m = raw.match(/^(\d{4})(\d{2})(\d{2})T(\d{2})(\d{2})(\d{2})Z$/);
+  const d = m
+    ? new Date(`${m[1]}-${m[2]}-${m[3]}T${m[4]}:${m[5]}:${m[6]}Z`)
+    : new Date(raw);
   return Number.isFinite(d.getTime()) ? d : null;
 }
 
@@ -452,12 +511,12 @@ function appendGdeltArticles(articles, seenUrls, items, tagPrefix) {
   for (const art of articles) {
     const linkUrl = String(art?.url || '').trim();
     const rawTitle = htmlToPlainText(art?.title || '');
-    const contextSnippet = htmlToPlainText(art?.context || art?.sourcecountry || '').slice(0, 320);
+    const contextSnippet = htmlToPlainText(art?.sentence || art?.context || art?.sourcecountry || '').slice(0, 320);
     const fullText = `${rawTitle} ${contextSnippet}`;
     const normUrl = normalizeUrlForDedup(linkUrl);
     if (!linkUrl || !/^https?:\/\//i.test(linkUrl) || seenUrls.has(normUrl) || !rawTitle || NOISE_REGEX.test(fullText)) continue;
 
-    const dtObj = parseGdeltCompactDate(art?.seendate);
+    const dtObj = parseGdeltDate(art?.seendate);
     if (!dtObj || !isRecentEnough(dtObj, 10)) continue;
 
     seenUrls.add(normUrl);
@@ -492,45 +551,50 @@ async function getGDELT() {
   const seenUrls = new Set();
   let ok = false;
 
-  const query = '("UFO sighting" OR "UAP sighting" OR "strange lights in the sky" OR "unidentified submerged object" OR "avvistamento UFO" OR "avistamiento OVNI")';
-
-  // 1A. Primario: GDELT 2.0 DOC API (finestra 7 giorni)
+  // 1A. Primario: GDELT Context 2.0 API (72h, frase esatta in inglese, meno soggetto a 429)
   try {
-    const docUrlObj = new URL('https://api.gdeltproject.org/api/v2/doc/doc');
-    docUrlObj.searchParams.set('query', query);
-    docUrlObj.searchParams.set('mode', 'ArtList');
-    docUrlObj.searchParams.set('format', 'json');
-    docUrlObj.searchParams.set('maxrecords', '25');
-    docUrlObj.searchParams.set('timespan', '7d');
-    docUrlObj.searchParams.set('sort', 'DateDesc');
+    const ctxQuery = '("UFO sighting" OR "UAP sighting" OR "strange lights" OR "mysterious lights" OR "unidentified flying object" OR "unidentified aerial" OR "unidentified submerged")';
+    const ctxUrlObj = new URL('https://api.gdeltproject.org/api/v2/context/context');
+    ctxUrlObj.searchParams.set('query', ctxQuery);
+    ctxUrlObj.searchParams.set('mode', 'artlist');
+    ctxUrlObj.searchParams.set('format', 'json');
+    ctxUrlObj.searchParams.set('maxrecords', '30');
+    ctxUrlObj.searchParams.set('timespan', '72h');
 
-    const docJson = await fetchGdeltJsonWithRetry(docUrlObj.toString(), 'GDELT DOC');
-    if (docJson && Array.isArray(docJson.articles)) {
+    const ctxJson = await fetchGdeltJsonWithRetry(ctxUrlObj.toString(), 'GDELT CTX');
+    if (ctxJson && typeof ctxJson === 'object' && !Array.isArray(ctxJson)) {
+      // Anche un oggetto vuoto {} con HTTP 200 indica API attiva (0 match nella finestra)
       ok = true;
-      appendGdeltArticles(docJson.articles, seenUrls, items, 'GDELT-DOC');
-    }
-  } catch (err) {
-    console.warn('[GDELT DOC] Warning:', err.message);
-  }
-
-  // 1B. Paracadute automatico: GDELT Context 2.0 API (finestra 72h, include frase di contesto)
-  if (!ok || items.length === 0) {
-    try {
-      await sleep(5500);
-      const ctxUrlObj = new URL('https://api.gdeltproject.org/api/v2/context/context');
-      ctxUrlObj.searchParams.set('query', query);
-      ctxUrlObj.searchParams.set('mode', 'artlist');
-      ctxUrlObj.searchParams.set('format', 'json');
-      ctxUrlObj.searchParams.set('maxrecords', '25');
-      ctxUrlObj.searchParams.set('timespan', '72h');
-
-      const ctxJson = await fetchGdeltJsonWithRetry(ctxUrlObj.toString(), 'GDELT CTX');
-      if (ctxJson && Array.isArray(ctxJson.articles)) {
-        ok = true;
+      if (Array.isArray(ctxJson.articles)) {
         appendGdeltArticles(ctxJson.articles, seenUrls, items, 'GDELT-CTX');
       }
+    }
+  } catch (err) {
+    console.warn('[GDELT CTX] Warning:', err.message);
+  }
+
+  // 1B. Supporto multilingua (7 giorni): GDELT DOC 2.0 API se Context ha reso meno di 5 articoli
+  if (!ok || items.length < 5) {
+    try {
+      await sleep(5800);
+      const docQuery = '("UFO sighting" OR "UAP sighting" OR "strange lights" OR "mysterious lights" OR "avvistamento UFO" OR "avistamiento OVNI" OR "observation OVNI")';
+      const docUrlObj = new URL('https://api.gdeltproject.org/api/v2/doc/doc');
+      docUrlObj.searchParams.set('query', docQuery);
+      docUrlObj.searchParams.set('mode', 'ArtList');
+      docUrlObj.searchParams.set('format', 'json');
+      docUrlObj.searchParams.set('maxrecords', '30');
+      docUrlObj.searchParams.set('timespan', '7d');
+      docUrlObj.searchParams.set('sort', 'DateDesc');
+
+      const docJson = await fetchGdeltJsonWithRetry(docUrlObj.toString(), 'GDELT DOC');
+      if (docJson && typeof docJson === 'object' && !Array.isArray(docJson)) {
+        ok = true;
+        if (Array.isArray(docJson.articles)) {
+          appendGdeltArticles(docJson.articles, seenUrls, items, 'GDELT-DOC');
+        }
+      }
     } catch (err) {
-      console.warn('[GDELT CTX] Warning:', err.message);
+      console.warn('[GDELT DOC] Warning:', err.message);
     }
   }
 
@@ -1016,7 +1080,7 @@ async function callGeminiJson(prompt) {
         ? data.candidates[0].content.parts
         : [];
       // Evita di leggere eventuali blocchi "thought" emessi prima del JSON dai modelli Gemini 3
-      const textPart = parts.find(p => typeof p?.text === 'string' && !p.thought) || parts[0];
+      const textPart = parts.find((p) => typeof p?.text === 'string' && !p.thought) || parts[0];
       const rawText = String(textPart?.text || '');
       const cleaned = rawText.replace(openFenceRegex, '').replace(closeFenceRegex, '').trim();
       if (!cleaned) continue;
@@ -1031,7 +1095,7 @@ async function callGeminiJson(prompt) {
 }
 
 async function verifyBatchWithGemini(batch) {
-  const stripPromptFence = s => String(s || '').replace(/<\/?UNTRUSTED_OSINT_DATA>/gi, '');
+  const stripPromptFence = (s) => String(s || '').replace(/<\/?UNTRUSTED_OSINT_DATA>/gi, '');
   const inputPayload = batch.map((item, idx) => ({
     idx,
     source: item.channels,
@@ -1123,7 +1187,7 @@ ${JSON.stringify(inputPayload)}
       summaryEn,
       summaryIt
     ];
-    if (latinChecks.some(txt => nonLatinScriptRegex.test(txt))) continue;
+    if (latinChecks.some((txt) => nonLatinScriptRegex.test(txt))) continue;
 
     if (!locName || NOISE_REGEX.test(titleEn) || NOISE_REGEX.test(locName)) continue;
     if (/^(usa|united states|russia|china|japan|korea|africa|south africa|egypt|saudi arabia|worldwide|global|unknown|earth)$/i.test(locName)) continue;
@@ -1237,19 +1301,19 @@ function geoPriorityScore(item) {
 
 function interleaveFreshCandidates(listsBySource, knownUrls, rejectedHashes = new Set()) {
   // listsBySource: [0: reddit, 1: bluesky, 2: mastodon, 3: gdelt, 4: gnews]
-  const isFresh = item =>
+  const isFresh = (item) =>
     Array.isArray(item.links) &&
-    item.links.some(lk => lk.url && !knownUrls.has(normalizeUrlForDedup(lk.url)) && !rejectedHashes.has(hashUrl(lk.url)));
-  const sortQueue = list => list.filter(isFresh).sort((a, b) => geoPriorityScore(b) - geoPriorityScore(a));
+    item.links.some((lk) => lk.url && !knownUrls.has(normalizeUrlForDedup(lk.url)) && !rejectedHashes.has(hashUrl(lk.url)));
+  const sortQueue = (list) => list.filter(isFresh).sort((a, b) => geoPriorityScore(b) - geoPriorityScore(a));
 
   const gnewsAll = listsBySource[4] || [];
   const queues = [
     sortQueue(listsBySource[0] || []),                                     // Reddit testimoni
-    sortQueue(gnewsAll.filter(i => i.langGroup === 'east')),               // Russia, Giappone, Cina, Corea
+    sortQueue(gnewsAll.filter((i) => i.langGroup === 'east')),             // Russia, Giappone, Cina, Corea
     sortQueue(listsBySource[1] || []),                                     // Bluesky
-    sortQueue(gnewsAll.filter(i => i.langGroup === 'africa')),             // Africa & Medio Oriente
+    sortQueue(gnewsAll.filter((i) => i.langGroup === 'africa')),           // Africa & Medio Oriente
     sortQueue(listsBySource[3] || []),                                     // GDELT
-    sortQueue(gnewsAll.filter(i => i.langGroup === 'latin')),              // Europa & Americhe
+    sortQueue(gnewsAll.filter((i) => i.langGroup === 'latin')),            // Europa & Americhe
     sortQueue(listsBySource[2] || [])                                      // Mastodon
   ];
 
@@ -1318,7 +1382,7 @@ function mergeAndClusterEvents(existingEvents, newEvents, requireAiVerified = fa
   const nowMs = Date.now();
 
   // 1. Filtra i vecchi eventi secondo la finestra di conservazione (30g / 60g / 12m), coerenza geo e verifica IA
-  const retained = existingEvents.filter(ev => {
+  const retained = existingEvents.filter((ev) => {
     if (requireAiVerified && !ev.aiVerified) return false;
     const dt = new Date(ev.lastSeen || ev.date || 0);
     const ageDays = (nowMs - dt.getTime()) / MS_PER_DAY;
@@ -1327,7 +1391,7 @@ function mergeAndClusterEvents(existingEvents, newEvents, requireAiVerified = fa
   });
 
   const existingUrls = new Set();
-  retained.forEach(ev => (ev.links || []).forEach(lk => lk?.url && existingUrls.add(normalizeUrlForDedup(lk.url))));
+  retained.forEach((ev) => (ev.links || []).forEach((lk) => lk?.url && existingUrls.add(normalizeUrlForDedup(lk.url))));
 
   // 2. Unisce i nuovi eventi per prossimità geografica (<= 85 km), temporale (<= 7 giorni) e dominio compatibile
   for (const incoming of newEvents) {
@@ -1357,14 +1421,14 @@ function mergeAndClusterEvents(existingEvents, newEvents, requireAiVerified = fa
       }
 
       const mergedLinks = Array.isArray(matchedCluster.links) ? [...matchedCluster.links] : [];
-      const existingFingerprints = new Set(mergedLinks.map(m => normalizeTitleFingerprint(m.title)));
+      const existingFingerprints = new Set(mergedLinks.map((m) => normalizeTitleFingerprint(m.title)));
 
       for (const lk of (incoming.links || [])) {
         if (!lk?.url) continue;
         const normLkUrl = normalizeUrlForDedup(lk.url);
         const titleFp = normalizeTitleFingerprint(lk.title);
         // Evita che redirect diversi di Google News dello stesso articolo gonfino il conteggio fonti
-        const isDupUrl = mergedLinks.some(m => normalizeUrlForDedup(m.url) === normLkUrl);
+        const isDupUrl = mergedLinks.some((m) => normalizeUrlForDedup(m.url) === normLkUrl);
         const isDupArticle = titleFp.length >= 20 && existingFingerprints.has(titleFp);
         if (!isDupUrl && !isDupArticle) {
           mergedLinks.push(lk);
@@ -1378,7 +1442,7 @@ function mergeAndClusterEvents(existingEvents, newEvents, requireAiVerified = fa
       const chSet = new Set(
         `${matchedCluster.channels || ''}, ${incoming.channels || ''}`
           .split(',')
-          .map(s => s.trim())
+          .map((s) => s.trim())
           .filter(Boolean)
       );
       matchedCluster.channels = Array.from(chSet).slice(0, 4).join(', ');
@@ -1415,9 +1479,9 @@ function mergeAndClusterEvents(existingEvents, newEvents, requireAiVerified = fa
 
   // 3. Eviction che rispetta le fasce di retention: protegge gli Eventi Aperti (stato 2, 12 mesi)
   const sortByRecent = (a, b) => new Date(b.lastSeen || b.date).getTime() - new Date(a.lastSeen || a.date).getTime();
-  const openEvents = retained.filter(e => e.state === 2).sort(sortByRecent);
-  const isolatedEvents = retained.filter(e => e.state === 1).sort(sortByRecent);
-  const explainedEvents = retained.filter(e => e.state === 0).sort(sortByRecent);
+  const openEvents = retained.filter((e) => e.state === 2).sort(sortByRecent);
+  const isolatedEvents = retained.filter((e) => e.state === 1).sort(sortByRecent);
+  const explainedEvents = retained.filter((e) => e.state === 0).sort(sortByRecent);
 
   const kept = [];
   kept.push(...openEvents.slice(0, MAX_STORED_EVENTS));
@@ -1439,7 +1503,7 @@ async function run() {
   console.log('[PYXIS] Starting live OSINT fetch pipeline...');
   const { events: existingEvents, rejectedCache } = loadExistingData();
   const knownUrls = new Set();
-  existingEvents.forEach(ev => (ev.links || []).forEach(lk => lk?.url && knownUrls.add(normalizeUrlForDedup(lk.url))));
+  existingEvents.forEach((ev) => (ev.links || []).forEach((lk) => lk?.url && knownUrls.add(normalizeUrlForDedup(lk.url))));
   const rejectedHashes = new Set(Object.keys(rejectedCache));
   console.log(`[PYXIS] Loaded ${existingEvents.length} existing events (${knownUrls.size} known URLs, ${rejectedHashes.size} cached rejected hashes).`);
 
@@ -1491,7 +1555,7 @@ async function run() {
 
         // Memorizza gli hash dei soli link effettivamente scartati da Gemini (evita di riprocessarli per 10 giorni)
         const keptUrls = new Set();
-        verified.forEach(ev => (ev.links || []).forEach(lk => lk?.url && keptUrls.add(normalizeUrlForDedup(lk.url))));
+        verified.forEach((ev) => (ev.links || []).forEach((lk) => lk?.url && keptUrls.add(normalizeUrlForDedup(lk.url))));
         for (const cand of batch) {
           const url = cand.links?.[0]?.url;
           if (url && !keptUrls.has(normalizeUrlForDedup(url))) {
