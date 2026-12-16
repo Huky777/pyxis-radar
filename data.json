@@ -1,32 +1,38 @@
 {
-  "updatedAt": "2026-12-15T22:09:11.159Z",
+  "updatedAt": "2026-12-16T00:04:54.040Z",
   "aiVerifier": {
-    "enabled": false,
-    "model": "rules"
+    "enabled": true,
+    "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": true,
-      "count": 20
+      "ok": false,
+      "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 22
+      "count": 20
     },
     "reddit": {
       "ok": true,
-      "count": 43
+      "count": 27
     },
     "bluesky": {
       "ok": true,
-      "count": 37
+      "count": 32
     },
     "mastodon": {
       "ok": true,
-      "count": 41
+      "count": 42
     }
   },
   "rejectedCache": {
+    "aab6f4a45191": 1797379483754,
+    "daa7323227d4": 1797379483754,
+    "2a84f69352e4": 1797379483754,
+    "33f8a78f7683": 1797379483754,
+    "5a12b63440a0": 1797379483754,
+    "1a6602a1c182": 1797379483754,
     "fe87e1ec966c": 1797368318661,
     "c9c980f4edf3": 1797368318661,
     "4bebdf42bc15": 1797368318661,
@@ -87,6 +93,104 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-04ACD21C",
+      "date": "2026-12-15T23:30:05.037Z",
+      "firstSeen": "2026-12-15T23:30:05.037Z",
+      "lastSeen": "2026-12-15T23:30:05.037Z",
+      "lat": 43.8041,
+      "lng": -120.5542,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Oregon, USA",
+      "title": {
+        "en": "UAP sighting reported in Oregon with associated health effects",
+        "it": "Avvistamento UAP segnalato in Oregon con effetti sulla salute associati",
+        "es": "Avistamiento de UAP reportado en Oregón con efectos de salud asociados",
+        "pt": "Avistamento de UAP relatado no Oregon com efeitos de saúde associados",
+        "fr": "Observation d'un UAP signalée dans l'Oregon avec des effets sur la santé associés",
+        "ru": "Наблюдение НЛО в Орегоне, сопровождавшееся проблемами со здоровьем",
+        "zh": "俄勒冈州报告不明空中现象目击事件及相关健康影响",
+        "ar": "تم الإبلاغ عن رصد ظاهرة جوية مجهولة في ولاية أوريغون مع آثار صحية مرتبطة بها"
+      },
+      "summary": {
+        "en": "A family in Oregon reported a UAP sighting near their home on November 18, 2026, followed by sudden health issues.",
+        "it": "Una famiglia in Oregon ha segnalato un avvistamento UAP vicino alla propria casa il 18 novembre 2026, seguito da improvvisi problemi di salute.",
+        "es": "Una familia en Oregón informó de un avistamiento de UAP cerca de su casa el 18 de noviembre de 2026, seguido de problemas de salud repentinos.",
+        "pt": "Uma família no Oregon relatou um avistamento de UAP perto de sua casa em 18 de novembro de 2026, seguido por problemas de saúde repentinos.",
+        "fr": "Une famille de l'Oregon a signalé l'observation d'un UAP près de son domicile le 18 novembre 2026, suivie de problèmes de santé soudains.",
+        "ru": "Семья в Орегоне сообщила о наблюдении НЛО рядом с домом 18 ноября 2026 года, после чего у них возникли внезапные проблемы со здоровьем.",
+        "zh": "俄勒冈州的一个家庭报告称，2026年11月18日他们在住所附近目击了不明空中现象，随后出现了突发的健康问题。",
+        "ar": "أبلغت عائلة في ولاية أوريغون عن رصد ظاهرة جوية مجهولة بالقرب من منزلهم في 18 نوفمبر 2026، تلا ذلك مشاكل صحية مفاجئة."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "UFO Sighting Near Oregon Home, Family Reports Illness — November 18, 2026 A family in Oregon experienced su...",
+          "url": "https://bsky.app/profile/did:plc:xl4t6log7dir5jjaooeyk2xp/post/3n4qm6wd4422a"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-B36F5F22",
+      "date": "2026-12-15T23:14:38.635Z",
+      "firstSeen": "2026-12-15T23:14:38.635Z",
+      "lastSeen": "2026-12-15T23:14:38.635Z",
+      "lat": 33.9416,
+      "lng": -118.4085,
+      "region": "NA",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Los Angeles, USA",
+      "title": {
+        "en": "Jellyfish-shaped object reported over LAX",
+        "it": "Oggetto a forma di medusa segnalato sopra LAX",
+        "es": "Objeto con forma de medusa reportado sobre LAX",
+        "pt": "Objeto em forma de água-viva relatado sobre LAX",
+        "fr": "Objet en forme de méduse signalé au-dessus de LAX",
+        "ru": "Объект в форме медузы замечен над аэропортом Лос-Анджелеса",
+        "zh": "洛杉矶机场上空出现水母状物体报告",
+        "ar": "تم الإبلاغ عن جسم على شكل قنديل البحر فوق مطار لوس أنجلوس"
+      },
+      "summary": {
+        "en": "A viral video of a jellyfish-shaped object near LAX has been traced back to November 17, 2026. Analysts suggest it is likely a misidentified object.",
+        "it": "Un video virale di un oggetto a forma di medusa vicino a LAX è stato ricondotto al 17 novembre 2026. Gli analisti suggeriscono che si tratti probabilmente di un oggetto mal identificato.",
+        "es": "Un video viral de un objeto con forma de medusa cerca de LAX se remonta al 17 de noviembre de 2026. Los analistas sugieren que probablemente sea un objeto mal identificado.",
+        "pt": "Um vídeo viral de um objeto em forma de água-viva perto de LAX foi rastreado até 17 de novembro de 2026. Analistas sugerem que é provavelmente um objeto mal identificado.",
+        "fr": "Une vidéo virale d'un objet en forme de méduse près de LAX remonte au 17 novembre 2026. Les analystes suggèrent qu'il s'agit probablement d'un objet mal identifié.",
+        "ru": "Вирусное видео с объектом в форме медузы рядом с аэропортом Лос-Анджелеса датируется 17 ноября 2026 года. Аналитики предполагают, что это, вероятно, ошибочно идентифицированный объект.",
+        "zh": "一段关于洛杉矶机场附近水母状物体的病毒式视频被追溯至2026年11月17日。分析人士认为这很可能是一个被误认的物体。",
+        "ar": "تم تتبع مقطع فيديو منتشر لجسم على شكل قنديل البحر بالقرب من مطار لوس أنجلوس إلى 17 نوفمبر 2026. ويشير المحللون إلى أنه من المحتمل أن يكون جسماً تم التعرف عليه بشكل خاطئ."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "A jellyfish-shaped UFO over LAX went viral after the Nov 28 Los Angeles earthquake. We traced it to the ear...",
+          "url": "https://bsky.app/profile/did:plc:xftrinkg4tfogg4osaklln4i/post/3n4qldcmszs2s"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: misidentified object"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-29132CEE",
       "date": "2026-12-15T13:25:51.893Z",
@@ -302,9 +406,9 @@
       "lng": -93.2923,
       "region": "NA",
       "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "GDELT 2.0",
+      "state": 2,
+      "sources": 2,
+      "channels": "GDELT 2.0, GOOGLE NEWS ZA",
       "location": "Springfield, Missouri, USA",
       "title": {
         "en": "UFO Sighting Reported in Springfield, Missouri",
@@ -331,6 +435,11 @@
           "source": "GDELT 2.0",
           "title": "Missouri UFO Sighting Looked Just Like a Stealth Bomber",
           "url": "https://ksisradio.com/ixp/463/p/springfield-missouri-stealth-ufo/"
+        },
+        {
+          "source": "Google News ZA",
+          "title": "Strange UFO Over Springfield, MO Looked Like a Stealth Bomber",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZeVFERkxnMDBBNmlkYmE0STZhcHV6RV80WXdDRFJVNF9KM1FNZmdhN0lFTzZkTUVORGlkR1phYW95b1RsTU1SZGlqcUdLMVdNQmh4Nm5BOEdfUzZ4bTN3NVMzYXlxMHB0?oc=5"
         }
       ],
       "checks": {
@@ -1670,6 +1779,55 @@
         "sat": "NONE",
         "weather": "CLEAR"
       },
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-6370C65D",
+      "date": "2026-12-10T21:41:52.000Z",
+      "firstSeen": "2026-12-10T21:41:52.000Z",
+      "lastSeen": "2026-12-10T21:41:52.000Z",
+      "lat": -33.65,
+      "lng": -70.3333,
+      "region": "SA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS ES",
+      "location": "Cajón del Maipo, Chile",
+      "title": {
+        "en": "Multiple UAPs recorded in Cajón del Maipo",
+        "it": "Diversi UAP registrati a Cajón del Maipo",
+        "es": "Múltiples UAP grabados en el Cajón del Maipo",
+        "pt": "Múltiplos UAPs gravados em Cajón del Maipo",
+        "fr": "Plusieurs UAP enregistrés à Cajón del Maipo",
+        "ru": "Несколько НЛО зафиксированы в Кахон-дель-Майпо",
+        "zh": "卡洪德尔迈波记录到多个不明空中现象",
+        "ar": "تم تسجيل ظواهر جوية مجهولة متعددة في كاخون ديل مايبو"
+      },
+      "summary": {
+        "en": "Footage has emerged showing multiple unidentified aerial phenomena appearing and disappearing in the Cajón del Maipo region of Chile.",
+        "it": "Sono emersi filmati che mostrano diversi fenomeni aerei non identificati che appaiono e scompaiono nella regione di Cajón del Maipo, in Cile.",
+        "es": "Han surgido imágenes que muestran múltiples fenómenos aéreos no identificados apareciendo y desapareciendo en la región del Cajón del Maipo, Chile.",
+        "pt": "Surgiram imagens mostrando múltiplos fenômenos aéreos não identificados aparecendo e desaparecendo na região de Cajón del Maipo, no Chile.",
+        "fr": "Des images ont fait surface montrant plusieurs phénomènes aériens non identifiés apparaissant et disparaissant dans la région de Cajón del Maipo, au Chili.",
+        "ru": "Появились кадры, на которых запечатлены несколько неопознанных воздушных явлений, появляющихся и исчезающих в регионе Кахон-дель-Майпо в Чили.",
+        "zh": "有影像显示在智利卡洪德尔迈波地区出现了多个不明空中现象，它们时隐时现。",
+        "ar": "ظهرت لقطات تظهر ظواهر جوية مجهولة متعددة تظهر وتختفي في منطقة كاخون ديل مايبو في تشيلي."
+      },
+      "links": [
+        {
+          "source": "Google News ES",
+          "title": "Graban varios OVNIS en el Cajón del Maipo: ojo al momento exacto en que aparecen y desaparecen",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUkRoNmxURm80WlZuOWdkeVNjYUpsZVZ5eWtydE1wNUpYVWItUFZ4a01jT2dUOTFQZXN5RUVYbjBNTnJkMWNoWHNmMVlFTXAwOE5fUU1hXzRBckRmeUxzQklwWXNjTmdLcHEweXgwdkFSSVdualBodGlWbmpLampsNmZ0WXQyVzZBeTZtNGVrOVhsOFdtYmJ3OXYzbk5kamdSMEtYTUdVOEVaNndxOHlxN3VFbnlHVnI4MEdsZndqMEJ3cFNJTW5hakxlczQzMHfSAc8BQVVfeXFMTVJEaDZsVEZvNFpWbjlnZHlTY2FKbGVWeXlrcnRNcDVKWFViLVBWeGtNY09nVDkxUGVzeUVFWG4wTU5yZDFjaFhzZjFZRU1wMDhOX1FNYV80QXJEZnlMc0JJcFlzY05nS3BxMHl4MHZBUklXbmpQaHRpVm5qS2pqbDZmdFl0Mlc2QXk2bTRlazlYbDhXbWJidzl2M25OZGpnUjBLWE1HVThFWjZ3cTh5cTd1RW55R1ZyODBHbGZ3ajBCd3BTSU1uYWpMZXM0MzB3?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
       "aiVerified": true
     },
     {
