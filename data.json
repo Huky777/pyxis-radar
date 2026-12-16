@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T22:26:45.289Z",
+  "updatedAt": "2026-12-16T23:24:09.194Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,15 +11,15 @@
     },
     "gnews": {
       "ok": true,
-      "count": 21
+      "count": 20
     },
     "reddit": {
       "ok": true,
-      "count": 44
+      "count": 43
     },
     "bluesky": {
       "ok": true,
-      "count": 32
+      "count": 33
     },
     "mastodon": {
       "ok": true,
@@ -27,6 +27,13 @@
     }
   },
   "rejectedCache": {
+    "0bc6c854a8be": 1797463440241,
+    "a15d02bb0073": 1797463440241,
+    "f13f349c0b74": 1797463440241,
+    "d8176dc699e0": 1797463440241,
+    "c5c3a0f9f364": 1797463440241,
+    "4af5c5c59d0e": 1797463440241,
+    "85b4cff666c1": 1797463440241,
     "ac2f4ed3c922": 1797460001452,
     "160cbc542b23": 1797460001452,
     "ab09c88b7207": 1797460001452,
@@ -239,15 +246,15 @@
   "events": [
     {
       "id": "PYX-8D58291A",
-      "date": "2026-12-16T19:50:12.552Z",
+      "date": "2026-12-16T22:21:46.000Z",
       "firstSeen": "2026-12-16T11:28:33.000Z",
-      "lastSeen": "2026-12-16T19:50:12.552Z",
+      "lastSeen": "2026-12-16T22:21:46.000Z",
       "lat": 35.4676,
       "lng": -97.5164,
       "region": "NA",
       "domain": "air",
       "state": 0,
-      "sources": 3,
+      "sources": 4,
       "channels": "REDDIT r/HighStrangeness, REDDIT r/UFOs, BLUESKY PUBLIC, MASTODON (mastodon.social)",
       "location": "Oklahoma, USA",
       "title": {
@@ -285,6 +292,11 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "Delta Pilots Reportedly Spot Lights Over Western Oklahoma An unverified transcript says the lights moved in...",
           "url": "https://bsky.app/profile/did:plc:s7bgbxltarbauk6igm46ogek/post/3n4so54rfz325"
+        },
+        {
+          "source": "Reddit r/UFOB",
+          "title": "OC Scanner 🇺🇸 🇺🇸 on X: \"#BREAKING 🚨 Pilots aboard Delta flight DL500 have reported multiple unidentified objects appearing to fly in circles well above the aircraft Talking to ATC the crew described red and white lights moving in circular or square patterns with speed a concern\" / X",
+          "url": "https://www.reddit.com/r/UFOB/comments/1ymmdts/oc_scanner_on_x_breaking_pilots_aboard_delta/"
         }
       ],
       "checks": {
