@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-16T11:36:56.055Z",
+  "updatedAt": "2026-12-16T12:41:36.773Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": true,
-      "count": 20
+      "ok": false,
+      "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 19
+      "count": 17
     },
     "reddit": {
       "ok": true,
-      "count": 68
+      "count": 52
     },
     "bluesky": {
       "ok": true,
-      "count": 33
+      "count": 31
     },
     "mastodon": {
       "ok": true,
@@ -27,6 +27,15 @@
     }
   },
   "rejectedCache": {
+    "974bb70bda0e": 1797424891522,
+    "2d77f9bec085": 1797424891522,
+    "b448ca8a0980": 1797424891522,
+    "6e8873714cd4": 1797424891522,
+    "3cea84230793": 1797424891522,
+    "b60bf847fbbb": 1797424891522,
+    "3b8989c5ddf5": 1797424891522,
+    "984649d0fbab": 1797424891522,
+    "8cfbeeca7241": 1797424891522,
     "1d8ba72f252e": 1797421009475,
     "fc9ae5b94e5a": 1797421009475,
     "f2d484494fb8": 1797421009475,
@@ -202,6 +211,65 @@
           "source": "Reddit r/HighStrangeness",
           "title": "Delta Pilots Report Multiple UFOs Flying Above Airliner Over Oklahoma, Moving ‘Way Faster Than Any Airplane’",
           "url": "https://www.reddit.com/r/HighStrangeness/comments/1ym7eql/delta_pilots_report_multiple_ufos_flying_above/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-KF66-74N",
+      "date": "2026-12-16T10:22:22.752Z",
+      "firstSeen": "2026-12-15T08:05:51.000Z",
+      "lastSeen": "2026-12-16T10:22:22.752Z",
+      "lat": 53.7594,
+      "lng": -8.2439,
+      "region": "EU",
+      "domain": "air",
+      "state": 2,
+      "sources": 3,
+      "channels": "GOOGLE NEWS US, GDELT 2.0, BLUESKY PUBLIC",
+      "location": "County Roscommon, Ireland",
+      "title": {
+        "en": "UFO Mystery Featured in County Roscommon",
+        "it": "Mistero UFO nella Contea di Roscommon",
+        "es": "Misterio OVNI en el Condado de Roscommon",
+        "pt": "Mistério UAP no Condado de Roscommon",
+        "fr": "Mystère OVNI dans le comté de Roscommon",
+        "ru": "Загадочный НЛО в графстве Роскоммон",
+        "zh": "爱尔兰罗斯康芒郡出现不明飞行物谜团",
+        "ar": "لغز طباق طائرة مجهولة في مقاطعة روسكومون"
+      },
+      "summary": {
+        "en": "Local reports detail an unresolved aerial anomaly sighting in County Roscommon, Ireland, highlighted in a new regional television coverage.",
+        "it": "Rapporti locali descrivono l'avvistamento di un'anomalia aerea non risolta nella Contea di Roscommon, in Irlanda.",
+        "es": "Informes locales detallan el avistamiento de una anomalía aérea sin resolver en el condado de Roscommon, Irlanda.",
+        "pt": "Relatórios locais detalham o avistamento de uma anomalia aérea não resolvida no Condado de Roscommon, Irlanda.",
+        "fr": "Des rapports locaux détaillent l'observation d'une anomalie aérienne non résolue dans le comté de Roscommon, en Irlande.",
+        "ru": "Местные сообщения описывают нераскрытое наблюдение аномального явления в небе над графством Роскоммон, Ирландия.",
+        "zh": "爱尔兰罗斯康芒郡报告了一起未解的空中异常现象目击事件。",
+        "ar": "تفصل التقارير المحلية مشاهدة ظاهرة جوية غريبة غير مفسرة في مقاطعة روسكومون، أيرلندا."
+      },
+      "links": [
+        {
+          "source": "Google News US",
+          "title": "UFO mystery in County Roscommon to feature in new RTÉ programme this week",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSUpQTXRUQXE1aUJpVW1BMllqak51dEh4Um9fUG1TQ1NzNnF3OGdFUEJzVGhxRTRKZlhMbHRQT1Eyd2ZoTFY2dldRUW5HSnhES0FWNmdNR3lQSEFuQmF1elA2ZmtfdGdMRGZJNzRzMG1DMXRRWkNjcFh0b3BwZnRqejhuZ0hlZ0xRd2xrdS16U2VIcHY0OVJDc240cUZlYnNuZElST2ViTklmRjA2d2xXRkVBZXQ2c2piRThoNTRmSnFWdDlxcDl4am1neVRNUQ?oc=5"
+        },
+        {
+          "source": "GDELT 2.0",
+          "title": "Astronomer attempts to predict when and where UFOs will appear above lake near Boyle",
+          "url": "https://www.westmeathexaminer.ie/2026/12/15/astronomer-attempts-to-predict-when-and-where-ufos-will-appear-above-lake-near-boyle/"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Tonight on RTÉ One: The Lights Above the Lake explores decades of mysterious lights over Boyle, Co. Roscomm...",
+          "url": "https://bsky.app/profile/did:plc:jdy4xqgxtzcodshgmo3zz5zz/post/3n4rqncqobc2y"
         }
       ],
       "checks": {
@@ -967,60 +1035,6 @@
           "source": "Google News ZA",
           "title": "Strange UFO Over Springfield, MO Looked Like a Stealth Bomber",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZeVFERkxnMDBBNmlkYmE0STZhcHV6RV80WXdDRFJVNF9KM1FNZmdhN0lFTzZkTUVORGlkR1phYW95b1RsTU1SZGlqcUdLMVdNQmh4Nm5BOEdfUzZ4bTN3NVMzYXlxMHB0?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-KF66-74N",
-      "date": "2026-12-15T12:46:50.000Z",
-      "firstSeen": "2026-12-15T08:05:51.000Z",
-      "lastSeen": "2026-12-15T12:46:50.000Z",
-      "lat": 53.7594,
-      "lng": -8.2439,
-      "region": "EU",
-      "domain": "air",
-      "state": 2,
-      "sources": 2,
-      "channels": "GOOGLE NEWS US, GDELT 2.0",
-      "location": "County Roscommon, Ireland",
-      "title": {
-        "en": "UFO Mystery Featured in County Roscommon",
-        "it": "Mistero UFO nella Contea di Roscommon",
-        "es": "Misterio OVNI en el Condado de Roscommon",
-        "pt": "Mistério UAP no Condado de Roscommon",
-        "fr": "Mystère OVNI dans le comté de Roscommon",
-        "ru": "Загадочный НЛО в графстве Роскоммон",
-        "zh": "爱尔兰罗斯康芒郡出现不明飞行物谜团",
-        "ar": "لغز طباق طائرة مجهولة في مقاطعة روسكومون"
-      },
-      "summary": {
-        "en": "Local reports detail an unresolved aerial anomaly sighting in County Roscommon, Ireland, highlighted in a new regional television coverage.",
-        "it": "Rapporti locali descrivono l'avvistamento di un'anomalia aerea non risolta nella Contea di Roscommon, in Irlanda.",
-        "es": "Informes locales detallan el avistamiento de una anomalía aérea sin resolver en el condado de Roscommon, Irlanda.",
-        "pt": "Relatórios locais detalham o avistamento de uma anomalia aérea não resolvida no Condado de Roscommon, Irlanda.",
-        "fr": "Des rapports locaux détaillent l'observation d'une anomalie aérienne non résolue dans le comté de Roscommon, en Irlande.",
-        "ru": "Местные сообщения описывают нераскрытое наблюдение аномального явления в небе над графством Роскоммон, Ирландия.",
-        "zh": "爱尔兰罗斯康芒郡报告了一起未解的空中异常现象目击事件。",
-        "ar": "تفصل التقارير المحلية مشاهدة ظاهرة جوية غريبة غير مفسرة في مقاطعة روسكومون، أيرلندا."
-      },
-      "links": [
-        {
-          "source": "Google News US",
-          "title": "UFO mystery in County Roscommon to feature in new RTÉ programme this week",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSUpQTXRUQXE1aUJpVW1BMllqak51dEh4Um9fUG1TQ1NzNnF3OGdFUEJzVGhxRTRKZlhMbHRQT1Eyd2ZoTFY2dldRUW5HSnhES0FWNmdNR3lQSEFuQmF1elA2ZmtfdGdMRGZJNzRzMG1DMXRRWkNjcFh0b3BwZnRqejhuZ0hlZ0xRd2xrdS16U2VIcHY0OVJDc240cUZlYnNuZElST2ViTklmRjA2d2xXRkVBZXQ2c2piRThoNTRmSnFWdDlxcDl4am1neVRNUQ?oc=5"
-        },
-        {
-          "source": "GDELT 2.0",
-          "title": "Astronomer attempts to predict when and where UFOs will appear above lake near Boyle",
-          "url": "https://www.westmeathexaminer.ie/2026/12/15/astronomer-attempts-to-predict-when-and-where-ufos-will-appear-above-lake-near-boyle/"
         }
       ],
       "checks": {
