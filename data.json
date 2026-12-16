@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T02:36:49.224Z",
+  "updatedAt": "2026-12-16T03:33:32.543Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,19 +7,19 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 20
+      "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 20
+      "count": 22
     },
     "reddit": {
       "ok": true,
-      "count": 57
+      "count": 43
     },
     "bluesky": {
       "ok": true,
-      "count": 32
+      "count": 40
     },
     "mastodon": {
       "ok": true,
@@ -27,6 +27,13 @@
     }
   },
   "rejectedCache": {
+    "32450a6f6e50": 1797392007743,
+    "d50cbdfd1661": 1797392007743,
+    "b21e311e1aad": 1797392007743,
+    "d7aedbbce901": 1797392007743,
+    "f20473d095ab": 1797392007743,
+    "e962909dfdf4": 1797392007743,
+    "46760ca8257d": 1797392007743,
     "bdf8c5b5849b": 1797388601281,
     "775089009417": 1797388601281,
     "bce85ecd24a7": 1797388601281,
@@ -109,6 +116,104 @@
   },
   "events": [
     {
+      "id": "PYX-368B6344",
+      "date": "2026-12-16T03:22:58.000Z",
+      "firstSeen": "2026-12-16T03:22:58.000Z",
+      "lastSeen": "2026-12-16T03:22:58.000Z",
+      "lat": 45.9432,
+      "lng": 24.9668,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS RU",
+      "location": "Romania",
+      "title": {
+        "en": "Turkish Air Force Scrambles Jets Over Unidentified Object in Romania",
+        "it": "L'aeronautica turca fa decollare i jet per un oggetto non identificato in Romania",
+        "es": "La Fuerza Aérea Turca despliega cazas por un objeto no identificado en Rumanía",
+        "pt": "Força Aérea Turca envia caças devido a objeto não identificado na Romênia",
+        "fr": "L'armée de l'air turque déploie des chasseurs pour un objet non identifié en Roumanie",
+        "ru": "ВВС Турции подняли истребители из-за неопознанного объекта над Румынией",
+        "zh": "土耳其空军因罗马尼亚上空出现不明飞行物而紧急出动战机",
+        "ar": "القوات الجوية التركية ترسل مقاتلات بسبب جسم مجهول فوق رومانيا"
+      },
+      "summary": {
+        "en": "Turkish military aircraft were scrambled to intercept an unidentified aerial object detected over Romanian airspace.",
+        "it": "Aerei militari turchi sono stati fatti decollare per intercettare un oggetto aereo non identificato rilevato nello spazio aereo rumeno.",
+        "es": "Se desplegaron aviones militares turcos para interceptar un objeto aéreo no identificado detectado sobre el espacio aéreo rumano.",
+        "pt": "Aeronaves militares turcas foram enviadas para interceptar um objeto aéreo não identificado detectado sobre o espaço aéreo romeno.",
+        "fr": "Des avions militaires turcs ont été déployés pour intercepter un objet aérien non identifié détecté au-dessus de l'espace aérien roumain.",
+        "ru": "Турецкие военные самолеты были подняты по тревоге для перехвата неопознанного воздушного объекта, обнаруженного в воздушном пространстве Румынии.",
+        "zh": "土耳其军机紧急起飞，拦截在罗马尼亚领空探测到的不明空中物体。",
+        "ar": "تم إرسال طائرات عسكرية تركية لاعتراض جسم جوي مجهول تم رصده فوق المجال الجوي الروماني."
+      },
+      "links": [
+        {
+          "source": "Google News RU",
+          "title": "Самолеты ВВС Турции подняли из-за неопознанного объекта в небе над Румынией",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVXN2VFZkcGQ5UFJheXdBZjZqQXF6ZTJnQjFEdXRGbXhhX2p6VDhDYjdvM3NMNk11Z2dMazZCQlBQaE9IWUxqeHg2aEFHd2diQ3dwRllESnp4eDJSTTNrdHhISTNPcDZZdi1xVk5kcW8zZklhZjktRVVEaWdHWkNiNFBRYXZyYkp2UlpLcHFrQkRiSWVtYk5iMDFmdjFOVHdHbUdXY2laSk93WTNBem5n?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-2E7B8F34",
+      "date": "2026-12-16T02:34:08.206Z",
+      "firstSeen": "2026-12-16T02:34:08.206Z",
+      "lastSeen": "2026-12-16T02:34:08.206Z",
+      "lat": 45.5364,
+      "lng": -73.5129,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Longueuil, Canada",
+      "title": {
+        "en": "Large Grey Dome-Shaped Object Reported Over Longueuil, Canada",
+        "it": "Grande oggetto a forma di cupola grigia segnalato sopra Longueuil, Canada",
+        "es": "Gran objeto gris en forma de cúpula reportado sobre Longueuil, Canadá",
+        "pt": "Grande objeto cinza em forma de cúpula relatado sobre Longueuil, Canadá",
+        "fr": "Un grand objet gris en forme de dôme signalé au-dessus de Longueuil, au Canada",
+        "ru": "Над Лонгёем, Канада, замечен крупный серый объект куполообразной формы",
+        "zh": "加拿大朗格伊上空出现巨大的灰色圆顶状物体",
+        "ar": "الإبلاغ عن جسم رمادي كبير على شكل قبة فوق لونغوي، كندا"
+      },
+      "summary": {
+        "en": "Witnesses reported a large, grey, dome-shaped object hovering at a low altitude over Longueuil on December 4, 2026.",
+        "it": "I testimoni hanno segnalato un grande oggetto grigio a forma di cupola che volava a bassa quota sopra Longueuil il 4 dicembre 2026.",
+        "es": "Testigos reportaron un gran objeto gris en forma de cúpula volando a baja altitud sobre Longueuil el 4 de diciembre de 2026.",
+        "pt": "Testemunhas relataram um grande objeto cinza em forma de cúpula voando a baixa altitude sobre Longueuil em 4 de dezembro de 2026.",
+        "fr": "Des témoins ont signalé un grand objet gris en forme de dôme volant à basse altitude au-dessus de Longueuil le 4 décembre 2026.",
+        "ru": "Очевидцы сообщили о крупном сером объекте куполообразной формы, зависшем на низкой высоте над Лонгёем 4 декабря 2026 года.",
+        "zh": "目击者报告称，2026年12月4日，一个巨大的灰色圆顶状物体在朗格伊上空低空盘旋。",
+        "ar": "أبلغ شهود عيان عن جسم رمادي كبير على شكل قبة يحوم على ارتفاع منخفض فوق لونغوي في 4 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Huge Grey Dome UFO, Size Of Three Planes, Hovers Low Over Longueuil, Canada, Dec 4, 2026, UAP Sighting News...",
+          "url": "https://bsky.app/profile/did:plc:f5txtbqbtte3ifuynrucado5/post/3n4qwhzzdcs2p"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-F865BD4B",
       "date": "2026-12-16T02:28:24.000Z",
       "firstSeen": "2026-12-16T02:28:24.000Z",
@@ -151,6 +256,55 @@
       "checks": {
         "adsb": "PENDING",
         "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-7E4EFB85",
+      "date": "2026-12-16T02:27:20.208Z",
+      "firstSeen": "2026-12-16T02:27:20.208Z",
+      "lastSeen": "2026-12-16T02:27:20.208Z",
+      "lat": 39.4457,
+      "lng": -123.8053,
+      "region": "NA",
+      "domain": "transmedium",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Fort Bragg, California, USA",
+      "title": {
+        "en": "Oval Object Observed Emerging from Ocean Near Fort Bragg, California",
+        "it": "Oggetto ovale osservato emergere dall'oceano vicino a Fort Bragg, California",
+        "es": "Objeto ovalado observado emergiendo del océano cerca de Fort Bragg, California",
+        "pt": "Objeto oval observado emergindo do oceano perto de Fort Bragg, Califórnia",
+        "fr": "Un objet ovale observé émergeant de l'océan près de Fort Bragg, en Californie",
+        "ru": "Овальный объект замечен выходящим из океана недалеко от Форт-Брэгга, Калифорния",
+        "zh": "加利福尼亚州布拉格堡附近海域出现椭圆形物体",
+        "ar": "رصد جسم بيضاوي يخرج من المحيط بالقرب من فورت براغ، كاليفورنيا"
+      },
+      "summary": {
+        "en": "A report describes a large oval object rising from the ocean off the coast of Fort Bragg, with five lights entering it on November 25, 2026.",
+        "it": "Un rapporto descrive un grande oggetto ovale che emerge dall'oceano al largo di Fort Bragg, con cinque luci che vi entrano il 25 novembre 2026.",
+        "es": "Un informe describe un gran objeto ovalado emergiendo del océano frente a la costa de Fort Bragg, con cinco luces entrando en él el 25 de noviembre de 2026.",
+        "pt": "Um relatório descreve um grande objeto oval emergindo do oceano na costa de Fort Bragg, com cinco luzes entrando nele em 25 de novembro de 2026.",
+        "fr": "Un rapport décrit un grand objet ovale émergeant de l'océan au large de Fort Bragg, avec cinq lumières y entrant le 25 novembre 2026.",
+        "ru": "В отчете описывается крупный овальный объект, поднявшийся из океана у побережья Форт-Брэгга, в который 25 ноября 2026 года вошли пять огней.",
+        "zh": "报告描述称，2026年11月25日，一个巨大的椭圆形物体从布拉格堡海岸外的海洋中升起，有五道光进入其中。",
+        "ar": "يصف تقرير جسماً بيضاوياً كبيراً يخرج من المحيط قبالة ساحل فورت براغ، مع دخول خمسة أضواء إليه في 25 نوفمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Huge Oval UFO Rises Out Of Ocean Off Fort Bragg, California, Five Lights Enter It, Nov 25, 2026, UAP Sighti...",
+          "url": "https://bsky.app/profile/did:plc:f5txtbqbtte3ifuynrucado5/post/3n4qw3v23mg22"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "SECTOR WATCH",
         "sat": "NONE",
         "weather": "CLEAR"
       },
