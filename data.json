@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T19:31:32.704Z",
+  "updatedAt": "2026-12-16T20:29:51.846Z",
   "aiVerifier": {
-    "enabled": true,
-    "model": "gemini-3.1-flash-lite"
+    "enabled": false,
+    "model": "rules"
   },
   "sources": {
     "gdelt": {
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 20
     },
     "gnews": {
       "ok": true,
@@ -15,15 +15,15 @@
     },
     "reddit": {
       "ok": true,
-      "count": 42
+      "count": 70
     },
     "bluesky": {
       "ok": true,
-      "count": 34
+      "count": 33
     },
     "mastodon": {
       "ok": true,
-      "count": 40
+      "count": 39
     }
   },
   "rejectedCache": {
