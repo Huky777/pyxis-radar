@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:39:45.374Z",
+  "updatedAt": "2026-12-16T07:49:28.382Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,22 +11,29 @@
     },
     "gnews": {
       "ok": true,
-      "count": 21
+      "count": 19
     },
     "reddit": {
       "ok": true,
-      "count": 43
+      "count": 40
     },
     "bluesky": {
       "ok": true,
-      "count": 29
+      "count": 28
     },
     "mastodon": {
       "ok": true,
-      "count": 42
+      "count": 41
     }
   },
   "rejectedCache": {
+    "7334005c764b": 1797407360416,
+    "04ce19d15bad": 1797407360416,
+    "020d1b304ec6": 1797407360416,
+    "17273420a57c": 1797407360416,
+    "4bc29f52b11d": 1797407360416,
+    "8ab540f632c2": 1797407360416,
+    "ca89b0f28bbc": 1797407360416,
     "086a4c6a68bd": 1797403182394,
     "e07779947ec7": 1797403182394,
     "d295f47ecb73": 1797403182394,
@@ -140,6 +147,65 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-7P06-DOB",
+      "date": "2026-12-16T06:25:13.000Z",
+      "firstSeen": "2026-12-15T02:24:15.000Z",
+      "lastSeen": "2026-12-16T06:25:13.000Z",
+      "lat": 35.3218,
+      "lng": -80.6546,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 3,
+      "channels": "REDDIT r/Skydentify, REDDIT r/UFOs",
+      "location": "Harrisburg, United States",
+      "title": {
+        "en": "Mysterious Self-Illuminated Cloud Light Reported in Harrisburg, NC",
+        "it": "Misteriosa luce nei nuvoli osservata a Harrisburg, Carolina del Nord",
+        "es": "Misteriosa luz en las nubes reportada en Harrisburg, Carolina del Norte",
+        "pt": "Luz misteriosa nas nuvens relatada em Harrisburg, Carolina do Norte",
+        "fr": "Lumière mystérieuse dans les nuages observée à Harrisburg, Caroline du Nord",
+        "ru": "Таинственный свет в облаках замечен в Гаррисберге, Северная Каролина",
+        "zh": "北卡罗来纳州哈里斯堡上空目击云层内部自发光异象",
+        "ar": "ضوء غريب يشع داخل السحاب في هاريسبرغ بولاية كارولاينا الشمالية"
+      },
+      "summary": {
+        "en": "A resident in Harrisburg, NC observed a silent, self-illuminating light in overcast clouds NNW of their location early in the morning.",
+        "it": "Un residente di Harrisburg, NC, ha osservato una luce silenziosa e autoiluminante nelle nuvole a NNW della sua posizione al mattino presto.",
+        "es": "Un residente de Harrisburg, NC, observó una luz silenciosa y autoiluminada en las nubes al NNO de su ubicación temprano en la mañana.",
+        "pt": "Um morador de Harrisburg, NC, observou uma luz silenciosa e autoiluminada nas nuvens ao NNW de sua localização de manhã cedo.",
+        "fr": "Un habitant de Harrisburg, NC, a observé une lumière silencieuse et auto-éclairante dans les nuages au NNO de sa position tôt le matin.",
+        "ru": "Житель Гаррисберга, Северная Каролина, рано утром наблюдал бесшумный самосветящийся свет в облаках к ссв-западу от своего местоположения.",
+        "zh": "美国北卡罗来纳州哈里斯堡的一名居民在清晨目击到西北偏北方向的阴沉云层中出现无声且自发光的异常光芒。",
+        "ar": "لاحظ أحد سكان مدينة هاريسبرغ بولاية كارولاينا الشمالية ضوءاً صامتاً ومضيئاً ذاتياً داخل السحاب في الصباح الباكر."
+      },
+      "links": [
+        {
+          "source": "Reddit r/Skydentify",
+          "title": "Weird Sighting In NC 11/24",
+          "url": "https://www.reddit.com/r/Skydentify/comments/1yl53pk/weird_sighting_in_nc_1124/"
+        },
+        {
+          "source": "Reddit r/UFOs",
+          "title": "Three erratic glowing lights dashed and chased each other over Statesville, NC — Dec 15, 2026, 9:17 PM",
+          "url": "https://www.reddit.com/r/UFOs/comments/1ym2qdh/three_erratic_glowing_lights_dashed_and_chased/"
+        },
+        {
+          "source": "Reddit r/UFOs",
+          "title": "Flashing white light hovered in odd patterns over Mooresville, NC — Dec 15, 2026, 7:30 PM",
+          "url": "https://www.reddit.com/r/UFOs/comments/1ylwak8/flashing_white_light_hovered_in_odd_patterns_over/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-AA21179A",
       "date": "2026-12-16T04:27:28.000Z",
@@ -956,55 +1022,6 @@
         "sat": "NONE",
         "weather": "CLEAR"
       },
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-7P06-DOB",
-      "date": "2026-12-15T02:24:15.000Z",
-      "firstSeen": "2026-12-15T02:24:15.000Z",
-      "lastSeen": "2026-12-15T02:24:15.000Z",
-      "lat": 35.3218,
-      "lng": -80.6546,
-      "region": "NA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "REDDIT r/Skydentify",
-      "location": "Harrisburg, United States",
-      "title": {
-        "en": "Mysterious Self-Illuminated Cloud Light Reported in Harrisburg, NC",
-        "it": "Misteriosa luce nei nuvoli osservata a Harrisburg, Carolina del Nord",
-        "es": "Misteriosa luz en las nubes reportada en Harrisburg, Carolina del Norte",
-        "pt": "Luz misteriosa nas nuvens relatada em Harrisburg, Carolina do Norte",
-        "fr": "Lumière mystérieuse dans les nuages observée à Harrisburg, Caroline du Nord",
-        "ru": "Таинственный свет в облаках замечен в Гаррисберге, Северная Каролина",
-        "zh": "北卡罗来纳州哈里斯堡上空目击云层内部自发光异象",
-        "ar": "ضوء غريب يشع داخل السحاب في هاريسبرغ بولاية كارولاينا الشمالية"
-      },
-      "summary": {
-        "en": "A resident in Harrisburg, NC observed a silent, self-illuminating light in overcast clouds NNW of their location early in the morning.",
-        "it": "Un residente di Harrisburg, NC, ha osservato una luce silenziosa e autoiluminante nelle nuvole a NNW della sua posizione al mattino presto.",
-        "es": "Un residente de Harrisburg, NC, observó una luz silenciosa y autoiluminada en las nubes al NNO de su ubicación temprano en la mañana.",
-        "pt": "Um morador de Harrisburg, NC, observou uma luz silenciosa e autoiluminada nas nuvens ao NNW de sua localização de manhã cedo.",
-        "fr": "Un habitant de Harrisburg, NC, a observé une lumière silencieuse et auto-éclairante dans les nuages au NNO de sa position tôt le matin.",
-        "ru": "Житель Гаррисберга, Северная Каролина, рано утром наблюдал бесшумный самосветящийся свет в облаках к ссв-западу от своего местоположения.",
-        "zh": "美国北卡罗来纳州哈里斯堡的一名居民在清晨目击到西北偏北方向的阴沉云层中出现无声且自发光的异常光芒。",
-        "ar": "لاحظ أحد سكان مدينة هاريسبرغ بولاية كارولاينا الشمالية ضوءاً صامتاً ومضيئاً ذاتياً داخل السحاب في الصباح الباكر."
-      },
-      "links": [
-        {
-          "source": "Reddit r/Skydentify",
-          "title": "Weird Sighting In NC 11/24",
-          "url": "https://www.reddit.com/r/Skydentify/comments/1yl53pk/weird_sighting_in_nc_1124/"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
       "aiVerified": true
     },
     {
