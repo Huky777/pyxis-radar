@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T18:31:42.004Z",
+  "updatedAt": "2026-12-16T19:31:32.704Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -15,18 +15,26 @@
     },
     "reddit": {
       "ok": true,
-      "count": 40
+      "count": 42
     },
     "bluesky": {
       "ok": true,
-      "count": 30
+      "count": 34
     },
     "mastodon": {
       "ok": true,
-      "count": 39
+      "count": 40
     }
   },
   "rejectedCache": {
+    "e0c28084df35": 1797449488698,
+    "1e2dfd21d2d2": 1797449488698,
+    "412e8a0c2dc3": 1797449488698,
+    "8eb7293b88c2": 1797449488698,
+    "eecac08f90ae": 1797449488698,
+    "ea2fd31dd730": 1797449488698,
+    "ca132ce9d527": 1797449488698,
+    "6904c7d8f361": 1797449488698,
     "e4009bb4ea80": 1797445897984,
     "74839b35b261": 1797445897984,
     "d8138a3b0770": 1797445897984,
@@ -214,16 +222,16 @@
   "events": [
     {
       "id": "PYX-8D58291A",
-      "date": "2026-12-16T18:25:29.000Z",
+      "date": "2026-12-16T19:10:10.628Z",
       "firstSeen": "2026-12-16T11:28:33.000Z",
-      "lastSeen": "2026-12-16T18:25:29.000Z",
+      "lastSeen": "2026-12-16T19:10:10.628Z",
       "lat": 35.4676,
       "lng": -97.5164,
       "region": "NA",
       "domain": "air",
       "state": 0,
-      "sources": 2,
-      "channels": "REDDIT r/HighStrangeness, REDDIT r/UFOs",
+      "sources": 3,
+      "channels": "REDDIT r/HighStrangeness, REDDIT r/UFOs, BLUESKY PUBLIC",
       "location": "Oklahoma, USA",
       "title": {
         "en": "Delta Pilots Report Unidentified Objects Over Oklahoma",
@@ -255,6 +263,11 @@
           "source": "Reddit r/UFOs",
           "title": "Delta DL500 \"pilots see fast UFOs\" clip: every caption is labeled as the crew, and a Starlink flare check puts 20 satellites dead ahead in those minutes",
           "url": "https://www.reddit.com/r/UFOs/comments/1ymgqfk/delta_dl500_pilots_see_fast_ufos_clip_every/"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Delta Pilots Reportedly Spot Lights Over Western Oklahoma An unverified transcript says the lights moved in...",
+          "url": "https://bsky.app/profile/did:plc:s7bgbxltarbauk6igm46ogek/post/3n4so54rfz325"
         }
       ],
       "checks": {
