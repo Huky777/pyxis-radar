@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:33:32.543Z",
+  "updatedAt": "2026-12-16T04:37:11.056Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 20
     },
     "gnews": {
       "ok": true,
@@ -15,11 +15,11 @@
     },
     "reddit": {
       "ok": true,
-      "count": 43
+      "count": 53
     },
     "bluesky": {
       "ok": true,
-      "count": 40
+      "count": 33
     },
     "mastodon": {
       "ok": true,
@@ -27,6 +27,14 @@
     }
   },
   "rejectedCache": {
+    "c8a548a7af96": 1797395816555,
+    "827792057a4a": 1797395816555,
+    "711b4d121257": 1797395816555,
+    "ec18e7410058": 1797395816555,
+    "64bb4bb187e6": 1797395816555,
+    "8dc913eb9806": 1797395816555,
+    "d22872dde119": 1797395816555,
+    "3d3fb89d0c15": 1797395816555,
     "32450a6f6e50": 1797392007743,
     "d50cbdfd1661": 1797392007743,
     "b21e311e1aad": 1797392007743,
@@ -115,6 +123,55 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-AA21179A",
+      "date": "2026-12-16T04:27:28.000Z",
+      "firstSeen": "2026-12-16T04:27:28.000Z",
+      "lastSeen": "2026-12-16T04:27:28.000Z",
+      "lat": 38,
+      "lng": -40,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "REDDIT r/UFOs",
+      "location": "Over the Atlantic Ocean, International Airspace",
+      "title": {
+        "en": "Flight DL500 Crew Reports Anomalous Aerial Lights",
+        "it": "L'equipaggio del volo DL500 segnala luci aeree anomale",
+        "es": "Tripulación del vuelo DL500 reporta luces aéreas anómalas",
+        "pt": "Tripulação do voo DL500 relata luzes aéreas anômalas",
+        "fr": "L'équipage du vol DL500 signale des lumières aériennes anormales",
+        "ru": "Экипаж рейса DL500 сообщил об аномальных огнях в небе",
+        "zh": "DL500航班机组人员报告异常空中光点",
+        "ar": "طاقم الرحلة DL500 يبلغ عن أضواء جوية غير طبيعية"
+      },
+      "summary": {
+        "en": "The crew of flight DL500 observed red and white lights performing rapid, non-conventional maneuvers. The objects displayed circular and square patterns at speeds exceeding standard aircraft capabilities.",
+        "it": "L'equipaggio del volo DL500 ha osservato luci rosse e bianche che eseguivano manovre rapide e non convenzionali. Gli oggetti mostravano schemi circolari e quadrati a velocità superiori alle capacità degli aerei standard.",
+        "es": "La tripulación del vuelo DL500 observó luces rojas y blancas realizando maniobras rápidas y no convencionales. Los objetos mostraron patrones circulares y cuadrados a velocidades que superan las capacidades de las aeronaves estándar.",
+        "pt": "A tripulação do voo DL500 observou luzes vermelhas e brancas realizando manobras rápidas e não convencionais. Os objetos exibiram padrões circulares e quadrados em velocidades que excedem as capacidades das aeronaves padrão.",
+        "fr": "L'équipage du vol DL500 a observé des lumières rouges et blanches effectuant des manœuvres rapides et non conventionnelles. Les objets présentaient des motifs circulaires et carrés à des vitesses dépassant les capacités des avions standard.",
+        "ru": "Экипаж рейса DL500 наблюдал красные и белые огни, совершающие быстрые, нетрадиционные маневры. Объекты двигались по круговым и квадратным траекториям со скоростью, превышающей возможности стандартных самолетов.",
+        "zh": "DL500航班机组人员观察到红色和白色光点执行快速、非传统的机动动作。这些物体以超过标准飞机能力的速度呈现圆形和方形运动模式。",
+        "ar": "لاحظ طاقم الرحلة DL500 أضواء حمراء وبيضاء تقوم بمناورات سريعة وغير تقليدية. أظهرت الأجسام أنماطاً دائرية ومربعة بسرعات تتجاوز قدرات الطائرات القياسية."
+      },
+      "links": [
+        {
+          "source": "Reddit r/UFOs",
+          "title": "Crew aboard FLIGHT DL500 report RED & WHITE LIGHTS moving in CIRCULAR and SQUARE PATTERNS ‘THEIR RATE OF SPEED IS WAY FASTER THAN ANY AIRPLANE’",
+          "url": "https://www.reddit.com/r/UFOs/comments/1ym0n6p/crew_aboard_flight_dl500_report_red_white_lights/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-368B6344",
       "date": "2026-12-16T03:22:58.000Z",
