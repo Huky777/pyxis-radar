@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-16T00:04:54.040Z",
+  "updatedAt": "2026-12-16T01:55:27.701Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 20
     },
     "gnews": {
       "ok": true,
@@ -15,7 +15,7 @@
     },
     "reddit": {
       "ok": true,
-      "count": 27
+      "count": 42
     },
     "bluesky": {
       "ok": true,
@@ -27,6 +27,14 @@
     }
   },
   "rejectedCache": {
+    "90cc3fdae842": 1797386123520,
+    "282c840be7f8": 1797386123520,
+    "09074131d55d": 1797386123520,
+    "d815ac6f5ec8": 1797386123520,
+    "095c6a8c0448": 1797386123520,
+    "8b9528111ed4": 1797386123520,
+    "79c9b4ad97ca": 1797386123520,
+    "63a768796069": 1797386123520,
     "aab6f4a45191": 1797379483754,
     "daa7323227d4": 1797379483754,
     "2a84f69352e4": 1797379483754,
@@ -93,6 +101,55 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-48CF3FDF",
+      "date": "2026-12-16T01:17:31.000Z",
+      "firstSeen": "2026-12-16T01:17:31.000Z",
+      "lastSeen": "2026-12-16T01:17:31.000Z",
+      "lat": 46.2044,
+      "lng": 6.1432,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "REDDIT r/UFOs",
+      "location": "Geneva, Switzerland",
+      "title": {
+        "en": "Pilot reports unidentified lights over Geneva",
+        "it": "Pilota segnala luci non identificate sopra Ginevra",
+        "es": "Piloto reporta luces no identificadas sobre Ginebra",
+        "pt": "Piloto relata luzes não identificadas sobre Genebra",
+        "fr": "Un pilote signale des lumières non identifiées au-dessus de Genève",
+        "ru": "Пилот сообщил о неопознанных огнях над Женевой",
+        "zh": "飞行员报告日内瓦上空出现不明光点",
+        "ar": "طيار يبلغ عن أضواء مجهولة الهوية فوق جنيف"
+      },
+      "summary": {
+        "en": "A commercial pilot reported observing unexplained lights, possibly moving in a triangular formation, while flying near Geneva on December 9th.",
+        "it": "Un pilota commerciale ha riferito di aver osservato luci inspiegabili, forse in formazione triangolare, mentre volava vicino a Ginevra il 9 dicembre.",
+        "es": "Un piloto comercial informó haber observado luces inexplicables, posiblemente moviéndose en formación triangular, mientras volaba cerca de Ginebra el 9 de diciembre.",
+        "pt": "Um piloto comercial relatou ter observado luzes inexplicáveis, possivelmente movendo-se em formação triangular, enquanto voava perto de Genebra em 9 de dezembro.",
+        "fr": "Un pilote de ligne a signalé avoir observé des lumières inexpliquées, se déplaçant peut-être en formation triangulaire, alors qu'il volait près de Genève le 9 décembre.",
+        "ru": "Коммерческий пилот сообщил о наблюдении необъяснимых огней, возможно, движущихся в треугольном строю, во время полета недалеко от Женевы 9 декабря.",
+        "zh": "一名商业飞行员报告称，12月9日在日内瓦附近飞行时观察到不明光点，可能呈三角形编队移动。",
+        "ar": "أبلغ طيار تجاري عن رصد أضواء غير مفسرة، ربما تتحرك في تشكيل مثلثي، أثناء تحليقه بالقرب من جنيف في 9 ديسمبر."
+      },
+      "links": [
+        {
+          "source": "Reddit r/UFOs",
+          "title": "Pilots first UFO sighting",
+          "url": "https://www.reddit.com/r/UFOs/comments/1ylwwrv/pilots_first_ufo_sighting/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-04ACD21C",
       "date": "2026-12-15T23:30:05.037Z",
@@ -187,6 +244,55 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "AI: misidentified object"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-5758F693",
+      "date": "2026-12-15T21:01:38.000Z",
+      "firstSeen": "2026-12-15T21:01:38.000Z",
+      "lastSeen": "2026-12-15T21:01:38.000Z",
+      "lat": 42.9634,
+      "lng": -85.6681,
+      "region": "NA",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GDELT 2.0",
+      "location": "Grand Rapids, USA",
+      "title": {
+        "en": "Grand Rapids residents report strange lights in sky",
+        "it": "Residenti di Grand Rapids segnalano luci strane nel cielo",
+        "es": "Residentes de Grand Rapids reportan luces extrañas en el cielo",
+        "pt": "Residentes de Grand Rapids relatam luzes estranhas no céu",
+        "fr": "Des résidents de Grand Rapids signalent des lumières étranges dans le ciel",
+        "ru": "Жители Гранд-Рапидс сообщают о странных огнях в небе",
+        "zh": "大急流城居民报告天空中出现奇怪光点",
+        "ar": "سكان غراند رابيدز يبلغون عن أضواء غريبة في السماء"
+      },
+      "summary": {
+        "en": "Local reports of strange lights in the sky over Grand Rapids have been attributed to Christmas light displays.",
+        "it": "Le segnalazioni locali di luci strane nel cielo sopra Grand Rapids sono state attribuite alle luminarie natalizie.",
+        "es": "Los informes locales de luces extrañas en el cielo sobre Grand Rapids han sido atribuidos a exhibiciones de luces navideñas.",
+        "pt": "Relatos locais de luzes estranhas no céu sobre Grand Rapids foram atribuídos a exibições de luzes de Natal.",
+        "fr": "Les signalements locaux de lumières étranges dans le ciel au-dessus de Grand Rapids ont été attribués à des décorations de Noël.",
+        "ru": "Местные сообщения о странных огнях в небе над Гранд-Рапидс были объяснены рождественскими иллюминациями.",
+        "zh": "大急流城上空出现奇怪光点的当地报告已被归因于圣诞灯饰。",
+        "ar": "تمت إرجاع التقارير المحلية عن أضواء غريبة في السماء فوق غراند رابيدز إلى عروض أضواء عيد الميلاد."
+      },
+      "links": [
+        {
+          "source": "GDELT 2.0",
+          "title": "Grand Rapids Christmas Lights Are Causing Confusion in Michigan",
+          "url": "https://wrkr.com/ixp/689/p/grand-rapids-strange-lights/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: Christmas lights"
       },
       "notes": [],
       "aiVerified": true
