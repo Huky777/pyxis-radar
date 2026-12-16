@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:29:48.191Z",
+  "updatedAt": "2026-12-16T22:26:45.289Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -15,11 +15,11 @@
     },
     "reddit": {
       "ok": true,
-      "count": 58
+      "count": 44
     },
     "bluesky": {
       "ok": true,
-      "count": 35
+      "count": 32
     },
     "mastodon": {
       "ok": true,
@@ -27,6 +27,14 @@
     }
   },
   "rejectedCache": {
+    "ac2f4ed3c922": 1797460001452,
+    "160cbc542b23": 1797460001452,
+    "ab09c88b7207": 1797460001452,
+    "b8de47cb0fdf": 1797460001452,
+    "a3722e22aa06": 1797460001452,
+    "f1c96ec19249": 1797460001452,
+    "15563213cc96": 1797460001452,
+    "e8f6a5499236": 1797460001452,
     "f0ae012daec4": 1797456584193,
     "de5e24f8a93f": 1797456584193,
     "3730dc0abdd2": 1797456584193,
@@ -231,16 +239,16 @@
   "events": [
     {
       "id": "PYX-8D58291A",
-      "date": "2026-12-16T19:10:10.628Z",
+      "date": "2026-12-16T19:50:12.552Z",
       "firstSeen": "2026-12-16T11:28:33.000Z",
-      "lastSeen": "2026-12-16T19:10:10.628Z",
+      "lastSeen": "2026-12-16T19:50:12.552Z",
       "lat": 35.4676,
       "lng": -97.5164,
       "region": "NA",
       "domain": "air",
       "state": 0,
       "sources": 3,
-      "channels": "REDDIT r/HighStrangeness, REDDIT r/UFOs, BLUESKY PUBLIC",
+      "channels": "REDDIT r/HighStrangeness, REDDIT r/UFOs, BLUESKY PUBLIC, MASTODON (mastodon.social)",
       "location": "Oklahoma, USA",
       "title": {
         "en": "Delta Pilots Report Unidentified Objects Over Oklahoma",
