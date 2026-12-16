@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:37:11.056Z",
+  "updatedAt": "2026-12-16T05:32:52.078Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,15 +11,15 @@
     },
     "gnews": {
       "ok": true,
-      "count": 22
+      "count": 20
     },
     "reddit": {
       "ok": true,
-      "count": 53
+      "count": 30
     },
     "bluesky": {
       "ok": true,
-      "count": 33
+      "count": 32
     },
     "mastodon": {
       "ok": true,
@@ -27,6 +27,14 @@
     }
   },
   "rejectedCache": {
+    "d5337f3e5e6f": 1797399158609,
+    "b81f2156774a": 1797399158609,
+    "39759649edcf": 1797399158609,
+    "f66e29e04c9c": 1797399158609,
+    "b1f90dbc428a": 1797399158609,
+    "8ca2f1349404": 1797399158609,
+    "f6610b289959": 1797399158609,
+    "c83fc9de18cc": 1797399158609,
     "c8a548a7af96": 1797395816555,
     "827792057a4a": 1797395816555,
     "711b4d121257": 1797395816555,
@@ -525,7 +533,7 @@
       "region": "NA",
       "domain": "air",
       "state": 0,
-      "sources": 1,
+      "sources": 2,
       "channels": "GDELT 2.0",
       "location": "Grand Rapids, USA",
       "title": {
@@ -553,6 +561,11 @@
           "source": "GDELT 2.0",
           "title": "Grand Rapids Christmas Lights Are Causing Confusion in Michigan",
           "url": "https://wrkr.com/ixp/689/p/grand-rapids-strange-lights/"
+        },
+        {
+          "source": "GDELT 2.0",
+          "title": "Kalamazoo UFO Sighting Describes Strange Shape-Shifting Object",
+          "url": "https://wkfr.com/kalamazoo-ufo-sighting-report/"
         }
       ],
       "checks": {
