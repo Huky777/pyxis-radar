@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16T20:29:51.846Z",
+  "updatedAt": "2026-12-16T21:29:48.191Z",
   "aiVerifier": {
-    "enabled": false,
-    "model": "rules"
+    "enabled": true,
+    "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
@@ -15,11 +15,11 @@
     },
     "reddit": {
       "ok": true,
-      "count": 70
+      "count": 58
     },
     "bluesky": {
       "ok": true,
-      "count": 33
+      "count": 35
     },
     "mastodon": {
       "ok": true,
@@ -27,6 +27,15 @@
     }
   },
   "rejectedCache": {
+    "f0ae012daec4": 1797456584193,
+    "de5e24f8a93f": 1797456584193,
+    "3730dc0abdd2": 1797456584193,
+    "62fbfb123995": 1797456584193,
+    "b3e6eaa04d8b": 1797456584193,
+    "b9251f52fbb4": 1797456584193,
+    "c9cd304b2d87": 1797456584193,
+    "7f0dad359ff1": 1797456584193,
+    "a4993f160990": 1797456584193,
     "e0c28084df35": 1797449488698,
     "1e2dfd21d2d2": 1797449488698,
     "412e8a0c2dc3": 1797449488698,
@@ -275,6 +284,55 @@
         "ais": "NONE",
         "sat": "MATCH: Starlink satellites",
         "weather": "AI: Starlink satellites"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-7CEDA596",
+      "date": "2026-12-16T18:31:52.000Z",
+      "firstSeen": "2026-12-16T18:31:52.000Z",
+      "lastSeen": "2026-12-16T18:31:52.000Z",
+      "lat": 30.5081,
+      "lng": 47.7835,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GDELT 2.0",
+      "location": "Basra, Iraq",
+      "title": {
+        "en": "Unidentified Aerial Vehicles Attack Oil Tankers in Basra",
+        "it": "Veicoli aerei non identificati attaccano petroliere a Bassora",
+        "es": "Vehículos aéreos no identificados atacan petroleros en Basora",
+        "pt": "Veículos aéreos não identificados atacam petroleiros em Basra",
+        "fr": "Des véhicules aériens non identifiés attaquent des pétroliers à Bassora",
+        "ru": "Неопознанные летательные аппараты атаковали нефтяные танкеры в Басре",
+        "zh": "不明飞行器袭击巴士拉油轮",
+        "ar": "مركبات جوية غير محددة تهاجم ناقلات نفط في البصرة"
+      },
+      "summary": {
+        "en": "Iraqi authorities are investigating attacks on oil tankers in Basra carried out by unidentified unmanned aerial vehicles. The incident is being treated as a security breach.",
+        "it": "Le autorità irachene stanno indagando sugli attacchi alle petroliere a Bassora effettuati da veicoli aerei senza pilota non identificati. L'incidente è trattato come una violazione della sicurezza.",
+        "es": "Las autoridades iraquíes investigan ataques a petroleros en Basora perpetrados por vehículos aéreos no tripulados no identificados. El incidente se trata como una brecha de seguridad.",
+        "pt": "As autoridades iraquianas estão investigando ataques a petroleiros em Basra realizados por veículos aéreos não tripulados não identificados. O incidente está sendo tratado como uma violação de segurança.",
+        "fr": "Les autorités irakiennes enquêtent sur des attaques contre des pétroliers à Bassora menées par des véhicules aériens sans pilote non identifiés. L'incident est traité comme une faille de sécurité.",
+        "ru": "Иракские власти расследуют нападения на нефтяные танкеры в Басре, совершенные неопознанными беспилотными летательными аппаратами. Инцидент рассматривается как нарушение безопасности.",
+        "zh": "伊拉克当局正在调查不明无人驾驶飞行器对巴士拉油轮的袭击。该事件被视为安全漏洞。",
+        "ar": "تحقق السلطات العراقية في هجمات على ناقلات نفط في البصرة نفذتها مركبات جوية غير مأهولة مجهولة الهوية. يتم التعامل مع الحادث كخرق أمني."
+      },
+      "links": [
+        {
+          "source": "GDELT 2.0",
+          "title": "Iraq Vows Action After Drone Attacks on Oil Tankers in Basra",
+          "url": "https://english.globalarabnetwork.com/2026/12/16/iraq-vows-action-after-drone-attacks-on-oil-tankers-in-basra/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
       },
       "notes": [],
       "aiVerified": true
