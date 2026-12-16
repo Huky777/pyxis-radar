@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:55:27.701Z",
+  "updatedAt": "2026-12-16T02:36:49.224Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -15,7 +15,7 @@
     },
     "reddit": {
       "ok": true,
-      "count": 42
+      "count": 57
     },
     "bluesky": {
       "ok": true,
@@ -27,6 +27,13 @@
     }
   },
   "rejectedCache": {
+    "bdf8c5b5849b": 1797388601281,
+    "775089009417": 1797388601281,
+    "bce85ecd24a7": 1797388601281,
+    "c98eaa992b9c": 1797388601281,
+    "f3dd5ef218d3": 1797388601281,
+    "5982206b6041": 1797388601281,
+    "a533685ac6c1": 1797388601281,
     "90cc3fdae842": 1797386123520,
     "282c840be7f8": 1797386123520,
     "09074131d55d": 1797386123520,
@@ -101,6 +108,55 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-F865BD4B",
+      "date": "2026-12-16T02:28:24.000Z",
+      "firstSeen": "2026-12-16T02:28:24.000Z",
+      "lastSeen": "2026-12-16T02:28:24.000Z",
+      "lat": 35,
+      "lng": 124,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "REDDIT r/UAP",
+      "location": "Yellow Sea",
+      "title": {
+        "en": "Unidentified Object Recorded in Yellow Sea Infrared Footage",
+        "it": "Oggetto non identificato registrato in filmati a infrarossi nel Mar Giallo",
+        "es": "Objeto no identificado registrado en imágenes infrarrojas en el Mar Amarillo",
+        "pt": "Objeto não identificado registrado em filmagem infravermelha no Mar Amarelo",
+        "fr": "Objet non identifié enregistré sur des images infrarouges dans la mer Jaune",
+        "ru": "Неопознанный объект зафиксирован на инфракрасной съемке в Желтом море",
+        "zh": "黄海红外影像中记录到不明物体",
+        "ar": "جسم مجهول تم تسجيله في لقطات بالأشعة تحت الحمراء في البحر الأصفر"
+      },
+      "summary": {
+        "en": "A report references 2023 military footage from the Yellow Sea showing an object tracked via infrared for over 90 seconds without an accompanying mission report.",
+        "it": "Un rapporto fa riferimento a filmati militari del 2023 dal Mar Giallo che mostrano un oggetto tracciato tramite infrarossi per oltre 90 secondi senza un rapporto di missione di accompagnamento.",
+        "es": "Un informe hace referencia a imágenes militares de 2023 del Mar Amarillo que muestran un objeto rastreado mediante infrarrojos durante más de 90 segundos sin un informe de misión adjunto.",
+        "pt": "Um relatório faz referência a filmagens militares de 2023 do Mar Amarelo mostrando um objeto rastreado por infravermelho por mais de 90 segundos sem um relatório de missão acompanhante.",
+        "fr": "Un rapport fait référence à des images militaires de 2023 provenant de la mer Jaune montrant un objet suivi par infrarouge pendant plus de 90 secondes sans rapport de mission associé.",
+        "ru": "В отчете упоминаются военные кадры 2023 года из Желтого моря, на которых объект отслеживался с помощью инфракрасного излучения более 90 секунд без сопроводительного отчета о миссии.",
+        "zh": "一份报告提到了2023年来自黄海的军事影像，显示一个物体通过红外线被追踪了超过90秒，且没有附带任务报告。",
+        "ar": "يشير تقرير إلى لقطات عسكرية من عام 2023 من البحر الأصفر تظهر جسمًا تم تتبعه عبر الأشعة تحت الحمراء لأكثر من 90 ثانية دون تقرير مهمة مصاحب."
+      },
+      "links": [
+        {
+          "source": "Reddit r/UAP",
+          "title": "U.S. Department of War footage from the Yellow Sea, 2023 — one object held in infrared for a minute and thirty-eight seconds, and no mission report came with it",
+          "url": "https://www.reddit.com/r/UAP/comments/1ylybgo/us_department_of_war_footage_from_the_yellow_sea/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-48CF3FDF",
       "date": "2026-12-16T01:17:31.000Z",
@@ -1982,6 +2038,55 @@
         "sat": "NONE",
         "weather": "CLEAR"
       },
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-98ADD214",
+      "date": "2026-12-10T08:37:25.000Z",
+      "firstSeen": "2026-12-10T08:37:25.000Z",
+      "lastSeen": "2026-12-10T08:37:25.000Z",
+      "lat": -37.8136,
+      "lng": 144.9631,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "REDDIT r/Skydentify",
+      "location": "Melbourne, Australia",
+      "title": {
+        "en": "Unidentified Aerial Object Reported in Melbourne Suburb",
+        "it": "Oggetto aereo non identificato segnalato in un sobborgo di Melbourne",
+        "es": "Objeto aéreo no identificado reportado en un suburbio de Melbourne",
+        "pt": "Objeto aéreo não identificado relatado em um subúrbio de Melbourne",
+        "fr": "Objet aérien non identifié signalé dans une banlieue de Melbourne",
+        "ru": "Неопознанный воздушный объект замечен в пригороде Мельбурна",
+        "zh": "墨尔本郊区报告不明空中物体",
+        "ar": "تم الإبلاغ عن جسم جوي مجهول في إحدى ضواحي ملبورن"
+      },
+      "summary": {
+        "en": "A resident in a southeastern suburb of Melbourne reported seeing a projectile launch vertically from the ground, distinct from a conventional airplane.",
+        "it": "Un residente in un sobborgo sud-orientale di Melbourne ha riferito di aver visto un proiettile lanciato verticalmente da terra, distinto da un aereo convenzionale.",
+        "es": "Un residente en un suburbio del sureste de Melbourne informó haber visto un proyectil lanzado verticalmente desde el suelo, distinto a un avión convencional.",
+        "pt": "Um residente em um subúrbio do sudeste de Melbourne relatou ter visto um projétil lançado verticalmente do solo, distinto de um avião convencional.",
+        "fr": "Un résident d'une banlieue sud-est de Melbourne a déclaré avoir vu un projectile lancé verticalement depuis le sol, distinct d'un avion conventionnel.",
+        "ru": "Житель юго-восточного пригорода Мельбурна сообщил, что видел снаряд, запущенный вертикально с земли, который отличался от обычного самолета.",
+        "zh": "墨尔本东南部郊区的一名居民报告称，看到一个从地面垂直发射的抛射物，与常规飞机不同。",
+        "ar": "أفاد أحد سكان إحدى الضواحي الجنوبية الشرقية لملبورن برؤية مقذوف ينطلق عموديًا من الأرض، وهو يختلف عن الطائرة التقليدية."
+      },
+      "links": [
+        {
+          "source": "Reddit r/Skydentify",
+          "title": "Am I tripping?",
+          "url": "https://www.reddit.com/r/Skydentify/comments/1yhdylq/am_i_tripping/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
       "aiVerified": true
     },
     {
