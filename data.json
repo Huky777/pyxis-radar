@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T10:40:02.893Z",
+  "updatedAt": "2026-12-16T11:36:56.055Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,11 +11,11 @@
     },
     "gnews": {
       "ok": true,
-      "count": 20
+      "count": 19
     },
     "reddit": {
       "ok": true,
-      "count": 53
+      "count": 68
     },
     "bluesky": {
       "ok": true,
@@ -27,6 +27,14 @@
     }
   },
   "rejectedCache": {
+    "1d8ba72f252e": 1797421009475,
+    "fc9ae5b94e5a": 1797421009475,
+    "f2d484494fb8": 1797421009475,
+    "a1f167a1eb1e": 1797421009475,
+    "3670f903acd2": 1797421009475,
+    "605f9453cdec": 1797421009475,
+    "635c7c5e1289": 1797421009475,
+    "13932bcc22ce": 1797421009475,
     "a78286cc5b21": 1797417583450,
     "31af6ee7934f": 1797417583450,
     "0320ee1238f4": 1797417583450,
@@ -156,6 +164,55 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-8D58291A",
+      "date": "2026-12-16T11:28:33.000Z",
+      "firstSeen": "2026-12-16T11:28:33.000Z",
+      "lastSeen": "2026-12-16T11:28:33.000Z",
+      "lat": 35.4676,
+      "lng": -97.5164,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "REDDIT r/HighStrangeness",
+      "location": "Oklahoma, USA",
+      "title": {
+        "en": "Delta Pilots Report Unidentified Objects Over Oklahoma",
+        "it": "Piloti Delta segnalano oggetti non identificati sopra l'Oklahoma",
+        "es": "Pilotos de Delta reportan objetos no identificados sobre Oklahoma",
+        "pt": "Pilotos da Delta relatam objetos não identificados sobre Oklahoma",
+        "fr": "Des pilotes de Delta signalent des objets non identifiés au-dessus de l'Oklahoma",
+        "ru": "Пилоты Delta сообщили о неопознанных объектах над Оклахомой",
+        "zh": "达美航空飞行员报告俄克拉荷马州上空出现不明物体",
+        "ar": "طيارو دلتا يبلغون عن أجسام مجهولة الهوية فوق أوكلاهوما"
+      },
+      "summary": {
+        "en": "Delta flight crew and a charter pilot reported multiple objects performing complex maneuvers at high altitude over Oklahoma. The objects were described as moving significantly faster than conventional aircraft.",
+        "it": "L'equipaggio di un volo Delta e un pilota charter hanno segnalato oggetti che eseguivano manovre complesse ad alta quota sopra l'Oklahoma. Gli oggetti si muovevano molto più velocemente degli aerei convenzionali.",
+        "es": "La tripulación de un vuelo de Delta y un piloto chárter reportaron múltiples objetos realizando maniobras complejas a gran altitud sobre Oklahoma. Los objetos se movían significativamente más rápido que las aeronaves convencionales.",
+        "pt": "A tripulação de um voo da Delta e um piloto charter relataram múltiplos objetos realizando manobras complexas em alta altitude sobre Oklahoma. Os objetos moviam-se significativamente mais rápido que aeronaves convencionais.",
+        "fr": "L'équipage d'un vol Delta et un pilote privé ont signalé plusieurs objets effectuant des manœuvres complexes à haute altitude au-dessus de l'Oklahoma. Les objets se déplaçaient beaucoup plus vite que les avions conventionnels.",
+        "ru": "Экипаж рейса Delta и пилот чартера сообщили о нескольких объектах, выполнявших сложные маневры на большой высоте над Оклахомой. Объекты двигались значительно быстрее обычных самолетов.",
+        "zh": "达美航空机组人员和一名包机飞行员报告称，俄克拉荷马州高空有多个物体在进行复杂机动。据描述，这些物体的移动速度明显快于常规飞机。",
+        "ar": "أبلغ طاقم رحلة دلتا وطيار مستأجر عن أجسام متعددة تقوم بمناورات معقدة على ارتفاع عالٍ فوق أوكلاهوما. ووصفت الأجسام بأنها تتحرك بسرعة أكبر بكثير من الطائرات التقليدية."
+      },
+      "links": [
+        {
+          "source": "Reddit r/HighStrangeness",
+          "title": "Delta Pilots Report Multiple UFOs Flying Above Airliner Over Oklahoma, Moving ‘Way Faster Than Any Airplane’",
+          "url": "https://www.reddit.com/r/HighStrangeness/comments/1ym7eql/delta_pilots_report_multiple_ufos_flying_above/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-7P06-DOB",
       "date": "2026-12-16T06:25:13.000Z",
