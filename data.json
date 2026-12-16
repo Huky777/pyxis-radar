@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T14:42:21.755Z",
+  "updatedAt": "2026-12-16T15:32:46.760Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,15 +11,15 @@
     },
     "gnews": {
       "ok": true,
-      "count": 20
+      "count": 18
     },
     "reddit": {
       "ok": true,
-      "count": 53
+      "count": 28
     },
     "bluesky": {
       "ok": true,
-      "count": 40
+      "count": 35
     },
     "mastodon": {
       "ok": true,
@@ -27,6 +27,13 @@
     }
   },
   "rejectedCache": {
+    "6722ab44fe73": 1797435161981,
+    "0358eafc059a": 1797435161981,
+    "4bd2742c9835": 1797435161981,
+    "08b28ce53588": 1797435161981,
+    "c249fa0bccbf": 1797435161981,
+    "5b18ba09f27a": 1797435161981,
+    "b6a792135bd6": 1797435161981,
     "b008cc5fa9ee": 1797432136223,
     "a614027f6dcb": 1797432136223,
     "182772b920c7": 1797432136223,
@@ -189,6 +196,55 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-13D14276",
+      "date": "2026-12-16T15:10:14.272Z",
+      "firstSeen": "2026-12-16T15:10:14.272Z",
+      "lastSeen": "2026-12-16T15:10:14.272Z",
+      "lat": 40.0583,
+      "lng": -74.4057,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "New Jersey, USA",
+      "title": {
+        "en": "Unidentified Objects Reported Over New Jersey",
+        "it": "Oggetti non identificati segnalati sopra il New Jersey",
+        "es": "Objetos no identificados reportados sobre Nueva Jersey",
+        "pt": "Objetos não identificados relatados sobre Nova Jersey",
+        "fr": "Objets non identifiés signalés au-dessus du New Jersey",
+        "ru": "Неопознанные объекты замечены над Нью-Джерси",
+        "zh": "新泽西州上空出现不明飞行物报告",
+        "ar": "الإبلاغ عن أجسام مجهولة الهوية فوق نيوجيرسي"
+      },
+      "summary": {
+        "en": "Witnesses and officials have reported unidentified aerial objects over New Jersey. The FAA has stated there is no evidence of drone activity in the area.",
+        "it": "Testimoni e funzionari hanno segnalato oggetti aerei non identificati sopra il New Jersey. La FAA ha dichiarato che non vi è alcuna prova di attività di droni nell'area.",
+        "es": "Testigos y funcionarios han reportado objetos aéreos no identificados sobre Nueva Jersey. La FAA ha declarado que no hay evidencia de actividad de drones en el área.",
+        "pt": "Testemunhas e autoridades relataram objetos aéreos não identificados sobre Nova Jersey. A FAA declarou que não há evidências de atividade de drones na área.",
+        "fr": "Des témoins et des responsables ont signalé des objets aériens non identifiés au-dessus du New Jersey. La FAA a déclaré qu'il n'y avait aucune preuve d'activité de drones dans la zone.",
+        "ru": "Свидетели и официальные лица сообщили о неопознанных воздушных объектах над Нью-Джерси. FAA заявило об отсутствии доказательств активности дронов в этом районе.",
+        "zh": "目击者和官员报告称新泽西州上空出现不明飞行物。美国联邦航空管理局表示该地区没有无人机活动的证据。",
+        "ar": "أبلغ شهود ومسؤولون عن أجسام جوية مجهولة الهوية فوق نيوجيرسي. وذكرت إدارة الطيران الفيدرالية أنه لا يوجد دليل على نشاط طائرات بدون طيار في المنطقة."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Hancock Says Some Objects Over New Jersey Weren’t Drones The FAA said it found no evidence of drone activit...",
+          "url": "https://bsky.app/profile/did:plc:s7bgbxltarbauk6igm46ogek/post/3n4saq3bvrs2l"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-332C405D",
       "date": "2026-12-16T11:47:10.000Z",
@@ -1282,6 +1338,60 @@
       "aiVerified": true
     },
     {
+      "id": "MAST-117774327075225985",
+      "date": "2026-12-14T13:16:59.000Z",
+      "firstSeen": "2026-12-12T16:40:13.832Z",
+      "lastSeen": "2026-12-14T13:16:59.000Z",
+      "lat": 23.8103,
+      "lng": 90.4125,
+      "region": "APAC",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "Mastodon #UAP/#UFO, GDELT 2.0",
+      "location": "Dhaka, Bangladesh",
+      "title": {
+        "it": "Oggetto non identificato abbattuto in Bangladesh",
+        "en": "Unidentified Object Shot Down in Bangladesh",
+        "id": "Unidentified Object Shot Down in Bangladesh",
+        "es": "Objeto no identificado derribado en Bangladés",
+        "pt": "Objeto não identificado abatido em Bangladesh",
+        "fr": "Objet non identifié abattu au Bangladesh",
+        "ru": "Не опознанный объект сбит в Бангладеш",
+        "zh": "不明物体在孟加拉国被击落",
+        "ar": "اسقاط جسم مجهول في بنغلاديش"
+      },
+      "summary": {
+        "it": "L'aeronautica militare del Bangladesh ha riferito di aver abbattuto un oggetto non identificato a un'altitudine di 6.700 metri.",
+        "en": "The Bangladesh Air Force reported shooting down an unidentified object at an altitude of 6,700 meters.",
+        "es": "La Fuerza Aérea de Bangladés informó haber derribado un objeto no identificado a una altitud de 6.700 metros.",
+        "pt": "A Força Aérea de Bangladesh relatou ter abatido um objeto não identificado a uma altitude de 6.700 metros.",
+        "fr": "L'armée de l'air du Bangladesh a signalé avoir abattu un objet non identifié à une altitude de 6 700 mètres.",
+        "ru": "ВВС Бангладеш сообщили о сбитии неопознанного объекта на высоте 6700 метров.",
+        "zh": "孟加拉国空军报告在6700米高度击落了一个不明物体。",
+        "ar": "أبلغ سلاح الجو البنغلاديشي عن إسقاط جسم مجهول على ارتفاع 6700 متر."
+      },
+      "links": [
+        {
+          "url": "https://mastodon.social/@aliens_isr/117774327075225985",
+          "title": "Mastodon Fediverse",
+          "source": "Mastodon"
+        },
+        {
+          "source": "GDELT 2.0",
+          "title": "Bangladesh Air Force Shoots Down UFO Amid India Airspace Dispute",
+          "url": "https://www.rediff.com/news/report/bangladesh-air-force-shoots-down-unidentified-flying-object/20261212.htm"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "aiVerified": true
+    },
+    {
       "id": "PYX-D9865DA8",
       "date": "2026-12-14T12:15:15.097Z",
       "firstSeen": "2026-12-14T12:15:15.097Z",
@@ -2098,55 +2208,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "AI: meteor"
-      },
-      "aiVerified": true
-    },
-    {
-      "id": "MAST-117774327075225985",
-      "date": "2026-12-12T16:40:13.832Z",
-      "firstSeen": "2026-12-12T16:40:13.832Z",
-      "lastSeen": "2026-12-12T16:40:13.832Z",
-      "lat": 23.8103,
-      "lng": 90.4125,
-      "region": "APAC",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "Mastodon #UAP/#UFO",
-      "location": "Dhaka, Bangladesh",
-      "title": {
-        "it": "Oggetto non identificato abbattuto in Bangladesh",
-        "en": "Unidentified Object Shot Down in Bangladesh",
-        "id": "Unidentified Object Shot Down in Bangladesh",
-        "es": "Objeto no identificado derribado en Bangladés",
-        "pt": "Objeto não identificado abatido em Bangladesh",
-        "fr": "Objet non identifié abattu au Bangladesh",
-        "ru": "Не опознанный объект сбит в Бангладеш",
-        "zh": "不明物体在孟加拉国被击落",
-        "ar": "اسقاط جسم مجهول في بنغلاديش"
-      },
-      "summary": {
-        "it": "L'aeronautica militare del Bangladesh ha riferito di aver abbattuto un oggetto non identificato a un'altitudine di 6.700 metri.",
-        "en": "The Bangladesh Air Force reported shooting down an unidentified object at an altitude of 6,700 meters.",
-        "es": "La Fuerza Aérea de Bangladés informó haber derribado un objeto no identificado a una altitud de 6.700 metros.",
-        "pt": "A Força Aérea de Bangladesh relatou ter abatido um objeto não identificado a uma altitude de 6.700 metros.",
-        "fr": "L'armée de l'air du Bangladesh a signalé avoir abattu un objet non identifié à une altitude de 6 700 mètres.",
-        "ru": "ВВС Бангладеш сообщили о сбитии неопознанного объекта на высоте 6700 метров.",
-        "zh": "孟加拉国空军报告在6700米高度击落了一个不明物体。",
-        "ar": "أبلغ سلاح الجو البنغلاديشي عن إسقاط جسم مجهول على ارتفاع 6700 متر."
-      },
-      "links": [
-        {
-          "url": "https://mastodon.social/@aliens_isr/117774327075225985",
-          "title": "Mastodon Fediverse",
-          "source": "Mastodon"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
       },
       "aiVerified": true
     },
