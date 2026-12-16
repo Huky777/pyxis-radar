@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16T16:28:20.243Z",
+  "updatedAt": "2026-12-16T17:27:21.479Z",
   "aiVerifier": {
-    "enabled": false,
-    "model": "rules"
+    "enabled": true,
+    "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
@@ -15,18 +15,26 @@
     },
     "reddit": {
       "ok": true,
-      "count": 67
+      "count": 53
     },
     "bluesky": {
       "ok": true,
-      "count": 36
+      "count": 33
     },
     "mastodon": {
       "ok": true,
-      "count": 39
+      "count": 40
     }
   },
   "rejectedCache": {
+    "a9af3e721e7d": 1797442029501,
+    "2504c2ac7ce2": 1797442029501,
+    "617be27ba4f9": 1797442029501,
+    "2d58879ed558": 1797442029501,
+    "3fb8200fd920": 1797442029501,
+    "1470304d1a0d": 1797442029501,
+    "0375aedb755e": 1797442029501,
+    "55dc0bc0d4b0": 1797442029501,
     "6722ab44fe73": 1797435161981,
     "0358eafc059a": 1797435161981,
     "4bd2742c9835": 1797435161981,
@@ -198,16 +206,16 @@
   "events": [
     {
       "id": "PYX-13D14276",
-      "date": "2026-12-16T15:10:14.272Z",
+      "date": "2026-12-16T15:10:16.607Z",
       "firstSeen": "2026-12-16T15:10:14.272Z",
-      "lastSeen": "2026-12-16T15:10:14.272Z",
+      "lastSeen": "2026-12-16T15:10:16.607Z",
       "lat": 40.0583,
       "lng": -74.4057,
       "region": "NA",
       "domain": "air",
       "state": 1,
       "sources": 1,
-      "channels": "BLUESKY PUBLIC",
+      "channels": "BLUESKY PUBLIC, MASTODON (mastodon.social)",
       "location": "New Jersey, USA",
       "title": {
         "en": "Unidentified Objects Reported Over New Jersey",
