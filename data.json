@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T18:50:16.838Z",
+  "updatedAt": "2026-12-17T19:07:39.628Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 119
+      "count": 122
     },
     "reddit": {
       "ok": true,
@@ -40,9 +40,9 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-17T17:54:16.344Z",
-      "rawCount": 22,
-      "queued": 5,
+      "updatedAt": "2026-12-17T19:07:39.613Z",
+      "rawCount": 25,
+      "queued": 3,
       "kept": 1
     },
     "apac": {
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "9bff9e535913": 1797534455879,
+    "554ec6ecfb0b": 1797534455879,
     "cc29bfb14223": 1797532180793,
     "df4409d78c83": 1797532180793,
     "ed0c52e11024": 1797532180793,
@@ -1632,6 +1634,57 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "Tonight on RTÉ One: The Lights Above the Lake explores decades of mysterious lights over Boyle, Co. Roscomm...",
           "url": "https://bsky.app/profile/did:plc:jdy4xqgxtzcodshgmo3zz5zz/post/3n4rqncqobc2y"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-8FFBE657",
+      "date": "2026-12-16T09:32:00.000Z",
+      "firstSeen": "2026-12-16T09:32:00.000Z",
+      "lastSeen": "2026-12-16T09:32:00.000Z",
+      "sightingDate": "2026-12-15",
+      "lat": 38.5,
+      "lng": 124.5,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS ZH/TW",
+      "location": "Yellow Sea, North Korea",
+      "sector": "eurasia",
+      "title": {
+        "en": "Unidentified aerial object launched over Yellow Sea",
+        "it": "Oggetto aereo non identificato lanciato sul Mar Giallo",
+        "es": "Objeto aéreo no identificado lanzado sobre el Mar Amarillo",
+        "pt": "Objeto aéreo não identificado lançado sobre o Mar Amarelo",
+        "fr": "Objet aérien non identifié lancé au-dessus de la mer Jaune",
+        "ru": "Неопознанный воздушный объект запущен над Желтым морем",
+        "zh": "不明飞行物在黄海上空发射",
+        "ar": "جسم جوي مجهول الهوية أُطلق فوق البحر الأصفر"
+      },
+      "summary": {
+        "en": "North Korean authorities launched an unidentified aerial object into the Yellow Sea on December 15, 2026.",
+        "it": "Le autorità nordcoreane hanno lanciato un oggetto aereo non identificato nel Mar Giallo il 15 dicembre 2026.",
+        "es": "Las autoridades norcoreanas lanzaron un objeto aéreo no identificado al Mar Amarillo el 15 de diciembre de 2026.",
+        "pt": "As autoridades norte-coreanas lançaram um objeto aéreo não identificado no Mar Amarelo em 15 de dezembro de 2026.",
+        "fr": "Les autorités nord-coréennes ont lancé un objet aérien non identifié dans la mer Jaune le 15 décembre 2026.",
+        "ru": "Власти Северной Кореи запустили неопознанный воздушный объект в Желтое море 15 декабря 2026 года.",
+        "zh": "朝鲜当局于2026年12月15日向黄海发射了一个不明飞行物。",
+        "ar": "أطلقت السلطات الكورية الشمالية جسماً جوياً مجهول الهوية في البحر الأصفر في 15 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Google News ZH/TW",
+          "title": "平壤前一日才宣布加強核武態勢！北韓朝黃海發射至少1枚不明飛行物 | 中央社 | 新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9yQXhQeXU1VWg4SDJNS3EyNEhIODVDYVVva1Zzb2VDU0VRQjY3bUJoZ0MyQnRrZ3JfQ0JtYi1La01CWHNzam9GX0FMRGthUQ?oc=5"
         }
       ],
       "checks": {
