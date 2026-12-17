@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:02:43.232Z",
+  "updatedAt": "2026-12-17T17:14:11.549Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 139
+      "count": 138
     },
     "reddit": {
       "ok": true,
@@ -46,10 +46,10 @@
       "kept": 1
     },
     "apac": {
-      "updatedAt": "2026-12-17T17:00:34.359Z",
-      "rawCount": 44,
-      "queued": 6,
-      "kept": 2
+      "updatedAt": "2026-12-17T17:14:11.541Z",
+      "rawCount": 43,
+      "queued": 1,
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-17T17:02:43.228Z",
