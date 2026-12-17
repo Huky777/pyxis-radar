@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-17T09:38:56.446Z",
+  "updatedAt": "2026-12-17T10:34:00.033Z",
   "aiVerifier": {
-    "enabled": false,
-    "model": "rules"
+    "enabled": true,
+    "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
@@ -19,14 +19,20 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 35
+      "count": 36
     },
     "mastodon": {
       "ok": true,
-      "count": 40
+      "count": 42
     }
   },
   "rejectedCache": {
+    "ba9d0479dc86": 1797503627503,
+    "dc455248c15c": 1797503627503,
+    "355e2699d732": 1797503627503,
+    "bb6555857592": 1797503627503,
+    "ddc19de4fc30": 1797503627503,
+    "6e20e58e65c7": 1797503627503,
     "6fb6c5b596c3": 1797496881897,
     "7b3fca59a1cb": 1797496881897,
     "908c312b7a64": 1797496881897,
@@ -381,7 +387,7 @@
       "domain": "air",
       "state": 1,
       "sources": 1,
-      "channels": "REDDIT r/HighStrangeness",
+      "channels": "REDDIT r/HighStrangeness, REDDIT r/Skydentify",
       "location": "Phoenix, USA",
       "title": {
         "en": "Green light sighting reported over Phoenix",
@@ -408,6 +414,55 @@
           "source": "Reddit r/HighStrangeness",
           "title": "Weird light over Phoenix tonight",
           "url": "https://www.reddit.com/r/HighStrangeness/comments/1ymvnzi/weird_light_over_phoenix_tonight/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-6BB140EA",
+      "date": "2026-12-17T05:01:35.000Z",
+      "firstSeen": "2026-12-17T05:01:35.000Z",
+      "lastSeen": "2026-12-17T05:01:35.000Z",
+      "lat": 40.9951,
+      "lng": -72.2915,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "REDDIT r/UFOs",
+      "location": "Sag Harbor, USA",
+      "title": {
+        "en": "Light orbs observed over Sag Harbor golf course",
+        "it": "Sfere di luce osservate sopra il campo da golf di Sag Harbor",
+        "es": "Orbes de luz observados sobre el campo de golf de Sag Harbor",
+        "pt": "Orbes de luz observados sobre o campo de golfe de Sag Harbor",
+        "fr": "Orbes lumineux observés au-dessus du terrain de golf de Sag Harbor",
+        "ru": "Над полем для гольфа в Саг-Харборе замечены световые сферы",
+        "zh": "萨格港高尔夫球场上空观测到光球",
+        "ar": "تم رصد كرات ضوئية فوق ملعب غولف ساغ هاربور"
+      },
+      "summary": {
+        "en": "An observer reported seeing two to three fast-moving, dimming and brightening orbs of light over a golf course in Sag Harbor, New York.",
+        "it": "Un osservatore ha riferito di aver visto due o tre sfere di luce in rapido movimento, che si attenuavano e si illuminavano, sopra un campo da golf a Sag Harbor, New York.",
+        "es": "Un observador informó haber visto de dos a tres orbes de luz de rápido movimiento, que se atenuaban y brillaban, sobre un campo de golf en Sag Harbor, Nueva York.",
+        "pt": "Um observador relatou ter visto dois a três orbes de luz de movimento rápido, que diminuíam e aumentavam de brilho, sobre um campo de golfe em Sag Harbor, Nova York.",
+        "fr": "Un observateur a signalé avoir vu deux à trois orbes lumineux se déplaçant rapidement, s'atténuant et s'illuminant, au-dessus d'un terrain de golf à Sag Harbor, dans l'État de New York.",
+        "ru": "Наблюдатель сообщил о двух-трех быстро движущихся, тускнеющих и ярких световых сферах над полем для гольфа в Саг-Харборе, штат Нью-Йорк.",
+        "zh": "一名观察者报告称，在纽约州萨格港的一个高尔夫球场上空，看到了两到三个快速移动、忽明忽暗的光球。",
+        "ar": "أبلغ مراقب عن رؤية كرتين إلى ثلاث كرات ضوئية سريعة الحركة، تخفت وتسطع، فوق ملعب غولف في ساغ هاربور، نيويورك."
+      },
+      "links": [
+        {
+          "source": "Reddit r/UFOs",
+          "title": "Two balls of light ( orbs) seem to be there at thestrangest times of day nov 2003/ and multiple times after that saw the two( maybe 3 or more) tonight at 9:40pm 12/16/26 over sagharbor NY golf course",
+          "url": "https://www.reddit.com/r/UFOs/comments/1ymudvc/two_balls_of_light_orbs_seem_to_be_there_at/"
         }
       ],
       "checks": {
