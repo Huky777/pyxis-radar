@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-17T02:37:32.285Z",
+  "updatedAt": "2026-12-17T03:32:29.917Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": true,
-      "count": 20
+      "ok": false,
+      "count": 0
     },
     "gnews": {
       "ok": true,
       "count": 20
     },
     "reddit": {
-      "ok": true,
-      "count": 56
+      "ok": false,
+      "count": 0
     },
     "bluesky": {
       "ok": true,
-      "count": 29
+      "count": 37
     },
     "mastodon": {
       "ok": true,
@@ -27,6 +27,12 @@
     }
   },
   "rejectedCache": {
+    "c5b9e4930ab0": 1797478332388,
+    "b841f7b62f48": 1797478332388,
+    "758373db2a3f": 1797478332388,
+    "907b28e0ca8d": 1797478332388,
+    "f90407f74dd7": 1797478332388,
+    "010fdc6dcdfa": 1797478332388,
     "55ac7b460c6b": 1797475042116,
     "380583dda7b0": 1797475042116,
     "7de66cb1a374": 1797475042116,
@@ -267,6 +273,178 @@
   },
   "events": [
     {
+      "id": "RDT-1yjmkl0",
+      "date": "2026-12-17T02:41:02.954Z",
+      "firstSeen": "2026-12-13T04:49:22.000Z",
+      "lastSeen": "2026-12-17T02:41:02.954Z",
+      "lat": 33.8915,
+      "lng": -84.1448,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "Reddit r/UFOs, BLUESKY PUBLIC",
+      "location": "Lilburn, Georgia, USA",
+      "title": {
+        "it": "Globo luminoso a Lilburn, Georgia",
+        "en": "Luminous Orb over Lilburn, Georgia",
+        "es": "Orbe luminoso sobre Lilburn, Georgia",
+        "pt": "Orbe luminoso sobre Lilburn, Geórgia",
+        "fr": "Orbe lumineux au-dessus de Lilburn, Géorgie",
+        "ru": "Светящаяся сфера над Лилберном, Джорджия",
+        "zh": "佐治亚州利尔burn上空的发光光球",
+        "ar": "كرة مضيئة فوق ليلبرن، جورجيا"
+      },
+      "summary": {
+        "it": "Un oggetto luminoso simile a una stella è stato osservato mentre librava e fluttuava dolcemente nei cieli di Lilburn.",
+        "en": "A bright star-like orb was observed hovering and floating smoothly through the night sky over Lilburn.",
+        "es": "Un orbe brillante parecido a una estrella fue observado cerniéndose y flotando suavemente sobre el cielo nocturno de Lilburn.",
+        "pt": "Um orbe brilhante semelhante a uma estrela foi observado pairando e flutuando suavemente pelo céu noturno sobre Lilburn.",
+        "fr": "Un orbe lumineux semblable à une étoile a été observé en train de faire du surplace et de flotter en douceur au-dessus de Lilburn.",
+        "ru": "Яркий звездоподобный шар наблюдался парящим и плавно плывущим по ночному небу над Лилберном.",
+        "zh": "人们在利尔本夜空观察到一个明亮的类星光球悬停并平稳漂浮。",
+        "ar": "تمت ملاحظة كرة مضيئة تشبه النجم تحلق وتطفو بسلاسة عبر سماء الليل فوق ليلبرن."
+      },
+      "links": [
+        {
+          "url": "https://www.reddit.com/r/UFOs/comments/1yjmkl0/bright_starlike_orb_hovered_and_floated_smoothly/",
+          "title": "Reddit r/UFOs Report",
+          "source": "Reddit"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Rainbow Cube UFO Twists And Changes Colors Over Bostwick, Georgia, Second Cube Appears, Dec 1, 2026, UAP Si...",
+          "url": "https://bsky.app/profile/did:plc:f5txtbqbtte3ifuynrucado5/post/3n4thdd4lro2z"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "isWitness": true,
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-CBEDE698",
+      "date": "2026-12-17T02:34:18.691Z",
+      "firstSeen": "2026-12-17T02:34:18.691Z",
+      "lastSeen": "2026-12-17T02:34:18.691Z",
+      "lat": 40.8631,
+      "lng": -94.8786,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Nodaway, Iowa, USA",
+      "title": {
+        "en": "Three Bright UFOs Observed Over Nodaway, Iowa",
+        "it": "Tre UFO luminosi osservati sopra Nodaway, Iowa",
+        "es": "Tres OVNIS brillantes observados sobre Nodaway, Iowa",
+        "pt": "Três OVNIs brilhantes observados sobre Nodaway, Iowa",
+        "fr": "Trois OVNIS brillants observés au-dessus de Nodaway, Iowa",
+        "ru": "Три ярких НЛО замечены над Нодауэем, Айова",
+        "zh": "爱荷华州诺达韦上空观察到三个明亮的不明飞行物",
+        "ar": "ثلاثة أجسام طائرة مجهولة ساطعة شوهدت فوق نوداواي، أيوا"
+      },
+      "summary": {
+        "en": "Witnesses reported three bright objects chasing each other over Nodaway, Iowa, on December 6, 2026, with one resembling a blue metallic disc.",
+        "it": "Testimoni hanno segnalato tre oggetti luminosi che si inseguivano sopra Nodaway, Iowa, il 6 dicembre 2026, uno dei quali somigliava a un disco metallico blu.",
+        "es": "Testigos informaron sobre tres objetos brillantes persiguiéndose sobre Nodaway, Iowa, el 6 de diciembre de 2026, uno de los cuales se parecía a un disco metálico azul.",
+        "pt": "Testemunhas relataram três objetos brilhantes perseguindo-se sobre Nodaway, Iowa, em 6 de dezembro de 2026, com um deles assemelhando-se a um disco metálico azul.",
+        "fr": "Des témoins ont signalé trois objets brillants se poursuivant au-dessus de Nodaway, dans l'Iowa, le 6 décembre 2026, dont l'un ressemblait à un disque métallique bleu.",
+        "ru": "Свидетели сообщили о трех ярких объектах, преследовавших друг друга над Нодауэем, Айова, 6 декабря 2026 года, причем один из них напоминал синий металлический диск.",
+        "zh": "目击者报告称，2026年12月6日，爱荷华州诺达韦上空有三个明亮的物体在互相追逐，其中一个看起来像蓝色金属圆盘。",
+        "ar": "أبلغ شهود عيان عن ثلاثة أجسام ساطعة تطارد بعضها البعض فوق نوداواي، أيوا، في 6 ديسمبر 2026، حيث كان أحدها يشبه قرصًا معدنيًا أزرق."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Three Bright UFOs Chase Each Other Over Nodaway, Iowa, One Looks Like Blue Metallic Disc, Dec 6, 2026, UAP ...",
+          "url": "https://bsky.app/profile/did:plc:f5txtbqbtte3ifuynrucado5/post/3n4tgxbipte22"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-8D58291A",
+      "date": "2026-12-17T02:17:20.574Z",
+      "firstSeen": "2026-12-16T11:28:33.000Z",
+      "lastSeen": "2026-12-17T02:17:20.574Z",
+      "lat": 35.4676,
+      "lng": -97.5164,
+      "region": "NA",
+      "domain": "air",
+      "state": 0,
+      "sources": 5,
+      "channels": "REDDIT r/HighStrangeness, REDDIT r/UFOs, BLUESKY PUBLIC, MASTODON (mastodon.social)",
+      "location": "Oklahoma, USA",
+      "title": {
+        "en": "Delta Pilots Report Unidentified Objects Over Oklahoma",
+        "it": "Piloti Delta segnalano oggetti non identificati sopra l'Oklahoma",
+        "es": "Pilotos de Delta reportan objetos no identificados sobre Oklahoma",
+        "pt": "Pilotos da Delta relatam objetos não identificados sobre Oklahoma",
+        "fr": "Des pilotes de Delta signalent des objets non identifiés au-dessus de l'Oklahoma",
+        "ru": "Пилоты Delta сообщили о неопознанных объектах над Оклахомой",
+        "zh": "达美航空飞行员报告俄克拉荷马州上空出现不明物体",
+        "ar": "طيارو دلتا يبلغون عن أجسام مجهولة الهوية فوق أوكلاهوما"
+      },
+      "summary": {
+        "en": "Delta flight crew and a charter pilot reported multiple objects performing complex maneuvers at high altitude over Oklahoma. The objects were described as moving significantly faster than conventional aircraft.",
+        "it": "L'equipaggio di un volo Delta e un pilota charter hanno segnalato oggetti che eseguivano manovre complesse ad alta quota sopra l'Oklahoma. Gli oggetti si muovevano molto più velocemente degli aerei convenzionali.",
+        "es": "La tripulación de un vuelo de Delta y un piloto chárter reportaron múltiples objetos realizando maniobras complejas a gran altitud sobre Oklahoma. Los objetos se movían significativamente más rápido que las aeronaves convencionales.",
+        "pt": "A tripulação de um voo da Delta e um piloto charter relataram múltiplos objetos realizando manobras complexas em alta altitude sobre Oklahoma. Os objetos moviam-se significativamente mais rápido que aeronaves convencionais.",
+        "fr": "L'équipage d'un vol Delta et un pilote privé ont signalé plusieurs objets effectuant des manœuvres complexes à haute altitude au-dessus de l'Oklahoma. Les objets se déplaçaient beaucoup plus vite que les avions conventionnels.",
+        "ru": "Экипаж рейса Delta и пилот чартера сообщили о нескольких объектах, выполнявших сложные маневры на большой высоте над Оклахомой. Объекты двигались значительно быстрее обычных самолетов.",
+        "zh": "达美航空机组人员和一名包机飞行员报告称，俄克拉荷马州高空有多个物体在进行复杂机动。据描述，这些物体的移动速度明显快于常规飞机。",
+        "ar": "أبلغ طاقم رحلة دلتا وطيار مستأجر عن أجسام متعددة تقوم بمناورات معقدة على ارتفاع عالٍ فوق أوكلاهوما. ووصفت الأجسام بأنها تتحرك بسرعة أكبر بكثير من الطائرات التقليدية."
+      },
+      "links": [
+        {
+          "source": "Reddit r/HighStrangeness",
+          "title": "Delta Pilots Report Multiple UFOs Flying Above Airliner Over Oklahoma, Moving ‘Way Faster Than Any Airplane’",
+          "url": "https://www.reddit.com/r/HighStrangeness/comments/1ym7eql/delta_pilots_report_multiple_ufos_flying_above/"
+        },
+        {
+          "source": "Reddit r/UFOs",
+          "title": "Delta DL500 \"pilots see fast UFOs\" clip: every caption is labeled as the crew, and a Starlink flare check puts 20 satellites dead ahead in those minutes",
+          "url": "https://www.reddit.com/r/UFOs/comments/1ymgqfk/delta_dl500_pilots_see_fast_ufos_clip_every/"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Delta Pilots Reportedly Spot Lights Over Western Oklahoma An unverified transcript says the lights moved in...",
+          "url": "https://bsky.app/profile/did:plc:s7bgbxltarbauk6igm46ogek/post/3n4so54rfz325"
+        },
+        {
+          "source": "Reddit r/UFOB",
+          "title": "OC Scanner 🇺🇸 🇺🇸 on X: \"#BREAKING 🚨 Pilots aboard Delta flight DL500 have reported multiple unidentified objects appearing to fly in circles well above the aircraft Talking to ATC the crew described red and white lights moving in circular or square patterns with speed a concern\" / X",
+          "url": "https://www.reddit.com/r/UFOB/comments/1ymmdts/oc_scanner_on_x_breaking_pilots_aboard_delta/"
+        },
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "Delta pilots spotted some mysterious UFOs over western Oklahoma on a flight to LA, yesterday on Dec. 15th, ...",
+          "url": "https://bsky.app/profile/did:plc:beclsti4thck2kx6xykfudjv/post/3n4tfyw7emc2y"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "MATCH: Starlink satellites",
+        "weather": "AI: Starlink satellites"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-54C5D993",
       "date": "2026-12-17T00:36:07.000Z",
       "firstSeen": "2026-12-17T00:36:07.000Z",
@@ -375,70 +553,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-8D58291A",
-      "date": "2026-12-16T22:21:46.000Z",
-      "firstSeen": "2026-12-16T11:28:33.000Z",
-      "lastSeen": "2026-12-16T22:21:46.000Z",
-      "lat": 35.4676,
-      "lng": -97.5164,
-      "region": "NA",
-      "domain": "air",
-      "state": 0,
-      "sources": 4,
-      "channels": "REDDIT r/HighStrangeness, REDDIT r/UFOs, BLUESKY PUBLIC, MASTODON (mastodon.social)",
-      "location": "Oklahoma, USA",
-      "title": {
-        "en": "Delta Pilots Report Unidentified Objects Over Oklahoma",
-        "it": "Piloti Delta segnalano oggetti non identificati sopra l'Oklahoma",
-        "es": "Pilotos de Delta reportan objetos no identificados sobre Oklahoma",
-        "pt": "Pilotos da Delta relatam objetos não identificados sobre Oklahoma",
-        "fr": "Des pilotes de Delta signalent des objets non identifiés au-dessus de l'Oklahoma",
-        "ru": "Пилоты Delta сообщили о неопознанных объектах над Оклахомой",
-        "zh": "达美航空飞行员报告俄克拉荷马州上空出现不明物体",
-        "ar": "طيارو دلتا يبلغون عن أجسام مجهولة الهوية فوق أوكلاهوما"
-      },
-      "summary": {
-        "en": "Delta flight crew and a charter pilot reported multiple objects performing complex maneuvers at high altitude over Oklahoma. The objects were described as moving significantly faster than conventional aircraft.",
-        "it": "L'equipaggio di un volo Delta e un pilota charter hanno segnalato oggetti che eseguivano manovre complesse ad alta quota sopra l'Oklahoma. Gli oggetti si muovevano molto più velocemente degli aerei convenzionali.",
-        "es": "La tripulación de un vuelo de Delta y un piloto chárter reportaron múltiples objetos realizando maniobras complejas a gran altitud sobre Oklahoma. Los objetos se movían significativamente más rápido que las aeronaves convencionales.",
-        "pt": "A tripulação de um voo da Delta e um piloto charter relataram múltiplos objetos realizando manobras complexas em alta altitude sobre Oklahoma. Os objetos moviam-se significativamente mais rápido que aeronaves convencionais.",
-        "fr": "L'équipage d'un vol Delta et un pilote privé ont signalé plusieurs objets effectuant des manœuvres complexes à haute altitude au-dessus de l'Oklahoma. Les objets se déplaçaient beaucoup plus vite que les avions conventionnels.",
-        "ru": "Экипаж рейса Delta и пилот чартера сообщили о нескольких объектах, выполнявших сложные маневры на большой высоте над Оклахомой. Объекты двигались значительно быстрее обычных самолетов.",
-        "zh": "达美航空机组人员和一名包机飞行员报告称，俄克拉荷马州高空有多个物体在进行复杂机动。据描述，这些物体的移动速度明显快于常规飞机。",
-        "ar": "أبلغ طاقم رحلة دلتا وطيار مستأجر عن أجسام متعددة تقوم بمناورات معقدة على ارتفاع عالٍ فوق أوكلاهوما. ووصفت الأجسام بأنها تتحرك بسرعة أكبر بكثير من الطائرات التقليدية."
-      },
-      "links": [
-        {
-          "source": "Reddit r/HighStrangeness",
-          "title": "Delta Pilots Report Multiple UFOs Flying Above Airliner Over Oklahoma, Moving ‘Way Faster Than Any Airplane’",
-          "url": "https://www.reddit.com/r/HighStrangeness/comments/1ym7eql/delta_pilots_report_multiple_ufos_flying_above/"
-        },
-        {
-          "source": "Reddit r/UFOs",
-          "title": "Delta DL500 \"pilots see fast UFOs\" clip: every caption is labeled as the crew, and a Starlink flare check puts 20 satellites dead ahead in those minutes",
-          "url": "https://www.reddit.com/r/UFOs/comments/1ymgqfk/delta_dl500_pilots_see_fast_ufos_clip_every/"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Delta Pilots Reportedly Spot Lights Over Western Oklahoma An unverified transcript says the lights moved in...",
-          "url": "https://bsky.app/profile/did:plc:s7bgbxltarbauk6igm46ogek/post/3n4so54rfz325"
-        },
-        {
-          "source": "Reddit r/UFOB",
-          "title": "OC Scanner 🇺🇸 🇺🇸 on X: \"#BREAKING 🚨 Pilots aboard Delta flight DL500 have reported multiple unidentified objects appearing to fly in circles well above the aircraft Talking to ATC the crew described red and white lights moving in circular or square patterns with speed a concern\" / X",
-          "url": "https://www.reddit.com/r/UFOB/comments/1ymmdts/oc_scanner_on_x_breaking_pilots_aboard_delta/"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "MATCH: Starlink satellites",
-        "weather": "AI: Starlink satellites"
       },
       "notes": [],
       "aiVerified": true
@@ -2138,55 +2252,6 @@
       "links": [
         {
           "url": "https://www.reddit.com/r/UFOs/comments/1yjmmyl/acornshaped_object_moved_slowly_and_steadily_over/",
-          "title": "Reddit r/UFOs Report",
-          "source": "Reddit"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "isWitness": true,
-      "aiVerified": true
-    },
-    {
-      "id": "RDT-1yjmkl0",
-      "date": "2026-12-13T04:49:22.000Z",
-      "firstSeen": "2026-12-13T04:49:22.000Z",
-      "lastSeen": "2026-12-13T04:49:22.000Z",
-      "lat": 33.8915,
-      "lng": -84.1448,
-      "region": "NA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "Reddit r/UFOs",
-      "location": "Lilburn, Georgia, USA",
-      "title": {
-        "it": "Globo luminoso a Lilburn, Georgia",
-        "en": "Luminous Orb over Lilburn, Georgia",
-        "es": "Orbe luminoso sobre Lilburn, Georgia",
-        "pt": "Orbe luminoso sobre Lilburn, Geórgia",
-        "fr": "Orbe lumineux au-dessus de Lilburn, Géorgie",
-        "ru": "Светящаяся сфера над Лилберном, Джорджия",
-        "zh": "佐治亚州利尔burn上空的发光光球",
-        "ar": "كرة مضيئة فوق ليلبرن، جورجيا"
-      },
-      "summary": {
-        "it": "Un oggetto luminoso simile a una stella è stato osservato mentre librava e fluttuava dolcemente nei cieli di Lilburn.",
-        "en": "A bright star-like orb was observed hovering and floating smoothly through the night sky over Lilburn.",
-        "es": "Un orbe brillante parecido a una estrella fue observado cerniéndose y flotando suavemente sobre el cielo nocturno de Lilburn.",
-        "pt": "Um orbe brilhante semelhante a uma estrela foi observado pairando e flutuando suavemente pelo céu noturno sobre Lilburn.",
-        "fr": "Un orbe lumineux semblable à une étoile a été observé en train de faire du surplace et de flotter en douceur au-dessus de Lilburn.",
-        "ru": "Яркий звездоподобный шар наблюдался парящим и плавно плывущим по ночному небу над Лилберном.",
-        "zh": "人们在利尔本夜空观察到一个明亮的类星光球悬停并平稳漂浮。",
-        "ar": "تمت ملاحظة كرة مضيئة تشبه النجم تحلق وتطفو بسلاسة عبر سماء الليل فوق ليلبرن."
-      },
-      "links": [
-        {
-          "url": "https://www.reddit.com/r/UFOs/comments/1yjmkl0/bright_starlike_orb_hovered_and_floated_smoothly/",
           "title": "Reddit r/UFOs Report",
           "source": "Reddit"
         }
