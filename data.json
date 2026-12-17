@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T00:39:05.029Z",
+  "updatedAt": "2026-12-17T01:46:04.198Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -15,18 +15,24 @@
     },
     "reddit": {
       "ok": true,
-      "count": 30
+      "count": 43
     },
     "bluesky": {
       "ok": true,
-      "count": 30
+      "count": 31
     },
     "mastodon": {
       "ok": true,
-      "count": 40
+      "count": 39
     }
   },
   "rejectedCache": {
+    "28386be34acf": 1797471952438,
+    "1ab952fbb0e6": 1797471952438,
+    "6a229e964b19": 1797471952438,
+    "e5cb5bf64b74": 1797471952438,
+    "3e8e4434db96": 1797471952438,
+    "673d8960953d": 1797471952438,
     "488b18675dc6": 1797467939094,
     "13992f20a78a": 1797467939094,
     "b6195ab04f74": 1797467939094,
@@ -252,6 +258,119 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-54C5D993",
+      "date": "2026-12-17T00:36:07.000Z",
+      "firstSeen": "2026-12-17T00:36:07.000Z",
+      "lastSeen": "2026-12-17T00:36:07.000Z",
+      "lat": 32.8975,
+      "lng": -97.0403,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "REDDIT r/UFOs",
+      "location": "Dallas-Fort Worth, United States",
+      "title": {
+        "en": "Two unidentified objects observed over Dallas-Fort Worth",
+        "it": "Due oggetti non identificati osservati sopra Dallas-Fort Worth",
+        "es": "Dos objetos no identificados observados sobre Dallas-Fort Worth",
+        "pt": "Dois objetos não identificados observados sobre Dallas-Fort Worth",
+        "fr": "Deux objets non identifiés observés au-dessus de Dallas-Fort Worth",
+        "ru": "Два неопознанных объекта замечены над Даллас-Форт-Уэрт",
+        "zh": "在达拉斯-沃斯堡上空观察到两个不明物体",
+        "ar": "تم رصد جسمين مجهولين فوق دالاس-فورت وورث"
+      },
+      "summary": {
+        "en": "An eyewitness reported two objects in the sky that performed rapid vertical maneuvers before disappearing. The event occurred on December 16, 2026.",
+        "it": "Un testimone ha riferito di due oggetti nel cielo che hanno eseguito rapide manovre verticali prima di scomparire. L'evento è avvenuto il 16 dicembre 2026.",
+        "es": "Un testigo informó de dos objetos en el cielo que realizaron rápidas maniobras verticales antes de desaparecer. El evento ocurrió el 16 de diciembre de 2026.",
+        "pt": "Uma testemunha relatou dois objetos no céu que realizaram manobras verticais rápidas antes de desaparecerem. O evento ocorreu em 16 de dezembro de 2026.",
+        "fr": "Un témoin a signalé deux objets dans le ciel effectuant des manœuvres verticales rapides avant de disparaître. L'événement a eu lieu le 16 décembre 2026.",
+        "ru": "Очевидец сообщил о двух объектах в небе, которые совершили быстрые вертикальные маневры перед исчезновением. Событие произошло 16 декабря 2026 года.",
+        "zh": "一名目击者报告称，天空中出现了两个物体，它们在消失前进行了快速的垂直机动。该事件发生在2026年12月16日。",
+        "ar": "أبلغ شاهد عيان عن جسمين في السماء قاما بمناورات عمودية سريعة قبل أن يختفيا. وقع الحدث في 16 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Reddit r/UFOs",
+          "title": "Two ufos in the sky in Dallas-Fort Worth",
+          "url": "https://www.reddit.com/r/UFOs/comments/1ympbtf/two_ufos_in_the_sky_in_dallasfort_worth/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-7P06-DOB",
+      "date": "2026-12-16T23:30:54.000Z",
+      "firstSeen": "2026-12-15T02:24:15.000Z",
+      "lastSeen": "2026-12-16T23:30:54.000Z",
+      "lat": 35.3218,
+      "lng": -80.6546,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 4,
+      "channels": "REDDIT r/Skydentify, REDDIT r/UFOs, BLUESKY PUBLIC",
+      "location": "Harrisburg, United States",
+      "title": {
+        "en": "Mysterious Self-Illuminated Cloud Light Reported in Harrisburg, NC",
+        "it": "Misteriosa luce nei nuvoli osservata a Harrisburg, Carolina del Nord",
+        "es": "Misteriosa luz en las nubes reportada en Harrisburg, Carolina del Norte",
+        "pt": "Luz misteriosa nas nuvens relatada em Harrisburg, Carolina do Norte",
+        "fr": "Lumière mystérieuse dans les nuages observée à Harrisburg, Caroline du Nord",
+        "ru": "Таинственный свет в облаках замечен в Гаррисберге, Северная Каролина",
+        "zh": "北卡罗来纳州哈里斯堡上空目击云层内部自发光异象",
+        "ar": "ضوء غريب يشع داخل السحاب في هاريسبرغ بولاية كارولاينا الشمالية"
+      },
+      "summary": {
+        "en": "A resident in Harrisburg, NC observed a silent, self-illuminating light in overcast clouds NNW of their location early in the morning.",
+        "it": "Un residente di Harrisburg, NC, ha osservato una luce silenziosa e autoiluminante nelle nuvole a NNW della sua posizione al mattino presto.",
+        "es": "Un residente de Harrisburg, NC, observó una luz silenciosa y autoiluminada en las nubes al NNO de su ubicación temprano en la mañana.",
+        "pt": "Um morador de Harrisburg, NC, observou uma luz silenciosa e autoiluminada nas nuvens ao NNW de sua localização de manhã cedo.",
+        "fr": "Un habitant de Harrisburg, NC, a observé une lumière silencieuse et auto-éclairante dans les nuages au NNO de sa position tôt le matin.",
+        "ru": "Житель Гаррисберга, Северная Каролина, рано утром наблюдал бесшумный самосветящийся свет в облаках к ссв-западу от своего местоположения.",
+        "zh": "美国北卡罗来纳州哈里斯堡的一名居民在清晨目击到西北偏北方向的阴沉云层中出现无声且自发光的异常光芒。",
+        "ar": "لاحظ أحد سكان مدينة هاريسبرغ بولاية كارولاينا الشمالية ضوءاً صامتاً ومضيئاً ذاتياً داخل السحاب في الصباح الباكر."
+      },
+      "links": [
+        {
+          "source": "Reddit r/Skydentify",
+          "title": "Weird Sighting In NC 11/24",
+          "url": "https://www.reddit.com/r/Skydentify/comments/1yl53pk/weird_sighting_in_nc_1124/"
+        },
+        {
+          "source": "Reddit r/UFOs",
+          "title": "Three erratic glowing lights dashed and chased each other over Statesville, NC — Dec 15, 2026, 9:17 PM",
+          "url": "https://www.reddit.com/r/UFOs/comments/1ym2qdh/three_erratic_glowing_lights_dashed_and_chased/"
+        },
+        {
+          "source": "Reddit r/UFOs",
+          "title": "Flashing white light hovered in odd patterns over Mooresville, NC — Dec 15, 2026, 7:30 PM",
+          "url": "https://www.reddit.com/r/UFOs/comments/1ylwak8/flashing_white_light_hovered_in_odd_patterns_over/"
+        },
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "Three erratic glowing lights dashed and chased each other over Statesville, NC — Dec 15, 20… 📍 Statesville...",
+          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n4t4peubx52y"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-8D58291A",
       "date": "2026-12-16T22:21:46.000Z",
@@ -511,65 +630,6 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "Tonight on RTÉ One: The Lights Above the Lake explores decades of mysterious lights over Boyle, Co. Roscomm...",
           "url": "https://bsky.app/profile/did:plc:jdy4xqgxtzcodshgmo3zz5zz/post/3n4rqncqobc2y"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-7P06-DOB",
-      "date": "2026-12-16T06:25:13.000Z",
-      "firstSeen": "2026-12-15T02:24:15.000Z",
-      "lastSeen": "2026-12-16T06:25:13.000Z",
-      "lat": 35.3218,
-      "lng": -80.6546,
-      "region": "NA",
-      "domain": "air",
-      "state": 2,
-      "sources": 3,
-      "channels": "REDDIT r/Skydentify, REDDIT r/UFOs",
-      "location": "Harrisburg, United States",
-      "title": {
-        "en": "Mysterious Self-Illuminated Cloud Light Reported in Harrisburg, NC",
-        "it": "Misteriosa luce nei nuvoli osservata a Harrisburg, Carolina del Nord",
-        "es": "Misteriosa luz en las nubes reportada en Harrisburg, Carolina del Norte",
-        "pt": "Luz misteriosa nas nuvens relatada em Harrisburg, Carolina do Norte",
-        "fr": "Lumière mystérieuse dans les nuages observée à Harrisburg, Caroline du Nord",
-        "ru": "Таинственный свет в облаках замечен в Гаррисберге, Северная Каролина",
-        "zh": "北卡罗来纳州哈里斯堡上空目击云层内部自发光异象",
-        "ar": "ضوء غريب يشع داخل السحاب في هاريسبرغ بولاية كارولاينا الشمالية"
-      },
-      "summary": {
-        "en": "A resident in Harrisburg, NC observed a silent, self-illuminating light in overcast clouds NNW of their location early in the morning.",
-        "it": "Un residente di Harrisburg, NC, ha osservato una luce silenziosa e autoiluminante nelle nuvole a NNW della sua posizione al mattino presto.",
-        "es": "Un residente de Harrisburg, NC, observó una luz silenciosa y autoiluminada en las nubes al NNO de su ubicación temprano en la mañana.",
-        "pt": "Um morador de Harrisburg, NC, observou uma luz silenciosa e autoiluminada nas nuvens ao NNW de sua localização de manhã cedo.",
-        "fr": "Un habitant de Harrisburg, NC, a observé une lumière silencieuse et auto-éclairante dans les nuages au NNO de sa position tôt le matin.",
-        "ru": "Житель Гаррисберга, Северная Каролина, рано утром наблюдал бесшумный самосветящийся свет в облаках к ссв-западу от своего местоположения.",
-        "zh": "美国北卡罗来纳州哈里斯堡的一名居民在清晨目击到西北偏北方向的阴沉云层中出现无声且自发光的异常光芒。",
-        "ar": "لاحظ أحد سكان مدينة هاريسبرغ بولاية كارولاينا الشمالية ضوءاً صامتاً ومضيئاً ذاتياً داخل السحاب في الصباح الباكر."
-      },
-      "links": [
-        {
-          "source": "Reddit r/Skydentify",
-          "title": "Weird Sighting In NC 11/24",
-          "url": "https://www.reddit.com/r/Skydentify/comments/1yl53pk/weird_sighting_in_nc_1124/"
-        },
-        {
-          "source": "Reddit r/UFOs",
-          "title": "Three erratic glowing lights dashed and chased each other over Statesville, NC — Dec 15, 2026, 9:17 PM",
-          "url": "https://www.reddit.com/r/UFOs/comments/1ym2qdh/three_erratic_glowing_lights_dashed_and_chased/"
-        },
-        {
-          "source": "Reddit r/UFOs",
-          "title": "Flashing white light hovered in odd patterns over Mooresville, NC — Dec 15, 2026, 7:30 PM",
-          "url": "https://www.reddit.com/r/UFOs/comments/1ylwak8/flashing_white_light_hovered_in_odd_patterns_over/"
         }
       ],
       "checks": {
