@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:20:48.667Z",
+  "updatedAt": "2026-12-17T17:26:47.940Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,11 +11,11 @@
     },
     "gnews": {
       "ok": true,
-      "count": 137
+      "count": 139
     },
     "reddit": {
       "ok": true,
-      "count": 52
+      "count": 64
     },
     "bluesky": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-17T16:57:16.804Z",
-      "rawCount": 121,
+      "updatedAt": "2026-12-17T17:26:47.929Z",
+      "rawCount": 135,
       "queued": 10,
-      "kept": 1
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-17T16:58:26.818Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "be9de1ecdcbf": 1797528404427,
+    "a17da9f9e249": 1797528404427,
+    "fec353ebe55f": 1797528404427,
+    "174bd99b09b3": 1797528404427,
+    "cc9a4be9603d": 1797528404427,
+    "d1b431c51754": 1797528404427,
+    "7cf4465aa56d": 1797528404427,
+    "c2094a23d7ef": 1797528404427,
     "355018a24390": 1797528024627,
     "7a9c221ef24e": 1797528024627,
     "a6edb0eaf469": 1797528024627,
@@ -484,6 +492,57 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-17BA9585",
+      "date": "2026-12-17T15:52:15.000Z",
+      "firstSeen": "2026-12-17T15:52:15.000Z",
+      "lastSeen": "2026-12-17T15:52:15.000Z",
+      "sightingDate": "2026-12-17",
+      "lat": 46.0039,
+      "lng": -112.5356,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "REDDIT r/UFOB",
+      "location": "Butte, United States",
+      "sector": "americas",
+      "title": {
+        "en": "Object hovering over Our Lady of the Rockies",
+        "it": "Oggetto in volo stazionario sopra Our Lady of the Rockies",
+        "es": "Objeto sobrevolando Our Lady of the Rockies",
+        "pt": "Objeto pairando sobre Our Lady of the Rockies",
+        "fr": "Objet en vol stationnaire au-dessus de Our Lady of the Rockies",
+        "ru": "Объект завис над статуей Our Lady of the Rockies",
+        "zh": "物体悬停在落基山圣母像上方",
+        "ar": "جسم يحوم فوق تمثال سيدة جبال روكي"
+      },
+      "summary": {
+        "en": "A video posted on December 17, 2026, shows an unidentified object hovering near the Our Lady of the Rockies statue in Butte, Montana, before ascending rapidly.",
+        "it": "Un video pubblicato il 17 dicembre 2026 mostra un oggetto non identificato in volo stazionario vicino alla statua di Our Lady of the Rockies a Butte, Montana, prima di salire rapidamente.",
+        "es": "Un video publicado el 17 de diciembre de 2026 muestra un objeto no identificado sobrevolando cerca de la estatua de Our Lady of the Rockies en Butte, Montana, antes de ascender rápidamente.",
+        "pt": "Um vídeo publicado em 17 de dezembro de 2026 mostra um objeto não identificado pairando perto da estátua de Our Lady of the Rockies em Butte, Montana, antes de subir rapidamente.",
+        "fr": "Une vidéo publiée le 17 décembre 2026 montre un objet non identifié en vol stationnaire près de la statue de Our Lady of the Rockies à Butte, dans le Montana, avant de monter rapidement.",
+        "ru": "Видео, опубликованное 17 декабря 2026 года, показывает неопознанный объект, зависший рядом со статуей Our Lady of the Rockies в Бьютте, штат Монтана, перед быстрым подъемом.",
+        "zh": "2026年12月17日发布的一段视频显示，一个不明物体在蒙大拿州比尤特的落基山圣母像附近盘旋，随后迅速上升。",
+        "ar": "يُظهر مقطع فيديو نُشر في 17 ديسمبر 2026 جسماً مجهولاً يحوم بالقرب من تمثال سيدة جبال روكي في بوت، مونتانا، قبل أن يصعد بسرعة."
+      },
+      "links": [
+        {
+          "source": "Reddit r/UFOB",
+          "title": "Taken from Facebook",
+          "url": "https://www.reddit.com/r/UFOB/comments/1yn5xpc/taken_from_facebook/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-8D58291A",
       "date": "2026-12-17T14:59:38.356Z",
