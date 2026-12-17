@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:58:29.379Z",
+  "updatedAt": "2026-12-17T21:11:04.796Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 140
+      "count": 142
     },
     "reddit": {
       "ok": true,
@@ -46,8 +46,8 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-17T20:02:52.998Z",
-      "rawCount": 40,
+      "updatedAt": "2026-12-17T21:11:04.784Z",
+      "rawCount": 42,
       "queued": 1,
       "kept": 1
     },
@@ -1297,6 +1297,62 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-41F0D904",
+      "date": "2026-12-17T01:32:11.000Z",
+      "firstSeen": "2026-12-16T23:02:02.000Z",
+      "lastSeen": "2026-12-17T01:32:11.000Z",
+      "sightingDate": "2026-12-16",
+      "lat": 34.743,
+      "lng": 135.348,
+      "region": "APAC",
+      "domain": "air",
+      "state": 0,
+      "sources": 2,
+      "channels": "GOOGLE NEWS JP",
+      "location": "Nishinomiya, Japan",
+      "sector": "apac",
+      "title": {
+        "en": "Unidentified Aerial Phenomena Reported in Nishinomiya",
+        "it": "Fenomeni aerei non identificati segnalati a Nishinomiya",
+        "es": "Fenómenos aéreos no identificados reportados en Nishinomiya",
+        "pt": "Fenômenos aéreos não identificados relatados em Nishinomiya",
+        "fr": "Phénomènes aériens non identifiés signalés à Nishinomiya",
+        "ru": "Неопознанные воздушные явления в Нисиномии",
+        "zh": "西宫市报告不明空中现象",
+        "ar": "الإبلاغ عن ظواهر جوية غير محددة في نيشينوميا"
+      },
+      "summary": {
+        "en": "Local residents and media are investigating reports of unidentified aerial phenomena observed in the Yamaguchi and Najio districts.",
+        "it": "I residenti locali e i media stanno indagando su segnalazioni di fenomeni aerei non identificati osservati nei distretti di Yamaguchi e Najio.",
+        "es": "Los residentes locales y los medios están investigando informes de fenómenos aéreos no identificados observados en los distritos de Yamaguchi y Najio.",
+        "pt": "Residentes locais e a mídia estão investigando relatos de fenômenos aéreos não identificados observados nos distritos de Yamaguchi e Najio.",
+        "fr": "Les résidents locaux et les médias enquêtent sur des signalements de phénomènes aériens non identifiés observés dans les districts de Yamaguchi et Najio.",
+        "ru": "Местные жители и СМИ расследуют сообщения о неопознанных воздушных явлениях, замеченных в районах Ямагути и Надзио.",
+        "zh": "当地居民和媒体正在调查在山口和名盐地区观察到的不明空中现象报告。",
+        "ar": "يقوم السكان المحليون ووسائل الإعلام بالتحقيق في تقارير عن ظواهر جوية غير محددة لوحظت في منطقتي ياماغوتشي وناجيو."
+      },
+      "links": [
+        {
+          "source": "Google News JP",
+          "title": "山口町や名塩でUFOの目撃情報を探してるみたい",
+          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFA4LWtlZE1OVWJCRmNNUHNyTXRSX3NETTJOTVZaZVEzOWx4RTA3RU92LTNTSXRYUGxtOEcxcERB?oc=5"
+        },
+        {
+          "source": "Google News JP",
+          "title": "きのう西宮の空に出てた謎の光。出どころが判明しました【宮っ子探偵】",
+          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9ZelBkTlE2eWJud1hXRGgyUE5hYTlMVWlRTVlJMGJ3aVN2MTNuZWpTaGI2dkp6ZG9kNHlUWVdB?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: identified light source"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-54C5D993",
       "date": "2026-12-17T00:36:07.000Z",
       "firstSeen": "2026-12-17T00:36:07.000Z",
@@ -1398,57 +1454,6 @@
           "source": "Bluesky (UFO or UAP)",
           "title": "Three erratic glowing lights dashed and chased each other over Statesville, NC — Dec 15, 20… 📍 Statesville...",
           "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n4t4peubx52y"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-41F0D904",
-      "date": "2026-12-16T23:02:02.000Z",
-      "firstSeen": "2026-12-16T23:02:02.000Z",
-      "lastSeen": "2026-12-16T23:02:02.000Z",
-      "sightingDate": "2026-12-16",
-      "lat": 34.743,
-      "lng": 135.348,
-      "region": "APAC",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "GOOGLE NEWS JP",
-      "location": "Nishinomiya, Japan",
-      "sector": "apac",
-      "title": {
-        "en": "Unidentified Aerial Phenomena Reported in Nishinomiya",
-        "it": "Fenomeni aerei non identificati segnalati a Nishinomiya",
-        "es": "Fenómenos aéreos no identificados reportados en Nishinomiya",
-        "pt": "Fenômenos aéreos não identificados relatados em Nishinomiya",
-        "fr": "Phénomènes aériens non identifiés signalés à Nishinomiya",
-        "ru": "Неопознанные воздушные явления в Нисиномии",
-        "zh": "西宫市报告不明空中现象",
-        "ar": "الإبلاغ عن ظواهر جوية غير محددة في نيشينوميا"
-      },
-      "summary": {
-        "en": "Local residents and media are investigating reports of unidentified aerial phenomena observed in the Yamaguchi and Najio districts.",
-        "it": "I residenti locali e i media stanno indagando su segnalazioni di fenomeni aerei non identificati osservati nei distretti di Yamaguchi e Najio.",
-        "es": "Los residentes locales y los medios están investigando informes de fenómenos aéreos no identificados observados en los distritos de Yamaguchi y Najio.",
-        "pt": "Residentes locais e a mídia estão investigando relatos de fenômenos aéreos não identificados observados nos distritos de Yamaguchi e Najio.",
-        "fr": "Les résidents locaux et les médias enquêtent sur des signalements de phénomènes aériens non identifiés observés dans les districts de Yamaguchi et Najio.",
-        "ru": "Местные жители и СМИ расследуют сообщения о неопознанных воздушных явлениях, замеченных в районах Ямагути и Надзио.",
-        "zh": "当地居民和媒体正在调查在山口和名盐地区观察到的不明空中现象报告。",
-        "ar": "يقوم السكان المحليون ووسائل الإعلام بالتحقيق في تقارير عن ظواهر جوية غير محددة لوحظت في منطقتي ياماغوتشي وناجيو."
-      },
-      "links": [
-        {
-          "source": "Google News JP",
-          "title": "山口町や名塩でUFOの目撃情報を探してるみたい",
-          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFA4LWtlZE1OVWJCRmNNUHNyTXRSX3NETTJOTVZaZVEzOWx4RTA3RU92LTNTSXRYUGxtOEcxcERB?oc=5"
         }
       ],
       "checks": {
