@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:41:56.621Z",
+  "updatedAt": "2026-12-17T17:54:16.353Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 140
+      "count": 137
     },
     "reddit": {
       "ok": true,
@@ -40,9 +40,9 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-17T16:59:37.859Z",
-      "rawCount": 25,
-      "queued": 10,
+      "updatedAt": "2026-12-17T17:54:16.344Z",
+      "rawCount": 22,
+      "queued": 5,
       "kept": 1
     },
     "apac": {
@@ -59,6 +59,10 @@
     }
   },
   "rejectedCache": {
+    "dc84cfb2eaac": 1797530049963,
+    "9eeecab152e4": 1797530049963,
+    "da080149de7e": 1797530049963,
+    "efaf1189133c": 1797530049963,
     "e7eb5322926a": 1797529314365,
     "be9de1ecdcbf": 1797528404427,
     "a17da9f9e249": 1797528404427,
@@ -2246,6 +2250,57 @@
         "sat": "NONE",
         "weather": "CLEAR"
       },
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-7ADA93EF",
+      "date": "2026-12-15T08:31:00.000Z",
+      "firstSeen": "2026-12-15T08:31:00.000Z",
+      "lastSeen": "2026-12-15T08:31:00.000Z",
+      "sightingDate": "2026-12-15",
+      "lat": 26.5667,
+      "lng": 56.25,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS ZH/CN",
+      "location": "Strait of Hormuz, Iran/Oman",
+      "sector": "eurasia",
+      "title": {
+        "en": "Oil tanker struck by unidentified aerial object in Strait of Hormuz",
+        "it": "Petroliera colpita da oggetto aereo non identificato nello Stretto di Hormuz",
+        "es": "Petrolero golpeado por objeto aéreo no identificado en el Estrecho de Ormuz",
+        "pt": "Petroleiro atingido por objeto aéreo não identificado no Estreito de Ormuz",
+        "fr": "Un pétrolier frappé par un objet aérien non identifié dans le détroit d'Ormuz",
+        "ru": "Нефтяной танкер поражен неопознанным воздушным объектом в Ормузском проливе",
+        "zh": "一艘油轮在霍尔木兹海峡遭不明飞行物撞击",
+        "ar": "ناقلة نفط تتعرض لضربة من جسم طائر مجهول في مضيق هرمز"
+      },
+      "summary": {
+        "en": "Reports indicate an oil tanker was struck by an unidentified aerial object while transiting the Strait of Hormuz on December 15, 2026.",
+        "it": "I rapporti indicano che una petroliera è stata colpita da un oggetto aereo non identificato mentre transitava nello Stretto di Hormuz il 15 dicembre 2026.",
+        "es": "Los informes indican que un petrolero fue golpeado por un objeto aéreo no identificado mientras transitaba por el Estrecho de Ormuz el 15 de diciembre de 2026.",
+        "pt": "Relatórios indicam que um petroleiro foi atingido por um objeto aéreo não identificado enquanto transitava pelo Estreito de Ormuz em 15 de dezembro de 2026.",
+        "fr": "Des rapports indiquent qu'un pétrolier a été frappé par un objet aérien non identifié alors qu'il transitait par le détroit d'Ormuz le 15 décembre 2026.",
+        "ru": "Сообщается, что 15 декабря 2026 года нефтяной танкер был поражен неопознанным воздушным объектом во время прохода через Ормузский пролив.",
+        "zh": "据报道，2026年12月15日，一艘油轮在通过霍尔木兹海峡时遭到不明飞行物撞击。",
+        "ar": "تشير التقارير إلى تعرض ناقلة نفط لضربة من جسم طائر مجهول أثناء عبورها مضيق هرمز في 15 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Google News ZH/CN",
+          "title": "一油轮在霍尔木兹海峡遭不明飞行物击中",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UQWtTSVQyRWVsXzR5UzY5eDlnRS1UTmx5emNaTHRycXZLUVJzalBPVC1SM241ZVJqRzdkY2hRX1NMRVZxdldGeHgwM2k3eExKR1NEeDF4emljcXYzSlU2ZmR4ZVdhVUEydDlndVN2SjMzQQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
       "aiVerified": true
     },
     {
