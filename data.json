@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T12:35:55.204Z",
+  "updatedAt": "2026-12-17T13:48:36.649Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,15 +7,15 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 20
+      "count": 19
     },
     "gnews": {
       "ok": true,
-      "count": 19
+      "count": 22
     },
     "reddit": {
       "ok": true,
-      "count": 44
+      "count": 59
     },
     "bluesky": {
       "ok": true,
@@ -27,6 +27,12 @@
     }
   },
   "rejectedCache": {
+    "604dbb341a59": 1797515312192,
+    "846620e27db4": 1797515312192,
+    "df794ab81d8f": 1797515312192,
+    "f64d30986e02": 1797515312192,
+    "bf8f7f904e29": 1797515312192,
+    "159929da45e3": 1797515312192,
     "9640b77c6aa5": 1797510950259,
     "a6d116be42a0": 1797510950259,
     "74369d5ae257": 1797510950259,
@@ -1803,16 +1809,16 @@
     },
     {
       "id": "PYX-655748EE",
-      "date": "2026-12-14T20:19:39.000Z",
+      "date": "2026-12-15T05:02:24.000Z",
       "firstSeen": "2026-12-14T20:19:39.000Z",
-      "lastSeen": "2026-12-14T20:19:39.000Z",
+      "lastSeen": "2026-12-15T05:02:24.000Z",
       "lat": 51.5074,
       "lng": -0.1278,
       "region": "EU",
       "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "REDDIT r/Skydentify",
+      "state": 2,
+      "sources": 2,
+      "channels": "REDDIT r/Skydentify, GOOGLE NEWS US",
       "location": "London, United Kingdom",
       "title": {
         "en": "Unidentified Aerial Object Reported Over London",
@@ -1839,6 +1845,11 @@
           "source": "Reddit r/Skydentify",
           "title": "I’m in London, on the elevated westway on the left- WHAT IS THIS IN THE SKY",
           "url": "https://www.reddit.com/r/Skydentify/comments/1ykx28u/im_in_london_on_the_elevated_westway_on_the_left/"
+        },
+        {
+          "source": "Google News US",
+          "title": "Can someone explain this UFO sighting in Sussex #ufosighting #aliensighting #alien",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOanQ0OWw4OFJ5TFAtMGtOMk53MG9ram9xaUlkSGZqNVF2THk3Yy1UejUzSWhjSmxKR2l1YXhuSzNVS1NhUUFlZVU3LWkxRWZVemVnRkgxVEtxUzRWd1ZRd1FlbUppUUNpSHdRalNtaWdCanYtTTdUTjlqMHlvMVdHVzd5WEVyMjRQYmpfcWJUNVV4a1llcVZDN1JqczFxbGRrMmhjUUhoZ3VOSUdkeVplNi1IUEx0WXJMMy02aDFrTTRSOUE2ZjRnenlMSVBjWG9kVmVXU3RJUQ?oc=5"
         }
       ],
       "checks": {
