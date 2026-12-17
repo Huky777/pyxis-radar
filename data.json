@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:54:16.353Z",
+  "updatedAt": "2026-12-17T18:03:15.550Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 137
+      "count": 123
     },
     "reddit": {
       "ok": true,
@@ -46,10 +46,10 @@
       "kept": 1
     },
     "apac": {
-      "updatedAt": "2026-12-17T17:14:11.541Z",
-      "rawCount": 43,
-      "queued": 1,
-      "kept": 1
+      "updatedAt": "2026-12-17T18:03:15.536Z",
+      "rawCount": 29,
+      "queued": 2,
+      "kept": 2
     },
     "africa_mena": {
       "updatedAt": "2026-12-17T17:20:48.658Z",
@@ -2633,6 +2633,57 @@
         "weather": "CLEAR"
       },
       "isWitness": true,
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-83F1033E",
+      "date": "2026-12-14T09:00:00.000Z",
+      "firstSeen": "2026-12-14T09:00:00.000Z",
+      "lastSeen": "2026-12-14T09:00:00.000Z",
+      "sightingDate": "2026-12-14",
+      "lat": 36.4258,
+      "lng": 139.0075,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS JP",
+      "location": "Hotokusan Inari Taisha, Japan",
+      "sector": "apac",
+      "title": {
+        "en": "Orange light phenomenon reported over Hotokusan Inari Taisha",
+        "it": "Fenomeno luminoso arancione segnalato sopra Hotokusan Inari Taisha",
+        "es": "Fenómeno de luz naranja reportado sobre Hotokusan Inari Taisha",
+        "pt": "Fenómeno de luz laranja relatado sobre Hotokusan Inari Taisha",
+        "fr": "Phénomène lumineux orange signalé au-dessus de Hotokusan Inari Taisha",
+        "ru": "Оранжевое свечение замечено над храмом Хотокусан Инари Тайся",
+        "zh": "宝德山稻荷大社上空出现橙色光现象",
+        "ar": "ظاهرة ضوء برتقالي تم الإبلاغ عنها فوق هوتوكوسان إيناري تايشا"
+      },
+      "summary": {
+        "en": "Witnesses reported an unexplained orange light appearing in the sky above the Hotokusan Inari Taisha shrine. The nature of the object remains unidentified.",
+        "it": "Testimoni hanno segnalato una luce arancione inspiegabile apparsa nel cielo sopra il santuario di Hotokusan Inari Taisha. La natura dell'oggetto rimane non identificata.",
+        "es": "Testigos informaron sobre una luz naranja inexplicable que apareció en el cielo sobre el santuario Hotokusan Inari Taisha. La naturaleza del objeto sigue sin identificarse.",
+        "pt": "Testemunhas relataram uma luz laranja inexplicável que apareceu no céu acima do santuário Hotokusan Inari Taisha. A natureza do objeto permanece não identificada.",
+        "fr": "Des témoins ont signalé une lumière orange inexpliquée apparue dans le ciel au-dessus du sanctuaire Hotokusan Inari Taisha. La nature de l'objet reste non identifiée.",
+        "ru": "Очевидцы сообщили о необъяснимом оранжевом свечении в небе над святилищем Хотокусан Инари Тайся. Природа объекта остается невыясненной.",
+        "zh": "目击者报告称，宝德山稻荷大社上空出现了不明橙色光。该物体的性质目前仍未确定。",
+        "ar": "أبلغ شهود عيان عن ظهور ضوء برتقالي غير مفسر في السماء فوق ضريح هوتوكوسان إيناري تايشا. لا تزال طبيعة الجسم غير محددة."
+      },
+      "links": [
+        {
+          "source": "Google News JP",
+          "title": "【遊び文明研究所】上空に鳥の発光体!?神社上空に現れたオレンジ色の光…これが火の鳥!?寳徳山稲荷大社で目撃した謎。その正体とは....",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wbnhSbGkzTVFyRVhnM0NrUXNxd0lmTHBibHJ4WW1TMTg5S0I3X2laWlNSY0I3a1ZJcTF5SW1kcDdzRG5LTEVXR2dWMnNBWjFQOWo3cXFKWmo1T3JjTEE?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
       "aiVerified": true
     },
     {
