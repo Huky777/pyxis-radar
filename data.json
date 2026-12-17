@@ -1,64 +1,92 @@
 {
-  "updatedAt": "2026-12-17T16:33:29.745Z",
+  "updatedAt": "2026-12-17T17:02:43.232Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 138
+      "count": 139
     },
     "reddit": {
       "ok": true,
-      "count": 71
+      "count": 52
     },
     "bluesky": {
       "ok": true,
-      "count": 32
+      "count": 25
     },
     "mastodon": {
       "ok": true,
-      "count": 43
+      "count": 39
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-17T16:28:57.860Z",
-      "rawCount": 152,
+      "updatedAt": "2026-12-17T16:57:16.804Z",
+      "rawCount": 121,
       "queued": 10,
       "kept": 1
     },
     "europe": {
-      "updatedAt": "2026-12-17T16:30:05.336Z",
-      "rawCount": 27,
-      "queued": 1,
-      "kept": 0
-    },
-    "eurasia": {
-      "updatedAt": "2026-12-17T16:31:09.582Z",
-      "rawCount": 34,
-      "queued": 10,
+      "updatedAt": "2026-12-17T16:58:26.818Z",
+      "rawCount": 35,
+      "queued": 8,
       "kept": 2
     },
-    "apac": {
-      "updatedAt": "2026-12-17T16:32:19.677Z",
-      "rawCount": 38,
+    "eurasia": {
+      "updatedAt": "2026-12-17T16:59:37.859Z",
+      "rawCount": 25,
       "queued": 10,
+      "kept": 1
+    },
+    "apac": {
+      "updatedAt": "2026-12-17T17:00:34.359Z",
+      "rawCount": 44,
+      "queued": 6,
       "kept": 2
     },
     "africa_mena": {
-      "updatedAt": "2026-12-17T16:33:29.743Z",
-      "rawCount": 33,
+      "updatedAt": "2026-12-17T17:02:43.228Z",
+      "rawCount": 30,
       "queued": 10,
-      "kept": 1
+      "kept": 0
     }
   },
   "rejectedCache": {
+    "8658fadf9054": 1797526824487,
+    "c4b8b69bc62b": 1797526824487,
+    "b3da6bc79647": 1797526824487,
+    "29f65f293426": 1797526824487,
+    "91d4f877e088": 1797526774795,
+    "3a4236298d8b": 1797526774795,
+    "ceecb131d501": 1797526774795,
+    "226ab29807f0": 1797526774795,
+    "35a81fd839f0": 1797526774795,
+    "ff8a7024e349": 1797526774795,
+    "4ab0fceae5c4": 1797526774795,
+    "a89bbcddd06e": 1797526774795,
+    "50a8aeb36a55": 1797526774795,
+    "40343720d4c7": 1797526699890,
+    "55f6ded5fb10": 1797526699890,
+    "b136adb9fbe0": 1797526699890,
+    "70939a905370": 1797526699890,
+    "67586ebcb93b": 1797526699890,
+    "41848e29392f": 1797526699890,
+    "5e4bf3b27a25": 1797526634528,
+    "ea7e6556c00f": 1797526634528,
+    "ad48280e2917": 1797526634528,
+    "4920f6ef5913": 1797526634528,
+    "f33ec0b60c42": 1797526634528,
+    "0830dc30e876": 1797526634528,
+    "db6459117aa8": 1797526634528,
+    "72c3470fdd92": 1797526634528,
+    "4115f2270ec8": 1797526634528,
     "54ca757b8abe": 1797525199313,
     "eac4291e0546": 1797525199313,
     "ae832ea621b6": 1797525199313,
@@ -905,55 +933,6 @@
       "aiVerified": true
     },
     {
-      "id": "PYX-6BB140EA",
-      "date": "2026-12-17T05:01:35.000Z",
-      "firstSeen": "2026-12-17T05:01:35.000Z",
-      "lastSeen": "2026-12-17T05:01:35.000Z",
-      "lat": 40.9951,
-      "lng": -72.2915,
-      "region": "NA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "REDDIT r/UFOs",
-      "location": "Sag Harbor, USA",
-      "title": {
-        "en": "Light orbs observed over Sag Harbor golf course",
-        "it": "Sfere di luce osservate sopra il campo da golf di Sag Harbor",
-        "es": "Orbes de luz observados sobre el campo de golf de Sag Harbor",
-        "pt": "Orbes de luz observados sobre o campo de golfe de Sag Harbor",
-        "fr": "Orbes lumineux observés au-dessus du terrain de golf de Sag Harbor",
-        "ru": "Над полем для гольфа в Саг-Харборе замечены световые сферы",
-        "zh": "萨格港高尔夫球场上空观测到光球",
-        "ar": "تم رصد كرات ضوئية فوق ملعب غولف ساغ هاربور"
-      },
-      "summary": {
-        "en": "An observer reported seeing two to three fast-moving, dimming and brightening orbs of light over a golf course in Sag Harbor, New York.",
-        "it": "Un osservatore ha riferito di aver visto due o tre sfere di luce in rapido movimento, che si attenuavano e si illuminavano, sopra un campo da golf a Sag Harbor, New York.",
-        "es": "Un observador informó haber visto de dos a tres orbes de luz de rápido movimiento, que se atenuaban y brillaban, sobre un campo de golf en Sag Harbor, Nueva York.",
-        "pt": "Um observador relatou ter visto dois a três orbes de luz de movimento rápido, que diminuíam e aumentavam de brilho, sobre um campo de golfe em Sag Harbor, Nova York.",
-        "fr": "Un observateur a signalé avoir vu deux à trois orbes lumineux se déplaçant rapidement, s'atténuant et s'illuminant, au-dessus d'un terrain de golf à Sag Harbor, dans l'État de New York.",
-        "ru": "Наблюдатель сообщил о двух-трех быстро движущихся, тускнеющих и ярких световых сферах над полем для гольфа в Саг-Харборе, штат Нью-Йорк.",
-        "zh": "一名观察者报告称，在纽约州萨格港的一个高尔夫球场上空，看到了两到三个快速移动、忽明忽暗的光球。",
-        "ar": "أبلغ مراقب عن رؤية كرتين إلى ثلاث كرات ضوئية سريعة الحركة، تخفت وتسطع، فوق ملعب غولف في ساغ هاربور، نيويورك."
-      },
-      "links": [
-        {
-          "source": "Reddit r/UFOs",
-          "title": "Two balls of light ( orbs) seem to be there at thestrangest times of day nov 2003/ and multiple times after that saw the two( maybe 3 or more) tonight at 9:40pm 12/16/26 over sagharbor NY golf course",
-          "url": "https://www.reddit.com/r/UFOs/comments/1ymudvc/two_balls_of_light_orbs_seem_to_be_there_at/"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
       "id": "PYX-D499DD3B",
       "date": "2026-12-17T04:46:55.000Z",
       "firstSeen": "2026-12-15T13:02:29.000Z",
@@ -1273,6 +1252,57 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-41F0D904",
+      "date": "2026-12-16T23:02:02.000Z",
+      "firstSeen": "2026-12-16T23:02:02.000Z",
+      "lastSeen": "2026-12-16T23:02:02.000Z",
+      "sightingDate": "2026-12-16",
+      "lat": 34.743,
+      "lng": 135.348,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS JP",
+      "location": "Nishinomiya, Japan",
+      "sector": "apac",
+      "title": {
+        "en": "Unidentified Aerial Phenomena Reported in Nishinomiya",
+        "it": "Fenomeni aerei non identificati segnalati a Nishinomiya",
+        "es": "Fenómenos aéreos no identificados reportados en Nishinomiya",
+        "pt": "Fenômenos aéreos não identificados relatados em Nishinomiya",
+        "fr": "Phénomènes aériens non identifiés signalés à Nishinomiya",
+        "ru": "Неопознанные воздушные явления в Нисиномии",
+        "zh": "西宫市报告不明空中现象",
+        "ar": "الإبلاغ عن ظواهر جوية غير محددة في نيشينوميا"
+      },
+      "summary": {
+        "en": "Local residents and media are investigating reports of unidentified aerial phenomena observed in the Yamaguchi and Najio districts.",
+        "it": "I residenti locali e i media stanno indagando su segnalazioni di fenomeni aerei non identificati osservati nei distretti di Yamaguchi e Najio.",
+        "es": "Los residentes locales y los medios están investigando informes de fenómenos aéreos no identificados observados en los distritos de Yamaguchi y Najio.",
+        "pt": "Residentes locais e a mídia estão investigando relatos de fenômenos aéreos não identificados observados nos distritos de Yamaguchi e Najio.",
+        "fr": "Les résidents locaux et les médias enquêtent sur des signalements de phénomènes aériens non identifiés observés dans les districts de Yamaguchi et Najio.",
+        "ru": "Местные жители и СМИ расследуют сообщения о неопознанных воздушных явлениях, замеченных в районах Ямагути и Надзио.",
+        "zh": "当地居民和媒体正在调查在山口和名盐地区观察到的不明空中现象报告。",
+        "ar": "يقوم السكان المحليون ووسائل الإعلام بالتحقيق في تقارير عن ظواهر جوية غير محددة لوحظت في منطقتي ياماغوتشي وناجيو."
+      },
+      "links": [
+        {
+          "source": "Google News JP",
+          "title": "山口町や名塩でUFOの目撃情報を探してるみたい",
+          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFA4LWtlZE1OVWJCRmNNUHNyTXRSX3NETTJOTVZaZVEzOWx4RTA3RU92LTNTSXRYUGxtOEcxcERB?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-7CEDA596",
       "date": "2026-12-16T18:31:52.000Z",
       "firstSeen": "2026-12-16T18:31:52.000Z",
@@ -1310,6 +1340,57 @@
           "source": "GDELT 2.0",
           "title": "Iraq Vows Action After Drone Attacks on Oil Tankers in Basra",
           "url": "https://english.globalarabnetwork.com/2026/12/16/iraq-vows-action-after-drone-attacks-on-oil-tankers-in-basra/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-BD1278E4",
+      "date": "2026-12-16T17:48:56.000Z",
+      "firstSeen": "2026-12-16T17:48:56.000Z",
+      "lastSeen": "2026-12-16T17:48:56.000Z",
+      "sightingDate": "2026-12-16",
+      "lat": 35,
+      "lng": 123.5,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS HK",
+      "location": "Yellow Sea, China/Korea",
+      "sector": "eurasia",
+      "title": {
+        "en": "Hexagonal object spotted over the Yellow Sea",
+        "it": "Oggetto esagonale avvistato sul Mar Giallo",
+        "es": "Objeto hexagonal avistado sobre el Mar Amarillo",
+        "pt": "Objeto hexagonal avistado sobre o Mar Amarelo",
+        "fr": "Objet hexagonal aperçu au-dessus de la mer Jaune",
+        "ru": "Шестиугольный объект замечен над Желтым морем",
+        "zh": "黄海上空发现六角形物体",
+        "ar": "جسم سداسي الشكل شوهد فوق البحر الأصفر"
+      },
+      "summary": {
+        "en": "A mysterious 18-second video has emerged showing a hexagonal object hovering over the Yellow Sea. The footage is currently under review.",
+        "it": "È emerso un misterioso video di 18 secondi che mostra un oggetto esagonale in volo sul Mar Giallo. Il filmato è attualmente in fase di revisione.",
+        "es": "Ha surgido un misterioso video de 18 segundos que muestra un objeto hexagonal sobre el Mar Amarillo. Las imágenes están siendo revisadas.",
+        "pt": "Um vídeo misterioso de 18 segundos surgiu mostrando um objeto hexagonal sobre o Mar Amarelo. As imagens estão sob análise.",
+        "fr": "Une mystérieuse vidéo de 18 secondes montre un objet hexagonal au-dessus de la mer Jaune. Les images sont en cours d'examen.",
+        "ru": "Появилось загадочное 18-секундное видео, на котором запечатлен шестиугольный объект над Желтым морем. Кадры находятся на изучении.",
+        "zh": "一段神秘的18秒视频显示黄海上空出现六角形物体。目前该影像正在接受审查。",
+        "ar": "ظهر مقطع فيديو غامض مدته 18 ثانية يظهر جسماً سداسي الشكل فوق البحر الأصفر. اللقطات قيد المراجعة حالياً."
+      },
+      "links": [
+        {
+          "source": "Google News HK",
+          "title": "UFO真的來了？黃海驚現「六芒星狀物體」18秒神祕影像首曝光",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxQb2tRNWtDOVZPMlBPUzdEcXBCZ3pKT3F1cU02bUp4S2pyb1lBQ3hsTTZuTERhQlByaWcwbVhDWkRYZjVxLVcxMnlRYUdKZmd5QjU5ZzVWMDc4SVVsbU5BVlFxR3l6RE1aQV9CSWMtT0VrcHpGWkdKWGREQWlDM0M2eHlIUU14N0FCc3ZRU1QwQkRpNU5pUmp6eEFlaDRZSmlwTGFBNUZKMnR2dnFtRV9oaW94aVhHX3NPY1d5UDZKNUMzdjUzV3BLVUFkTTJlaU82eE1QakJWNmFuNE9EM2p4QS1SOENJX2YwWXZGR0FSVzdBUmhMOTNPZjBobVVQdjRwM05kbmZ2dk1ZY2czb3hoX2FOeGFCaUxSbzFrWTFJWklGLV9HZjJPNnFNdFlsa0VROHlYVWZlTEVhLVl2UkV5R19CZDZOXzBOVXdxV1F0VDlBNjZBME1uSkFPbUhOM3BhelRGY1BIVmkxOFRDU09qblR2dGRrdXM?oc=5"
         }
       ],
       "checks": {
@@ -1619,55 +1700,6 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "Huge Grey Dome UFO, Size Of Three Planes, Hovers Low Over Longueuil, Canada, Dec 4, 2026, UAP Sighting News...",
           "url": "https://bsky.app/profile/did:plc:f5txtbqbtte3ifuynrucado5/post/3n4qwhzzdcs2p"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-F865BD4B",
-      "date": "2026-12-16T02:28:24.000Z",
-      "firstSeen": "2026-12-16T02:28:24.000Z",
-      "lastSeen": "2026-12-16T02:28:24.000Z",
-      "lat": 35,
-      "lng": 124,
-      "region": "APAC",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "REDDIT r/UAP",
-      "location": "Yellow Sea",
-      "title": {
-        "en": "Unidentified Object Recorded in Yellow Sea Infrared Footage",
-        "it": "Oggetto non identificato registrato in filmati a infrarossi nel Mar Giallo",
-        "es": "Objeto no identificado registrado en imágenes infrarrojas en el Mar Amarillo",
-        "pt": "Objeto não identificado registrado em filmagem infravermelha no Mar Amarelo",
-        "fr": "Objet non identifié enregistré sur des images infrarouges dans la mer Jaune",
-        "ru": "Неопознанный объект зафиксирован на инфракрасной съемке в Желтом море",
-        "zh": "黄海红外影像中记录到不明物体",
-        "ar": "جسم مجهول تم تسجيله في لقطات بالأشعة تحت الحمراء في البحر الأصفر"
-      },
-      "summary": {
-        "en": "A report references 2023 military footage from the Yellow Sea showing an object tracked via infrared for over 90 seconds without an accompanying mission report.",
-        "it": "Un rapporto fa riferimento a filmati militari del 2023 dal Mar Giallo che mostrano un oggetto tracciato tramite infrarossi per oltre 90 secondi senza un rapporto di missione di accompagnamento.",
-        "es": "Un informe hace referencia a imágenes militares de 2023 del Mar Amarillo que muestran un objeto rastreado mediante infrarrojos durante más de 90 segundos sin un informe de misión adjunto.",
-        "pt": "Um relatório faz referência a filmagens militares de 2023 do Mar Amarelo mostrando um objeto rastreado por infravermelho por mais de 90 segundos sem um relatório de missão acompanhante.",
-        "fr": "Un rapport fait référence à des images militaires de 2023 provenant de la mer Jaune montrant un objet suivi par infrarouge pendant plus de 90 secondes sans rapport de mission associé.",
-        "ru": "В отчете упоминаются военные кадры 2023 года из Желтого моря, на которых объект отслеживался с помощью инфракрасного излучения более 90 секунд без сопроводительного отчета о миссии.",
-        "zh": "一份报告提到了2023年来自黄海的军事影像，显示一个物体通过红外线被追踪了超过90秒，且没有附带任务报告。",
-        "ar": "يشير تقرير إلى لقطات عسكرية من عام 2023 من البحر الأصفر تظهر جسمًا تم تتبعه عبر الأشعة تحت الحمراء لأكثر من 90 ثانية دون تقرير مهمة مصاحب."
-      },
-      "links": [
-        {
-          "source": "Reddit r/UAP",
-          "title": "U.S. Department of War footage from the Yellow Sea, 2023 — one object held in infrared for a minute and thirty-eight seconds, and no mission report came with it",
-          "url": "https://www.reddit.com/r/UAP/comments/1ylybgo/us_department_of_war_footage_from_the_yellow_sea/"
         }
       ],
       "checks": {
@@ -2544,7 +2576,7 @@
       "region": "APAC",
       "domain": "air",
       "state": 2,
-      "sources": 2,
+      "sources": 3,
       "channels": "GOOGLE NEWS JP",
       "location": "Fukuoka, Japan",
       "title": {
@@ -2577,6 +2609,11 @@
           "source": "Google News JP",
           "title": "＜画像5 / 14＞福岡の夜空に浮かぶ無数の光！未知との遭遇!!“UFOを呼べる男”に会いに行ってみた",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XTldQclBZRzRoV1J3VElHNXVscWkwMlNfSy1wTm9sUm9CRm9kLWRHRktMVXQ2azZCMGh1MnlGQ3VyR2hZeURCZXJvVDlHZTRuZ1VKb0lXTHV4UVJxVkhRU0RoWU1KdE81R3VrVlp5LXJJTThPa3VLREdUVQ?oc=5"
+        },
+        {
+          "source": "Google News JP",
+          "title": "玄海原発〝謎の光〟複数の監視カメラが撮影していた 〝ＵＦＯ議員〟浅川義治氏が明かす",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TanVINWJRTzVTU2Z6akozcGNnZ2RURlJtMDcxTVBEdnZKdUVNTUJtNGxMMmlzSFg5VU9sXzhyaUZmamNmaTZ2bTd2SXVRVFRoaWVhY19hdVRYc3RBUC1J?oc=5"
         }
       ],
       "checks": {
@@ -3244,8 +3281,8 @@
       "region": "EU",
       "domain": "air",
       "state": 0,
-      "sources": 1,
-      "channels": "Google News IT",
+      "sources": 3,
+      "channels": "Google News IT, GOOGLE NEWS PL",
       "location": "Portugal",
       "title": {
         "it": "Scia luminosa avvistata nei cieli del Portogallo",
@@ -3272,6 +3309,16 @@
           "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQZzVia2c4Yko0Y0RfbXgzQ3B1QXczRTNUNWR1c250UjVBU0NHUFJfNnd3SkhKMHZ1YkZxdDBYQmpEd1FweUJMS3liN3RpR3AycWE3ZHBkVzR0TjdNN0pPeFhVTDA0TWpxOGcyTzNldS1JdElXa00zZ2RRY0Rxd01jUHMtSkRXekZOR3pqQ29JU202V1pqeDBCR0ZHaVJLREFxUGg1djZ3UTNMTEhHQU13VnVCYXVSOThuamZ5cGRlZVpPeWhPMlo3cEhoWXVnYkpkeDlJd1JaZ2hodkxlbVJvVDIzazhWMFRnOFVObmRhNWxnUTZNeVJwT3hEUmdZMHdCY2w5UlBuUkhWV2ZRazdnLU5wOHBjM0lSdVhjN2JnOVNuUWZVSmdzVFl1NUROZlJrN2ZlVldaYzNoNURwd0s4X1pZZ2JrWWVGdnVLbkZIYkd2QTY4MkJyYjJXa2Rjb1R5?oc=5",
           "title": "\"Sono Ufo?\": una misteriosa scia di fuoco attraversa il cielo del Portogallo con",
           "source": "Google News IT"
+        },
+        {
+          "source": "Google News PL",
+          "title": "Deszcz iskier nad Portugalią. Wojsko wyjaśnia, skąd te dziwne światła na niebie",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0F3YlBhdlprd24yRmNFY0hWYUlEenVOcE1weVd4a3hiMWZPTTczWFBTMDJOY0NhaHMxQm13dloxa2hBdXNpbmZPVm1DQjVxVWdHajhzcWkwTHNVZ2JGaHFhbUx2YkVkTHQzb3psbElyXzMzaVlwbzcydzViSHdBcWFieGF2ZTdlZkctX0VmT0JyRTJqX2NocHF3empQUG1jYXd2V0U4TUc0Z2JDYklCYUp3RzgyWUNqckE?oc=5"
+        },
+        {
+          "source": "Google News PL",
+          "title": "Tajemnicze światło na niebie w Europie! Wojsko zabrało głos",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSm5Vb1l4bnNybFhNUGtxTU1tY1lpY3JXeUNTUGxXWnUwRVYySWgtN25TRlhBcFhDZE5KR21kS0FMbVU2eFV3UG1EX25Bdkx6X2x0OGMyYnloblFGQ2FSNzY0SlFJN3pxcjI4VFVSMG5UMTIwQVE2anRnYTZVaEttYmxGbHZoMDgwWnBzVWRjaEFwT3BpbDZuSGk2Qk9qZERkbGc4UEZKN0xycWZqR3o0QWM2UnFRNGc?oc=5"
         }
       ],
       "checks": {
