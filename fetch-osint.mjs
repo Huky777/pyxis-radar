@@ -23,8 +23,8 @@ const RETENTION_DAYS = {
 const CLUSTER_RADIUS_KM = 85;
 const CLUSTER_WINDOW_DAYS = 7;
 const MAX_STORED_EVENTS = 260;
-const MAX_CANDIDATES_PER_RUN = 10;
-const GEMINI_BATCH_SIZE = 10;
+const MAX_CANDIDATES_PER_RUN = 12;
+const GEMINI_BATCH_SIZE = 12;
 const REJECTED_TTL_DAYS = 10;
 const MAX_REJECTED_CACHE = 500;
 
@@ -39,13 +39,13 @@ const NOISE_REGEX = new RegExp(
     '\\b(archivos desclasificados|documentos desclasificados|película|videojuego)\\b',
     '(?:五角大厦|五角大楼|解密.*UFO|UFO.*档案|档案.*解密|机密文件|電影|电影|遊戲|游戏)',
     '(?:ペンタゴン.*機密|UFO.*機密文書|映画|ゲーム)',
-    '(?:Пентагон.*рассекретил|архив.*НЛО|фильм|видеоигра)',
-    '(?:البنتاغون.*وثائق|ملفات.*سرية|فيلم|لعبة فيديو)'
+    '(?:Пентагон.*рассекретил|архив.*НЛО|фильм|видеоигра|ВСУ|ПВО|СВО|атака БПЛА|сбили беспилотник|Украин|Донецк|Харьков|Курск|Белгород)',
+    '(?:البنتاغون.*وثائق|ملفات.*سرية|فيلم|لعبة فيديو|غارة جوية|قصف صاروخي)'
   ].join('|'),
   'i'
 );
 
-// Dizionario geografico compatto di supporto (escluse chiavi ambigue come nice/split/kent/jordan/georgia/sofia/cork/reunion)
+// Dizionario geografico di supporto (escluse chiavi ambigue come nice/split/kent/jordan/georgia/sofia/cork/reunion)
 const GAZETTEER = [
   // Europa
   { keys: ['rome', 'roma'], name: 'Rome, Italy', lat: 41.9028, lng: 12.4964, region: 'EU' },
@@ -111,7 +111,7 @@ const GAZETTEER = [
   { keys: ['lima', 'cusco', 'arequipa'], name: 'Lima, Peru', lat: -12.0464, lng: -77.0428, region: 'SA' },
   { keys: ['bogotá', 'bogota', 'medellín', 'medellin'], name: 'Bogota, Colombia', lat: 4.7110, lng: -74.0721, region: 'SA' },
 
-  // Asia-Pacifico, Russia, MENA & Africa
+  // Asia-Pacifico, Cina & Russia
   { keys: ['honolulu', 'maui', 'oahu', 'hawaii'], name: 'Hawaii, USA', lat: 21.3069, lng: -157.8583, region: 'APAC' },
   { keys: ['guam', 'hagatna'], name: 'Guam, USA', lat: 13.4443, lng: 144.7937, region: 'APAC' },
   { keys: ['tokyo', '東京', 'yokohama', 'chiba'], name: 'Tokyo, Japan', lat: 35.6762, lng: 139.6503, region: 'APAC' },
@@ -119,20 +119,37 @@ const GAZETTEER = [
   { keys: ['sapporo', 'hokkaido', '北海道'], name: 'Hokkaido, Japan', lat: 43.0618, lng: 141.3545, region: 'APAC' },
   { keys: ['okinawa', '沖縄', 'fukuoka', '福岡'], name: 'Okinawa, Japan', lat: 26.2124, lng: 127.6809, region: 'APAC' },
   { keys: ['seoul', '서울', 'busan', '부산', 'jeju', '제주'], name: 'Seoul, South Korea', lat: 37.5665, lng: 126.9780, region: 'APAC' },
-  { keys: ['beijing', '北京'], name: 'Beijing, China', lat: 39.9042, lng: 116.4074, region: 'APAC' },
-  { keys: ['shanghai', '上海'], name: 'Shanghai, China', lat: 31.2304, lng: 121.4737, region: 'APAC' },
-  { keys: ['shenzhen', '深圳', 'guangzhou', '广州', 'hong kong', '香港'], name: 'Guangdong / Hong Kong', lat: 22.3193, lng: 114.1694, region: 'APAC' },
+  { keys: ['beijing', '北京', 'tianjin', '天津'], name: 'Beijing, China', lat: 39.9042, lng: 116.4074, region: 'APAC' },
+  { keys: ['shanghai', '上海', 'hangzhou', '杭州', 'nanjing', '南京'], name: 'Shanghai, China', lat: 31.2304, lng: 121.4737, region: 'APAC' },
+  { keys: ['shenzhen', '深圳', 'guangzhou', '广州', 'hong kong', '香港'], name: 'Guangdong, China', lat: 22.3193, lng: 114.1694, region: 'APAC' },
+  { keys: ['chengdu', '成都', 'chongqing', '重庆', 'sichuan', '四川'], name: 'Chengdu, China', lat: 30.5728, lng: 104.0668, region: 'APAC' },
+  { keys: ['wuhan', '武汉', 'xian', 'xi\'an', '西安'], name: 'Wuhan, China', lat: 30.5928, lng: 114.3055, region: 'APAC' },
+  { keys: ['harbin', '哈尔滨', 'shenyang', '沈阳', 'qingdao', '青岛'], name: 'Northeast China', lat: 45.8038, lng: 126.5350, region: 'APAC' },
+  { keys: ['kunming', '昆明', 'yunnan', '云南', 'xinjiang', '新疆'], name: 'Western China', lat: 25.0389, lng: 102.7183, region: 'APAC' },
   { keys: ['taipei', '台北', '臺北', 'kaohsiung', '高雄'], name: 'Taipei, Taiwan', lat: 25.0330, lng: 121.5654, region: 'APAC' },
-  { keys: ['moscow', 'москва'], name: 'Moscow, Russia', lat: 55.7558, lng: 37.6173, region: 'EU' },
-  { keys: ['saint petersburg', 'санкт-петербург'], name: 'Saint Petersburg, Russia', lat: 59.9311, lng: 30.3609, region: 'EU' },
-  { keys: ['novosibirsk', 'новосибирск', 'ekaterinburg', 'екатеринбург', 'siberia', 'сибирь'], name: 'Siberia, Russia', lat: 55.0084, lng: 82.9357, region: 'APAC' },
-  { keys: ['vladivostok', 'владивосток', 'kamchatka', 'камчатка'], name: 'Russian Far East', lat: 43.1155, lng: 131.8855, region: 'APAC' },
+  { keys: ['moscow', 'москва', 'москв'], name: 'Moscow, Russia', lat: 55.7558, lng: 37.6173, region: 'EU' },
+  { keys: ['saint petersburg', 'санкт-петербург', 'петербург'], name: 'Saint Petersburg, Russia', lat: 59.9311, lng: 30.3609, region: 'EU' },
+  { keys: ['kazan', 'казан', 'samara', 'самар', 'ufa', 'уфа', 'kaliningrad', 'калининград'], name: 'Volga Region, Russia', lat: 55.7961, lng: 49.1064, region: 'EU' },
+  { keys: ['sochi', 'сочи', 'krasnodar', 'краснодар', 'rostov', 'ростов'], name: 'Southern Russia', lat: 43.5855, lng: 39.7231, region: 'EU' },
+  { keys: ['novosibirsk', 'новосибирск', 'ekaterinburg', 'екатеринбург', 'siberia', 'сибир', 'irkutsk', 'иркутск', 'baikal', 'байкал'], name: 'Siberia, Russia', lat: 55.0084, lng: 82.9357, region: 'APAC' },
+  { keys: ['vladivostok', 'владивосток', 'kamchatka', 'камчатк', 'khabarovsk', 'хабаровск'], name: 'Russian Far East', lat: 43.1155, lng: 131.8855, region: 'APAC' },
   { keys: ['sydney', 'melbourne', 'brisbane', 'perth'], name: 'Sydney, Australia', lat: -33.8688, lng: 151.2093, region: 'APAC' },
   { keys: ['auckland', 'wellington', 'christchurch'], name: 'Auckland, New Zealand', lat: -36.8509, lng: 174.7645, region: 'APAC' },
   { keys: ['mumbai', 'delhi', 'bengaluru', 'bangalore'], name: 'India', lat: 19.0760, lng: 72.8777, region: 'APAC' },
-  { keys: ['cape town', 'johannesburg', 'durban', 'pretoria'], name: 'South Africa', lat: -33.9249, lng: 18.4241, region: 'APAC' },
-  { keys: ['cairo', 'القاهرة', 'alexandria', 'الإسكندرية'], name: 'Cairo, Egypt', lat: 30.0444, lng: 31.2357, region: 'APAC' },
-  { keys: ['riyadh', 'الرياض', 'dubai', 'دبي', 'jeddah', 'جدة'], name: 'Arabian Peninsula', lat: 24.7136, lng: 46.6753, region: 'APAC' },
+
+  // Africa & MENA
+  { keys: ['cape town', 'johannesburg', 'durban', 'pretoria', 'gauteng'], name: 'Johannesburg, South Africa', lat: -26.2041, lng: 28.0473, region: 'APAC' },
+  { keys: ['lagos', 'abuja', 'port harcourt', 'ibadan'], name: 'Lagos, Nigeria', lat: 6.5244, lng: 3.3792, region: 'APAC' },
+  { keys: ['nairobi', 'mombasa', 'kisumu'], name: 'Nairobi, Kenya', lat: -1.2921, lng: 36.8219, region: 'APAC' },
+  { keys: ['accra', 'kumasi', 'dakar'], name: 'Accra, Ghana', lat: 5.6037, lng: -0.1870, region: 'APAC' },
+  { keys: ['addis ababa', 'kampala', 'dar es salaam', 'kigali'], name: 'Addis Ababa, Ethiopia', lat: 9.0320, lng: 38.7469, region: 'APAC' },
+  { keys: ['lusaka', 'harare', 'windhoek', 'gaborone', 'luanda'], name: 'Southern Africa', lat: -17.8252, lng: 31.0335, region: 'APAC' },
+  { keys: ['casablanca', 'rabat', 'marrakech', 'marrakesh', 'tangier', 'tanger'], name: 'Casablanca, Morocco', lat: 33.5731, lng: -7.5898, region: 'APAC' },
+  { keys: ['algiers', 'alger', 'oran', 'tunis'], name: 'Algiers, Algeria', lat: 36.7538, lng: 3.0588, region: 'EU' },
+  { keys: ['cairo', 'القاهرة', 'alexandria', 'الإسكندرية', 'giza', 'الجيزة'], name: 'Cairo, Egypt', lat: 30.0444, lng: 31.2357, region: 'APAC' },
+  { keys: ['riyadh', 'الرياض', 'dubai', 'دبي', 'jeddah', 'جدة', 'amman', 'عمان'], name: 'Arabian Peninsula', lat: 24.7136, lng: 46.6753, region: 'APAC' },
+
+  // Polari
   { keys: ['svalbard', 'tromsø', 'tromso', 'murmansk', 'мурманск'], name: 'Arctic Circle', lat: 78.2232, lng: 15.6267, region: 'ARCTIC' },
   { keys: ['antarctica', 'mcmurdo', 'south pole'], name: 'Antarctica', lat: -77.8419, lng: 166.6863, region: 'ANTARCTIC' }
 ];
@@ -157,7 +174,7 @@ async function fetchWithTimeout(url, optionsOrHeaders = {}, timeoutMs = 12000) {
     : { method: 'GET' };
 
   fetchOpts.headers = {
-    'User-Agent': 'PYXIS-OSINT-Radar/2.0 (+https://github.com/Huky777/pyxis-radar)',
+    'User-Agent': 'PYXIS-OSINT-Radar/2.1 (+https://github.com/Huky777/pyxis-radar)',
     ...extraHeaders
   };
   // AbortSignal.timeout copre sia gli header sia la lettura completa del body
@@ -261,6 +278,15 @@ function haversineKm(lat1, lng1, lat2, lng2) {
   return 6371 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
 }
 
+function detectLangGroupFromText(text, sourceCountry = '') {
+  const s = `${text || ''} ${sourceCountry || ''}`;
+  if (/[\u0400-\u04ff]/.test(s) || /\b(russia|china|taiwan|beijing|shanghai|moscow|siberia)\b/i.test(s)) return 'cn_ru';
+  if (/[\u3040-\u30ff\uac00-\ud7af]/.test(s) || /\b(japan|south korea|tokyo|seoul|osaka)\b/i.test(s)) return 'jp_kr';
+  if (/[\u3400-\u9fff]/.test(s)) return 'cn_ru';
+  if (/[\u0600-\u06ff]/.test(s) || /\b(south africa|nigeria|kenya|egypt|morocco|algeria|tunisia|ghana|ethiopia|zimbabwe|namibia|tanzania|saudi arabia|uae)\b/i.test(s)) return 'africa';
+  return 'latin';
+}
+
 function parseRssItems(xml) {
   const entries = [];
   if (!xml) return entries;
@@ -318,13 +344,14 @@ function escapeRegexLiteral(str) {
 function geoNLP(text) {
   const s = String(text || '');
   if (!s) return null;
+  const lower = s.toLowerCase();
   for (const entry of GAZETTEER) {
     for (const key of entry.keys) {
-      const isLatin = /^[a-z0-9\s\u00c0-\u024f-]+$/i.test(key);
+      const isLatin = /^[a-z0-9\s\u00c0-\u024f'-]+$/i.test(key);
       if (isLatin) {
         const rx = new RegExp(`\\b${escapeRegexLiteral(key)}\\b`, 'i');
         if (rx.test(s)) return { name: entry.name, lat: entry.lat, lng: entry.lng, region: entry.region };
-      } else if (s.includes(key)) {
+      } else if (lower.includes(key.toLowerCase())) {
         return { name: entry.name, lat: entry.lat, lng: entry.lng, region: entry.region };
       }
     }
@@ -451,29 +478,36 @@ function makeMultilingualFallback(text) {
   return { en: s, it: s, es: s, pt: s, fr: s, ru: s, zh: s, ar: s };
 }
 
+function stripNonLatinGloss(txt) {
+  // Rimuove eventuali glosse originali tra parentesi tipo "(成都)" o "(Байкал)" lasciate da Gemini nei campi latini
+  return String(txt || '')
+    .replace(/\s*\([^)]*[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\u0400-\u04ff\u0600-\u06ff][^)]*\)/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
 // ============================================================================
 // 1. GDELT CONTEXT 2.0 API (PRIMARIO) + DOC 2.0 API (SUPPORTO, LIMITE 5s)
-// Nota: l'endpoint legacy /api/v2/geo/geo restituisce HTTP 404; DOC 2.0
-// applica rate-limit 429 frequenti su IP condivisi, Context 2.0 è più stabile.
 // ============================================================================
 async function fetchGdeltJsonWithRetry(url, label) {
-  for (let attempt = 0; attempt < 3; attempt++) {
+  const maxAttempts = 4;
+  for (let attempt = 0; attempt < maxAttempts; attempt++) {
     try {
-      const res = await fetchWithTimeout(url, { accept: 'application/json' }, 16000);
+      const res = await fetchWithTimeout(url, { accept: 'application/json' }, 22000);
       const rawText = await res.text();
       const isRateLimited =
         res.status === 429 ||
+        res.status === 503 ||
         /limit requests|too many requests|please limit/i.test(rawText);
 
-      if (isRateLimited && attempt < 2) {
+      if (isRateLimited && attempt < maxAttempts - 1) {
         const retryAfterSec = Number(res.headers.get('retry-after'));
-        const defaultWait = attempt === 0
-          ? 6000 + Math.floor(Math.random() * 2500)
-          : 11500 + Math.floor(Math.random() * 3000);
+        const baseWaits = [6500, 11500, 16500];
+        const defaultWait = (baseWaits[attempt] || 16500) + Math.floor(Math.random() * 2500);
         const waitMs = Number.isFinite(retryAfterSec) && retryAfterSec > 0
-          ? Math.min(20000, Math.max(5500, retryAfterSec * 1000))
+          ? Math.min(22000, Math.max(6000, retryAfterSec * 1000))
           : defaultWait;
-        console.warn(`[${label}] Rate-limited (attempt ${attempt + 1}/3), waiting ${waitMs}ms...`);
+        console.warn(`[${label}] Rate-limited/busy (HTTP ${res.status}, attempt ${attempt + 1}/${maxAttempts}), waiting ${waitMs}ms...`);
         await sleep(waitMs);
         continue;
       }
@@ -490,8 +524,13 @@ async function fetchGdeltJsonWithRetry(url, label) {
       }
       return JSON.parse(trimmed);
     } catch (err) {
-      if (attempt < 2) await sleep(2500 * (attempt + 1));
-      else console.warn(`[${label}] Request failed:`, err.message);
+      if (attempt < maxAttempts - 1) {
+        const waitMs = 3500 * (attempt + 1) + Math.floor(Math.random() * 1500);
+        console.warn(`[${label}] Attempt ${attempt + 1}/${maxAttempts} failed (${err.message}), retrying in ${waitMs}ms...`);
+        await sleep(waitMs);
+      } else {
+        console.warn(`[${label}] Request failed after ${maxAttempts} attempts:`, err.message);
+      }
     }
   }
   return null;
@@ -522,6 +561,7 @@ function appendGdeltArticles(articles, seenUrls, items, tagPrefix) {
     seenUrls.add(normUrl);
     const geo = geoNLP(fullText);
     const sig = classify(fullText);
+    const langGroup = detectLangGroupFromText(fullText, art?.sourcecountry || '');
     const dt = dtObj.toISOString();
 
     items.push({
@@ -529,7 +569,7 @@ function appendGdeltArticles(articles, seenUrls, items, tagPrefix) {
       date: dt, firstSeen: dt, lastSeen: dt,
       lat: geo ? geo.lat : 0,
       lng: geo ? geo.lng : 0,
-      region: geo ? geo.region : 'NA',
+      region: geo ? geo.region : (langGroup === 'latin' ? 'NA' : 'APAC'),
       domain: sig.domain,
       state: sig.explained ? 0 : 1,
       sources: 1,
@@ -538,7 +578,7 @@ function appendGdeltArticles(articles, seenUrls, items, tagPrefix) {
       rawSnippet: contextSnippet,
       location: geo ? geo.name : '',
       isWitness: false,
-      langGroup: 'latin',
+      langGroup,
       explained: sig.explained,
       cause: sig.cause,
       links: [{ source: 'GDELT 2.0', title: rawTitle, url: linkUrl }]
@@ -551,7 +591,7 @@ async function getGDELT() {
   const seenUrls = new Set();
   let ok = false;
 
-  // 1A. Primario: GDELT Context 2.0 API (72h, frase esatta in inglese, meno soggetto a 429)
+  // 1A. Primario: GDELT Context 2.0 API (72h, con frase di contesto)
   try {
     const ctxQuery = '("UFO sighting" OR "UAP sighting" OR "strange lights" OR "mysterious lights" OR "unidentified flying object" OR "unidentified aerial" OR "unidentified submerged")';
     const ctxUrlObj = new URL('https://api.gdeltproject.org/api/v2/context/context');
@@ -563,7 +603,7 @@ async function getGDELT() {
 
     const ctxJson = await fetchGdeltJsonWithRetry(ctxUrlObj.toString(), 'GDELT CTX');
     if (ctxJson && typeof ctxJson === 'object' && !Array.isArray(ctxJson)) {
-      // Anche un oggetto vuoto {} con HTTP 200 indica API attiva (0 match nella finestra)
+      // Anche {} con HTTP 200 indica API attiva con 0 match nella finestra
       ok = true;
       if (Array.isArray(ctxJson.articles)) {
         appendGdeltArticles(ctxJson.articles, seenUrls, items, 'GDELT-CTX');
@@ -573,10 +613,10 @@ async function getGDELT() {
     console.warn('[GDELT CTX] Warning:', err.message);
   }
 
-  // 1B. Supporto multilingua (7 giorni): GDELT DOC 2.0 API se Context ha reso meno di 5 articoli
-  if (!ok || items.length < 5) {
+  // 1B. Supporto multilingua (7 giorni): GDELT DOC 2.0 API se Context fallisce o rende pochi articoli
+  if (!ok || items.length < 6) {
     try {
-      await sleep(5800);
+      await sleep(6500 + Math.floor(Math.random() * 2000));
       const docQuery = '("UFO sighting" OR "UAP sighting" OR "strange lights" OR "mysterious lights" OR "avvistamento UFO" OR "avistamiento OVNI" OR "observation OVNI")';
       const docUrlObj = new URL('https://api.gdeltproject.org/api/v2/doc/doc');
       docUrlObj.searchParams.set('query', docQuery);
@@ -602,23 +642,33 @@ async function getGDELT() {
 }
 
 // ============================================================================
-// 2. GOOGLE NEWS RSS (13 EDIZIONI: LATINO + RU + JP + ZH + KR + AFRICA/MENA)
+// 2. GOOGLE NEWS RSS (16 EDIZIONI: LATINO + CN/RU + JP/KR + AFRICA/MENA)
 // ============================================================================
 async function getGoogleNews() {
   const feeds = [
+    // Occidente / Americhe
     { label: 'Google News US', langGroup: 'latin', hl: 'en-US', gl: 'US', ceid: 'US:en', q: '("UFO sighting" OR "UAP sighting" OR "strange lights in the sky" OR "unidentified submerged object") when:7d' },
     { label: 'Google News UK', langGroup: 'latin', hl: 'en-GB', gl: 'GB', ceid: 'GB:en', q: '("UFO sighting" OR "strange lights" OR "mystery object sky") when:7d' },
     { label: 'Google News IT', langGroup: 'latin', hl: 'it', gl: 'IT', ceid: 'IT:it', q: '("avvistamento UFO" OR "luci misteriose nel cielo" OR "oggetto non identificato cielo") when:7d' },
     { label: 'Google News ES', langGroup: 'latin', hl: 'es-419', gl: 'MX', ceid: 'MX:es-419', q: '("avistamiento OVNI" OR "luces extrañas en el cielo" OR "objeto no identificado mar") when:7d' },
     { label: 'Google News PT', langGroup: 'latin', hl: 'pt-BR', gl: 'BR', ceid: 'BR:pt-419', q: '("avistamento OVNI" OR "luzes estranhas no céu" OR "objeto não identificado") when:7d' },
     { label: 'Google News FR', langGroup: 'latin', hl: 'fr', gl: 'FR', ceid: 'FR:fr', q: '("observation OVNI" OR "lumières étranges dans le ciel" OR "phénomène aérien non identifié") when:7d' },
-    { label: 'Google News RU', langGroup: 'east', hl: 'ru', gl: 'RU', ceid: 'RU:ru', q: '("НЛО заметили" OR "странные огни в небе" OR "неопознанный объект в небе") when:7d' },
-    { label: 'Google News JP', langGroup: 'east', hl: 'ja', gl: 'JP', ceid: 'JP:ja', q: '("UFO 目撃" OR "未確認飛行物体 目撃" OR "謎の光 空" OR "不明潜水物体") when:7d' },
-    { label: 'Google News ZH/CN', langGroup: 'east', hl: 'zh-CN', gl: 'CN', ceid: 'CN:zh-Hans', q: '("不明飞行物 目击" OR "天空 神秘光点" OR "UFO 现身") when:7d' },
-    { label: 'Google News ZH/TW', langGroup: 'east', hl: 'zh-TW', gl: 'TW', ceid: 'TW:zh-Hant', q: '("不明飛行物 目擊" OR "天空 神秘光點" OR "UFO 現身") when:7d' },
-    { label: 'Google News KR', langGroup: 'east', hl: 'ko', gl: 'KR', ceid: 'KR:ko', q: '("UFO 목격" OR "미확인비행물체 목격" OR "하늘 이상한 빛") when:7d' },
-    { label: 'Google News ZA', langGroup: 'africa', hl: 'en-ZA', gl: 'ZA', ceid: 'ZA:en', q: '("UFO sighting" OR "strange lights sky" OR "unidentified object sky") when:7d' },
-    { label: 'Google News AR', langGroup: 'africa', hl: 'ar', gl: 'EG', ceid: 'EG:ar', q: '("جسم طائر مجهول" OR "أضواء غريبة في السماء" OR "ظاهرة غريبة في السماء") when:7d' }
+
+    // Russia & Cina (query senza frasi rigide con spazi, compatibili con declinazioni e ideogrammi)
+    { label: 'Google News RU', langGroup: 'cn_ru', hl: 'ru', gl: 'RU', ceid: 'RU:ru', q: '(НЛО OR "неопознанный летающий объект" OR "странные огни" OR "светящийся шар") (небе OR заметили OR сняли OR очевидцы) when:7d' },
+    { label: 'Google News ZH/CN', langGroup: 'cn_ru', hl: 'zh-CN', gl: 'CN', ceid: 'CN:zh-Hans', q: '(不明飞行物 OR UFO OR 神秘发光体 OR 神秘光点) (目击 OR 拍到 OR 现身 OR 夜空 OR 天空) when:7d' },
+    { label: 'Google News ZH/TW', langGroup: 'cn_ru', hl: 'zh-TW', gl: 'TW', ceid: 'TW:zh-Hant', q: '(不明飛行物 OR UFO OR 神秘發光體 OR 神秘光點) (目擊 OR 拍到 OR 現身 OR 夜空 OR 天空) when:7d' },
+
+    // Giappone & Corea
+    { label: 'Google News JP', langGroup: 'jp_kr', hl: 'ja', gl: 'JP', ceid: 'JP:ja', q: '(UFO OR 未確認飛行物体 OR 謎の光 OR 不明潜水物体) (目撃 OR 上空 OR 夜空 OR 撮影) when:7d' },
+    { label: 'Google News KR', langGroup: 'jp_kr', hl: 'ko', gl: 'KR', ceid: 'KR:ko', q: '(UFO OR 미확인비행물체 OR 정체불명 빛) (목격 OR 하늘 OR 상공 OR 포착) when:7d' },
+
+    // Africa & Medio Oriente (5 edizioni dedicate)
+    { label: 'Google News ZA', langGroup: 'africa', hl: 'en-ZA', gl: 'ZA', ceid: 'ZA:en', q: '("UFO" OR "UAP" OR "strange lights" OR "mysterious lights" OR "bright object") (sky OR spotted OR sighting OR seen) when:7d' },
+    { label: 'Google News NG', langGroup: 'africa', hl: 'en-NG', gl: 'NG', ceid: 'NG:en', q: '("UFO" OR "strange lights" OR "mysterious object" OR "unidentified flying object") (sky OR seen OR spotted) when:7d' },
+    { label: 'Google News KE', langGroup: 'africa', hl: 'en-KE', gl: 'KE', ceid: 'KE:en', q: '("UFO" OR "strange lights" OR "mysterious object" OR "bright light") (sky OR seen OR spotted) when:7d' },
+    { label: 'Google News MA', langGroup: 'africa', hl: 'fr', gl: 'MA', ceid: 'MA:fr', q: '(OVNI OR "lumières étranges" OR "objet lumineux" OR "phénomène lumineux") (ciel OR observé OR aperçu) when:7d' },
+    { label: 'Google News AR', langGroup: 'africa', hl: 'ar', gl: 'EG', ceid: 'EG:ar', q: '("جسم طائر مجهول" OR "أجسام غريبة" OR "أضواء غريبة" OR "ظاهرة غريبة") (السماء OR شوهد OR رصد) when:7d' }
   ];
 
   const items = [];
@@ -705,6 +755,7 @@ function normalizeRedditPost(p, sub) {
 
   const geo = geoNLP(fullText);
   const sig = classify(fullText);
+  const langGroup = detectLangGroupFromText(fullText);
   const dt = dtObj.toISOString();
   const subTag = sub.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8);
   const isWitness = /\b(i saw|we saw|i filmed|i recorded|just saw|spotted|my video|sighting|overhead|outside my|tonight|last night)\b/i.test(fullText);
@@ -714,7 +765,7 @@ function normalizeRedditPost(p, sub) {
     date: dt, firstSeen: dt, lastSeen: dt,
     lat: geo ? geo.lat : 0,
     lng: geo ? geo.lng : 0,
-    region: geo ? geo.region : 'NA',
+    region: geo ? geo.region : (langGroup === 'latin' ? 'NA' : 'APAC'),
     domain: sig.domain,
     state: sig.explained ? 0 : 1,
     sources: 1,
@@ -723,7 +774,7 @@ function normalizeRedditPost(p, sub) {
     rawSnippet: selftext,
     location: geo ? geo.name : '',
     isWitness,
-    langGroup: 'latin',
+    langGroup,
     explained: sig.explained,
     cause: sig.cause,
     // Nessun campo autore/username salvato: solo permalink pubblico al thread
@@ -835,7 +886,7 @@ async function getReddit() {
 // ============================================================================
 // 4. BLUESKY PUBBLICO (AUTO-DISCOVERY FEED CURATI + RICERCA MULTILINGUA)
 // ============================================================================
-function extractBskyPostItem(post, tagLabel, langGroup = 'latin') {
+function extractBskyPostItem(post, tagLabel, defaultLangGroup = 'latin') {
   const text = String(post?.record?.text || '').replace(/\s+/g, ' ').trim();
   if (!text || text.length < 20 || NOISE_REGEX.test(text)) return null;
 
@@ -851,9 +902,10 @@ function extractBskyPostItem(post, tagLabel, langGroup = 'latin') {
 
   const geo = geoNLP(text);
   const sig = classify(text);
+  const langGroup = defaultLangGroup !== 'latin' ? defaultLangGroup : detectLangGroupFromText(text);
   const dt = dtObj.toISOString();
   const shortTitle = text.length > 110 ? `${text.slice(0, 107)}...` : text;
-  const isWitness = /\b(i saw|we saw|just saw|spotted|filmed|over my|sighting|avvistat)\b|(?:目撃|拍到|заметили|شوهد)/i.test(text);
+  const isWitness = /\b(i saw|we saw|just saw|spotted|filmed|over my|sighting|avvistat)\b|(?:目撃|拍到|目击|заметили|شوهد)/i.test(text);
 
   return {
     id: `BSKY-${crypto.randomUUID().slice(0, 8).toUpperCase()}`,
@@ -921,7 +973,7 @@ async function getBluesky() {
     console.warn('[BLUESKY Discovery] Warning:', err.message);
   }
 
-  // 2. Ricerca diretta multilingue (EN, IT, ES, JP, ZH, RU, AR, AF, USO)
+  // 2. Ricerca diretta multilingue (EN, IT, ES, JP, ZH, RU, AR, Africa, USO)
   const queries = [
     { q: 'ufo sighting', langGroup: 'latin' },
     { q: 'uap sighting', langGroup: 'latin' },
@@ -930,11 +982,14 @@ async function getBluesky() {
     { q: 'avvistamento ufo', langGroup: 'latin' },
     { q: 'avistamiento ovni', langGroup: 'latin' },
     { q: 'ufo south africa', langGroup: 'africa' },
+    { q: 'ufo nigeria', langGroup: 'africa' },
+    { q: 'ufo kenya', langGroup: 'africa' },
     { q: 'أضواء غريبة سماء', langGroup: 'africa' },
-    { q: 'UFO 目撃', langGroup: 'east' },
-    { q: '不明潜水物体', langGroup: 'east' },
-    { q: '不明飛行物 目擊', langGroup: 'east' },
-    { q: 'НЛО заметили', langGroup: 'east' }
+    { q: 'UFO 目撃', langGroup: 'jp_kr' },
+    { q: '不明潜水物体', langGroup: 'jp_kr' },
+    { q: '不明飞行物', langGroup: 'cn_ru' },
+    { q: '不明飛行物 目擊', langGroup: 'cn_ru' },
+    { q: 'НЛО небе', langGroup: 'cn_ru' }
   ];
 
   await Promise.all(queries.map(async ({ q, langGroup }) => {
@@ -1010,6 +1065,7 @@ async function getMastodon() {
         seenUrls.add(normUrl);
         const geo = geoNLP(text);
         const sig = classify(text);
+        const langGroup = ep.instance === 'mstdn.jp' ? 'jp_kr' : detectLangGroupFromText(text);
         const dt = dtObj.toISOString();
         const shortTitle = text.length > 110 ? `${text.slice(0, 107)}...` : text;
         const isWitness = /\b(i saw|we saw|just saw|spotted|filmed|sighting|avvistat)\b|(?:目撃)/i.test(text);
@@ -1019,7 +1075,7 @@ async function getMastodon() {
           date: dt, firstSeen: dt, lastSeen: dt,
           lat: geo ? geo.lat : 0,
           lng: geo ? geo.lng : 0,
-          region: geo ? geo.region : (ep.instance === 'mstdn.jp' ? 'APAC' : 'EU'),
+          region: geo ? geo.region : (langGroup === 'latin' ? 'EU' : 'APAC'),
           domain: sig.domain,
           state: sig.explained ? 0 : 1,
           sources: 1,
@@ -1028,10 +1084,9 @@ async function getMastodon() {
           rawSnippet: text.slice(0, 360),
           location: geo ? geo.name : '',
           isWitness,
-          langGroup: ep.instance === 'mstdn.jp' ? 'east' : 'latin',
+          langGroup,
           explained: sig.explained,
           cause: sig.cause,
-          // Permalink pubblico al post per verifica fonte
           links: [{ source: `Mastodon #${ep.tag}`, title: shortTitle, url: postUrl }]
         });
       });
@@ -1067,7 +1122,7 @@ async function callGeminiJson(prompt) {
             thinkingConfig: { thinkingLevel: 'low' }
           }
         })
-      }, 50000);
+      }, 55000);
 
       if (!res.ok) {
         const errBody = await res.text().catch(() => '');
@@ -1129,7 +1184,7 @@ STRICT RULES:
    - "ru": Russian
    - "zh": Simplified Chinese
    - "ar": Arabic
-   Never leave non-Latin script inside "en", "it", "es", "pt", or "fr". Never copy publisher text verbatim. Never include private usernames.
+   CRITICAL SCRIPT RULE: Use ONLY standard Latin transliteration inside "en", "it", "es", "pt", and "fr". NEVER include parenthetical Chinese, Japanese, Korean, Cyrillic, or Arabic characters inside those 5 Latin fields. Never copy publisher text verbatim. Never include private usernames.
 
 For each item return:
 {
@@ -1170,27 +1225,22 @@ ${JSON.stringify(inputPayload)}
     if (!Number.isFinite(lat) || !Number.isFinite(lng) || lat < -85 || lat > 85 || lng < -180 || lng > 180) continue;
     if (Math.abs(lat) < 0.01 && Math.abs(lng) < 0.01) continue;
 
-    const locName = String(dec.location || orig.location || '').trim();
-    const titleEn = String(dec.title?.en || '').trim();
-    const titleIt = String(dec.title?.it || '').trim();
-    const summaryEn = String(dec.summary?.en || '').trim();
-    const summaryIt = String(dec.summary?.it || '').trim();
+    const locName = stripNonLatinGloss(dec.location || orig.location || '');
+    const titleEn = stripNonLatinGloss(dec.title?.en || '');
+    const titleIt = stripNonLatinGloss(dec.title?.it || '');
+    const titleEs = stripNonLatinGloss(dec.title?.es || '');
+    const titlePt = stripNonLatinGloss(dec.title?.pt || '');
+    const titleFr = stripNonLatinGloss(dec.title?.fr || '');
+    const summaryEn = stripNonLatinGloss(dec.summary?.en || '');
+    const summaryIt = stripNonLatinGloss(dec.summary?.it || '');
 
     // Scarta qualsiasi risultato non realmente tradotto nelle lingue latine
     if (!titleEn || !titleIt || !summaryEn || !summaryIt) continue;
-    const latinChecks = [
-      titleEn,
-      titleIt,
-      String(dec.title?.es || ''),
-      String(dec.title?.pt || ''),
-      String(dec.title?.fr || ''),
-      summaryEn,
-      summaryIt
-    ];
+    const latinChecks = [titleEn, titleIt, titleEs, titlePt, titleFr, summaryEn, summaryIt];
     if (latinChecks.some((txt) => nonLatinScriptRegex.test(txt))) continue;
 
     if (!locName || NOISE_REGEX.test(titleEn) || NOISE_REGEX.test(locName)) continue;
-    if (/^(usa|united states|russia|china|japan|korea|africa|south africa|egypt|saudi arabia|worldwide|global|unknown|earth)$/i.test(locName)) continue;
+    if (/^(usa|united states|russia|china|japan|korea|africa|south africa|egypt|nigeria|kenya|morocco|saudi arabia|worldwide|global|unknown|earth)$/i.test(locName)) continue;
     if (!hasConsistentCountryCoords(locName, lat, lng)) continue;
 
     const validRegions = new Set(['EU', 'NA', 'SA', 'APAC', 'ARCTIC', 'ANTARCTIC']);
@@ -1202,15 +1252,15 @@ ${JSON.stringify(inputPayload)}
     const causeText = isExplained ? (dec.cause || null) : null;
 
     const normalizeLangMap = (obj, fallbackStr) => {
-      const fb = String(fallbackStr || '').trim();
+      const fb = stripNonLatinGloss(fallbackStr || '');
       const base = (obj && typeof obj === 'object') ? obj : {};
-      const en = String(base.en || fb).trim();
+      const en = stripNonLatinGloss(base.en || fb) || fb;
       return {
         en,
-        it: String(base.it || en).trim(),
-        es: String(base.es || en).trim(),
-        pt: String(base.pt || en).trim(),
-        fr: String(base.fr || en).trim(),
+        it: stripNonLatinGloss(base.it || en) || en,
+        es: stripNonLatinGloss(base.es || en) || en,
+        pt: stripNonLatinGloss(base.pt || en) || en,
+        fr: stripNonLatinGloss(base.fr || en) || en,
         ru: String(base.ru || en).trim(),
         zh: String(base.zh || en).trim(),
         ar: String(base.ar || en).trim()
@@ -1285,14 +1335,14 @@ function rulesFallbackVerify(batch) {
 }
 
 // ============================================================================
-// PRIORITIZZAZIONE & INTERLEAVING EQUILIBRATO (LATINO + RU/ASIA + AFRICA/MENA)
+// PRIORITIZZAZIONE & INTERLEAVING EQUILIBRATO (CN/RU + AFRICA + JP/KR + LATINO)
 // ============================================================================
 function geoPriorityScore(item) {
   let score = 0;
   if (item.location) score += 4;
   if (item.isWitness) score += 3;
   if (item.domain === 'sea' || item.domain === 'transmedium') score += 3;
-  if (item.langGroup === 'east' || item.langGroup === 'africa') score += 2;
+  if (item.langGroup === 'cn_ru' || item.langGroup === 'africa' || item.langGroup === 'jp_kr') score += 2;
   const ageHours = Math.max(0, (Date.now() - new Date(item.date).getTime()) / (60 * 60 * 1000));
   if (ageHours <= 24) score += 2;
   else if (ageHours <= 72) score += 1;
@@ -1306,15 +1356,21 @@ function interleaveFreshCandidates(listsBySource, knownUrls, rejectedHashes = ne
     item.links.some((lk) => lk.url && !knownUrls.has(normalizeUrlForDedup(lk.url)) && !rejectedHashes.has(hashUrl(lk.url)));
   const sortQueue = (list) => list.filter(isFresh).sort((a, b) => geoPriorityScore(b) - geoPriorityScore(a));
 
-  const gnewsAll = listsBySource[4] || [];
+  const allItems = listsBySource.flat().filter(Boolean);
+  const redditLatin = (listsBySource[0] || []).filter((i) => i.langGroup === 'latin');
+  const gdeltLatin = (listsBySource[3] || []).filter((i) => i.langGroup === 'latin');
+  const gnewsLatin = (listsBySource[4] || []).filter((i) => i.langGroup === 'latin');
+  const socialLatin = [...(listsBySource[1] || []), ...(listsBySource[2] || [])].filter((i) => i.langGroup === 'latin');
+
+  // Code trasversali dedicate a Cina/Russia, Africa/MENA e Giappone/Corea (slot garantiti in ogni batch)
   const queues = [
-    sortQueue(listsBySource[0] || []),                                     // Reddit testimoni
-    sortQueue(gnewsAll.filter((i) => i.langGroup === 'east')),             // Russia, Giappone, Cina, Corea
-    sortQueue(listsBySource[1] || []),                                     // Bluesky
-    sortQueue(gnewsAll.filter((i) => i.langGroup === 'africa')),           // Africa & Medio Oriente
-    sortQueue(listsBySource[3] || []),                                     // GDELT
-    sortQueue(gnewsAll.filter((i) => i.langGroup === 'latin')),            // Europa & Americhe
-    sortQueue(listsBySource[2] || [])                                      // Mastodon
+    sortQueue(allItems.filter((i) => i.langGroup === 'cn_ru')),   // Cina & Russia (tutte le fonti)
+    sortQueue(allItems.filter((i) => i.langGroup === 'africa')),  // Africa & MENA (tutte le fonti)
+    sortQueue(redditLatin),                                       // Reddit testimoni
+    sortQueue(allItems.filter((i) => i.langGroup === 'jp_kr')),   // Giappone & Corea (tutte le fonti)
+    sortQueue(gdeltLatin),                                        // GDELT stampa globale
+    sortQueue(gnewsLatin),                                        // Google News EU / Americhe
+    sortQueue(socialLatin)                                        // Bluesky & Mastodon occidentali
   ];
 
   const interleaved = [];
@@ -1528,16 +1584,32 @@ async function run() {
   const bskyRes = unpackSource(settled[3], 'BLUESKY');
   const mstdRes = unpackSource(settled[4], 'MASTODON');
 
-  console.log(`[PYXIS] Sources raw count -> GDELT:${gdeltRes.items.length} | GNEWS:${gnewsRes.items.length} | REDDIT:${redditRes.items.length} | BSKY:${bskyRes.items.length} | MASTODON:${mstdRes.items.length}`);
+  console.log(`[PYXIS] Sources raw count -> GDELT:${gdeltRes.items.length} (ok:${gdeltRes.ok}) | GNEWS:${gnewsRes.items.length} | REDDIT:${redditRes.items.length} | BSKY:${bskyRes.items.length} | MASTODON:${mstdRes.items.length}`);
 
-  // Interleaving equilibrato (Testimoni + Latino + RU/Asia + Africa/MENA) escludendo link già accettati o scartati
+  const allRaw = [
+    ...redditRes.items,
+    ...bskyRes.items,
+    ...mstdRes.items,
+    ...gdeltRes.items,
+    ...gnewsRes.items
+  ];
+  const countByGroup = (arr) => arr.reduce((acc, item) => {
+    const g = item.langGroup || 'latin';
+    acc[g] = (acc[g] || 0) + 1;
+    return acc;
+  }, {});
+  const rawByGroup = countByGroup(allRaw);
+  console.log(`[PYXIS] Regional raw pool -> CN/RU:${rawByGroup.cn_ru || 0} | AFRICA/MENA:${rawByGroup.africa || 0} | JP/KR:${rawByGroup.jp_kr || 0} | LATIN:${rawByGroup.latin || 0}`);
+
+  // Interleaving equilibrato (CN/RU + Africa/MENA + Testimoni + JP/KR + Latino) escludendo link già accettati o scartati
   const freshCandidates = interleaveFreshCandidates(
     [redditRes.items, bskyRes.items, mstdRes.items, gdeltRes.items, gnewsRes.items],
     knownUrls,
     rejectedHashes
   ).slice(0, MAX_CANDIDATES_PER_RUN);
 
-  console.log(`[PYXIS] Fresh candidates queued for verification: ${freshCandidates.length}`);
+  const queuedByGroup = countByGroup(freshCandidates);
+  console.log(`[PYXIS] Fresh candidates queued: ${freshCandidates.length} (CN/RU:${queuedByGroup.cn_ru || 0} | AFRICA/MENA:${queuedByGroup.africa || 0} | JP/KR:${queuedByGroup.jp_kr || 0} | LATIN:${queuedByGroup.latin || 0})`);
 
   let verifiedNew = [];
   let aiEnabled = false;
