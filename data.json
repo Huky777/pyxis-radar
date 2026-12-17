@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:00:30.642Z",
+  "updatedAt": "2026-12-17T23:14:38.234Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 142
+      "count": 143
     },
     "reddit": {
       "ok": true,
@@ -52,10 +52,10 @@
       "kept": 0
     },
     "africa_mena": {
-      "updatedAt": "2026-12-17T22:16:29.455Z",
-      "rawCount": 31,
-      "queued": 2,
-      "kept": 0
+      "updatedAt": "2026-12-17T23:14:38.225Z",
+      "rawCount": 32,
+      "queued": 1,
+      "kept": 1
     }
   },
   "rejectedCache": {
@@ -3415,6 +3415,57 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-B7648921",
+      "date": "2026-12-12T15:06:51.000Z",
+      "firstSeen": "2026-12-12T15:06:51.000Z",
+      "lastSeen": "2026-12-12T15:06:51.000Z",
+      "sightingDate": "2026-12-12",
+      "lat": 24.5,
+      "lng": 90,
+      "region": "APAC",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS NG",
+      "location": "Bangladesh-India Border, Bangladesh",
+      "sector": "africa_mena",
+      "title": {
+        "en": "Bangladesh military downs unidentified aerial object near Indian border",
+        "it": "L'esercito del Bangladesh abbatte un oggetto aereo non identificato vicino al confine indiano",
+        "es": "El ejército de Bangladesh derriba un objeto aéreo no identificado cerca de la frontera con la India",
+        "pt": "Exército de Bangladesh abate objeto aéreo não identificado perto da fronteira com a Índia",
+        "fr": "L'armée du Bangladesh abat un objet aérien non identifié près de la frontière indienne",
+        "ru": "Военные Бангладеш сбили неопознанный летающий объект у границы с Индией",
+        "zh": "孟加拉国军队在印孟边境击落不明飞行物",
+        "ar": "الجيش البنغلاديشي يسقط جسماً طائراً مجهول الهوية بالقرب من الحدود الهندية"
+      },
+      "summary": {
+        "en": "Bangladesh forces intercepted and destroyed an unidentified aerial object violating airspace near the Indian border on December 12, 2026.",
+        "it": "Le forze del Bangladesh hanno intercettato e distrutto un oggetto aereo non identificato che violava lo spazio aereo vicino al confine indiano il 12 dicembre 2026.",
+        "es": "Las fuerzas de Bangladesh interceptaron y destruyeron un objeto aéreo no identificado que violaba el espacio aéreo cerca de la frontera con la India el 12 de diciembre de 2026.",
+        "pt": "As forças de Bangladesh interceptaram e destruíram um objeto aéreo não identificado que violava o espaço aéreo perto da fronteira com a Índia em 12 de dezembro de 2026.",
+        "fr": "Les forces du Bangladesh ont intercepté et détruit un objet aérien non identifié violant l'espace aérien près de la frontière indienne le 12 décembre 2026.",
+        "ru": "Силы Бангладеш перехватили и уничтожили неопознанный летающий объект, нарушивший воздушное пространство у границы с Индией 12 декабря 2026 года.",
+        "zh": "2026年12月12日，孟加拉国军队在印孟边境附近拦截并击落了一个侵犯领空的不明飞行物。",
+        "ar": "اعترضت القوات البنغلاديشية ودمرت جسماً طائراً مجهول الهوية كان ينتهك المجال الجوي بالقرب من الحدود الهندية في 12 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Google News NG",
+          "title": "Bangladesh shoots down unidentified flying object amid recent airspace row with India",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSmxiRi1zS2lBTEIxS29wdEpiYi1RWmxtQ05xXzU5NmtEdnNHNWF3LXJzQm0wOG1fTmszdWJEMFF5aHZVVVlZRDVHOG03aG5NZXFMSEw5bkRBeENLTjNtNzhiN0NwQjZaeVdfT1MxZHptbWlTQkFoY29TRlZKaDhMR3JQbDFQcHN3bmVhNU5NN1hoaE9oT3RwVFdQSklxTERISmZ1aTlHdDE1cXQ4LVdQaXlVREdHaTZUSHZhNUdsbXo4bHJRa3VyYUxBU25vYXNIcUHSAd8BQVVfeXFMUGUxbWdidWk0WHZHeVJ3a08zb0dZQzZqN0FNdExMbFlHR3ZrSjlrUkpTaWxEMS1IU2g1dUV5cEFBMlVhWWZ5UGhZRy1EUHlKZ251SmNRcXBoM2NpbHljQXJ3WlZWUWphVEY1cnpnZU1VTlBoeTg3czZ1eWtBNnJERkcyT1FCeml4Q0RPVFRaLWZFRDN6MXJwY1NlVmM0NXFWMkNGRjhGamN6a0hrVTRuUHBHYVFXTHFpbzZ6X0Q5b2RSdDhTaExpZGJjTF91S2E1aHpnR05oUEFVV2pOaUxHNA?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: military drone"
       },
       "notes": [],
       "aiVerified": true
