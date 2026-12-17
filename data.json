@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T11:27:50.833Z",
+  "updatedAt": "2026-12-17T12:35:55.204Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,11 +11,11 @@
     },
     "gnews": {
       "ok": true,
-      "count": 21
+      "count": 19
     },
     "reddit": {
       "ok": true,
-      "count": 72
+      "count": 44
     },
     "bluesky": {
       "ok": true,
@@ -27,6 +27,12 @@
     }
   },
   "rejectedCache": {
+    "9640b77c6aa5": 1797510950259,
+    "a6d116be42a0": 1797510950259,
+    "74369d5ae257": 1797510950259,
+    "dec254730ab8": 1797510950259,
+    "db116cc29bbc": 1797510950259,
+    "0cdf64e583e8": 1797510950259,
     "fdd70f02d972": 1797506866319,
     "ecdc9ebf9bb0": 1797506866319,
     "17964c70e3cb": 1797506866319,
@@ -324,6 +330,65 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "BSKY-3n4jcx5oa6k2h",
+      "date": "2026-12-17T11:20:57.307Z",
+      "firstSeen": "2026-12-13T01:56:02.681Z",
+      "lastSeen": "2026-12-17T11:20:57.307Z",
+      "lat": 43.6532,
+      "lng": -79.3832,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 3,
+      "channels": "Bluesky Witness Feed, REDDIT r/Skydentify, BLUESKY PUBLIC",
+      "location": "Southern Ontario, Canada",
+      "title": {
+        "it": "Avvistamento notturno in Ontario",
+        "en": "Night Sighting in Southern Ontario",
+        "es": "Avistamiento nocturno en el sur de Ontario",
+        "pt": "Avistamento noturno no sul de Ontário",
+        "fr": "Observation nocturne dans le sud de l'Ontario",
+        "ru": "Ночное наблюдение на юге Онтарио",
+        "zh": "安大略省南部夜间目击事件",
+        "ar": "رصد ليلي في جنوب أونتاريو"
+      },
+      "summary": {
+        "it": "Un testimone oculare ha ripreso dal proprio giardino nel sud dell'Ontario un oggetto luminoso insolito che mostrava improvvisi aumenti di potenza.",
+        "en": "An eyewitness recorded an unusual luminous object showing a sudden burst of power from a backyard in Southern Ontario.",
+        "es": "Un testigo presencial grabó un objeto luminoso inusual que mostró un repentino aumento de potencia desde el patio trasero en el sur de Ontario.",
+        "pt": "Uma testemunha ocular gravou um objeto luminoso incomum exibindo um súbito aumento de potência de um quintal no sul de Ontário.",
+        "fr": "Un témoin oculaire a filmé un objet lumineux inhabituel affichant un regain de puissance soudain depuis un jardin dans le sud de l'Ontario.",
+        "ru": "Очевидец снял во дворе на юге Онтарио необычный светящийся объект, продемонстрировавший внезапную вспышку мощности.",
+        "zh": "目击者在安大略省南部的一个后院记录下一个异常的发光物体，该物体显示出突然的能量增强。",
+        "ar": "سجل شاهد عيان جسماً مضيئاً غير معتي يظهر زيادة مفاجئة في الطاقة من الفناء الخلفي في جنوب أونتاريو."
+      },
+      "links": [
+        {
+          "url": "https://bsky.app/profile/jiulioconsiglio.bsky.social/post/3n4jcx5oa6k2h",
+          "title": "Bluesky Public Report",
+          "source": "Bluesky"
+        },
+        {
+          "source": "Reddit r/Skydentify",
+          "title": "Stationary light that is getting brighter and darker in an irregular pattern?",
+          "url": "https://www.reddit.com/r/Skydentify/comments/1yjzyy1/stationary_light_that_is_getting_brighter_and/"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "A Regular Visiting UFO Appears and Powers Up Recorded from my backyard here in Southern Ontario, Canada. #u...",
+          "url": "https://bsky.app/profile/did:plc:p3qd7wvgivat2dk4bste3hlv/post/3n4ueexx3vs2z"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "isWitness": true,
+      "aiVerified": true
+    },
     {
       "id": "PYX-B36F5F22",
       "date": "2026-12-17T06:25:37.192Z",
@@ -2212,60 +2277,6 @@
         "weather": "CLEAR"
       },
       "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "BSKY-3n4jcx5oa6k2h",
-      "date": "2026-12-13T17:16:02.000Z",
-      "firstSeen": "2026-12-13T01:56:02.681Z",
-      "lastSeen": "2026-12-13T17:16:02.000Z",
-      "lat": 43.6532,
-      "lng": -79.3832,
-      "region": "NA",
-      "domain": "air",
-      "state": 2,
-      "sources": 2,
-      "channels": "Bluesky Witness Feed, REDDIT r/Skydentify",
-      "location": "Southern Ontario, Canada",
-      "title": {
-        "it": "Avvistamento notturno in Ontario",
-        "en": "Night Sighting in Southern Ontario",
-        "es": "Avistamiento nocturno en el sur de Ontario",
-        "pt": "Avistamento noturno no sul de Ontário",
-        "fr": "Observation nocturne dans le sud de l'Ontario",
-        "ru": "Ночное наблюдение на юге Онтарио",
-        "zh": "安大略省南部夜间目击事件",
-        "ar": "رصد ليلي في جنوب أونتاريو"
-      },
-      "summary": {
-        "it": "Un testimone oculare ha ripreso dal proprio giardino nel sud dell'Ontario un oggetto luminoso insolito che mostrava improvvisi aumenti di potenza.",
-        "en": "An eyewitness recorded an unusual luminous object showing a sudden burst of power from a backyard in Southern Ontario.",
-        "es": "Un testigo presencial grabó un objeto luminoso inusual que mostró un repentino aumento de potencia desde el patio trasero en el sur de Ontario.",
-        "pt": "Uma testemunha ocular gravou um objeto luminoso incomum exibindo um súbito aumento de potência de um quintal no sul de Ontário.",
-        "fr": "Un témoin oculaire a filmé un objet lumineux inhabituel affichant un regain de puissance soudain depuis un jardin dans le sud de l'Ontario.",
-        "ru": "Очевидец снял во дворе на юге Онтарио необычный светящийся объект, продемонстрировавший внезапную вспышку мощности.",
-        "zh": "目击者在安大略省南部的一个后院记录下一个异常的发光物体，该物体显示出突然的能量增强。",
-        "ar": "سجل شاهد عيان جسماً مضيئاً غير معتي يظهر زيادة مفاجئة في الطاقة من الفناء الخلفي في جنوب أونتاريو."
-      },
-      "links": [
-        {
-          "url": "https://bsky.app/profile/jiulioconsiglio.bsky.social/post/3n4jcx5oa6k2h",
-          "title": "Bluesky Public Report",
-          "source": "Bluesky"
-        },
-        {
-          "source": "Reddit r/Skydentify",
-          "title": "Stationary light that is getting brighter and darker in an irregular pattern?",
-          "url": "https://www.reddit.com/r/Skydentify/comments/1yjzyy1/stationary_light_that_is_getting_brighter_and/"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "isWitness": true,
       "aiVerified": true
     },
     {
