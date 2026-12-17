@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T23:14:38.234Z",
+  "updatedAt": "2026-12-17T23:25:14.930Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 13
     },
     "gnews": {
       "ok": true,
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 26
+      "count": 24
     },
     "mastodon": {
       "ok": true,
-      "count": 36
+      "count": 34
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-17T22:26:42.675Z",
-      "rawCount": 133,
+      "updatedAt": "2026-12-17T23:25:14.913Z",
+      "rawCount": 142,
       "queued": 10,
-      "kept": 1
+      "kept": 3
     },
     "europe": {
       "updatedAt": "2026-12-17T22:41:18.642Z",
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "c1f971371b1f": 1797549910282,
+    "c6bc59d272ce": 1797549910282,
+    "59f60ded83b9": 1797549910282,
+    "21eedeb00f13": 1797549910282,
+    "c7f2ae4abac9": 1797549910282,
+    "ca2b969fcd16": 1797549910282,
+    "e8d6672e3c40": 1797549910282,
     "5d55e96fd570": 1797548428663,
     "a0e662700f8f": 1797546393435,
     "57e5bdc3cf73": 1797546393435,
@@ -551,6 +558,57 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-B870AA1C",
+      "date": "2026-12-17T22:04:05.000Z",
+      "firstSeen": "2026-12-17T22:04:05.000Z",
+      "lastSeen": "2026-12-17T22:04:05.000Z",
+      "sightingDate": "2026-12-17",
+      "lat": 40.4173,
+      "lng": -82.9071,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Ohio, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Pill-shaped object reported by pilots over Ohio",
+        "it": "Oggetto a forma di pillola segnalato dai piloti sopra l'Ohio",
+        "es": "Objeto en forma de píldora reportado por pilotos sobre Ohio",
+        "pt": "Objeto em forma de pílula relatado por pilotos sobre Ohio",
+        "fr": "Objet en forme de pilule signalé par des pilotes au-dessus de l'Ohio",
+        "ru": "Пилоты сообщили об объекте в форме таблетки над Огайо",
+        "zh": "飞行员报告俄亥俄州上空出现药丸状物体",
+        "ar": "طيارون يبلغون عن جسم على شكل حبة دواء فوق أوهايو"
+      },
+      "summary": {
+        "en": "Pilots reported observing a pill-shaped unidentified aerial object hovering near their aircraft over Ohio on December 17, 2026.",
+        "it": "I piloti hanno riferito di aver osservato un oggetto aereo non identificato a forma di pillola che stazionava vicino al loro aereo sopra l'Ohio il 17 dicembre 2026.",
+        "es": "Los pilotos informaron haber observado un objeto aéreo no identificado en forma de píldora flotando cerca de su aeronave sobre Ohio el 17 de diciembre de 2026.",
+        "pt": "Pilotos relataram ter observado um objeto aéreo não identificado em forma de pílula pairando perto de sua aeronave sobre Ohio em 17 de dezembro de 2026.",
+        "fr": "Des pilotes ont signalé avoir observé un objet aérien non identifié en forme de pilule planant près de leur appareil au-dessus de l'Ohio le 17 décembre 2026.",
+        "ru": "17 декабря 2026 года пилоты сообщили о наблюдении неопознанного воздушного объекта в форме таблетки, зависшего рядом с их самолетом над Огайо.",
+        "zh": "2026年12月17日，飞行员报告称在俄亥俄州上空观察到一个药丸状的不明飞行物在他们的飞机附近盘旋。",
+        "ar": "أبلغ طيارون عن رصد جسم جوي مجهول الهوية على شكل حبة دواء يحوم بالقرب من طائرتهم فوق أوهايو في 17 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "Pilots spot pill-shaped UFO hovering near their plane over Ohio",
+          "url": "https://bsky.app/profile/did:plc:iwxitdswfiexxc4od5bfhjt3/post/3n4vicyn5jg2q"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-17BA9585",
       "date": "2026-12-17T15:52:15.000Z",
