@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-17T16:23:18.557Z",
+  "updatedAt": "2026-12-17T16:33:29.745Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 159
+      "count": 138
     },
     "reddit": {
       "ok": true,
-      "count": 57
+      "count": 71
     },
     "bluesky": {
       "ok": true,
@@ -28,37 +28,72 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-17T16:13:46.794Z",
-      "rawCount": 153,
-      "queued": 10,
-      "kept": 4
-    },
-    "europe": {
-      "updatedAt": "2026-12-17T16:15:44.361Z",
-      "rawCount": 37,
-      "queued": 10,
-      "kept": 2
-    },
-    "eurasia": {
-      "updatedAt": "2026-12-17T16:18:25.483Z",
-      "rawCount": 35,
-      "queued": 10,
-      "kept": 0
-    },
-    "apac": {
-      "updatedAt": "2026-12-17T16:20:33.311Z",
-      "rawCount": 48,
+      "updatedAt": "2026-12-17T16:28:57.860Z",
+      "rawCount": 152,
       "queued": 10,
       "kept": 1
     },
-    "africa_mena": {
-      "updatedAt": "2026-12-17T16:23:18.555Z",
-      "rawCount": 33,
+    "europe": {
+      "updatedAt": "2026-12-17T16:30:05.336Z",
+      "rawCount": 27,
+      "queued": 1,
+      "kept": 0
+    },
+    "eurasia": {
+      "updatedAt": "2026-12-17T16:31:09.582Z",
+      "rawCount": 34,
       "queued": 10,
       "kept": 2
+    },
+    "apac": {
+      "updatedAt": "2026-12-17T16:32:19.677Z",
+      "rawCount": 38,
+      "queued": 10,
+      "kept": 2
+    },
+    "africa_mena": {
+      "updatedAt": "2026-12-17T16:33:29.743Z",
+      "rawCount": 33,
+      "queued": 10,
+      "kept": 1
     }
   },
   "rejectedCache": {
+    "54ca757b8abe": 1797525199313,
+    "eac4291e0546": 1797525199313,
+    "ae832ea621b6": 1797525199313,
+    "51210b711c78": 1797525199313,
+    "c49b10f80614": 1797525199313,
+    "79a96aa3ea83": 1797525199313,
+    "81b1383787e9": 1797525199313,
+    "52c6f2be3842": 1797525199313,
+    "81ab016d0f97": 1797525199313,
+    "4cdee7bdf250": 1797525128390,
+    "f3ce1ff2439f": 1797525128390,
+    "df4a7a523eff": 1797525128390,
+    "837bb2049d1d": 1797525128390,
+    "c7cd1f3f140c": 1797525128390,
+    "ed34c5699b03": 1797525128390,
+    "e4b6ae6496fe": 1797525128390,
+    "04ab244fa2fd": 1797525128390,
+    "8d799918ea74": 1797525064440,
+    "265b3edf6f33": 1797525064440,
+    "f9900feaa673": 1797525064440,
+    "f8f55c406b3f": 1797525064440,
+    "9878d1309997": 1797525064440,
+    "0758b4029205": 1797525064440,
+    "a212195eb771": 1797525064440,
+    "5ce8d471ff42": 1797525064440,
+    "8b80464eeac3": 1797525003205,
+    "ef7c1153ded2": 1797524929625,
+    "6c9fd6442c46": 1797524929625,
+    "71828dd6d542": 1797524929625,
+    "577485364ef1": 1797524929625,
+    "afbc174a63f5": 1797524929625,
+    "0e06891e37de": 1797524929625,
+    "a8c4bb6bf191": 1797524929625,
+    "f454f203d919": 1797524929625,
+    "cca63cb73058": 1797524929625,
     "d2cf32d75406": 1797524594930,
     "06b67cc76aad": 1797524594930,
     "49908c9728e3": 1797524594930,
@@ -548,6 +583,56 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-F17FCC95",
+      "date": "2026-12-17T13:17:26.000Z",
+      "firstSeen": "2026-12-17T13:17:26.000Z",
+      "lastSeen": "2026-12-17T13:17:26.000Z",
+      "lat": 56.8389,
+      "lng": 60.6057,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS RU",
+      "location": "Yekaterinburg, Russia",
+      "sector": "eurasia",
+      "title": {
+        "en": "Bright meteor observed over Yekaterinburg",
+        "it": "Luminosa meteora osservata sopra Ekaterinburg",
+        "es": "Brillante meteoro observado sobre Ekaterimburgo",
+        "pt": "Meteoro brilhante observado sobre Ecaterimburgo",
+        "fr": "Météore brillant observé au-dessus d'Ekaterinbourg",
+        "ru": "Яркий метеор замечен над Екатеринбургом",
+        "zh": "叶卡捷琳堡上空观测到明亮流星",
+        "ar": "رصد نيزك ساطع فوق يكاترينبورغ"
+      },
+      "summary": {
+        "en": "Residents of Yekaterinburg reported seeing a bright meteor streaking across the evening sky. Local authorities confirmed the event as a natural astronomical phenomenon.",
+        "it": "I residenti di Ekaterinburg hanno riferito di aver visto una meteora luminosa attraversare il cielo serale. Le autorità locali hanno confermato l'evento come un fenomeno astronomico naturale.",
+        "es": "Los residentes de Ekaterimburgo informaron haber visto un meteoro brillante cruzando el cielo nocturno. Las autoridades locales confirmaron el evento como un fenómeno astronómico natural.",
+        "pt": "Moradores de Ecaterimburgo relataram ter visto um meteoro brilhante cruzando o céu noturno. As autoridades locais confirmaram o evento como um fenômeno astronômico natural.",
+        "fr": "Les habitants d'Ekaterinbourg ont signalé avoir vu un météore brillant traverser le ciel nocturne. Les autorités locales ont confirmé l'événement comme un phénomène astronomique naturel.",
+        "ru": "Жители Екатеринбурга сообщили о наблюдении яркого метеора в вечернем небе. Местные власти подтвердили, что это было естественное астрономическое явление.",
+        "zh": "叶卡捷琳堡居民报告称在夜空中看到一颗明亮的流星划过。当地有关部门已确认该事件为自然天文现象。",
+        "ar": "أبلغ سكان يكاترينبورغ عن رؤية نيزك ساطع يعبر سماء المساء. وأكدت السلطات المحلية أن الحدث ظاهرة فلكية طبيعية."
+      },
+      "links": [
+        {
+          "source": "Google News RU",
+          "title": "Жители Екатеринбурга сняли яркий метеор в вечернем небе. Видео",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOLWRwLTFzcHFXMGE0MkhxYVpVaklfZ29UQkZwSUQ1X0pNZDdONUliVXF6Q0dGbkIzcTRKNjQ4c2FwWTkxNVYyMWJ1YkxTQQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: meteor"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "BSKY-3n4jcx5oa6k2h",
       "date": "2026-12-17T11:20:57.307Z",
       "firstSeen": "2026-12-13T01:56:02.681Z",
@@ -604,6 +689,56 @@
         "weather": "CLEAR"
       },
       "isWitness": true,
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-70CE8DCE",
+      "date": "2026-12-17T10:56:59.000Z",
+      "firstSeen": "2026-12-17T10:56:59.000Z",
+      "lastSeen": "2026-12-17T10:56:59.000Z",
+      "lat": 34.7466,
+      "lng": 113.6253,
+      "region": "APAC",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS ZH/CN",
+      "location": "Henan Province, China",
+      "sector": "eurasia",
+      "title": {
+        "en": "Light train observed in Henan night sky",
+        "it": "Treno di luci osservato nel cielo notturno dell'Henan",
+        "es": "Tren de luces observado en el cielo nocturno de Henan",
+        "pt": "Trem de luzes observado no céu noturno de Henan",
+        "fr": "Train de lumières observé dans le ciel nocturne du Henan",
+        "ru": "Поезд огней замечен в ночном небе провинции Хэнань",
+        "zh": "河南夜空出现光点列队",
+        "ar": "رصد قطار من الأضواء في سماء ليل خنان"
+      },
+      "summary": {
+        "en": "A series of bright lights moving in a line was filmed over Henan. Local observatories identified the sighting as a Starlink satellite train.",
+        "it": "Una serie di luci luminose che si muovevano in linea è stata filmata sopra l'Henan. Gli osservatori locali hanno identificato l'avvistamento come un treno di satelliti Starlink.",
+        "es": "Una serie de luces brillantes moviéndose en línea fue filmada sobre Henan. Los observatorios locales identificaron el avistamiento como un tren de satélites Starlink.",
+        "pt": "Uma série de luzes brilhantes movendo-se em linha foi filmada sobre Henan. Observatórios locais identificaram o avistamento como um trem de satélites Starlink.",
+        "fr": "Une série de lumières brillantes se déplaçant en ligne a été filmée au-dessus du Henan. Les observatoires locaux ont identifié l'observation comme un train de satellites Starlink.",
+        "ru": "Серия ярких огней, движущихся в линию, была заснята над провинцией Хэнань. Местные обсерватории идентифицировали это как поезд спутников Starlink.",
+        "zh": "河南上空拍摄到一串光点排成一线移动。当地天文台已确认该目击事件为星链卫星列队。",
+        "ar": "تم تصوير سلسلة من الأضواء الساطعة تتحرك في خط مستقيم فوق خنان. وحددت المراصد المحلية المشاهدة على أنها قطار أقمار صناعية من ستارلينك."
+      },
+      "links": [
+        {
+          "source": "Google News ZH/CN",
+          "title": "有片｜河南夜空长串光点高速移动如「银河列车」 当地天文馆揭UFO真相 - 东张+",
+          "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPLTNlR0FkaExNY2ljQXJRQlhCZVJSOXU5U3JfekJlalA2N0R4amM5eERpR1hnbFdjb0pPbHZSSDBBcS1SNjhvTkFvNmhPYjBPOXNyUGR1YjA2azM5XzJ3Umd3aklmX2RnRmNoamZfb05uUTRFRmVLZW5SQjdDZEdTUjJxOHdkd0xzRThlUHNYcWV3MHVhU3B6MVBOMVFEdkdiTnh0LXpnbGlxUGRlZHFaQ0VsUFJ0R0NDdF84aWFMb21NYmJtU2FUdWFfMlJmZkZ1ZzZ3bkZtZDhLRDQ0a0poQlRxZ05SVmRzXzVnTXM4aXd1YXprS1JhNjgtSk5TUzFSMVh6OWpSRm9VaGdIUWdYWE4xS21hZ0NoUmU3M1J5aHlYdjItOE9tUUJNSG5sR3VuM0VWdnEySWw0SEt5MkdBOFhBOHlpYm5jRkFsbFRJNENEU0dRRW5DbkprZ3FiV18zd2hkaHh2UldPTzhiU0RNN2lENGN0TF8tcktyallrZm9ZSnFDX0U4N1VhaVpnNGpwckdxWnNVN0owbGNSUHdnSnZLMTMtTkk5OFQ5RjdqN3JxaTJYV3hIRkdOcw?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "MATCH: Starlink satellite train",
+        "weather": "AI: Starlink satellite train"
+      },
+      "notes": [],
       "aiVerified": true
     },
     {
@@ -2136,8 +2271,8 @@
       "region": "APAC",
       "domain": "air",
       "state": 2,
-      "sources": 2,
-      "channels": "Mastodon #UAP/#UFO, GDELT 2.0",
+      "sources": 3,
+      "channels": "Mastodon #UAP/#UFO, GDELT 2.0, GOOGLE NEWS NZ",
       "location": "Dhaka, Bangladesh",
       "title": {
         "it": "Oggetto non identificato abbattuto in Bangladesh",
@@ -2170,6 +2305,11 @@
           "source": "GDELT 2.0",
           "title": "Bangladesh Air Force Shoots Down UFO Amid India Airspace Dispute",
           "url": "https://www.rediff.com/news/report/bangladesh-air-force-shoots-down-unidentified-flying-object/20261212.htm"
+        },
+        {
+          "source": "Google News NZ",
+          "title": "Bangladesh Says It Downed Mystery Object Amid India Drone Dispute",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTXRSQXA3YkdXV1h6OVhGeXVBY3BkdTU5a2REREt3Zl9aWEJvNzhsNlp3dUhPOGQwcWpDWTNxcHhfUDNjRlZvemhXRW93bGdIaEppX09TaG5nNEwtV29nVW9iTFhCbnJkV2Nxdnl1aEJBdm9YYjVvbm9XWXh4X2gtcUszUGZ3Q0ZnRWNpQ1h6Mng?oc=5"
         }
       ],
       "checks": {
@@ -3191,6 +3331,56 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-32DD9086",
+      "date": "2026-12-10T23:32:14.000Z",
+      "firstSeen": "2026-12-10T23:32:14.000Z",
+      "lastSeen": "2026-12-10T23:32:14.000Z",
+      "lat": 31.4638,
+      "lng": -100.437,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS ZA",
+      "location": "San Angelo, USA",
+      "sector": "africa_mena",
+      "title": {
+        "en": "Unidentified lights reported in San Angelo",
+        "it": "Luci non identificate segnalate a San Angelo",
+        "es": "Luces no identificadas reportadas en San Angelo",
+        "pt": "Luzes não identificadas relatadas em San Angelo",
+        "fr": "Lumières non identifiées signalées à San Angelo",
+        "ru": "Неопознанные огни замечены в Сан-Анджело",
+        "zh": "圣安吉洛出现不明灯光报告",
+        "ar": "الإبلاغ عن أضواء مجهولة في سان أنجيلو"
+      },
+      "summary": {
+        "en": "Multiple witnesses have reported observing mysterious lights in the sky over San Angelo, Texas. The origin of these lights remains unidentified.",
+        "it": "Diversi testimoni hanno riferito di aver osservato luci misteriose nel cielo sopra San Angelo, in Texas. L'origine di queste luci rimane non identificata.",
+        "es": "Múltiples testigos han informado haber observado luces misteriosas en el cielo sobre San Angelo, Texas. El origen de estas luces sigue sin identificarse.",
+        "pt": "Várias testemunhas relataram ter observado luzes misteriosas no céu sobre San Angelo, Texas. A origem destas luzes permanece não identificada.",
+        "fr": "De multiples témoins ont rapporté avoir observé des lumières mystérieuses dans le ciel au-dessus de San Angelo, au Texas. L'origine de ces lumières reste non identifiée.",
+        "ru": "Многочисленные свидетели сообщили о наблюдении загадочных огней в небе над Сан-Анджело, штат Техас. Происхождение этих огней остается неустановленным.",
+        "zh": "多名目击者报告称在德克萨斯州圣安吉洛上空观察到神秘灯光。这些灯光的来源尚不明确。",
+        "ar": "أبلغ شهود عيان متعددون عن رصد أضواء غامضة في السماء فوق سان أنجيلو، تكساس. لا يزال مصدر هذه الأضواء غير محدد."
+      },
+      "links": [
+        {
+          "source": "Google News ZA",
+          "title": "What are the mysterious lights reported across San Angelo?",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM00wTmVOQmY3cXYxQUF5VzdnR2doM3A1Q0ZFelFHdURncURURjNZdThoREVTVnJQejZvVDEyT0E4WmFsNnJDazUwQ0Uzd1BwMW50SDNOOTZWeHZRRlZYN2tKR0VwcnlYUnA0aXVlVFJJQXBWTWFTWEV5YWsyN3ZlRHlNbTJ5bXlSMWh5ZmdPOFRVRTNiXzVxSTFqN003cXpWeUl5Y2h3RTZzeWhvSmtLbkJCTUxndHJvQlIwbDlGbjJVd9IBxwFBVV95cUxQX0dlMkJmakpHaVB6TkhLUm5yeWx0OXJlZHkyWkFSb3c1WmpEUnl6ckRqQkdwUW4xQUNfNm1sREJyc1JNUzg2WUhHNzR6eEl4TFVXaG5yUmpQVHpNTkdTZVpuLVJfZC1CZnhWVF96YWVzNUNHeTBKZkhhUnNyUXRQVVF0MEVjTGRIazI1aktlTUJ6d1JsUmd6VnRuTWZ1ZEg0eFlOUkpvaXM1V1JuOGhjYnAxOFlPU2E5RHo3eFZJVVcyekdMeEMw?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-6370C65D",
       "date": "2026-12-10T21:41:52.000Z",
       "firstSeen": "2026-12-10T21:41:52.000Z",
@@ -3228,6 +3418,56 @@
           "source": "Google News ES",
           "title": "Graban varios OVNIS en el Cajón del Maipo: ojo al momento exacto en que aparecen y desaparecen",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUkRoNmxURm80WlZuOWdkeVNjYUpsZVZ5eWtydE1wNUpYVWItUFZ4a01jT2dUOTFQZXN5RUVYbjBNTnJkMWNoWHNmMVlFTXAwOE5fUU1hXzRBckRmeUxzQklwWXNjTmdLcHEweXgwdkFSSVdualBodGlWbmpLampsNmZ0WXQyVzZBeTZtNGVrOVhsOFdtYmJ3OXYzbk5kamdSMEtYTUdVOEVaNndxOHlxN3VFbnlHVnI4MEdsZndqMEJ3cFNJTW5hakxlczQzMHfSAc8BQVVfeXFMTVJEaDZsVEZvNFpWbjlnZHlTY2FKbGVWeXlrcnRNcDVKWFViLVBWeGtNY09nVDkxUGVzeUVFWG4wTU5yZDFjaFhzZjFZRU1wMDhOX1FNYV80QXJEZnlMc0JJcFlzY05nS3BxMHl4MHZBUklXbmpQaHRpVm5qS2pqbDZmdFl0Mlc2QXk2bTRlazlYbDhXbWJidzl2M25OZGpnUjBLWE1HVThFWjZ3cTh5cTd1RW55R1ZyODBHbGZ3ajBCd3BTSU1uYWpMZXM0MzB3?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-3DF7A14B",
+      "date": "2026-12-10T18:34:30.000Z",
+      "firstSeen": "2026-12-10T18:34:30.000Z",
+      "lastSeen": "2026-12-10T18:34:30.000Z",
+      "lat": 14.0583,
+      "lng": 108.2772,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS KR",
+      "location": "Vietnam",
+      "sector": "apac",
+      "title": {
+        "en": "Unexplained Bright Light Observed in Vietnam Skies",
+        "it": "Luce luminosa inspiegabile osservata nei cieli del Vietnam",
+        "es": "Luz brillante inexplicable observada en los cielos de Vietnam",
+        "pt": "Luz brilhante inexplicável observada nos céus do Vietnã",
+        "fr": "Lumière brillante inexpliquée observée dans le ciel du Vietnam",
+        "ru": "Необъяснимый яркий свет, замеченный в небе над Вьетнамом",
+        "zh": "越南上空出现不明强光",
+        "ar": "ضوء ساطع غير مفسر شوهد في سماء فيتنام"
+      },
+      "summary": {
+        "en": "Witnesses reported a sudden, intense illumination in the sky that caused significant alarm. The origin of the light remains unidentified.",
+        "it": "I testimoni hanno riferito di un'improvvisa e intensa illuminazione nel cielo che ha causato allarme. L'origine della luce rimane non identificata.",
+        "es": "Testigos informaron de una iluminación repentina e intensa en el cielo que causó alarma. El origen de la luz sigue sin identificarse.",
+        "pt": "Testemunhas relataram uma iluminação repentina e intensa no céu que causou alarme. A origem da luz permanece não identificada.",
+        "fr": "Des témoins ont signalé une illumination soudaine et intense dans le ciel qui a causé de l'alarme. L'origine de la lumière reste non identifiée.",
+        "ru": "Очевидцы сообщили о внезапном и интенсивном освещении в небе, которое вызвало тревогу. Происхождение света остается неустановленным.",
+        "zh": "目击者报告称天空中出现突如其来的强烈光照，引发恐慌。该光源的性质目前尚不明确。",
+        "ar": "أبلغ شهود عيان عن إضاءة مفاجئة ومكثفة في السماء تسببت في حالة من الذعر. لا يزال مصدر الضوء غير محدد."
+      },
+      "links": [
+        {
+          "source": "Google News KR",
+          "title": "하늘이 갑자기 환해졌고, 사람들은 \"등골이 오싹해지는\" 광경을 목격했다.",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTEdGbkdZRXZ2dm9YWldvLW9VazdfOW1NbXZfSnpSNjdObGpJWWtSYS1fMG9WMUFRNS0ta1JvODhDb3FNV0lOQnNkWTRseEF2akluYVZ0VlllUWFaWE1jamxybHJOUGNqdVg5SUFGNnNtQ1pqTFFqNEFtTUVha2k2R0lsa2VqX3gtSGF0cDFxNHd6TDFnakVJ?oc=5"
         }
       ],
       "checks": {
