@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-17T15:31:55.406Z",
+  "updatedAt": "2026-12-17T15:58:01.110Z",
   "aiVerifier": {
-    "enabled": true,
-    "model": "gemini-3.1-flash-lite"
+    "enabled": false,
+    "model": "rules"
   },
   "sources": {
     "gdelt": {
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 17
     },
     "gnews": {
       "ok": true,
-      "count": 22
+      "count": 79
     },
     "reddit": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 38
+      "count": 32
     },
     "mastodon": {
       "ok": true,
