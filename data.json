@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:18:47.318Z",
+  "updatedAt": "2026-12-17T20:29:22.434Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,15 +11,15 @@
     },
     "gnews": {
       "ok": true,
-      "count": 140
+      "count": 139
     },
     "reddit": {
       "ok": true,
-      "count": 50
+      "count": 64
     },
     "bluesky": {
       "ok": true,
-      "count": 25
+      "count": 26
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-17T19:36:10.329Z",
-      "rawCount": 122,
+      "updatedAt": "2026-12-17T20:29:22.425Z",
+      "rawCount": 136,
       "queued": 10,
-      "kept": 1
+      "kept": 3
     },
     "europe": {
       "updatedAt": "2026-12-17T19:45:33.964Z",
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "2daef743624e": 1797539357507,
+    "50f4032ee706": 1797539357507,
+    "3d111dac6ec9": 1797539357507,
+    "6e46a9ee0fce": 1797539357507,
+    "6cf82ff6aa8b": 1797539357507,
+    "02a921b6878d": 1797539357507,
+    "176fab693e47": 1797539357507,
     "8e14981f1169": 1797538723556,
     "fc62d19c5c7c": 1797537277187,
     "89024e3597ca": 1797536168133,
@@ -2220,8 +2227,8 @@
       "region": "APAC",
       "domain": "sea",
       "state": 2,
-      "sources": 3,
-      "channels": "GOOGLE NEWS PT, GOOGLE NEWS ES",
+      "sources": 4,
+      "channels": "GOOGLE NEWS PT, GOOGLE NEWS ES, GOOGLE NEWS BR",
       "location": "Strait of Hormuz",
       "title": {
         "en": "Qatari Vessel Struck by Unidentified Object in Strait of Hormuz",
@@ -2258,6 +2265,11 @@
           "source": "Google News ES",
           "title": "Una empresa de Qatar denuncia el impacto de \"un objeto no identificado\" en uno de sus metaneros en Ormuz",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRVJBcGFfc2ZxN0pYelRFYzdsVEYwMThfZC1UejZVOFI2dVctUFgwR2ZGTWlEQURQekZGMWlJU1hmc3dEang0VmV4X0RMalYxY3pBZFFFMVNRdi0xc2c1NV9zNDFSWC1LSDZGVEU2Q0xfZTcyVkxOdl80RlF3UGJLNVByRUt1QktEeFhXT2g5azdPenR2OFRxQXdDb3BLN3VrekxFNEExVmFkaXZqbVB5OW1iZm5NRHMzd3NRbTdjNG15LVFOMjh2Ty1WcmtGWTlqSWNrUA?oc=5"
+        },
+        {
+          "source": "Google News BR",
+          "title": "Nakilat denuncia danos em um metaneiro após o impacto de um objeto não identificado em Ormuz",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONVNNTnU0aFZPY2VleFJGX1JKcVlXWWdIVzhiaEVXYlQ5WXFZZnpmUzVfZ0FCTkZ0R0NhSVU4ZW4xdFlQRkdodlRFYjNxVkxJLXV2b2d1aUwyTW9nTTNnOF84ZklCeUJyMjU5cDBrS3pGTVRfZ2sweDF5X3JnQndVOVBfMDNnSGNidXYzUTdBVTNURlo4d3ByNmRTbW1vQ3pWY3dhNzFvQ2hNU3ZfcnNLX0pkVWZRbFNDbHhONUpjNkZQcmRmbjZMQ0pkUjBZQzI00gHWAUFVX3lxTFBlZGxCcnhGbWdfMGh0YXo0Zjhna1ctY2tLeVBFQl9XeDlXaENzc2pHakI0YkFQUTdmR1dxRUVnTFJqWGVsVkZpaXZlcU1oM1hTdnowUzFIRmx6SEd3WHVuM0xtc0tvZU1sVU04dnU2M3F6NmZyM0pzRFF2VC1zMGJ0a3pxaWNiZExTamRZajU3RWE3cXR0RHZzblZ4WVg5NFNDS3MwSDZiRWRUbTJBeHRDMmZzUFdDdXpRVGhicllzaTY4cTVUMkxTNHI1Mzl6bGpFQlhodEE?oc=5"
         }
       ],
       "checks": {
@@ -3736,6 +3748,57 @@
         "sat": "NONE",
         "weather": "AI: meteor"
       },
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-158AA267",
+      "date": "2026-12-11T07:39:21.000Z",
+      "firstSeen": "2026-12-11T07:39:21.000Z",
+      "lastSeen": "2026-12-11T07:39:21.000Z",
+      "sightingDate": "2026-12-10",
+      "lat": 31.3077,
+      "lng": -85.6024,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "REDDIT r/Skydentify",
+      "location": "Southeast Alabama, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Bright object sighted in Southeast Alabama sky",
+        "it": "Oggetto luminoso avvistato nel cielo del sud-est dell'Alabama",
+        "es": "Objeto brillante avistado en el cielo del sureste de Alabama",
+        "pt": "Objeto brilhante avistado no céu do sudeste do Alabama",
+        "fr": "Objet brillant aperçu dans le ciel du sud-est de l'Alabama",
+        "ru": "Яркий объект замечен в небе над юго-восточной Алабамой",
+        "zh": "在阿拉巴马州东南部上空发现明亮物体",
+        "ar": "رصد جسم ساطع في سماء جنوب شرق ألاباما"
+      },
+      "summary": {
+        "en": "A witness observed an unusually bright, vertically stretched object in the sky of Southeast Alabama on the morning of December 10, 2026.",
+        "it": "Un testimone ha osservato un oggetto insolitamente luminoso e allungato verticalmente nel cielo del sud-est dell'Alabama la mattina del 10 dicembre 2026.",
+        "es": "Un testigo observó un objeto inusualmente brillante y estirado verticalmente en el cielo del sureste de Alabama la mañana del 10 de diciembre de 2026.",
+        "pt": "Uma testemunha observou um objeto incomumente brilhante e esticado verticalmente no céu do sudeste do Alabama na manhã de 10 de dezembro de 2026.",
+        "fr": "Un témoin a observé un objet inhabituellement brillant et étiré verticalement dans le ciel du sud-est de l'Alabama au matin du 10 décembre 2026.",
+        "ru": "Очевидец наблюдал необычно яркий, вертикально вытянутый объект в небе над юго-восточной Алабамой утром 10 декабря 2026 года.",
+        "zh": "一名目击者于2026年12月10日上午在阿拉巴马州东南部上空观察到一个异常明亮且垂直拉伸的物体。",
+        "ar": "شاهد عيان رصد جسماً ساطعاً بشكل غير عادي وممتداً عمودياً في سماء جنوب شرق ألاباما صباح يوم 10 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Reddit r/Skydentify",
+          "title": "Anyone",
+          "url": "https://www.reddit.com/r/Skydentify/comments/1yi5txd/anyone/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
       "aiVerified": true
     },
     {
