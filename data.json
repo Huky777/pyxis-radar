@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:28:19.106Z",
+  "updatedAt": "2026-12-17T19:36:10.342Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,19 +7,19 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 15
+      "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 139
+      "count": 142
     },
     "reddit": {
       "ok": true,
-      "count": 41
+      "count": 50
     },
     "bluesky": {
       "ok": true,
-      "count": 29
+      "count": 25
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-17T18:29:53.438Z",
-      "rawCount": 129,
+      "updatedAt": "2026-12-17T19:36:10.329Z",
+      "rawCount": 122,
       "queued": 10,
-      "kept": 2
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-17T18:50:16.822Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "89024e3597ca": 1797536168133,
+    "df23984d921a": 1797536168133,
+    "b4e414c33cd3": 1797536168133,
+    "98f6d3723c59": 1797536168133,
+    "e4c3ca8dc666": 1797536168133,
+    "54a1eeefa270": 1797536168133,
+    "a3f9b1462394": 1797536168133,
+    "3a91243cc473": 1797536168133,
+    "c5f1b18be79f": 1797536168133,
     "02793a831a45": 1797535204276,
     "9bff9e535913": 1797534455879,
     "554ec6ecfb0b": 1797534455879,
@@ -861,8 +870,8 @@
       "region": "NA",
       "domain": "air",
       "state": 2,
-      "sources": 2,
-      "channels": "GOOGLE NEWS CL, GOOGLE NEWS NZ",
+      "sources": 3,
+      "channels": "GOOGLE NEWS CL, GOOGLE NEWS NZ, GOOGLE NEWS BR",
       "location": "Chicago, Illinois, USA",
       "sector": "americas",
       "title": {
@@ -895,6 +904,11 @@
           "source": "Google News NZ",
           "title": "Southwest 737 Pilots Glimpse 'Rather Large' Mystery Object In Landing Lights Near Chicago",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX05MZlhxZ1hxTERSUjZkODBZd0Q3R2FrTEN4VkJ4T2l4MVNrdm1TbV9BdXRLUnBrclJYcFI2UHViNFlWUVhUalRRd2ZjMjNESnZsTVVHUVlLdnFzYWhocVNLS3pQNXdjTkxZdmRwUzMtenRHTGRSN3B5d0ZWZ25FRjVBV3BXNXZ6ZTZTSGZicmd1eXNGanlSS00taUVGUG5HOXc?oc=5"
+        },
+        {
+          "source": "Google News BR",
+          "title": "Tripulação de 737 da Southwest relata ter passado por objeto não identificado “bastante grande” na aproximação a Chicago Midway - Avi-Go",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YS1ZQWmtxOGZJeEstdDNUUllaY0oyMWw5VThuajdNMEprd01vYUpqc3hfZkhhcllwZVU5LUJJUTdzUlFTdDNJUlBSdldtUWhWZk5WYndrLU5HM0dxMllfR3hQMFJrWkpKUWF1T3RDMGlvdUFmanVBSHgtMktVdw?oc=5"
         }
       ],
       "checks": {
