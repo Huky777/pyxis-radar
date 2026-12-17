@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-17T15:58:01.110Z",
+  "updatedAt": "2026-12-17T16:23:18.557Z",
   "aiVerifier": {
-    "enabled": false,
-    "model": "rules"
+    "enabled": true,
+    "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 17
+      "count": 15
     },
     "gnews": {
       "ok": true,
-      "count": 79
+      "count": 159
     },
     "reddit": {
       "ok": true,
-      "count": 56
+      "count": 57
     },
     "bluesky": {
       "ok": true,
@@ -26,7 +26,70 @@
       "count": 43
     }
   },
+  "sectors": {
+    "americas": {
+      "updatedAt": "2026-12-17T16:13:46.794Z",
+      "rawCount": 153,
+      "queued": 10,
+      "kept": 4
+    },
+    "europe": {
+      "updatedAt": "2026-12-17T16:15:44.361Z",
+      "rawCount": 37,
+      "queued": 10,
+      "kept": 2
+    },
+    "eurasia": {
+      "updatedAt": "2026-12-17T16:18:25.483Z",
+      "rawCount": 35,
+      "queued": 10,
+      "kept": 0
+    },
+    "apac": {
+      "updatedAt": "2026-12-17T16:20:33.311Z",
+      "rawCount": 48,
+      "queued": 10,
+      "kept": 1
+    },
+    "africa_mena": {
+      "updatedAt": "2026-12-17T16:23:18.555Z",
+      "rawCount": 33,
+      "queued": 10,
+      "kept": 2
+    }
+  },
   "rejectedCache": {
+    "d2cf32d75406": 1797524594930,
+    "06b67cc76aad": 1797524594930,
+    "49908c9728e3": 1797524594930,
+    "1d3724e3f655": 1797524594930,
+    "5beee55a57f2": 1797524594930,
+    "cbaf88c9d44a": 1797524594930,
+    "3c12f7af7e16": 1797524594930,
+    "0d743b8c2b85": 1797524594930,
+    "823c92a2345d": 1797524430903,
+    "95f40b4d7da7": 1797524430903,
+    "18a84b3951eb": 1797524430903,
+    "65c59b0e4dd5": 1797524430903,
+    "f2c04b59a1bf": 1797524430903,
+    "31a5fd576fe9": 1797524430903,
+    "851bd9d0c5ca": 1797524430903,
+    "92c3010db20b": 1797524430903,
+    "7a60148c03d4": 1797524430903,
+    "0c83651e89d5": 1797524138215,
+    "f516f7e7d3eb": 1797524138215,
+    "520cb8b3943c": 1797524138215,
+    "a0cc68c239b4": 1797524138215,
+    "e393fd41ad37": 1797524138215,
+    "d7a5aefe5423": 1797524138215,
+    "fc7da53ddc9e": 1797524138215,
+    "df69cbb333fc": 1797524138215,
+    "4dd970620b13": 1797524020529,
+    "1d7391c6df89": 1797524020529,
+    "06cb9ff1a8c8": 1797524020529,
+    "4d8e3b5a9d4f": 1797524020529,
+    "83b205c12043": 1797524020529,
+    "4eeb016e9094": 1797524020529,
     "d648f0204a0c": 1797521510582,
     "238c527a714c": 1797521510582,
     "ef1bda2850f8": 1797521510582,
@@ -541,6 +604,61 @@
         "weather": "CLEAR"
       },
       "isWitness": true,
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-B94F654A",
+      "date": "2026-12-17T08:12:27.000Z",
+      "firstSeen": "2026-12-17T08:12:27.000Z",
+      "lastSeen": "2026-12-17T08:12:27.000Z",
+      "lat": 41.7868,
+      "lng": -87.7522,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "GOOGLE NEWS CL, GOOGLE NEWS NZ",
+      "location": "Chicago, Illinois, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Southwest flight crew reports large unidentified object near Chicago Midway",
+        "it": "L'equipaggio di un volo Southwest segnala un grande oggetto non identificato vicino a Chicago Midway",
+        "es": "Tripulación de vuelo de Southwest reporta gran objeto no identificado cerca de Chicago Midway",
+        "pt": "Tripulação de voo da Southwest relata grande objeto não identificado perto de Chicago Midway",
+        "fr": "L'équipage d'un vol Southwest signale un grand objet non identifié près de Chicago Midway",
+        "ru": "Экипаж рейса Southwest сообщил о крупном неопознанном объекте рядом с Чикаго Мидуэй",
+        "zh": "西南航空机组人员报告芝加哥中途机场附近出现大型不明物体",
+        "ar": "طاقم رحلة ساوث ويست يبلغ عن جسم كبير مجهول الهوية بالقرب من مطار شيكاغو ميدواي"
+      },
+      "summary": {
+        "en": "The crew of a Southwest Airlines flight reported passing a large unidentified object while on approach to Chicago Midway Airport.",
+        "it": "L'equipaggio di un volo Southwest Airlines ha riferito di aver incrociato un grande oggetto non identificato durante l'avvicinamento all'aeroporto di Chicago Midway.",
+        "es": "La tripulación de un vuelo de Southwest Airlines informó haber pasado junto a un gran objeto no identificado mientras se aproximaba al aeropuerto Chicago Midway.",
+        "pt": "A tripulação de um voo da Southwest Airlines relatou ter passado por um grande objeto não identificado durante a aproximação ao Aeroporto Chicago Midway.",
+        "fr": "L'équipage d'un vol de Southwest Airlines a signalé avoir croisé un grand objet non identifié lors de l'approche de l'aéroport de Chicago Midway.",
+        "ru": "Экипаж рейса Southwest Airlines сообщил, что пролетел мимо крупного неопознанного объекта во время захода на посадку в аэропорт Чикаго Мидуэй.",
+        "zh": "西南航空的一架航班机组人员报告称，在接近芝加哥中途机场时经过了一个大型不明物体。",
+        "ar": "أبلغ طاقم رحلة تابعة لشركة ساوث ويست إيرلاينز عن مروره بجسم كبير مجهول الهوية أثناء اقترابه من مطار شيكاغو ميدواي."
+      },
+      "links": [
+        {
+          "source": "Google News CL",
+          "title": "La tripulación de un Southwest 737 informa de que pasó junto a un objeto no identificado «bastante grande» en la aproximación a Chicago Midway - Avi-Go",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XY2VlZUk3dnZOYklVUkJpM1E0TG1EaW9lbnhzdW54SGlaSDYtdl8tYTdUVk9qb09kYVFQQ3BIaC1GN200T3gzNHNyLTBYSmVhZmZwUVZBeFVxeXRYejdkSExkUXZnOXNRbHFfbXFfa2FWc3dyYjRfR2FiWHVEUQ?oc=5"
+        },
+        {
+          "source": "Google News NZ",
+          "title": "Southwest 737 Pilots Glimpse 'Rather Large' Mystery Object In Landing Lights Near Chicago",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX05MZlhxZ1hxTERSUjZkODBZd0Q3R2FrTEN4VkJ4T2l4MVNrdm1TbV9BdXRLUnBrclJYcFI2UHViNFlWUVhUalRRd2ZjMjNESnZsTVVHUVlLdnFzYWhocVNLS3pQNXdjTkxZdmRwUzMtenRHTGRSN3B5d0ZWZ25FRjVBV3BXNXZ6ZTZTSGZicmd1eXNGanlSS00taUVGUG5HOXc?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
       "aiVerified": true
     },
     {
@@ -1126,9 +1244,9 @@
       "lng": 124.5,
       "region": "APAC",
       "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "GOOGLE NEWS PT",
+      "state": 2,
+      "sources": 2,
+      "channels": "GOOGLE NEWS PT, GOOGLE NEWS DE",
       "location": "Yellow Sea, North Korea/International Waters",
       "title": {
         "en": "Unidentified Object Launched by North Korea",
@@ -1155,6 +1273,11 @@
           "source": "Google News PT",
           "title": "A Coreia do Norte lançou um objeto não identificado, ampliando uma série de fortes sinais militares.",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVm1RQ2Z4UEprSkcxVFNiZnAtVy1IQnlBanZKRjBXZHIzeEVnd3N5WTRqR0ctREMzd0o5Rm9TMHJNWThadW5BN0R4UVlZc0VwV2cxWTBtUExVdGtGaWUxQ256cFVIWWw0anhiUllrNWNlWVZfaDJCV3Z4OWpaMVowU3VMUW5LSHNRS1BtQUY5OGpFeHM3OE95ZFp0T0ZYdnFUaEZITFpWNA?oc=5"
+        },
+        {
+          "source": "Google News DE",
+          "title": "Nordkorea feuert unbekanntes Flugobjekt in Richtung Gelbes Meer ab… Militär \"analysiert derzeit die Daten\"",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iTTI2cUdxZjg3V1V2dHNMUzA5eEp0elgwcVBNMWRwY1dBMmxmN2RMTjByWEpTYU0yZ1lBNVI3OHgtUFJjYThHVElycEE3RzBpbm1tWjRlcVh3ejJTd0diNg?oc=5"
         }
       ],
       "checks": {
@@ -1730,8 +1853,8 @@
       "region": "APAC",
       "domain": "sea",
       "state": 2,
-      "sources": 2,
-      "channels": "GOOGLE NEWS PT",
+      "sources": 3,
+      "channels": "GOOGLE NEWS PT, GOOGLE NEWS ES",
       "location": "Strait of Hormuz",
       "title": {
         "en": "Qatari Vessel Struck by Unidentified Object in Strait of Hormuz",
@@ -1763,6 +1886,11 @@
           "source": "Google News PT",
           "title": "Navio-tanque do Qatar atingido por objeto não identificado no estreito de Ormuz",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVERoY3VSQ3R0OVphSy14aklpQ0Y0WFpJanIySzVvTGFGWE91dTE4amFpNTF6Sk01S3poVS1ST2g3dWpiWkltMmlXdlpNWDQ1VHRodWQxY2dISDBOd3VKdDhUQ0docGpfbVJ0NXJtWDB0YXlpSnhydjRsRWNTUm5XSFZXNWpLakEwNXZHa09XYVk4bXVtYjd1MTF0NGhXVVpPN0JHeENaWWZ6TGRqejVpMw?oc=5"
+        },
+        {
+          "source": "Google News ES",
+          "title": "Una empresa de Qatar denuncia el impacto de \"un objeto no identificado\" en uno de sus metaneros en Ormuz",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRVJBcGFfc2ZxN0pYelRFYzdsVEYwMThfZC1UejZVOFI2dVctUFgwR2ZGTWlEQURQekZGMWlJU1hmc3dEang0VmV4X0RMalYxY3pBZFFFMVNRdi0xc2c1NV9zNDFSWC1LSDZGVEU2Q0xfZTcyVkxOdl80RlF3UGJLNVByRUt1QktEeFhXT2g5azdPenR2OFRxQXdDb3BLN3VrekxFNEExVmFkaXZqbVB5OW1iZm5NRHMzd3NRbTdjNG15LVFOMjh2Ty1WcmtGWTlqSWNrUA?oc=5"
         }
       ],
       "checks": {
@@ -2379,8 +2507,8 @@
       "region": "NA",
       "domain": "air",
       "state": 0,
-      "sources": 1,
-      "channels": "Bluesky Witness Feed",
+      "sources": 2,
+      "channels": "Bluesky Witness Feed, GOOGLE NEWS MA",
       "location": "Hawaii Coastline, USA",
       "title": {
         "it": "Spirale blu nei cieli delle Hawaii",
@@ -2407,6 +2535,11 @@
           "url": "https://bsky.app/profile/weirdnewsdaily.bsky.social/post/3n4kgtdar522v",
           "title": "Bluesky Public Report",
           "source": "Bluesky"
+        },
+        {
+          "source": "Google News MA",
+          "title": "Une mystérieuse spirale bleue observée dans le ciel de Hawaii",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSEs5MWVNYnhiZE42WHJIYWhGOGI4dzEtb3NwVkZibTlhVXVwUkU4ZmVVV0JCLUI4cGIxazhtT3pzZFBHcGxNdnB4RFdibjlpQXduT001RlI0RDJWOWZTVTc4OGd5ZlA3YXk1MVI3TWFNVzJQOVV5QUN2aXF6bFdFQVlWNEhNNEdpYlduYTc0c3ViRWRJYVE?oc=5"
         }
       ],
       "checks": {
@@ -2716,6 +2849,56 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-AA816DC6",
+      "date": "2026-12-12T22:20:57.000Z",
+      "firstSeen": "2026-12-12T22:20:57.000Z",
+      "lastSeen": "2026-12-12T22:20:57.000Z",
+      "lat": 36.1627,
+      "lng": -86.7816,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS CA",
+      "location": "Nashville, Tennessee, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Multiple unidentified lights observed over Nashville skyline",
+        "it": "Molteplici luci non identificate osservate sopra lo skyline di Nashville",
+        "es": "Múltiples luces no identificadas observadas sobre el horizonte de Nashville",
+        "pt": "Múltiplas luzes não identificadas observadas sobre o horizonte de Nashville",
+        "fr": "Multiples lumières non identifiées observées au-dessus de la ligne d'horizon de Nashville",
+        "ru": "Множественные неопознанные огни замечены над горизонтом Нэшвилла",
+        "zh": "纳什维尔天际线上空观察到多个不明光点",
+        "ar": "تم رصد أضواء متعددة مجهولة الهوية فوق أفق ناشفيل"
+      },
+      "summary": {
+        "en": "Footage captured several unidentified lights hovering above the Nashville skyline. The nature of the objects remains undetermined.",
+        "it": "Le riprese hanno catturato diverse luci non identificate che sorvolavano lo skyline di Nashville. La natura degli oggetti rimane indeterminata.",
+        "es": "Las imágenes capturaron varias luces no identificadas flotando sobre el horizonte de Nashville. La naturaleza de los objetos sigue sin determinarse.",
+        "pt": "As imagens capturaram várias luzes não identificadas pairando sobre o horizonte de Nashville. A natureza dos objetos permanece indeterminada.",
+        "fr": "Des images ont capturé plusieurs lumières non identifiées planant au-dessus de la ligne d'horizon de Nashville. La nature des objets reste indéterminée.",
+        "ru": "На кадрах запечатлены несколько неопознанных огней, зависших над горизонтом Нэшвилла. Природа объектов остается неустановленной.",
+        "zh": "影像捕捉到几个不明光点悬浮在纳什维尔天际线上空。这些物体的性质尚不确定。",
+        "ar": "التقطت لقطات عدة أضواء مجهولة الهوية تحوم فوق أفق ناشفيل. لا تزال طبيعة هذه الأجسام غير محددة."
+      },
+      "links": [
+        {
+          "source": "Google News CA",
+          "title": "Strange lights. Multiple objects. One Nashville skyline. This footage captures what appear to be several unidentified lights hovering above the city. Could these be extraterrestrial craft? Are we witnessing something not of t...",
+          "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxORWdGSWpvMFFGTUt4TERORzFYTzg3Tlh4RFNxSkJqNi1nNUFLMWNiWHhyajQtTjRqQ283b0VZUllPNU93YnFBYTdpM3FQUHNrcF9FUWhkMmswYkFjX1U3ZEtNbm4tczhHcm5XMk1RbzFUY2NiODh4ZDdmTUV6SmJvUVFyS2liY0JLUWlwQVYtVEhWMDVTTmI5VkRLeUo3dGF3NWFXTWpta21EaVdZMURja3Z6VWFNdTVlLTEycFdQY1U2bjRqenNyeWxGWXBzV3NJZG5BeDVQelpWQk1HaDdsTnZGQ1dUdFByaUtqTmdBcUhnYWNOMVJwZk5fREstWTZSUW45OFIzajdVUERHal9HSWxIdDBOUmVGMmE5UGFFMEtXYmZyU014cFN4SzVzM2xVN1AzNnNMUGptRXZfbHg4VkVoN0s5RlRJYkFjaFhkTlNZVFY3cDluc0QxbU5KUWR5OGdBMEJ2S3lwQkhLU3J1OHZmcWlod2tjSjdTTWM1MmVWQ2dBRy1CTEc3b2U5QmFLcEpPckc5VlZjUQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "GNEWS-i2g9-59",
       "date": "2026-12-12T03:48:43.000Z",
       "firstSeen": "2026-12-12T03:48:43.000Z",
@@ -2859,6 +3042,56 @@
         "weather": "CLEAR"
       },
       "isWitness": true,
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-E95B6604",
+      "date": "2026-12-11T14:00:53.000Z",
+      "firstSeen": "2026-12-11T14:00:53.000Z",
+      "lastSeen": "2026-12-11T14:00:53.000Z",
+      "lat": 48.8115,
+      "lng": 2.2333,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS MA",
+      "location": "Meudon, France",
+      "sector": "africa_mena",
+      "title": {
+        "en": "Green laser beam spotted between Meudon and Paris",
+        "it": "Raggio laser verde avvistato tra Meudon e Parigi",
+        "es": "Rayo láser verde avistado entre Meudon y París",
+        "pt": "Feixe de laser verde avistado entre Meudon e Paris",
+        "fr": "Faisceau laser vert aperçu entre Meudon et Paris",
+        "ru": "Зеленый лазерный луч замечен между Медоном и Парижем",
+        "zh": "默东与巴黎之间出现绿色激光束",
+        "ar": "رصد شعاع ليزر أخضر بين مودون وباريس"
+      },
+      "summary": {
+        "en": "A green laser beam was observed traversing the sky between Meudon and Paris. Authorities confirmed it was part of a planned light show.",
+        "it": "Un raggio laser verde è stato osservato attraversare il cielo tra Meudon e Parigi. Le autorità hanno confermato che faceva parte di uno spettacolo di luci programmato.",
+        "es": "Se observó un rayo láser verde cruzando el cielo entre Meudon y París. Las autoridades confirmaron que era parte de un espectáculo de luces planificado.",
+        "pt": "Um feixe de laser verde foi observado cruzando o céu entre Meudon e Paris. As autoridades confirmaram que fazia parte de um show de luzes planejado.",
+        "fr": "Un faisceau laser vert a été observé traversant le ciel entre Meudon et Paris. Les autorités ont confirmé qu'il s'agissait d'un spectacle de lumière prévu.",
+        "ru": "Зеленый лазерный луч был замечен в небе между Медоном и Парижем. Власти подтвердили, что это часть запланированного светового шоу.",
+        "zh": "在默东和巴黎之间的天空中观察到一道绿色激光束。当局证实这是计划中的灯光秀的一部分。",
+        "ar": "تم رصد شعاع ليزر أخضر يعبر السماء بين مودون وباريس. وأكدت السلطات أنه كان جزءاً من عرض ضوئي مخطط له."
+      },
+      "links": [
+        {
+          "source": "Google News MA",
+          "title": "C’est quoi ce laser vert tiré entre Meudon et Paris qui va traverser le ciel ce dimanche ?",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTGNkS3Y4djUyTkhoeFBTWENWamZDdy1PZndyMTBSUnNJWUE3bEZoVlNVZ2FSMkF0N2R4bW5jc2NrdkVSc3VYekRtWF9TUlZRY2hFenlYQWJFTEVrY2w4cVJxZ0gtOUIweTkxajRPNFZqaDFCWU5pMDM4R0lLN2VZZVluQ2xfa21SbXdOTW05b1BlUi1XZW5oajNPQXl1N1dkdjAtMXQyYkYxeDNMZUR2U3cyN3EwTzhGUFAyTVJSU2x3aUlIbDU1bnNBOXNDeEU?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: Laser light show"
+      },
+      "notes": [],
       "aiVerified": true
     },
     {

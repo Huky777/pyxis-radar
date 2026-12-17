@@ -1,0 +1,38 @@
+{
+  "sector": "eurasia",
+  "updatedAt": "2026-12-17T16:18:25.483Z",
+  "rawCount": 35,
+  "queued": 10,
+  "kept": 0,
+  "aiVerifier": {
+    "enabled": false,
+    "model": "rules"
+  },
+  "sources": {
+    "gdelt": {
+      "queried": true,
+      "ok": false,
+      "count": 0
+    },
+    "gnews": {
+      "queried": true,
+      "ok": true,
+      "count": 35
+    },
+    "reddit": {
+      "queried": false,
+      "ok": false,
+      "count": 0
+    },
+    "bluesky": {
+      "queried": true,
+      "ok": false,
+      "count": 0
+    },
+    "mastodon": {
+      "queried": false,
+      "ok": false,
+      "count": 0
+    }
+  }
+}
