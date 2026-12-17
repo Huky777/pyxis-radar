@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-17T04:36:56.871Z",
+  "updatedAt": "2026-12-17T05:35:02.043Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 20
     },
     "gnews": {
       "ok": true,
@@ -15,11 +15,11 @@
     },
     "reddit": {
       "ok": true,
-      "count": 43
+      "count": 56
     },
     "bluesky": {
       "ok": true,
-      "count": 32
+      "count": 34
     },
     "mastodon": {
       "ok": true,
@@ -27,6 +27,13 @@
     }
   },
   "rejectedCache": {
+    "41275367f92c": 1797485694936,
+    "fc4ec989c308": 1797485694936,
+    "5ef8e68be912": 1797485694936,
+    "a93cf18b9469": 1797485694936,
+    "d429cf0667b5": 1797485694936,
+    "38edfaa05c10": 1797485694936,
+    "6e760630e8ec": 1797485694936,
     "53c1429b5ee2": 1797482211999,
     "e26cd222befb": 1797482211999,
     "0bcc6b7468e1": 1797482211999,
@@ -281,6 +288,109 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-D499DD3B",
+      "date": "2026-12-17T04:46:55.000Z",
+      "firstSeen": "2026-12-15T13:02:29.000Z",
+      "lastSeen": "2026-12-17T04:46:55.000Z",
+      "lat": 37.2089,
+      "lng": -93.2923,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "GDELT 2.0, GOOGLE NEWS ZA",
+      "location": "Springfield, Missouri, USA",
+      "title": {
+        "en": "UFO Sighting Reported in Springfield, Missouri",
+        "it": "Avvistamento UFO segnalato a Springfield, Missouri",
+        "es": "Avistamiento de OVNI reportado en Springfield, Missouri",
+        "pt": "Avistamento de OVNI relatado em Springfield, Missouri",
+        "fr": "Observation d'OVNI signalée à Springfield, Missouri",
+        "ru": "Сообщение о наблюдении НЛО в Спрингфилде, Миссури",
+        "zh": "密苏里州斯普林菲尔德报告不明飞行物目击事件",
+        "ar": "تم الإبلاغ عن مشاهدة جسم غامض في سبرينغفيلد، ميسوري"
+      },
+      "summary": {
+        "en": "An eyewitness in Springfield, Missouri, reported observing an object that exhibited flight characteristics similar to a stealth bomber, though they believe it was not a conventional aircraft.",
+        "it": "Un testimone a Springfield, Missouri, ha riferito di aver osservato un oggetto con caratteristiche di volo simili a un bombardiere stealth, sebbene ritenga non fosse un velivolo convenzionale.",
+        "es": "Un testigo en Springfield, Missouri, informó haber observado un objeto con características de vuelo similares a un bombardero furtivo, aunque cree que no era una aeronave convencional.",
+        "pt": "Uma testemunha em Springfield, Missouri, relatou ter observado um objeto com características de voo semelhantes a um bombardeiro furtivo, embora acredite que não fosse uma aeronave convencional.",
+        "fr": "Un témoin à Springfield, dans le Missouri, a rapporté avoir observé un objet présentant des caractéristiques de vol similaires à un bombardier furtif, bien qu'il pense qu'il ne s'agissait pas d'un aéronef conventionnel.",
+        "ru": "Очевидец в Спрингфилде, штат Миссури, сообщил о наблюдении объекта, чьи летные характеристики напоминали бомбардировщик-невидимку, хотя он уверен, что это не был обычный самолет.",
+        "zh": "密苏里州斯普林菲尔德的一名目击者报告称，观察到一个飞行特征类似于隐形轰炸机的物体，尽管他们认为那不是常规飞机。",
+        "ar": "أبلغ شاهد عيان في سبرينغفيلد، ميسوري، عن رصد جسم أظهر خصائص طيران مشابهة لقاذفة شبح، على الرغم من اعتقاده بأنه لم يكن طائرة تقليدية."
+      },
+      "links": [
+        {
+          "source": "GDELT 2.0",
+          "title": "Missouri UFO Sighting Looked Just Like a Stealth Bomber",
+          "url": "https://ksisradio.com/ixp/463/p/springfield-missouri-stealth-ufo/"
+        },
+        {
+          "source": "Google News ZA",
+          "title": "Strange UFO Over Springfield, MO Looked Like a Stealth Bomber",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZeVFERkxnMDBBNmlkYmE0STZhcHV6RV80WXdDRFJVNF9KM1FNZmdhN0lFTzZkTUVORGlkR1phYW95b1RsTU1SZGlqcUdLMVdNQmh4Nm5BOEdfUzZ4bTN3NVMzYXlxMHB0?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-D81C76DF",
+      "date": "2026-12-17T04:00:18.000Z",
+      "firstSeen": "2026-12-17T04:00:18.000Z",
+      "lastSeen": "2026-12-17T04:00:18.000Z",
+      "lat": 53.7267,
+      "lng": -127.6476,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "REDDIT r/UFOs",
+      "location": "British Columbia, Canada",
+      "title": {
+        "en": "UAP Sighting Reported in British Columbia",
+        "it": "Avvistamento UAP segnalato nella Columbia Britannica",
+        "es": "Avistamiento de UAP reportado en Columbia Británica",
+        "pt": "Avistamento de UAP relatado na Colúmbia Britânica",
+        "fr": "Observation d'un UAP signalée en Colombie-Britannique",
+        "ru": "Сообщение о наблюдении НЛО в Британской Колумбии",
+        "zh": "不列颠哥伦比亚省报告不明空中现象",
+        "ar": "تم الإبلاغ عن رصد ظاهرة جوية مجهولة في بريتيش كولومبيا"
+      },
+      "summary": {
+        "en": "An eyewitness reported observing an unidentified object in the sky over British Columbia on December 16, 2026, at 5:54 AM.",
+        "it": "Un testimone ha riferito di aver osservato un oggetto non identificato nel cielo sopra la Columbia Britannica il 16 dicembre 2026, alle 5:54.",
+        "es": "Un testigo informó haber observado un objeto no identificado en el cielo sobre Columbia Británica el 16 de diciembre de 2026, a las 5:54 a. m.",
+        "pt": "Uma testemunha relatou ter observado um objeto não identificado no céu sobre a Colúmbia Britânica em 16 de dezembro de 2026, às 5h54.",
+        "fr": "Un témoin a rapporté avoir observé un objet non identifié dans le ciel au-dessus de la Colombie-Britannique le 16 décembre 2026 à 5h54.",
+        "ru": "Очевидец сообщил о наблюдении неопознанного объекта в небе над Британской Колумбией 16 декабря 2026 года в 5:54 утра.",
+        "zh": "一名目击者报告称，2026年12月16日上午5:54，在不列颠哥伦比亚省上空观察到一个不明物体。",
+        "ar": "أبلغ شاهد عيان عن رصد جسم مجهول في السماء فوق بريتيش كولومبيا في 16 ديسمبر 2026، الساعة 5:54 صباحًا."
+      },
+      "links": [
+        {
+          "source": "Reddit r/UFOs",
+          "title": "Unexplained … Thing.",
+          "url": "https://www.reddit.com/r/UFOs/comments/1ymt9t2/unexplained_thing/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "RDT-1yjmkl0",
       "date": "2026-12-17T02:41:02.954Z",
@@ -1418,60 +1528,6 @@
           "source": "Reddit r/HighStrangeness",
           "title": "UFO mystery over Mexico: at least 15 glowing objects spotted near Toluca Airport in daylight, leaving witnesses searching for an explanation",
           "url": "https://www.reddit.com/r/HighStrangeness/comments/1ylg43b/ufo_mystery_over_mexico_at_least_15_glowing/"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-D499DD3B",
-      "date": "2026-12-15T13:02:29.000Z",
-      "firstSeen": "2026-12-15T13:02:29.000Z",
-      "lastSeen": "2026-12-15T13:02:29.000Z",
-      "lat": 37.2089,
-      "lng": -93.2923,
-      "region": "NA",
-      "domain": "air",
-      "state": 2,
-      "sources": 2,
-      "channels": "GDELT 2.0, GOOGLE NEWS ZA",
-      "location": "Springfield, Missouri, USA",
-      "title": {
-        "en": "UFO Sighting Reported in Springfield, Missouri",
-        "it": "Avvistamento UFO segnalato a Springfield, Missouri",
-        "es": "Avistamiento de OVNI reportado en Springfield, Missouri",
-        "pt": "Avistamento de OVNI relatado em Springfield, Missouri",
-        "fr": "Observation d'OVNI signalée à Springfield, Missouri",
-        "ru": "Сообщение о наблюдении НЛО в Спрингфилде, Миссури",
-        "zh": "密苏里州斯普林菲尔德报告不明飞行物目击事件",
-        "ar": "تم الإبلاغ عن مشاهدة جسم غامض في سبرينغفيلد، ميسوري"
-      },
-      "summary": {
-        "en": "An eyewitness in Springfield, Missouri, reported observing an object that exhibited flight characteristics similar to a stealth bomber, though they believe it was not a conventional aircraft.",
-        "it": "Un testimone a Springfield, Missouri, ha riferito di aver osservato un oggetto con caratteristiche di volo simili a un bombardiere stealth, sebbene ritenga non fosse un velivolo convenzionale.",
-        "es": "Un testigo en Springfield, Missouri, informó haber observado un objeto con características de vuelo similares a un bombardero furtivo, aunque cree que no era una aeronave convencional.",
-        "pt": "Uma testemunha em Springfield, Missouri, relatou ter observado um objeto com características de voo semelhantes a um bombardeiro furtivo, embora acredite que não fosse uma aeronave convencional.",
-        "fr": "Un témoin à Springfield, dans le Missouri, a rapporté avoir observé un objet présentant des caractéristiques de vol similaires à un bombardier furtif, bien qu'il pense qu'il ne s'agissait pas d'un aéronef conventionnel.",
-        "ru": "Очевидец в Спрингфилде, штат Миссури, сообщил о наблюдении объекта, чьи летные характеристики напоминали бомбардировщик-невидимку, хотя он уверен, что это не был обычный самолет.",
-        "zh": "密苏里州斯普林菲尔德的一名目击者报告称，观察到一个飞行特征类似于隐形轰炸机的物体，尽管他们认为那不是常规飞机。",
-        "ar": "أبلغ شاهد عيان في سبرينغفيلد، ميسوري، عن رصد جسم أظهر خصائص طيران مشابهة لقاذفة شبح، على الرغم من اعتقاده بأنه لم يكن طائرة تقليدية."
-      },
-      "links": [
-        {
-          "source": "GDELT 2.0",
-          "title": "Missouri UFO Sighting Looked Just Like a Stealth Bomber",
-          "url": "https://ksisradio.com/ixp/463/p/springfield-missouri-stealth-ufo/"
-        },
-        {
-          "source": "Google News ZA",
-          "title": "Strange UFO Over Springfield, MO Looked Like a Stealth Bomber",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZeVFERkxnMDBBNmlkYmE0STZhcHV6RV80WXdDRFJVNF9KM1FNZmdhN0lFTzZkTUVORGlkR1phYW95b1RsTU1SZGlqcUdLMVdNQmh4Nm5BOEdfUzZ4bTN3NVMzYXlxMHB0?oc=5"
         }
       ],
       "checks": {
