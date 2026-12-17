@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:48:36.649Z",
+  "updatedAt": "2026-12-17T14:39:43.361Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,11 +11,11 @@
     },
     "gnews": {
       "ok": true,
-      "count": 22
+      "count": 18
     },
     "reddit": {
       "ok": true,
-      "count": 59
+      "count": 44
     },
     "bluesky": {
       "ok": true,
@@ -23,10 +23,18 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 43
+      "count": 42
     }
   },
   "rejectedCache": {
+    "660ecde3c573": 1797518380173,
+    "35091247df31": 1797518380173,
+    "7f1d95689abd": 1797518380173,
+    "eb4f2c63607a": 1797518380173,
+    "f8805410819e": 1797518380173,
+    "a2327dca6019": 1797518380173,
+    "ac45a8de451c": 1797518380173,
+    "b54fb7792f02": 1797518380173,
     "604dbb341a59": 1797515312192,
     "846620e27db4": 1797515312192,
     "df794ab81d8f": 1797515312192,
@@ -336,6 +344,65 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "BSKY-3n4klor2aud26",
+      "date": "2026-12-17T14:05:03.792Z",
+      "firstSeen": "2026-12-13T14:05:03.993Z",
+      "lastSeen": "2026-12-17T14:05:03.792Z",
+      "lat": 52.0833,
+      "lng": 5.2333,
+      "region": "EU",
+      "domain": "air",
+      "state": 2,
+      "sources": 3,
+      "channels": "Bluesky Witness Feed, REDDIT r/Skydentify, BLUESKY PUBLIC",
+      "location": "Zeist, Utrecht, Netherlands",
+      "title": {
+        "it": "Avvistamento di UFO a Zeist",
+        "en": "UFO Sighting Reported in Zeist",
+        "es": "Avistamiento de ovni en Zeist",
+        "pt": "Avistamento de OVNIs em Zeist",
+        "fr": "Observation d'ovni signalée à Zeist",
+        "ru": "Сообщение об НЛО в Зейсте",
+        "zh": "载斯特目击UFO报告",
+        "ar": "الإبلاغ عن مشاهدة جسم غامض في زايست"
+      },
+      "summary": {
+        "it": "Un nuovo rapporto di avvistamento di oggetti volanti non identificati è stato registrato nel registro olandese per la località di Zeist.",
+        "en": "A new unidentified aerial object sighting report has been submitted to the Dutch registry for the Zeist area.",
+        "es": "Se ha presentado un nuevo informe de avistamiento de objetos aéreos no identificados en el registro holandés para la zona de Zeist.",
+        "pt": "Um novo relatório de avistamento de objetos aéreos não identificados foi enviado ao registro holandês para a área de Zeist.",
+        "fr": "Un nouveau rapport d'observation d'objets volants non identifiés a été soumis au registre néerlandais pour la région de Zeist.",
+        "ru": "Новое сообщение о наблюдении неопознанного воздушного объекта поступило в нидерландский реестр по району Зейст.",
+        "zh": "荷兰登记处收到一份关于载斯特地区的不明飞行物目击报告。",
+        "ar": "تم تقديم تقرير جديد حول مشاهدة جسم طائر مجهول في السجل الهولندي لمنطقة زايست."
+      },
+      "links": [
+        {
+          "url": "https://bsky.app/profile/lightf1ow.com/post/3n4klor2aud26",
+          "title": "Bluesky Public Report",
+          "source": "Bluesky"
+        },
+        {
+          "source": "Reddit r/Skydentify",
+          "title": "Weird Light Over Utrecht",
+          "url": "https://www.reddit.com/r/Skydentify/comments/1yjok8k/weird_light_over_utrecht/"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "UFO report to the Dutch registry — Rotterdam, Zuid-Holland (16 Dec 2026) Full account: lightf1ow.com/case/e...",
+          "url": "https://bsky.app/profile/did:plc:z4vhqgjx3b3zzuwqgcyicf57/post/3n4unkgpovf2l"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "isWitness": true,
+      "aiVerified": true
+    },
     {
       "id": "BSKY-3n4jcx5oa6k2h",
       "date": "2026-12-17T11:20:57.307Z",
@@ -2288,60 +2355,6 @@
         "weather": "CLEAR"
       },
       "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "BSKY-3n4klor2aud26",
-      "date": "2026-12-13T14:05:03.993Z",
-      "firstSeen": "2026-12-13T14:05:03.993Z",
-      "lastSeen": "2026-12-13T14:05:03.993Z",
-      "lat": 52.0833,
-      "lng": 5.2333,
-      "region": "EU",
-      "domain": "air",
-      "state": 2,
-      "sources": 2,
-      "channels": "Bluesky Witness Feed, REDDIT r/Skydentify",
-      "location": "Zeist, Utrecht, Netherlands",
-      "title": {
-        "it": "Avvistamento di UFO a Zeist",
-        "en": "UFO Sighting Reported in Zeist",
-        "es": "Avistamiento de ovni en Zeist",
-        "pt": "Avistamento de OVNIs em Zeist",
-        "fr": "Observation d'ovni signalée à Zeist",
-        "ru": "Сообщение об НЛО в Зейсте",
-        "zh": "载斯特目击UFO报告",
-        "ar": "الإبلاغ عن مشاهدة جسم غامض في زايست"
-      },
-      "summary": {
-        "it": "Un nuovo rapporto di avvistamento di oggetti volanti non identificati è stato registrato nel registro olandese per la località di Zeist.",
-        "en": "A new unidentified aerial object sighting report has been submitted to the Dutch registry for the Zeist area.",
-        "es": "Se ha presentado un nuevo informe de avistamiento de objetos aéreos no identificados en el registro holandés para la zona de Zeist.",
-        "pt": "Um novo relatório de avistamento de objetos aéreos não identificados foi enviado ao registro holandês para a área de Zeist.",
-        "fr": "Un nouveau rapport d'observation d'objets volants non identifiés a été soumis au registre néerlandais pour la région de Zeist.",
-        "ru": "Новое сообщение о наблюдении неопознанного воздушного объекта поступило в нидерландский реестр по району Зейст.",
-        "zh": "荷兰登记处收到一份关于载斯特地区的不明飞行物目击报告。",
-        "ar": "تم تقديم تقرير جديد حول مشاهدة جسم طائر مجهول في السجل الهولندي لمنطقة زايست."
-      },
-      "links": [
-        {
-          "url": "https://bsky.app/profile/lightf1ow.com/post/3n4klor2aud26",
-          "title": "Bluesky Public Report",
-          "source": "Bluesky"
-        },
-        {
-          "source": "Reddit r/Skydentify",
-          "title": "Weird Light Over Utrecht",
-          "url": "https://www.reddit.com/r/Skydentify/comments/1yjok8k/weird_light_over_utrecht/"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "isWitness": true,
       "aiVerified": true
     },
     {
