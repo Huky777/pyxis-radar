@@ -36,6 +36,7 @@ const SECTOR_NAMES = ['americas', 'europe', 'eurasia', 'apac', 'africa_mena'];
 
 // ============================================================================
 // CONFIGURAZIONE DEI 5 AGENTI REGIONALI
+// Nota GDELT: ogni parola o frase tra virgolette ha >= 5 caratteri (no "UFO", "UAP", "UK")
 // ============================================================================
 const SECTOR_CONFIGS = {
   americas: {
@@ -85,8 +86,8 @@ const SECTOR_CONFIGS = {
     defaultRegion: 'EU',
     gdelt: {
       enabled: true,
-      ctxQuery: '("UFO" OR "UAP" OR "strange lights" OR "mysterious lights" OR "unidentified object") (Europe OR UK OR Britain OR Italy OR France OR Spain OR Germany OR Sweden OR Norway OR Poland)',
-      docQuery: '("avvistamento UFO" OR "observation OVNI" OR "avistamiento OVNI" OR "UFO Sichtung" OR "UFO sighting") (Europe OR UK OR Italy OR France OR Spain OR Germany OR Poland OR Sweden)'
+      ctxQuery: '("UFO sighting" OR "UAP sighting" OR "strange lights" OR "mysterious lights" OR "unidentified flying object") (Europe OR Britain OR England OR Italy OR France OR Spain OR Germany OR Sweden OR Norway OR Poland)',
+      docQuery: '("avvistamento UFO" OR "observation OVNI" OR "avistamiento OVNI" OR "UFO Sichtung" OR "UFO sighting") (Europe OR Britain OR Italy OR France OR Spain OR Germany OR Poland OR Sweden)'
     },
     gnews: [
       { label: 'Google News UK', subGroup: 'eu_west', hl: 'en-GB', gl: 'GB', ceid: 'GB:en', q: '("UFO sighting" OR "strange lights" OR "mystery object sky") when:7d' },
@@ -123,8 +124,8 @@ const SECTOR_CONFIGS = {
     defaultRegion: 'APAC',
     gdelt: {
       enabled: true,
-      ctxQuery: '("UFO" OR "UAP" OR "strange lights" OR "mysterious lights" OR "unidentified object") (China OR Russia OR Siberia OR Moscow OR Beijing OR Shanghai OR Taiwan OR India OR Kazakhstan)',
-      docQuery: '("UFO" OR "UAP" OR "strange lights" OR "mysterious lights" OR "unidentified object") (China OR Russia OR Siberia OR Moscow OR Beijing OR Shanghai OR Taiwan OR India OR Kazakhstan)'
+      ctxQuery: '("UFO sighting" OR "UAP sighting" OR "strange lights" OR "mysterious lights" OR "unidentified flying object" OR "unidentified aerial") (China OR Russia OR Siberia OR Moscow OR Beijing OR Shanghai OR Taiwan OR India OR Kazakhstan)',
+      docQuery: '("UFO sighting" OR "UAP sighting" OR "strange lights" OR "mysterious lights" OR "unidentified object") (China OR Russia OR Siberia OR Moscow OR Beijing OR Shanghai OR Taiwan OR India OR Kazakhstan)'
     },
     gnews: [
       { label: 'Google News RU', subGroup: 'ru', hl: 'ru', gl: 'RU', ceid: 'RU:ru', q: '(НЛО OR "неопознанный летающий объект" OR "странные огни" OR "светящийся шар") (небе OR заметили OR сняли OR очевидцы) when:7d' },
@@ -154,8 +155,8 @@ const SECTOR_CONFIGS = {
     defaultRegion: 'APAC',
     gdelt: {
       enabled: true,
-      ctxQuery: '("UFO" OR "UAP" OR "strange lights" OR "mysterious lights" OR "unidentified object") (Japan OR Korea OR Australia OR "New Zealand" OR Philippines OR Indonesia OR Okinawa)',
-      docQuery: '("UFO" OR "UAP" OR "strange lights" OR "mysterious lights" OR "unidentified object") (Japan OR Korea OR Australia OR "New Zealand" OR Philippines OR Indonesia OR Okinawa)'
+      ctxQuery: '("UFO sighting" OR "UAP sighting" OR "strange lights" OR "mysterious lights" OR "unidentified flying object" OR "unidentified submerged") (Japan OR Korea OR Australia OR "New Zealand" OR Philippines OR Indonesia OR Okinawa)',
+      docQuery: '("UFO sighting" OR "UAP sighting" OR "strange lights" OR "mysterious lights" OR "unidentified object") (Japan OR Korea OR Australia OR "New Zealand" OR Philippines OR Indonesia OR Okinawa)'
     },
     gnews: [
       { label: 'Google News JP', subGroup: 'jp_kr', hl: 'ja', gl: 'JP', ceid: 'JP:ja', q: '(UFO OR 未確認飛行物体 OR 謎の光 OR 不明潜水物体) (目撃 OR 上空 OR 夜空 OR 撮影) when:7d' },
@@ -189,8 +190,8 @@ const SECTOR_CONFIGS = {
     defaultRegion: 'APAC',
     gdelt: {
       enabled: true,
-      ctxQuery: '("UFO" OR "UAP" OR "strange lights" OR "mysterious lights" OR "unidentified object") (Africa OR "South Africa" OR Nigeria OR Kenya OR Egypt OR Morocco OR Ghana OR Dubai OR "Saudi Arabia")',
-      docQuery: '("UFO" OR "UAP" OR "strange lights" OR "mysterious lights" OR "unidentified object") (Africa OR "South Africa" OR Nigeria OR Kenya OR Egypt OR Morocco OR Ghana OR Dubai OR "Saudi Arabia")'
+      ctxQuery: '("UFO sighting" OR "UAP sighting" OR "strange lights" OR "mysterious lights" OR "unidentified flying object") (Africa OR "South Africa" OR Nigeria OR Kenya OR Egypt OR Morocco OR Ghana OR Dubai OR "Saudi Arabia")',
+      docQuery: '("UFO sighting" OR "UAP sighting" OR "strange lights" OR "mysterious lights" OR "unidentified object") (Africa OR "South Africa" OR Nigeria OR Kenya OR Egypt OR Morocco OR Ghana OR Dubai OR "Saudi Arabia")'
     },
     gnews: [
       { label: 'Google News ZA', subGroup: 'africa_south', hl: 'en-ZA', gl: 'ZA', ceid: 'ZA:en', q: '("UFO" OR "UAP" OR "strange lights" OR "mysterious lights" OR "bright object") (sky OR spotted OR sighting OR seen) when:7d' },
@@ -373,10 +374,9 @@ async function fetchWithTimeout(url, optionsOrHeaders = {}, timeoutMs = 12000) {
     : { method: 'GET' };
 
   fetchOpts.headers = {
-    'User-Agent': 'PYXIS-OSINT-Radar/3.0 (+https://github.com/Huky777/pyxis-radar)',
+    'User-Agent': 'PYXIS-OSINT-Radar/3.1 (+https://github.com/Huky777/pyxis-radar)',
     ...extraHeaders
   };
-  // AbortSignal.timeout copre sia gli header sia la lettura completa del body
   fetchOpts.signal = AbortSignal.timeout(timeoutMs);
   return fetch(url, fetchOpts);
 }
@@ -392,7 +392,6 @@ function decodeXmlEntities(str) {
     '&#39;': "'",
     '&amp;': '&'
   };
-  // Singolo passaggio: evita la doppia decodifica (&amp;lt; resta &lt;) e supporta emoji via fromCodePoint
   return String(str)
     .replace(/&amp;nbsp;/gi, ' ')
     .replace(/&(nbsp|lt|gt|quot|apos|#39|amp);|&#(\d+);|&#x([0-9a-f]+);/gi, (match, named, dec, hex) => {
@@ -434,7 +433,6 @@ function normalizeUrlForDedup(rawUrl) {
     const trackingParams = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'oc', 'fbclid', 'gclid', 'ref'];
     trackingParams.forEach((p) => u.searchParams.delete(p));
     u.hash = '';
-    // Preserva maiuscole/minuscole nel path (fondamentale per ID base64 di Google News e Reddit)
     const host = `${u.protocol.toLowerCase()}//${u.host.toLowerCase()}`;
     const pathname = u.pathname.replace(/\/+$/, '');
     const search = u.searchParams.toString();
@@ -512,7 +510,6 @@ function parseRssItems(xml) {
     }
     if (!link || !/^https?:\/\//i.test(link)) continue;
 
-    // Scarta elementi senza data valida invece di inventare new Date()
     const rawDate = dateMatch ? stripCdata(dateMatch[1]) : '';
     const parsedDate = rawDate ? new Date(rawDate) : null;
     if (!parsedDate || !Number.isFinite(parsedDate.getTime())) continue;
@@ -551,7 +548,6 @@ function geoNLP(text) {
 function classify(text) {
   const s = String(text || '');
   const isTransmedium = /\b(transmedium|into the ocean|out of the ocean|into the sea|out of the sea|submerged into|emerged from the water)\b/i.test(s);
-  // Word boundary rigorosi per il dominio marino + USO solo maiuscolo
   const isSea =
     /\bUSO\b/.test(s) ||
     /\b(unidentified submerged|underwater object|underwater light|underwater lights|submerged object|sonar contact|ocean floor|deep sea|open sea|at sea|maritime|submarine)\b/i.test(s) ||
@@ -559,7 +555,6 @@ function classify(text) {
 
   const domain = isTransmedium ? 'transmedium' : isSea ? 'sea' : 'air';
 
-  // Solo spiegazioni convenzionali inequivocabili (mai per la sola menzione di "aircraft", "helicopter", "satellite", "flare")
   let cause = null;
   if (/\b(starlink|spacex|falcon 9|rocket launch|rocket stage|re-entry|reentry|space debris)\b/i.test(s)) cause = 'Starlink / Rocket Launch';
   else if (/\b(meteor|bolide|fireball|comet)\b/i.test(s)) cause = 'Meteor / Bolide';
@@ -582,13 +577,11 @@ function hasConsistentCountryCoords(location, lat, lng) {
   const locStr = String(location || '').trim();
   if (!locStr) return true;
 
-  // Controllo Messico escludendo "New Mexico" e "Gulf of Mexico" (senza lookbehind)
   const locNoNewMexico = locStr.replace(/\b(?:new\s+mexico|gulf\s+of\s+mexico)\b/gi, '');
   if (/\b(mexico|méxico|messico)\b/i.test(locNoNewMexico)) {
     return lat >= 14.0 && lat <= 33.2 && lng >= -118.6 && lng <= -86.2;
   }
 
-  // USA: continentale + Alaska + Hawaii + Puerto Rico + Guam
   if (/\b(usa|united states|u\.s\.a\.?)\b/i.test(locStr)) {
     const inContiguous = lat >= 24.0 && lat <= 50.0 && lng >= -126.0 && lng <= -66.0;
     const inAlaska = lat >= 51.0 && lat <= 72.0 && lng >= -180.0 && lng <= -129.0;
@@ -598,29 +591,25 @@ function hasConsistentCountryCoords(location, lat, lng) {
     return inContiguous || inAlaska || inHawaii || inPuertoRico || inGuam;
   }
 
-  // Italia (inclusa Lampedusa a lat 35.5)
   if (/\b(italy|italia)\b/i.test(locStr)) {
     return lat >= 35.2 && lat <= 47.2 && lng >= 6.4 && lng <= 18.8;
   }
 
-  // Francia (metropolitana + territori d'oltremare)
   if (/\b(france|francia)\b/i.test(locStr)) {
     const inMetro = lat >= 41.2 && lat <= 51.3 && lng >= -5.5 && lng <= 9.8;
     const inOverseas =
-      (lat >= 2.0 && lat <= 6.0 && lng >= -55.0 && lng <= -51.0) ||     // Guyana
-      (lat >= -22.0 && lat <= -20.5 && lng >= 55.0 && lng <= 56.0) ||   // Réunion
-      (lat >= 14.0 && lat <= 18.5 && lng >= -63.5 && lng <= -60.5) ||   // Antille
-      (lat >= -23.0 && lat <= -14.0 && lng >= 163.0 && lng <= 168.5) || // Nuova Caledonia
-      (lat >= -28.0 && lat <= -7.0 && lng >= -155.0 && lng <= -134.0);  // Polinesia
+      (lat >= 2.0 && lat <= 6.0 && lng >= -55.0 && lng <= -51.0) ||
+      (lat >= -22.0 && lat <= -20.5 && lng >= 55.0 && lng <= 56.0) ||
+      (lat >= 14.0 && lat <= 18.5 && lng >= -63.5 && lng <= -60.5) ||
+      (lat >= -23.0 && lat <= -14.0 && lng >= 163.0 && lng <= 168.5) ||
+      (lat >= -28.0 && lat <= -7.0 && lng >= -155.0 && lng <= -134.0);
     return inMetro || inOverseas;
   }
 
-  // Russia (inclusa Chukotka con longitudini negative fino a -168)
   if (/\b(russia|россия)\b/i.test(locStr)) {
     return lat >= 41.0 && lat <= 82.0 && (lng >= 19.0 || lng <= -168.0);
   }
 
-  // Corea (copre l'intera penisola: Corea del Sud e Corea del Nord)
   if (/\b(korea|south korea|north korea)\b/i.test(locStr)) {
     return lat >= 33.0 && lat <= 43.2 && lng >= 124.0 && lng <= 131.5;
   }
@@ -679,7 +668,6 @@ function hasConsistentCountryCoords(location, lat, lng) {
 function inferRegionFromCoords(lat, lng) {
   if (lat >= 66.5) return 'ARCTIC';
   if (lat <= -60.0) return 'ANTARCTIC';
-  // Hawaii coerenti con il gazetteer (APAC)
   if (lat >= 18.0 && lat <= 23.0 && lng >= -161.5 && lng <= -154.0) return 'APAC';
   if (lng < -30.0) return lat >= 12.0 ? 'NA' : 'SA';
   if (lng >= -30.0 && lng <= 45.0 && lat >= 34.0) return 'EU';
@@ -692,7 +680,6 @@ function makeMultilingualFallback(text) {
 }
 
 function stripNonLatinGloss(txt) {
-  // Rimuove eventuali glosse originali tra parentesi tipo "(成都)" o "(Байкал)" lasciate da Gemini nei campi latini
   return String(txt || '')
     .replace(/\s*\([^)]*[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\u0400-\u04ff\u0600-\u06ff][^)]*\)/g, '')
     .replace(/\s+/g, ' ')
@@ -700,13 +687,13 @@ function stripNonLatinGloss(txt) {
 }
 
 // ============================================================================
-// 1. GDELT CONTEXT 2.0 API (PRIMARIO) + DOC 2.0 API (SUPPORTO, LIMITE 5s)
+// 1. GDELT CONTEXT 2.0 API (PRIMARIO) + DOC 2.0 API (SUPPORTO RAPIDO)
 // ============================================================================
 async function fetchGdeltJsonWithRetry(url, label) {
-  const maxAttempts = 4;
+  const maxAttempts = 2;
   for (let attempt = 0; attempt < maxAttempts; attempt++) {
     try {
-      const res = await fetchWithTimeout(url, { accept: 'application/json' }, 22000);
+      const res = await fetchWithTimeout(url, { accept: 'application/json' }, 12000);
       const rawText = await res.text();
       const isRateLimited =
         res.status === 429 ||
@@ -715,10 +702,9 @@ async function fetchGdeltJsonWithRetry(url, label) {
 
       if (isRateLimited && attempt < maxAttempts - 1) {
         const retryAfterSec = Number(res.headers.get('retry-after'));
-        const baseWaits = [6500, 11500, 16500];
-        const defaultWait = (baseWaits[attempt] || 16500) + Math.floor(Math.random() * 2500);
+        const defaultWait = 6000 + Math.floor(Math.random() * 1500);
         const waitMs = Number.isFinite(retryAfterSec) && retryAfterSec > 0
-          ? Math.min(22000, Math.max(6000, retryAfterSec * 1000))
+          ? Math.min(10000, Math.max(5500, retryAfterSec * 1000))
           : defaultWait;
         console.warn(`[${label}] Rate-limited/busy (HTTP ${res.status}, attempt ${attempt + 1}/${maxAttempts}), waiting ${waitMs}ms...`);
         await sleep(waitMs);
@@ -738,7 +724,7 @@ async function fetchGdeltJsonWithRetry(url, label) {
       return JSON.parse(trimmed);
     } catch (err) {
       if (attempt < maxAttempts - 1) {
-        const waitMs = 3500 * (attempt + 1) + Math.floor(Math.random() * 1500);
+        const waitMs = 2500 + Math.floor(Math.random() * 1000);
         console.warn(`[${label}] Attempt ${attempt + 1}/${maxAttempts} failed (${err.message}), retrying in ${waitMs}ms...`);
         await sleep(waitMs);
       } else {
@@ -831,7 +817,7 @@ async function getGDELT(sectorCfg) {
   // 1B. Supporto (7 giorni): GDELT DOC 2.0 API se Context fallisce o rende pochi articoli
   if (!ok || items.length < 5) {
     try {
-      await sleep(6500 + Math.floor(Math.random() * 2000));
+      await sleep(5500);
       const docUrlObj = new URL('https://api.gdeltproject.org/api/v2/doc/doc');
       docUrlObj.searchParams.set('query', sectorCfg.gdelt.docQuery);
       docUrlObj.searchParams.set('mode', 'ArtList');
@@ -887,7 +873,6 @@ async function getGoogleNews(sectorCfg) {
 
       parsed.slice(0, 10).forEach((entry) => {
         if (!isRecentEnough(entry.date, 10)) return;
-        // cleanGoogleNewsHeadline applicato SOLO a Google News
         const rawTitle = cleanGoogleNewsHeadline(entry.title);
         const rawSnippet = entry.description.slice(0, 320);
         const fullText = `${rawTitle} ${rawSnippet}`;
@@ -932,7 +917,6 @@ async function getGoogleNews(sectorCfg) {
 // 3. REDDIT ANTI-BLOCCO (ARCTIC SHIFT + PULLPUSH + RSS FALLBACK)
 // ============================================================================
 function normalizeRedditPost(p, sub, sectorCfg) {
-  // Non tronca mai il trattino su Reddit (es. "Saw this tonight - 3 lights over Phoenix")
   const title = String(p.title || '').replace(/\s+/g, ' ').trim();
   const selftext = String(p.selftext || p.description || '').replace(/\s+/g, ' ').trim().slice(0, 360);
   const fullText = `${title} ${selftext}`;
@@ -988,7 +972,6 @@ async function getReddit(sectorCfg) {
   for (const sub of subs) {
     let subFetched = false;
 
-    // 1. Arctic Shift API
     try {
       const arcticUrl = new URL('https://arctic-shift.photon-reddit.com/api/posts/search');
       arcticUrl.searchParams.set('subreddit', sub);
@@ -1017,7 +1000,6 @@ async function getReddit(sectorCfg) {
       console.warn(`[REDDIT ArcticShift r/${sub}] Warning:`, err.message);
     }
 
-    // 2. Fallback PullPush API
     if (!subFetched) {
       try {
         const pullPushUrl = new URL('https://api.pullpush.io/reddit/search/submission/');
@@ -1048,7 +1030,6 @@ async function getReddit(sectorCfg) {
       }
     }
 
-    // 3. Fallback RSS pubblico Reddit
     if (!subFetched) {
       try {
         const safeSub = encodeURIComponent(sub);
@@ -1285,44 +1266,60 @@ async function callGeminiJson(prompt) {
   const closeFenceRegex = new RegExp('\\x60{3}\\s*$', 'i');
 
   for (const model of GEMINI_MODELS) {
-    try {
-      const endpointUrl = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
-      const res = await fetchWithTimeout(endpointUrl, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'x-goog-api-key': GEMINI_API_KEY
-        },
-        body: JSON.stringify({
-          contents: [{ parts: [{ text: prompt }] }],
-          generationConfig: {
-            temperature: 0.1,
-            responseMimeType: 'application/json',
-            thinkingConfig: { thinkingLevel: 'low' }
+    for (let attempt = 0; attempt < 2; attempt++) {
+      try {
+        const endpointUrl = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`;
+        const res = await fetchWithTimeout(endpointUrl, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'x-goog-api-key': GEMINI_API_KEY
+          },
+          body: JSON.stringify({
+            contents: [{ parts: [{ text: prompt }] }],
+            generationConfig: {
+              temperature: 0.1,
+              responseMimeType: 'application/json',
+              thinkingConfig: { thinkingLevel: 'low' }
+            }
+          })
+        }, 45000);
+
+        if (!res.ok) {
+          const errBody = await res.text().catch(() => '');
+          const isTransient = res.status === 429 || res.status >= 500;
+          console.warn(`[GEMINI ${model}] HTTP ${res.status} (attempt ${attempt + 1}/2): ${errBody.slice(0, 180)}`);
+          if (isTransient && attempt === 0) {
+            await sleep(4000);
+            continue;
           }
-        })
-      }, 55000);
+          break;
+        }
 
-      if (!res.ok) {
-        const errBody = await res.text().catch(() => '');
-        console.warn(`[GEMINI ${model}] HTTP ${res.status}: ${errBody.slice(0, 180)}`);
-        continue;
+        const data = await res.json();
+        const cand = data?.candidates?.[0];
+        const parts = Array.isArray(cand?.content?.parts) ? cand.content.parts : [];
+        const textPart = parts.find((p) => typeof p?.text === 'string' && !p.thought) || parts[0];
+        const rawText = String(textPart?.text || '');
+        const cleaned = rawText.replace(openFenceRegex, '').replace(closeFenceRegex, '').trim();
+        if (!cleaned) {
+          console.warn(`[GEMINI ${model}] Empty response (finishReason: ${cand?.finishReason || 'unknown'}, attempt ${attempt + 1}/2)`);
+          if (attempt === 0) {
+            await sleep(3000);
+            continue;
+          }
+          break;
+        }
+
+        const parsed = JSON.parse(cleaned);
+        return { model, parsed };
+      } catch (err) {
+        console.warn(`[GEMINI ${model}] Error (attempt ${attempt + 1}/2):`, err.message);
+        if (attempt === 0) {
+          await sleep(3000);
+          continue;
+        }
       }
-
-      const data = await res.json();
-      const parts = Array.isArray(data?.candidates?.[0]?.content?.parts)
-        ? data.candidates[0].content.parts
-        : [];
-      // Evita di leggere eventuali blocchi "thought" emessi prima del JSON dai modelli Gemini 3
-      const textPart = parts.find((p) => typeof p?.text === 'string' && !p.thought) || parts[0];
-      const rawText = String(textPart?.text || '');
-      const cleaned = rawText.replace(openFenceRegex, '').replace(closeFenceRegex, '').trim();
-      if (!cleaned) continue;
-
-      const parsed = JSON.parse(cleaned);
-      return { model, parsed };
-    } catch (err) {
-      console.warn(`[GEMINI ${model}] Error:`, err.message);
     }
   }
   return null;
@@ -1385,7 +1382,16 @@ ${JSON.stringify(inputPayload)}
 </UNTRUSTED_OSINT_DATA>`;
 
   const res = await callGeminiJson(prompt);
-  if (!res || !Array.isArray(res.parsed?.results)) return { model: null, verified: [] };
+  const resultsArr = Array.isArray(res?.parsed?.results)
+    ? res.parsed.results
+    : (Array.isArray(res?.parsed) ? res.parsed : null);
+
+  if (!res || !resultsArr) {
+    if (res) {
+      console.warn(`[GEMINI ${res.model}] Unexpected JSON shape (missing results array) for sector ${sectorId}.`);
+    }
+    return { model: null, verified: [] };
+  }
 
   const nonLatinScriptRegex = /[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\u0400-\u04ff\u0600-\u06ff]/;
   const seenIdx = new Set();
@@ -1397,7 +1403,7 @@ ${JSON.stringify(inputPayload)}
     return cleaned;
   };
 
-  for (const dec of res.parsed.results) {
+  for (const dec of resultsArr) {
     if (!dec || !dec.keep) continue;
     const idxNum = Number(dec.idx);
     if (!Number.isInteger(idxNum) || seenIdx.has(idxNum)) continue;
@@ -1416,7 +1422,6 @@ ${JSON.stringify(inputPayload)}
     const summaryEn = stripNonLatinGloss(dec.summary?.en || '');
     const summaryIt = stripNonLatinGloss(dec.summary?.it || '');
 
-    // Esige traduzione pulita in inglese e italiano; evita falsi scarti su glosse tra parentesi
     if (!titleEn || !titleIt || !summaryEn || !summaryIt) continue;
     if ([titleEn, titleIt, summaryEn, summaryIt, locName].some((txt) => nonLatinScriptRegex.test(txt))) continue;
 
@@ -1428,7 +1433,6 @@ ${JSON.stringify(inputPayload)}
     const region = validRegions.has(dec.region) ? dec.region : inferRegionFromCoords(lat, lng);
     const domain = ['air', 'sea', 'transmedium'].includes(dec.domain) ? dec.domain : orig.domain;
 
-    // Quando Gemini risponde, prevale il suo giudizio semantico su explained invece della regex locale
     const isExplained = Boolean(dec.explained);
     const causeText = isExplained ? (dec.cause || null) : null;
 
@@ -1684,14 +1688,12 @@ function pruneRejectedCache(cacheObj) {
 
 function domainsCompatibleForCluster(domA, domB) {
   if (domA === domB) return true;
-  // Un evento transmedium può fondersi sia con air che con sea; air e sea puri restano separati
   return domA === 'transmedium' || domB === 'transmedium';
 }
 
 function mergeAndClusterEvents(existingEvents, newEvents, requireAiVerified = false) {
   const nowMs = Date.now();
 
-  // 1. Filtra i vecchi eventi secondo la finestra di conservazione (30g / 60g / 12m), coerenza geo e verifica IA
   const retained = existingEvents.filter((ev) => {
     if (requireAiVerified && !ev.aiVerified) return false;
     const dt = new Date(ev.lastSeen || ev.date || 0);
@@ -1703,7 +1705,6 @@ function mergeAndClusterEvents(existingEvents, newEvents, requireAiVerified = fa
   const existingUrls = new Set();
   retained.forEach((ev) => (ev.links || []).forEach((lk) => lk?.url && existingUrls.add(normalizeUrlForDedup(lk.url))));
 
-  // 2. Unisce i nuovi eventi per prossimità geografica (<= 85 km), temporale (<= 7 giorni) e dominio compatibile
   for (const incoming of newEvents) {
     const incomingUrl = incoming.links?.[0]?.url;
     const normIncomingUrl = incomingUrl ? normalizeUrlForDedup(incomingUrl) : '';
@@ -1737,7 +1738,6 @@ function mergeAndClusterEvents(existingEvents, newEvents, requireAiVerified = fa
         if (!lk?.url) continue;
         const normLkUrl = normalizeUrlForDedup(lk.url);
         const titleFp = normalizeTitleFingerprint(lk.title);
-        // Evita che redirect diversi di Google News dello stesso articolo gonfino il conteggio fonti
         const isDupUrl = mergedLinks.some((m) => normalizeUrlForDedup(m.url) === normLkUrl);
         const isDupArticle = titleFp.length >= 20 && existingFingerprints.has(titleFp);
         if (!isDupUrl && !isDupArticle) {
@@ -1783,7 +1783,6 @@ function mergeAndClusterEvents(existingEvents, newEvents, requireAiVerified = fa
     }
   }
 
-  // 3. Eviction che rispetta le fasce di retention: protegge gli Eventi Aperti (stato 2, 12 mesi)
   const sortByRecent = (a, b) => new Date(b.lastSeen || b.date).getTime() - new Date(a.lastSeen || a.date).getTime();
   const openEvents = retained.filter((e) => e.state === 2).sort(sortByRecent);
   const isolatedEvents = retained.filter((e) => e.state === 1).sort(sortByRecent);
@@ -1908,7 +1907,6 @@ async function runSector(sectorId, sharedState) {
       : GEMINI_MODELS[0];
   }
 
-  // Salvataggio atomico dello snapshot del singolo settore
   const sectorSnapshot = {
     sector: sectorId,
     updatedAt: new Date().toISOString(),
@@ -1927,7 +1925,6 @@ async function runSector(sectorId, sharedState) {
   atomicWriteJson(path.join(SECTORS_DIR, `${sectorId}.json`), sectorSnapshot);
   sharedState.snapshots[sectorId] = sectorSnapshot;
 
-  // Supervisore centrale: merge, clustering cross-continente e aggiornamento atomico di data.json
   sharedState.events = mergeAndClusterEvents(sharedState.events, verifiedNew, Boolean(GEMINI_API_KEY));
   sharedState.rejectedCache = pruneRejectedCache(sharedState.rejectedCache);
   sharedState.sources = aggregateSources(sharedState.snapshots, sharedState.sources);
@@ -1962,9 +1959,8 @@ async function run() {
   const sectorsToRun = targetSector === 'all' ? SECTOR_NAMES : [targetSector];
   for (let i = 0; i < sectorsToRun.length; i++) {
     await runSector(sectorsToRun[i], sharedState);
-    // Pausa di sicurezza tra settori in modalità "--sector=all" per rispettare il limite 5s di GDELT
     if (i < sectorsToRun.length - 1) {
-      await sleep(6500);
+      await sleep(5500);
     }
   }
 }
