@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:14:11.549Z",
+  "updatedAt": "2026-12-17T17:20:48.667Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 138
+      "count": 137
     },
     "reddit": {
       "ok": true,
@@ -52,13 +52,20 @@
       "kept": 1
     },
     "africa_mena": {
-      "updatedAt": "2026-12-17T17:02:43.228Z",
-      "rawCount": 30,
+      "updatedAt": "2026-12-17T17:20:48.658Z",
+      "rawCount": 29,
       "queued": 10,
-      "kept": 0
+      "kept": 3
     }
   },
   "rejectedCache": {
+    "355018a24390": 1797528024627,
+    "7a9c221ef24e": 1797528024627,
+    "a6edb0eaf469": 1797528024627,
+    "89d1bc9c5350": 1797528024627,
+    "c5d1b97e7895": 1797528024627,
+    "dc2934f9e3db": 1797528024627,
+    "83172187ba86": 1797528024627,
     "8658fadf9054": 1797526824487,
     "c4b8b69bc62b": 1797526824487,
     "b3da6bc79647": 1797526824487,
@@ -3076,6 +3083,108 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-0BC16A70",
+      "date": "2026-12-12T10:46:00.000Z",
+      "firstSeen": "2026-12-12T10:46:00.000Z",
+      "lastSeen": "2026-12-12T10:46:00.000Z",
+      "sightingDate": "2026-12-12",
+      "lat": -21.1151,
+      "lng": 55.5364,
+      "region": "APAC",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS MA",
+      "location": "Reunion Island, France",
+      "sector": "africa_mena",
+      "title": {
+        "en": "Solar halos observed over Reunion Island",
+        "it": "Alogeni solari osservati sopra l'isola di Reunion",
+        "es": "Halos solares observados sobre la isla de la Reunión",
+        "pt": "Halos solares observados sobre a Ilha da Reunião",
+        "fr": "Halos solaires observés au-dessus de l'île de la Réunion",
+        "ru": "Солнечные гало наблюдались над островом Реюньон",
+        "zh": "留尼汪岛上空观测到日晕",
+        "ar": "رصد هالات شمسية فوق جزيرة ريونيون"
+      },
+      "summary": {
+        "en": "Witnesses observed solar halos in the sky over Reunion Island on Saturday, December 12, 2026.",
+        "it": "I testimoni hanno osservato aloni solari nel cielo sopra l'isola di Reunion sabato 12 dicembre 2026.",
+        "es": "Testigos observaron halos solares en el cielo sobre la isla de la Reunión el sábado 12 de diciembre de 2026.",
+        "pt": "Testemunhas observaram halos solares no céu sobre a Ilha da Reunião no sábado, 12 de dezembro de 2026.",
+        "fr": "Des témoins ont observé des halos solaires dans le ciel au-dessus de l'île de la Réunion le samedi 12 décembre 2026.",
+        "ru": "Свидетели наблюдали солнечные гало в небе над островом Реюньон в субботу, 12 декабря 2026 года.",
+        "zh": "2026年12月12日星期六，目击者在留尼汪岛上空观测到了日晕。",
+        "ar": "رصد شهود عيان هالات شمسية في السماء فوق جزيرة ريونيون يوم السبت 12 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Google News MA",
+          "title": "Des halos solaires observés dans le ciel de La Réunion ce samedi",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbzB1R00tYm51RUpYeFBVNllzVmF0ZmhTOG5WVVVaN3p1MGtXSWg5SkhxbHRJVlQycXF6T291d1BNdjFnSnFnVVlBODRjaHdOMzEyc0d4d2JPbFR1TGdvNUQtQjcxOGFMVklNVVNPVFdNT0JVSThWMFFORjZma0tvRkNsT3dwcFNQeW1JSXhEdUE0aG9mOUtWel81ZllwZW9JNkpFb3hWVQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: Solar halo"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-1D3609E3",
+      "date": "2026-12-12T07:26:09.000Z",
+      "firstSeen": "2026-12-12T07:26:09.000Z",
+      "lastSeen": "2026-12-12T07:26:09.000Z",
+      "sightingDate": "2026-12-12",
+      "lat": 34.8021,
+      "lng": 38.9968,
+      "region": "APAC",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS SA",
+      "location": "Syria",
+      "sector": "africa_mena",
+      "title": {
+        "en": "Geminids meteor shower visible over Syria",
+        "it": "Sciame meteorico delle Geminidi visibile sopra la Siria",
+        "es": "Lluvia de meteoros Gemínidas visible sobre Siria",
+        "pt": "Chuva de meteoros Geminídeas visível sobre a Síria",
+        "fr": "Pluie de météores des Géminides visible au-dessus de la Syrie",
+        "ru": "Метеорный поток Геминиды виден над Сирией",
+        "zh": "双子座流星雨在叙利亚上空可见",
+        "ar": "زخات شهب التوأميات مرئية فوق سوريا"
+      },
+      "summary": {
+        "en": "The Geminids meteor shower was reported visible in the skies over Syria and the region around December 12, 2026.",
+        "it": "È stato segnalato che lo sciame meteorico delle Geminidi era visibile nei cieli sopra la Siria e la regione intorno al 12 dicembre 2026.",
+        "es": "Se informó que la lluvia de meteoros Gemínidas era visible en los cielos sobre Siria y la región alrededor del 12 de diciembre de 2026.",
+        "pt": "A chuva de meteoros Geminídeas foi relatada como visível nos céus sobre a Síria e a região por volta de 12 de dezembro de 2026.",
+        "fr": "La pluie de météores des Géminides a été signalée comme étant visible dans le ciel au-dessus de la Syrie et de la région vers le 12 décembre 2026.",
+        "ru": "Сообщалось, что метеорный поток Геминиды был виден в небе над Сирией и регионом около 12 декабря 2026 года.",
+        "zh": "据报道，2026年12月12日左右，叙利亚及该地区上空可见双子座流星雨。",
+        "ar": "تم الإبلاغ عن رؤية زخات شهب التوأميات في سماء سوريا والمنطقة حوالي 12 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Google News SA",
+          "title": "تُرى بالعين المجردة.. سماء سوريا والمنطقة تستعد لزخات شهب \"التوأميات\" | التلفزيون العربي",
+          "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxQSTJtZGZkeUVoenloeDFwTVRqUlQ5anUwY3BTT0E5TGJsT2RuOXNfTlRTVlRzVjRHazNBTWZsaUlWVDZMV0lDeFdZS2IyYUN0STdLcW0yUGlzSmt1SERhWFk0UG9UaFVmQ3FzZno4MlRSSGx0d0s2RDBTeUJLOXpRX1dUcVgybmhxeFVNWXRUU3RvaC1Cb1A2N1dxaVFYbTU1dk1kRzZndFJOa1VKMDFWSHFySDRUSC1FS2ROU0FBcHJDeG84eFdpZ25HT21RcDZ0T3kweTNDODFjNG1WVzdpUURzNXFtZnJweEh6bk5EMWVYWUgtTWo1eXRIYlBGaDNqNWdqQlpYOUxFZkdwbmt6dkYwTU1melVFYnE2bUpsRHlFRVU0aVdMRlg1Y3hEYjAwN0NGM3pPMFlmNFRROXZDcUc2ejBqU2diTzY2NWxEMjRjU0RsRlRMbl9pUWp5a0NvTE9JeUhoYnFUR1BORTlORml6SzVyZG1kZUQxeXlaV0NDczRZUlhucWY4a3hidWtUVUNEdXpVYmttVlRVOW5zNzZuMENUdXFtNXhVSmJqSTFBRERLZ1c2NzdyUTNfNHFWcGY3UFRVRDQtX0N5OEZOTDhRMFdkb1JRYzRfWWR0MlhocmlSNjF6UjExNTNkWUpleFlPT3FzeEJsdzFsNDZmeDRMa09XOUXSAYwEQVVfeXFMTzNrWjduU3JNdXZHa3M1aklTQUQzWjFSSzhvbU40bE5lZ2FLOUdwU2Y0alRYT1V1UFRaODZlc2d5NXBJT0kwamF6MU1YeDhZTlB5MHU4Nml6dENCUFpOZGJCa2RXWVlqWUllMThHeDlqR01CVnctcFU4OG5KcXMwNmpIaThWMGZMR0FqWFVpMC1nV2dXWFh1VndmbG1oODdOc2tZMk1WTmpIRXJ5X3hFR3ktS01WTDVTUUNGZHNtb3dUeU5GYjdqVUVTU2ljTkp5WWxlNWxYM19RRUpXMzFNc0p0aVRvREpUX1M3Nk1FWGZvOXVnRUFXeEZWcS1KamQ0VnM4d2YwcWFQQmZ5NWg3MVRRaDhVMzAyeFl4Y1NUYV9rM2xGTnpoeDBIRWxqbVE4NXRvazZIQ0V3ei00ZUVJOG5UdjFSY1VzWThVek5aX1VFVnpDZTIwVzFjNkN4dE5oaVF1a2FEajlPTnF2SmUtSThyWXZDdGFJUTlEV0Q1TG1uUlhPZ25LeF9fcVVoY3pYOEhRM2FUNkFvUkZUdWpMYmlHY1pCQ05hWEI4VmEyS0p6NlJpMjg1aTVkRjlydmV5SlY4Q0ZDUWRHU1pWOWU1a1M2MEZFWExTcEk5YmhTUWo1WDJCWHZvRGt0c2pIYmlfcGh4LVBIdzQwMFdySXRkZEEyNmgxYVNVNUFQMS0?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: Geminids meteor shower"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "GNEWS-i2g9-59",
       "date": "2026-12-12T03:48:43.000Z",
       "firstSeen": "2026-12-12T03:48:43.000Z",
@@ -3281,8 +3390,8 @@
       "region": "EU",
       "domain": "air",
       "state": 0,
-      "sources": 3,
-      "channels": "Google News IT, GOOGLE NEWS PL",
+      "sources": 4,
+      "channels": "Google News IT, GOOGLE NEWS PL, GOOGLE NEWS EG",
       "location": "Portugal",
       "title": {
         "it": "Scia luminosa avvistata nei cieli del Portogallo",
@@ -3319,6 +3428,11 @@
           "source": "Google News PL",
           "title": "Tajemnicze światło na niebie w Europie! Wojsko zabrało głos",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSm5Vb1l4bnNybFhNUGtxTU1tY1lpY3JXeUNTUGxXWnUwRVYySWgtN25TRlhBcFhDZE5KR21kS0FMbVU2eFV3UG1EX25Bdkx6X2x0OGMyYnloblFGQ2FSNzY0SlFJN3pxcjI4VFVSMG5UMTIwQVE2anRnYTZVaEttYmxGbHZoMDgwWnBzVWRjaEFwT3BpbDZuSGk2Qk9qZERkbGc4UEZKN0xycWZqR3o0QWM2UnFRNGc?oc=5"
+        },
+        {
+          "source": "Google News EG",
+          "title": "صاروخ صيني يتفكك في الغلاف الجوي ويرصد في سماء البرتغال وغاليسيا",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNVNXSXhYUUlOWW52SHpYZklSY0hzdk5jLUxBSUc0UmZpZWJJZW9RRlRRMDl4TWJBN3Q3RlFHRkhFS3hXaWNab0pjaFdPU1J6WlA4dGFkQUpEd0dPb0RwX0F5V3dqa2daQTRkdjJaRG5EN24yZ1NjanlpMnhkdVMtOVV3LTlmVGpDZjB0cERSRXBxdTlDNzNpUlptM3hZR0VrVlE?oc=5"
         }
       ],
       "checks": {
