@@ -1,6 +1,6 @@
 {
   "sector": "eurasia",
-  "updatedAt": "2026-12-17T22:52:39.139Z",
+  "updatedAt": "2026-12-17T23:49:20.946Z",
   "rawCount": 24,
   "queued": 0,
   "kept": 0,
@@ -12,7 +12,7 @@
   "sources": {
     "gdelt": {
       "queried": true,
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     "gnews": {
