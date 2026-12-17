@@ -1,8 +1,8 @@
 {
   "sector": "africa_mena",
-  "updatedAt": "2026-12-17T21:22:00.547Z",
+  "updatedAt": "2026-12-17T22:16:29.455Z",
   "rawCount": 31,
-  "queued": 1,
+  "queued": 2,
   "kept": 0,
   "aiVerifier": {
     "enabled": true,
