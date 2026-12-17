@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T20:02:53.012Z",
+  "updatedAt": "2026-12-17T20:18:47.318Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 138
+      "count": 140
     },
     "reddit": {
       "ok": true,
@@ -52,13 +52,14 @@
       "kept": 1
     },
     "africa_mena": {
-      "updatedAt": "2026-12-17T19:28:19.089Z",
-      "rawCount": 29,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-17T20:18:47.301Z",
+      "rawCount": 31,
+      "queued": 2,
+      "kept": 1
     }
   },
   "rejectedCache": {
+    "8e14981f1169": 1797538723556,
     "fc62d19c5c7c": 1797537277187,
     "89024e3597ca": 1797536168133,
     "df23984d921a": 1797536168133,
@@ -1018,6 +1019,57 @@
           "source": "Reddit r/HighStrangeness",
           "title": "Weird light over Phoenix tonight",
           "url": "https://www.reddit.com/r/HighStrangeness/comments/1ymvnzi/weird_light_over_phoenix_tonight/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-6279642E",
+      "date": "2026-12-17T05:11:00.000Z",
+      "firstSeen": "2026-12-17T05:11:00.000Z",
+      "lastSeen": "2026-12-17T05:11:00.000Z",
+      "sightingDate": "2026-12-17",
+      "lat": 33.125,
+      "lng": 35.825,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS EG",
+      "location": "Quneitra, Syria",
+      "sector": "africa_mena",
+      "title": {
+        "en": "Syrian air defenses engage unidentified objects over Quneitra",
+        "it": "Difese aeree siriane ingaggiano oggetti non identificati su Quneitra",
+        "es": "Defensas aéreas sirias interceptan objetos no identificados sobre Quneitra",
+        "pt": "Defesas aéreas sírias engajam objetos não identificados sobre Quneitra",
+        "fr": "Les défenses aériennes syriennes engagent des objets non identifiés au-dessus de Quneitra",
+        "ru": "Сирийская ПВО перехватила неопознанные объекты над Кунейтрой",
+        "zh": "叙利亚防空部队在库奈特拉上空拦截不明飞行物",
+        "ar": "الدفاعات الجوية السورية تشتبك مع أجسام مجهولة فوق القنيطرة"
+      },
+      "summary": {
+        "en": "Syrian air defense systems were activated to engage unidentified aerial objects observed over the Quneitra region early this morning.",
+        "it": "I sistemi di difesa aerea siriani sono stati attivati per ingaggiare oggetti aerei non identificati osservati sopra la regione di Quneitra questa mattina presto.",
+        "es": "Los sistemas de defensa aérea sirios fueron activados para interceptar objetos aéreos no identificados observados sobre la región de Quneitra esta madrugada.",
+        "pt": "Sistemas de defesa aérea sírios foram ativados para engajar objetos aéreos não identificados observados sobre a região de Quneitra hoje cedo.",
+        "fr": "Les systèmes de défense aérienne syriens ont été activés pour engager des objets aériens non identifiés observés au-dessus de la région de Quneitra tôt ce matin.",
+        "ru": "Системы ПВО Сирии были активированы для перехвата неопознанных воздушных объектов, замеченных над регионом Кунейтра сегодня рано утром.",
+        "zh": "叙利亚防空系统今天清晨被激活，以拦截在库奈特拉地区上空发现的不明飞行物。",
+        "ar": "تم تفعيل أنظمة الدفاع الجوي السورية للتعامل مع أجسام جوية مجهولة الهوية رُصدت فوق منطقة القنيطرة في وقت مبكر من صباح اليوم."
+      },
+      "links": [
+        {
+          "source": "Google News EG",
+          "title": "الدفاعات الجوية السورية تتصدى لأجسام غريبة في سماء القنيطرة",
+          "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxPRUtBRnZPdHd3N0ttRnlDQ21aRW9sZVVnbXBKOUNaOWJrMFZoLTFmUGNYQVZqeFJKNzFkMmNNM3RkN3pNODZTT3RfUnQ2ekNOQXN5eTFjWURjMEM3b01yMWRmRzc1M1RWQnVjb1BRd2NxUjlkeHlSRGJvVTZUT09LQUVoMC1NVGNLTmFNM3lfbE1oa2EyQ3RQX2RVa1VtTDV6RDlLVnltRkwySzBJUFk5bWFuLTJEa0E3N3pOb1VDcXNCQUJyQVVxRzRTQ19KSUphQWJ0RGx2ZmUxd0t2S194OVJUVVdtZXRfOTNlSUZUQy1sY29NZ2hBWWptbVhqOG1IZmFlWHpEUzB5VU9QX0pSZHJQOVZKOVhOQ29YX0ZleXZ2aEl5ZmpwTHdkdDktNEJxM1JNV0FSS0llZjRTZGY5NmR3SzkxZHJBUUZFRWxydkxTazZSX21fT0llRnUzQ0dtSG1qSXZYQmVqS0dhZWJXeWFOLUY2QUpWTnB5WUtiODFNQm0yQzZEZF9tRTNCZTAwdXVQN3EwOVNpRWIxelAwOXNLUFQ0SGVIcE1Jc1NCbm1USExLdUNNVWFUcXB4RXpiUkx4TWhpdnVnamlGcWE4SWhOM0F5LVc0cld0WTQtZw?oc=5"
         }
       ],
       "checks": {
