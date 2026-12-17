@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T05:35:02.043Z",
+  "updatedAt": "2026-12-17T06:41:33.936Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,11 +11,11 @@
     },
     "gnews": {
       "ok": true,
-      "count": 20
+      "count": 21
     },
     "reddit": {
       "ok": true,
-      "count": 56
+      "count": 28
     },
     "bluesky": {
       "ok": true,
@@ -27,6 +27,12 @@
     }
   },
   "rejectedCache": {
+    "55990ebfb75a": 1797489687483,
+    "c6a06b1dc7db": 1797489687483,
+    "ac565dc338e4": 1797489687483,
+    "69ef2bedc604": 1797489687483,
+    "0561e8d158a3": 1797489687483,
+    "0bf5ce4fcfe3": 1797489687483,
     "41275367f92c": 1797485694936,
     "fc4ec989c308": 1797485694936,
     "5ef8e68be912": 1797485694936,
@@ -288,6 +294,114 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-B36F5F22",
+      "date": "2026-12-17T06:25:37.192Z",
+      "firstSeen": "2026-12-15T23:14:38.635Z",
+      "lastSeen": "2026-12-17T06:25:37.192Z",
+      "lat": 33.9416,
+      "lng": -118.4085,
+      "region": "NA",
+      "domain": "air",
+      "state": 0,
+      "sources": 3,
+      "channels": "BLUESKY PUBLIC, REDDIT r/Skydentify",
+      "location": "Los Angeles, USA",
+      "title": {
+        "en": "Jellyfish-shaped object reported over LAX",
+        "it": "Oggetto a forma di medusa segnalato sopra LAX",
+        "es": "Objeto con forma de medusa reportado sobre LAX",
+        "pt": "Objeto em forma de água-viva relatado sobre LAX",
+        "fr": "Objet en forme de méduse signalé au-dessus de LAX",
+        "ru": "Объект в форме медузы замечен над аэропортом Лос-Анджелеса",
+        "zh": "洛杉矶机场上空出现水母状物体报告",
+        "ar": "تم الإبلاغ عن جسم على شكل قنديل البحر فوق مطار لوس أنجلوس"
+      },
+      "summary": {
+        "en": "A viral video of a jellyfish-shaped object near LAX has been traced back to November 17, 2026. Analysts suggest it is likely a misidentified object.",
+        "it": "Un video virale di un oggetto a forma di medusa vicino a LAX è stato ricondotto al 17 novembre 2026. Gli analisti suggeriscono che si tratti probabilmente di un oggetto mal identificato.",
+        "es": "Un video viral de un objeto con forma de medusa cerca de LAX se remonta al 17 de noviembre de 2026. Los analistas sugieren que probablemente sea un objeto mal identificado.",
+        "pt": "Um vídeo viral de um objeto em forma de água-viva perto de LAX foi rastreado até 17 de novembro de 2026. Analistas sugerem que é provavelmente um objeto mal identificado.",
+        "fr": "Une vidéo virale d'un objet en forme de méduse près de LAX remonte au 17 novembre 2026. Les analystes suggèrent qu'il s'agit probablement d'un objet mal identifié.",
+        "ru": "Вирусное видео с объектом в форме медузы рядом с аэропортом Лос-Анджелеса датируется 17 ноября 2026 года. Аналитики предполагают, что это, вероятно, ошибочно идентифицированный объект.",
+        "zh": "一段关于洛杉矶机场附近水母状物体的病毒式视频被追溯至2026年11月17日。分析人士认为这很可能是一个被误认的物体。",
+        "ar": "تم تتبع مقطع فيديو منتشر لجسم على شكل قنديل البحر بالقرب من مطار لوس أنجلوس إلى 17 نوفمبر 2026. ويشير المحللون إلى أنه من المحتمل أن يكون جسماً تم التعرف عليه بشكل خاطئ."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "A jellyfish-shaped UFO over LAX went viral after the Nov 28 Los Angeles earthquake. We traced it to the ear...",
+          "url": "https://bsky.app/profile/did:plc:xftrinkg4tfogg4osaklln4i/post/3n4qldcmszs2s"
+        },
+        {
+          "source": "Reddit r/Skydentify",
+          "title": "Strange flash of light 12/7/26 1:40 am Silverado Canyon CA",
+          "url": "https://www.reddit.com/r/Skydentify/comments/1ylzxik/strange_flash_of_light_12726_140_am_silverado/"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Did I see a UFO tonight in Torrance??",
+          "url": "https://bsky.app/profile/did:plc:6mgk47w7n6ui63cibdccupj4/post/3n4ttuuq53c2z"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: misidentified object"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-FF39D10A",
+      "date": "2026-12-17T06:14:06.000Z",
+      "firstSeen": "2026-12-17T06:14:06.000Z",
+      "lastSeen": "2026-12-17T06:14:06.000Z",
+      "lat": 33.4484,
+      "lng": -112.074,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "REDDIT r/HighStrangeness",
+      "location": "Phoenix, USA",
+      "title": {
+        "en": "Green light sighting reported over Phoenix",
+        "it": "Avvistamento di luce verde segnalato sopra Phoenix",
+        "es": "Avistamiento de luz verde reportado sobre Phoenix",
+        "pt": "Avistamento de luz verde relatado sobre Phoenix",
+        "fr": "Observation d'une lumière verte signalée au-dessus de Phoenix",
+        "ru": "Над Финиксом замечен зеленый свет",
+        "zh": "凤凰城上空出现绿色光点",
+        "ar": "تم الإبلاغ عن رصد ضوء أخضر فوق فينيكس"
+      },
+      "summary": {
+        "en": "An eyewitness reported a silent green light moving at high speed over north Phoenix.",
+        "it": "Un testimone ha segnalato una luce verde silenziosa che si muoveva ad alta velocità sopra Phoenix nord.",
+        "es": "Un testigo reportó una luz verde silenciosa moviéndose a alta velocidad sobre el norte de Phoenix.",
+        "pt": "Uma testemunha relatou uma luz verde silenciosa movendo-se em alta velocidade sobre o norte de Phoenix.",
+        "fr": "Un témoin a signalé une lumière verte silencieuse se déplaçant à grande vitesse au-dessus du nord de Phoenix.",
+        "ru": "Очевидец сообщил о бесшумном зеленом свете, движущемся на высокой скорости над северным Финиксом.",
+        "zh": "一名目击者报告称，凤凰城北部上空出现了一个高速移动的无声绿色光点。",
+        "ar": "أبلغ شاهد عيان عن رصد ضوء أخضر صامت يتحرك بسرعة عالية فوق شمال فينيكس."
+      },
+      "links": [
+        {
+          "source": "Reddit r/HighStrangeness",
+          "title": "Weird light over Phoenix tonight",
+          "url": "https://www.reddit.com/r/HighStrangeness/comments/1ymvnzi/weird_light_over_phoenix_tonight/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-D499DD3B",
       "date": "2026-12-17T04:46:55.000Z",
@@ -927,60 +1041,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-B36F5F22",
-      "date": "2026-12-16T03:50:04.000Z",
-      "firstSeen": "2026-12-15T23:14:38.635Z",
-      "lastSeen": "2026-12-16T03:50:04.000Z",
-      "lat": 33.9416,
-      "lng": -118.4085,
-      "region": "NA",
-      "domain": "air",
-      "state": 0,
-      "sources": 2,
-      "channels": "BLUESKY PUBLIC, REDDIT r/Skydentify",
-      "location": "Los Angeles, USA",
-      "title": {
-        "en": "Jellyfish-shaped object reported over LAX",
-        "it": "Oggetto a forma di medusa segnalato sopra LAX",
-        "es": "Objeto con forma de medusa reportado sobre LAX",
-        "pt": "Objeto em forma de água-viva relatado sobre LAX",
-        "fr": "Objet en forme de méduse signalé au-dessus de LAX",
-        "ru": "Объект в форме медузы замечен над аэропортом Лос-Анджелеса",
-        "zh": "洛杉矶机场上空出现水母状物体报告",
-        "ar": "تم الإبلاغ عن جسم على شكل قنديل البحر فوق مطار لوس أنجلوس"
-      },
-      "summary": {
-        "en": "A viral video of a jellyfish-shaped object near LAX has been traced back to November 17, 2026. Analysts suggest it is likely a misidentified object.",
-        "it": "Un video virale di un oggetto a forma di medusa vicino a LAX è stato ricondotto al 17 novembre 2026. Gli analisti suggeriscono che si tratti probabilmente di un oggetto mal identificato.",
-        "es": "Un video viral de un objeto con forma de medusa cerca de LAX se remonta al 17 de noviembre de 2026. Los analistas sugieren que probablemente sea un objeto mal identificado.",
-        "pt": "Um vídeo viral de um objeto em forma de água-viva perto de LAX foi rastreado até 17 de novembro de 2026. Analistas sugerem que é provavelmente um objeto mal identificado.",
-        "fr": "Une vidéo virale d'un objet en forme de méduse près de LAX remonte au 17 novembre 2026. Les analystes suggèrent qu'il s'agit probablement d'un objet mal identifié.",
-        "ru": "Вирусное видео с объектом в форме медузы рядом с аэропортом Лос-Анджелеса датируется 17 ноября 2026 года. Аналитики предполагают, что это, вероятно, ошибочно идентифицированный объект.",
-        "zh": "一段关于洛杉矶机场附近水母状物体的病毒式视频被追溯至2026年11月17日。分析人士认为这很可能是一个被误认的物体。",
-        "ar": "تم تتبع مقطع فيديو منتشر لجسم على شكل قنديل البحر بالقرب من مطار لوس أنجلوس إلى 17 نوفمبر 2026. ويشير المحللون إلى أنه من المحتمل أن يكون جسماً تم التعرف عليه بشكل خاطئ."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO or UAP)",
-          "title": "A jellyfish-shaped UFO over LAX went viral after the Nov 28 Los Angeles earthquake. We traced it to the ear...",
-          "url": "https://bsky.app/profile/did:plc:xftrinkg4tfogg4osaklln4i/post/3n4qldcmszs2s"
-        },
-        {
-          "source": "Reddit r/Skydentify",
-          "title": "Strange flash of light 12/7/26 1:40 am Silverado Canyon CA",
-          "url": "https://www.reddit.com/r/Skydentify/comments/1ylzxik/strange_flash_of_light_12726_140_am_silverado/"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "AI: misidentified object"
       },
       "notes": [],
       "aiVerified": true
