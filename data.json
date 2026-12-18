@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:04:52.151Z",
+  "updatedAt": "2026-12-18T10:16:55.590Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -46,10 +46,10 @@
       "kept": 1
     },
     "apac": {
-      "updatedAt": "2026-12-18T09:19:26.639Z",
+      "updatedAt": "2026-12-18T10:16:55.574Z",
       "rawCount": 45,
-      "queued": 2,
-      "kept": 1
+      "queued": 3,
+      "kept": 2
     },
     "africa_mena": {
       "updatedAt": "2026-12-18T09:29:06.462Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "9248bff90237": 1797589009765,
     "bfab006fb792": 1797588288826,
     "3e50ff3671a4": 1797586684740,
     "1d25670565ca": 1797586684740,
@@ -643,8 +644,8 @@
       "region": "APAC",
       "domain": "air",
       "state": 2,
-      "sources": 2,
-      "channels": "BLUESKY PUBLIC, GOOGLE NEWS ZH/CN",
+      "sources": 3,
+      "channels": "BLUESKY PUBLIC, GOOGLE NEWS ZH/CN, GOOGLE NEWS JP",
       "location": "Daegu, South Korea",
       "sector": "americas",
       "title": {
@@ -677,6 +678,11 @@
           "source": "Google News ZH/CN",
           "title": "[视频] 震撼大邱天空的“17秒不明飞行物（UFO）”视频……究竟是什么来头",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11Qmg1em1zVmRDckpQdk5DZGFkQUpBd2ZoVUN2MU54VnltTnNwb2pYeDJxb0VvaFdGbDVXUHBpb3lQV0dCUDRPM0VBempYY1lpQVZz?oc=5"
+        },
+        {
+          "source": "Google News JP",
+          "title": "【映像】大邱の空を揺るがした「17秒間のUFO」映像…いったい正体は何なのか",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfRTVza003MmptVlNadlFTSzhlNDVHOFJxNDhSTVRqUHp6OS1JYjRlVGYwQ1ZVNkdtUDR3UG85M2psQk1DdGoyY3lXdUFPcWhDYXFN?oc=5"
         }
       ],
       "checks": {
@@ -1593,6 +1599,67 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-41F0D904",
+      "date": "2026-12-17T05:39:47.000Z",
+      "firstSeen": "2026-12-16T23:02:02.000Z",
+      "lastSeen": "2026-12-17T05:39:47.000Z",
+      "sightingDate": "2026-12-16",
+      "lat": 34.743,
+      "lng": 135.348,
+      "region": "APAC",
+      "domain": "air",
+      "state": 0,
+      "sources": 3,
+      "channels": "GOOGLE NEWS JP",
+      "location": "Nishinomiya, Japan",
+      "sector": "apac",
+      "title": {
+        "en": "Unidentified Aerial Phenomena Reported in Nishinomiya",
+        "it": "Fenomeni aerei non identificati segnalati a Nishinomiya",
+        "es": "Fenómenos aéreos no identificados reportados en Nishinomiya",
+        "pt": "Fenômenos aéreos não identificados relatados em Nishinomiya",
+        "fr": "Phénomènes aériens non identifiés signalés à Nishinomiya",
+        "ru": "Неопознанные воздушные явления в Нисиномии",
+        "zh": "西宫市报告不明空中现象",
+        "ar": "الإبلاغ عن ظواهر جوية غير محددة في نيشينوميا"
+      },
+      "summary": {
+        "en": "Local residents and media are investigating reports of unidentified aerial phenomena observed in the Yamaguchi and Najio districts.",
+        "it": "I residenti locali e i media stanno indagando su segnalazioni di fenomeni aerei non identificati osservati nei distretti di Yamaguchi e Najio.",
+        "es": "Los residentes locales y los medios están investigando informes de fenómenos aéreos no identificados observados en los distritos de Yamaguchi y Najio.",
+        "pt": "Residentes locais e a mídia estão investigando relatos de fenômenos aéreos não identificados observados nos distritos de Yamaguchi e Najio.",
+        "fr": "Les résidents locaux et les médias enquêtent sur des signalements de phénomènes aériens non identifiés observés dans les districts de Yamaguchi et Najio.",
+        "ru": "Местные жители и СМИ расследуют сообщения о неопознанных воздушных явлениях, замеченных в районах Ямагути и Надзио.",
+        "zh": "当地居民和媒体正在调查在山口和名盐地区观察到的不明空中现象报告。",
+        "ar": "يقوم السكان المحليون ووسائل الإعلام بالتحقيق في تقارير عن ظواهر جوية غير محددة لوحظت في منطقتي ياماغوتشي وناجيو."
+      },
+      "links": [
+        {
+          "source": "Google News JP",
+          "title": "山口町や名塩でUFOの目撃情報を探してるみたい",
+          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFA4LWtlZE1OVWJCRmNNUHNyTXRSX3NETTJOTVZaZVEzOWx4RTA3RU92LTNTSXRYUGxtOEcxcERB?oc=5"
+        },
+        {
+          "source": "Google News JP",
+          "title": "きのう西宮の空に出てた謎の光。出どころが判明しました【宮っ子探偵】",
+          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9ZelBkTlE2eWJud1hXRGgyUE5hYTlMVWlRTVlJMGJ3aVN2MTNuZWpTaGI2dkp6ZG9kNHlUWVdB?oc=5"
+        },
+        {
+          "source": "Google News JP",
+          "title": "西宮の空に謎の光が出てる。南の空で2つの光がくるくる",
+          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBIMVZVZXV6cXJaV0dKZXpYZHBpcklVWWlUVDBWbDUwQ2RxN0dXYUNDYVU3Zk0xTlZJWWNNblBn?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: identified light source"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-6279642E",
       "date": "2026-12-17T05:11:00.000Z",
       "firstSeen": "2026-12-17T05:11:00.000Z",
@@ -1845,62 +1912,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-41F0D904",
-      "date": "2026-12-17T01:32:11.000Z",
-      "firstSeen": "2026-12-16T23:02:02.000Z",
-      "lastSeen": "2026-12-17T01:32:11.000Z",
-      "sightingDate": "2026-12-16",
-      "lat": 34.743,
-      "lng": 135.348,
-      "region": "APAC",
-      "domain": "air",
-      "state": 0,
-      "sources": 2,
-      "channels": "GOOGLE NEWS JP",
-      "location": "Nishinomiya, Japan",
-      "sector": "apac",
-      "title": {
-        "en": "Unidentified Aerial Phenomena Reported in Nishinomiya",
-        "it": "Fenomeni aerei non identificati segnalati a Nishinomiya",
-        "es": "Fenómenos aéreos no identificados reportados en Nishinomiya",
-        "pt": "Fenômenos aéreos não identificados relatados em Nishinomiya",
-        "fr": "Phénomènes aériens non identifiés signalés à Nishinomiya",
-        "ru": "Неопознанные воздушные явления в Нисиномии",
-        "zh": "西宫市报告不明空中现象",
-        "ar": "الإبلاغ عن ظواهر جوية غير محددة في نيشينوميا"
-      },
-      "summary": {
-        "en": "Local residents and media are investigating reports of unidentified aerial phenomena observed in the Yamaguchi and Najio districts.",
-        "it": "I residenti locali e i media stanno indagando su segnalazioni di fenomeni aerei non identificati osservati nei distretti di Yamaguchi e Najio.",
-        "es": "Los residentes locales y los medios están investigando informes de fenómenos aéreos no identificados observados en los distritos de Yamaguchi y Najio.",
-        "pt": "Residentes locais e a mídia estão investigando relatos de fenômenos aéreos não identificados observados nos distritos de Yamaguchi e Najio.",
-        "fr": "Les résidents locaux et les médias enquêtent sur des signalements de phénomènes aériens non identifiés observés dans les districts de Yamaguchi et Najio.",
-        "ru": "Местные жители и СМИ расследуют сообщения о неопознанных воздушных явлениях, замеченных в районах Ямагути и Надзио.",
-        "zh": "当地居民和媒体正在调查在山口和名盐地区观察到的不明空中现象报告。",
-        "ar": "يقوم السكان المحليون ووسائل الإعلام بالتحقيق في تقارير عن ظواهر جوية غير محددة لوحظت في منطقتي ياماغوتشي وناجيو."
-      },
-      "links": [
-        {
-          "source": "Google News JP",
-          "title": "山口町や名塩でUFOの目撃情報を探してるみたい",
-          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFA4LWtlZE1OVWJCRmNNUHNyTXRSX3NETTJOTVZaZVEzOWx4RTA3RU92LTNTSXRYUGxtOEcxcERB?oc=5"
-        },
-        {
-          "source": "Google News JP",
-          "title": "きのう西宮の空に出てた謎の光。出どころが判明しました【宮っ子探偵】",
-          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE9ZelBkTlE2eWJud1hXRGgyUE5hYTlMVWlRTVlJMGJ3aVN2MTNuZWpTaGI2dkp6ZG9kNHlUWVdB?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "AI: identified light source"
       },
       "notes": [],
       "aiVerified": true
