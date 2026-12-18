@@ -1,7 +1,7 @@
 {
   "sector": "africa_mena",
-  "updatedAt": "2026-12-18T07:48:08.049Z",
-  "rawCount": 26,
+  "updatedAt": "2026-12-18T08:34:22.510Z",
+  "rawCount": 27,
   "queued": 0,
   "kept": 0,
   "aiVerifier": {
@@ -12,13 +12,13 @@
   "sources": {
     "gdelt": {
       "queried": true,
-      "ok": true,
+      "ok": false,
       "count": 0
     },
     "gnews": {
       "queried": true,
       "ok": true,
-      "count": 26
+      "count": 27
     },
     "reddit": {
       "queried": false,
