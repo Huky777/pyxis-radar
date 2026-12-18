@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T16:21:34.725Z",
+  "updatedAt": "2026-12-18T16:27:12.502Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,31 +7,31 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 16
     },
     "gnews": {
       "ok": true,
-      "count": 122
+      "count": 123
     },
     "reddit": {
       "ok": true,
-      "count": 28
+      "count": 64
     },
     "bluesky": {
       "ok": true,
-      "count": 35
+      "count": 31
     },
     "mastodon": {
       "ok": true,
-      "count": 41
+      "count": 40
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-18T15:31:03.202Z",
-      "rawCount": 111,
+      "updatedAt": "2026-12-18T16:27:12.484Z",
+      "rawCount": 159,
       "queued": 10,
-      "kept": 1
+      "kept": 3
     },
     "europe": {
       "updatedAt": "2026-12-18T15:43:47.413Z",
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "b248ea1d54e6": 1797611222532,
+    "920657b8b154": 1797611222532,
+    "a70b129c48bd": 1797611222532,
+    "2768911cbb99": 1797611222532,
+    "ea0dba623482": 1797611222532,
+    "92d5f6d46894": 1797611222532,
+    "7fc0c75d1404": 1797611222532,
     "a69dd5e919a9": 1797610892018,
     "85baec0382cc": 1797610219080,
     "90d2475cf539": 1797607854195,
@@ -697,6 +704,90 @@
   },
   "events": [
     {
+      "id": "PYX-8D58291A",
+      "date": "2026-12-18T14:47:24.000Z",
+      "firstSeen": "2026-12-16T11:28:33.000Z",
+      "lastSeen": "2026-12-18T14:47:24.000Z",
+      "lat": 35.4676,
+      "lng": -97.5164,
+      "region": "NA",
+      "domain": "air",
+      "state": 0,
+      "sources": 8,
+      "channels": "REDDIT r/HighStrangeness, REDDIT r/UFOs, BLUESKY PUBLIC, MASTODON (mastodon.social)",
+      "location": "Oklahoma, USA",
+      "title": {
+        "en": "Delta Pilots Report Unidentified Objects Over Oklahoma",
+        "it": "Piloti Delta segnalano oggetti non identificati sopra l'Oklahoma",
+        "es": "Pilotos de Delta reportan objetos no identificados sobre Oklahoma",
+        "pt": "Pilotos da Delta relatam objetos não identificados sobre Oklahoma",
+        "fr": "Des pilotes de Delta signalent des objets non identifiés au-dessus de l'Oklahoma",
+        "ru": "Пилоты Delta сообщили о неопознанных объектах над Оклахомой",
+        "zh": "达美航空飞行员报告俄克拉荷马州上空出现不明物体",
+        "ar": "طيارو دلتا يبلغون عن أجسام مجهولة الهوية فوق أوكلاهوما"
+      },
+      "summary": {
+        "en": "Delta flight crew and a charter pilot reported multiple objects performing complex maneuvers at high altitude over Oklahoma. The objects were described as moving significantly faster than conventional aircraft.",
+        "it": "L'equipaggio di un volo Delta e un pilota charter hanno segnalato oggetti che eseguivano manovre complesse ad alta quota sopra l'Oklahoma. Gli oggetti si muovevano molto più velocemente degli aerei convenzionali.",
+        "es": "La tripulación de un vuelo de Delta y un piloto chárter reportaron múltiples objetos realizando maniobras complejas a gran altitud sobre Oklahoma. Los objetos se movían significativamente más rápido que las aeronaves convencionales.",
+        "pt": "A tripulação de um voo da Delta e um piloto charter relataram múltiplos objetos realizando manobras complexas em alta altitude sobre Oklahoma. Os objetos moviam-se significativamente mais rápido que aeronaves convencionais.",
+        "fr": "L'équipage d'un vol Delta et un pilote privé ont signalé plusieurs objets effectuant des manœuvres complexes à haute altitude au-dessus de l'Oklahoma. Les objets se déplaçaient beaucoup plus vite que les avions conventionnels.",
+        "ru": "Экипаж рейса Delta и пилот чартера сообщили о нескольких объектах, выполнявших сложные маневры на большой высоте над Оклахомой. Объекты двигались значительно быстрее обычных самолетов.",
+        "zh": "达美航空机组人员和一名包机飞行员报告称，俄克拉荷马州高空有多个物体在进行复杂机动。据描述，这些物体的移动速度明显快于常规飞机。",
+        "ar": "أبلغ طاقم رحلة دلتا وطيار مستأجر عن أجسام متعددة تقوم بمناورات معقدة على ارتفاع عالٍ فوق أوكلاهوما. ووصفت الأجسام بأنها تتحرك بسرعة أكبر بكثير من الطائرات التقليدية."
+      },
+      "links": [
+        {
+          "source": "Reddit r/HighStrangeness",
+          "title": "Delta Pilots Report Multiple UFOs Flying Above Airliner Over Oklahoma, Moving ‘Way Faster Than Any Airplane’",
+          "url": "https://www.reddit.com/r/HighStrangeness/comments/1ym7eql/delta_pilots_report_multiple_ufos_flying_above/"
+        },
+        {
+          "source": "Reddit r/UFOs",
+          "title": "Delta DL500 \"pilots see fast UFOs\" clip: every caption is labeled as the crew, and a Starlink flare check puts 20 satellites dead ahead in those minutes",
+          "url": "https://www.reddit.com/r/UFOs/comments/1ymgqfk/delta_dl500_pilots_see_fast_ufos_clip_every/"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Delta Pilots Reportedly Spot Lights Over Western Oklahoma An unverified transcript says the lights moved in...",
+          "url": "https://bsky.app/profile/did:plc:s7bgbxltarbauk6igm46ogek/post/3n4so54rfz325"
+        },
+        {
+          "source": "Reddit r/UFOB",
+          "title": "OC Scanner 🇺🇸 🇺🇸 on X: \"#BREAKING 🚨 Pilots aboard Delta flight DL500 have reported multiple unidentified objects appearing to fly in circles well above the aircraft Talking to ATC the crew described red and white lights moving in circular or square patterns with speed a concern\" / X",
+          "url": "https://www.reddit.com/r/UFOB/comments/1ymmdts/oc_scanner_on_x_breaking_pilots_aboard_delta/"
+        },
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "Delta pilots spotted some mysterious UFOs over western Oklahoma on a flight to LA, yesterday on Dec. 15th, ...",
+          "url": "https://bsky.app/profile/did:plc:beclsti4thck2kx6xykfudjv/post/3n4tfyw7emc2y"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Could Starlink satellites explain the mysterious lights spotted by Delta pilots? The crew reportedly observ...",
+          "url": "https://bsky.app/profile/did:plc:rkgd2gm5ylsj74t4pdg3xevs/post/3n4uqlz5qd22p"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Delta Pilots Report UFOs Flying In Circles Way Faster Than Any Airplane Over Oklahoma, Dec 15, 2026, UAP Si...",
+          "url": "https://bsky.app/profile/did:plc:f5txtbqbtte3ifuynrucado5/post/3n4vwbjdyqa22"
+        },
+        {
+          "source": "GDELT 2.0",
+          "title": "Delta Pilots Report Unidentified Lights Over Western Oklahoma During Transcontinental Flight – NaturalNews.com",
+          "url": "https://www.naturalnews.com/2026-12-18-delta-pilots-report-unidentified-lights-western-oklahoma.html"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "MATCH: Starlink satellites",
+        "weather": "AI: Starlink satellites"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-7CD05D6A",
       "date": "2026-12-18T14:05:03.798Z",
       "firstSeen": "2026-12-18T14:05:03.798Z",
@@ -1216,85 +1307,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-8D58291A",
-      "date": "2026-12-18T02:13:47.972Z",
-      "firstSeen": "2026-12-16T11:28:33.000Z",
-      "lastSeen": "2026-12-18T02:13:47.972Z",
-      "lat": 35.4676,
-      "lng": -97.5164,
-      "region": "NA",
-      "domain": "air",
-      "state": 0,
-      "sources": 7,
-      "channels": "REDDIT r/HighStrangeness, REDDIT r/UFOs, BLUESKY PUBLIC, MASTODON (mastodon.social)",
-      "location": "Oklahoma, USA",
-      "title": {
-        "en": "Delta Pilots Report Unidentified Objects Over Oklahoma",
-        "it": "Piloti Delta segnalano oggetti non identificati sopra l'Oklahoma",
-        "es": "Pilotos de Delta reportan objetos no identificados sobre Oklahoma",
-        "pt": "Pilotos da Delta relatam objetos não identificados sobre Oklahoma",
-        "fr": "Des pilotes de Delta signalent des objets non identifiés au-dessus de l'Oklahoma",
-        "ru": "Пилоты Delta сообщили о неопознанных объектах над Оклахомой",
-        "zh": "达美航空飞行员报告俄克拉荷马州上空出现不明物体",
-        "ar": "طيارو دلتا يبلغون عن أجسام مجهولة الهوية فوق أوكلاهوما"
-      },
-      "summary": {
-        "en": "Delta flight crew and a charter pilot reported multiple objects performing complex maneuvers at high altitude over Oklahoma. The objects were described as moving significantly faster than conventional aircraft.",
-        "it": "L'equipaggio di un volo Delta e un pilota charter hanno segnalato oggetti che eseguivano manovre complesse ad alta quota sopra l'Oklahoma. Gli oggetti si muovevano molto più velocemente degli aerei convenzionali.",
-        "es": "La tripulación de un vuelo de Delta y un piloto chárter reportaron múltiples objetos realizando maniobras complejas a gran altitud sobre Oklahoma. Los objetos se movían significativamente más rápido que las aeronaves convencionales.",
-        "pt": "A tripulação de um voo da Delta e um piloto charter relataram múltiplos objetos realizando manobras complexas em alta altitude sobre Oklahoma. Os objetos moviam-se significativamente mais rápido que aeronaves convencionais.",
-        "fr": "L'équipage d'un vol Delta et un pilote privé ont signalé plusieurs objets effectuant des manœuvres complexes à haute altitude au-dessus de l'Oklahoma. Les objets se déplaçaient beaucoup plus vite que les avions conventionnels.",
-        "ru": "Экипаж рейса Delta и пилот чартера сообщили о нескольких объектах, выполнявших сложные маневры на большой высоте над Оклахомой. Объекты двигались значительно быстрее обычных самолетов.",
-        "zh": "达美航空机组人员和一名包机飞行员报告称，俄克拉荷马州高空有多个物体在进行复杂机动。据描述，这些物体的移动速度明显快于常规飞机。",
-        "ar": "أبلغ طاقم رحلة دلتا وطيار مستأجر عن أجسام متعددة تقوم بمناورات معقدة على ارتفاع عالٍ فوق أوكلاهوما. ووصفت الأجسام بأنها تتحرك بسرعة أكبر بكثير من الطائرات التقليدية."
-      },
-      "links": [
-        {
-          "source": "Reddit r/HighStrangeness",
-          "title": "Delta Pilots Report Multiple UFOs Flying Above Airliner Over Oklahoma, Moving ‘Way Faster Than Any Airplane’",
-          "url": "https://www.reddit.com/r/HighStrangeness/comments/1ym7eql/delta_pilots_report_multiple_ufos_flying_above/"
-        },
-        {
-          "source": "Reddit r/UFOs",
-          "title": "Delta DL500 \"pilots see fast UFOs\" clip: every caption is labeled as the crew, and a Starlink flare check puts 20 satellites dead ahead in those minutes",
-          "url": "https://www.reddit.com/r/UFOs/comments/1ymgqfk/delta_dl500_pilots_see_fast_ufos_clip_every/"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Delta Pilots Reportedly Spot Lights Over Western Oklahoma An unverified transcript says the lights moved in...",
-          "url": "https://bsky.app/profile/did:plc:s7bgbxltarbauk6igm46ogek/post/3n4so54rfz325"
-        },
-        {
-          "source": "Reddit r/UFOB",
-          "title": "OC Scanner 🇺🇸 🇺🇸 on X: \"#BREAKING 🚨 Pilots aboard Delta flight DL500 have reported multiple unidentified objects appearing to fly in circles well above the aircraft Talking to ATC the crew described red and white lights moving in circular or square patterns with speed a concern\" / X",
-          "url": "https://www.reddit.com/r/UFOB/comments/1ymmdts/oc_scanner_on_x_breaking_pilots_aboard_delta/"
-        },
-        {
-          "source": "Bluesky (UFO or UAP)",
-          "title": "Delta pilots spotted some mysterious UFOs over western Oklahoma on a flight to LA, yesterday on Dec. 15th, ...",
-          "url": "https://bsky.app/profile/did:plc:beclsti4thck2kx6xykfudjv/post/3n4tfyw7emc2y"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Could Starlink satellites explain the mysterious lights spotted by Delta pilots? The crew reportedly observ...",
-          "url": "https://bsky.app/profile/did:plc:rkgd2gm5ylsj74t4pdg3xevs/post/3n4uqlz5qd22p"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Delta Pilots Report UFOs Flying In Circles Way Faster Than Any Airplane Over Oklahoma, Dec 15, 2026, UAP Si...",
-          "url": "https://bsky.app/profile/did:plc:f5txtbqbtte3ifuynrucado5/post/3n4vwbjdyqa22"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "MATCH: Starlink satellites",
-        "weather": "AI: Starlink satellites"
       },
       "notes": [],
       "aiVerified": true
