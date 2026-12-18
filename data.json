@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:10:59.423Z",
+  "updatedAt": "2026-12-18T19:21:08.225Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -46,10 +46,10 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-18T18:00:38.740Z",
+      "updatedAt": "2026-12-18T19:21:08.163Z",
       "rawCount": 51,
-      "queued": 0,
-      "kept": 0
+      "queued": 2,
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-18T18:16:19.665Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "6ad350b93217": 1797621664695,
     "99215237a392": 1797621057566,
     "dc44ac622c59": 1797618758353,
     "052197854c25": 1797618758353,
@@ -730,6 +731,59 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "GNEWS-qrcp-18",
+      "date": "2026-12-18T18:15:19.000Z",
+      "firstSeen": "2026-12-13T01:25:37.000Z",
+      "lastSeen": "2026-12-18T18:15:19.000Z",
+      "lat": 39.0997,
+      "lng": -94.5786,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "Google News US, GOOGLE NEWS NZ",
+      "location": "Kansas City, USA",
+      "title": {
+        "it": "Luci insolite nei cieli di Kansas City",
+        "en": "Unusual Lights Spotted Over Kansas City",
+        "es": "Luces inusuales avistadas sobre Kansas City",
+        "pt": "Luzes incomuns avistadas sobre Kansas City",
+        "fr": "Lumières insolites aperçues au-dessus de Kansas City",
+        "ru": "Необычные огни замечены над Канзас-Сити",
+        "zh": "堪萨斯城上空发现异常光芒",
+        "ar": "رصد أضواء غير عادية فوق كانساس سيتي"
+      },
+      "summary": {
+        "it": "Residenti locali hanno segnalato il passaggio di misteriose luci nel cielo notturno di Kansas City.",
+        "en": "Local residents reported observing mysterious glowing lights moving across the night sky in Kansas City.",
+        "es": "Residentes locales informaron haber observado misteriosas luces brillantes moviéndose por el cielo nocturno en Kansas City.",
+        "pt": "Residentes locais relataram ter observado luzes brilhantes misteriosas se movendo pelo céu notturno em Kansas City.",
+        "fr": "Des résidents locaux ont signalé avoir observé de mystérieuses lumières brillantes se déplaçant dans le ciel nocturne à Kansas City.",
+        "ru": "Местные жители сообщили, что наблюдали таинственные светящиеся огни, движущиеся по ночному небу в Канзас-Сити.",
+        "zh": "当地居民报告称，在堪萨斯城的夜空中观察到神秘的发光体移动。",
+        "ar": "أبلغ سكان محليون عن مراقبة أضواء ساطعة غامضة تتحرك عبر سماء الليل في كانساس سيتي."
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbmtMeVJJN1BiTlNzeWFuNXlxeUtrMnE0Q2FiSElLSGYzbjZVVXhrQmVCMno3QzZXNFRMb0VQc0l0M0NwZ0hMY1hnWnVCWFgxc19lZFhQRFBONE53MzhuZmphT3h1TG5mb05NOGdxaTNFcHg3bHpkVGsyY1c0SHFPdExkWHdJQ0VXRUNpQ21YdHpnTjVkNm9UdE5qMnZEYTFPSGpNN3pZcF85alZ5STZpc2I2U3FIOEZLQVNB?oc=5",
+          "title": "What Was That? Strange Lights Spotted Over Kansas City",
+          "source": "Google News US"
+        },
+        {
+          "source": "Google News NZ",
+          "title": "Missouri Residents Report Strange Lights Near Lake Winnebago",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fdVg2dDJZbWNId0UzMTBBRlNsbWY3SUVPaGU0VEkwQTFLV216d01oejZGbDk5WWd2MVJyX1BRZXpnZ3BpQ1g2Ri1hRnFmMngxQWFDOG9IVWI0WDRNTGdiaXVKUjZ2eElVbkxrU3FTR3VSNzZZbEhFV1hQUQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "aiVerified": true
+    },
     {
       "id": "PYX-FDF457B2",
       "date": "2026-12-18T16:45:51.000Z",
@@ -4040,54 +4094,6 @@
         "weather": "CLEAR"
       },
       "isWitness": true,
-      "aiVerified": true
-    },
-    {
-      "id": "GNEWS-qrcp-18",
-      "date": "2026-12-13T01:25:37.000Z",
-      "firstSeen": "2026-12-13T01:25:37.000Z",
-      "lastSeen": "2026-12-13T01:25:37.000Z",
-      "lat": 39.0997,
-      "lng": -94.5786,
-      "region": "NA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "Google News US",
-      "location": "Kansas City, USA",
-      "title": {
-        "it": "Luci insolite nei cieli di Kansas City",
-        "en": "Unusual Lights Spotted Over Kansas City",
-        "es": "Luces inusuales avistadas sobre Kansas City",
-        "pt": "Luzes incomuns avistadas sobre Kansas City",
-        "fr": "Lumières insolites aperçues au-dessus de Kansas City",
-        "ru": "Необычные огни замечены над Канзас-Сити",
-        "zh": "堪萨斯城上空发现异常光芒",
-        "ar": "رصد أضواء غير عادية فوق كانساس سيتي"
-      },
-      "summary": {
-        "it": "Residenti locali hanno segnalato il passaggio di misteriose luci nel cielo notturno di Kansas City.",
-        "en": "Local residents reported observing mysterious glowing lights moving across the night sky in Kansas City.",
-        "es": "Residentes locales informaron haber observado misteriosas luces brillantes moviéndose por el cielo nocturno en Kansas City.",
-        "pt": "Residentes locais relataram ter observado luzes brilhantes misteriosas se movendo pelo céu notturno em Kansas City.",
-        "fr": "Des résidents locaux ont signalé avoir observé de mystérieuses lumières brillantes se déplaçant dans le ciel nocturne à Kansas City.",
-        "ru": "Местные жители сообщили, что наблюдали таинственные светящиеся огни, движущиеся по ночному небу в Канзас-Сити.",
-        "zh": "当地居民报告称，在堪萨斯城的夜空中观察到神秘的发光体移动。",
-        "ar": "أبلغ سكان محليون عن مراقبة أضواء ساطعة غامضة تتحرك عبر سماء الليل في كانساس سيتي."
-      },
-      "links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbmtMeVJJN1BiTlNzeWFuNXlxeUtrMnE0Q2FiSElLSGYzbjZVVXhrQmVCMno3QzZXNFRMb0VQc0l0M0NwZ0hMY1hnWnVCWFgxc19lZFhQRFBONE53MzhuZmphT3h1TG5mb05NOGdxaTNFcHg3bHpkVGsyY1c0SHFPdExkWHdJQ0VXRUNpQ21YdHpnTjVkNm9UdE5qMnZEYTFPSGpNN3pZcF85alZ5STZpc2I2U3FIOEZLQVNB?oc=5",
-          "title": "What Was That? Strange Lights Spotted Over Kansas City",
-          "source": "Google News US"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
       "aiVerified": true
     },
     {
