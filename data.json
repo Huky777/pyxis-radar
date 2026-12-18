@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T16:27:12.502Z",
+  "updatedAt": "2026-12-18T16:43:42.297Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 123
+      "count": 153
     },
     "reddit": {
       "ok": true,
@@ -34,10 +34,10 @@
       "kept": 3
     },
     "europe": {
-      "updatedAt": "2026-12-18T15:43:47.413Z",
-      "rawCount": 12,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-18T16:43:42.286Z",
+      "rawCount": 42,
+      "queued": 4,
+      "kept": 1
     },
     "eurasia": {
       "updatedAt": "2026-12-18T15:56:39.551Z",
@@ -59,6 +59,9 @@
     }
   },
   "rejectedCache": {
+    "5c728d592fe6": 1797612218527,
+    "6bfa81d023cf": 1797612218527,
+    "3dae03ed31c6": 1797612218527,
     "b248ea1d54e6": 1797611222532,
     "920657b8b154": 1797611222532,
     "a70b129c48bd": 1797611222532,
@@ -705,15 +708,15 @@
   "events": [
     {
       "id": "PYX-8D58291A",
-      "date": "2026-12-18T14:47:24.000Z",
+      "date": "2026-12-18T15:50:01.000Z",
       "firstSeen": "2026-12-16T11:28:33.000Z",
-      "lastSeen": "2026-12-18T14:47:24.000Z",
+      "lastSeen": "2026-12-18T15:50:01.000Z",
       "lat": 35.4676,
       "lng": -97.5164,
       "region": "NA",
       "domain": "air",
       "state": 0,
-      "sources": 8,
+      "sources": 9,
       "channels": "REDDIT r/HighStrangeness, REDDIT r/UFOs, BLUESKY PUBLIC, MASTODON (mastodon.social)",
       "location": "Oklahoma, USA",
       "title": {
@@ -776,6 +779,11 @@
           "source": "GDELT 2.0",
           "title": "Delta Pilots Report Unidentified Lights Over Western Oklahoma During Transcontinental Flight – NaturalNews.com",
           "url": "https://www.naturalnews.com/2026-12-18-delta-pilots-report-unidentified-lights-western-oklahoma.html"
+        },
+        {
+          "source": "Google News PL",
+          "title": "Niezidentyfikowane światła nad Oklahomą. Relacja załogi lotu Delta Air Lines",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPekdZS3Qwb2QySE1CTlU4Z0xLU25IT3NjZnBMN2JpVFZYdkZoMUxfd0xYdDhza2haRW9tNG5KY2FxUE1GQU9jelpQRmRNRFI1ckdhWlNMdXM2Q00wd1NOdU4zNlpVQTJFM2w5ZkthT3FFZXB6WDNOQzFGT1lLd3Vkd3JyM2djTkhuWEtyUnNtbWtsQTY0Mmx4UmY5VVExWURzYXZMU3hXN1BTV2JranI3elNfZmhrMkk?oc=5"
         }
       ],
       "checks": {
