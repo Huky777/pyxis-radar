@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:13:05.219Z",
+  "updatedAt": "2026-12-18T00:36:56.612Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 24
+      "count": 23
     },
     "mastodon": {
       "ok": true,
-      "count": 34
+      "count": 35
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-17T23:25:14.913Z",
+      "updatedAt": "2026-12-18T00:36:56.595Z",
       "rawCount": 142,
       "queued": 10,
-      "kept": 3
+      "kept": 4
     },
     "europe": {
       "updatedAt": "2026-12-17T23:38:53.007Z",
@@ -59,6 +59,12 @@
     }
   },
   "rejectedCache": {
+    "1051ddb1292c": 1797554210624,
+    "3510d8473e4e": 1797554210624,
+    "7ec2ae88ca5c": 1797554210624,
+    "7aadd5657fa0": 1797554210624,
+    "fda486fcf445": 1797554210624,
+    "c4bc45c90321": 1797554210624,
     "3b0975d7f651": 1797550730555,
     "49e0ae8594f7": 1797550730555,
     "c1f971371b1f": 1797549910282,
@@ -561,6 +567,122 @@
   },
   "events": [
     {
+      "id": "PYX-B9A6C694",
+      "date": "2026-12-18T00:13:56.000Z",
+      "firstSeen": "2026-12-18T00:13:56.000Z",
+      "lastSeen": "2026-12-18T00:13:56.000Z",
+      "sightingDate": "2026-12-18",
+      "lat": 40.2338,
+      "lng": -111.6585,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS CA",
+      "location": "Provo, Utah, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified Lights Observed Above Y Mountain",
+        "it": "Luci non identificate osservate sopra Y Mountain",
+        "es": "Luces no identificadas observadas sobre Y Mountain",
+        "pt": "Luzes não identificadas observadas sobre Y Mountain",
+        "fr": "Lumières non identifiées observées au-dessus de Y Mountain",
+        "ru": "Неопознанные огни замечены над горой Y",
+        "zh": "Y山上方出现不明光点",
+        "ar": "أضواء مجهولة الهوية رُصدت فوق جبل واي"
+      },
+      "summary": {
+        "en": "Strange lights were reported hovering over Y Mountain in Provo, Utah, on December 18, 2026, prior to a local sporting event.",
+        "it": "Luci strane sono state segnalate sopra Y Mountain a Provo, Utah, il 18 dicembre 2026, prima di un evento sportivo locale.",
+        "es": "Se reportaron luces extrañas sobre Y Mountain en Provo, Utah, el 18 de diciembre de 2026, antes de un evento deportivo local.",
+        "pt": "Luzes estranhas foram relatadas sobre Y Mountain em Provo, Utah, em 18 de dezembro de 2026, antes de um evento esportivo local.",
+        "fr": "Des lumières étranges ont été signalées au-dessus de Y Mountain à Provo, dans l'Utah, le 18 décembre 2026, avant un événement sportif local.",
+        "ru": "18 декабря 2026 года перед местным спортивным мероприятием над горой Y в Прово, штат Юта, были замечены странные огни.",
+        "zh": "2026年12月18日，在当地一场体育赛事前，犹他州普罗沃的Y山上空报告出现了奇怪的光点。",
+        "ar": "تم الإبلاغ عن أضواء غريبة تحوم فوق جبل واي في بروفو، يوتا، في 18 ديسمبر 2026، قبل حدث رياضي محلي."
+      },
+      "links": [
+        {
+          "source": "Google News CA",
+          "title": "Strange lights appear over Y Mountain ahead of College Football Playoff opener",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbHdLTE82MWNybTM2V2hITVg5RHRVd3NnenV3ejJubnlkUVI5ekdIUXpJUnVodWNqOG1zZXRzeF9UZmlpZHlmczVzc2lPcEpsdHduZUJ1WVNuVERnQlBtSFBNcXhlTWZJamY4bldFM0hOb2tIcHhnc1Y1TEt1T2hGSkRvMkU5U0daVlp3N3NfcnNHb0xyY2hkcFdOcHZrSnhwekpIWGJETjg?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-B94F654A",
+      "date": "2026-12-17T23:54:58.519Z",
+      "firstSeen": "2026-12-17T08:12:27.000Z",
+      "lastSeen": "2026-12-17T23:54:58.519Z",
+      "lat": 41.7868,
+      "lng": -87.7522,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 4,
+      "channels": "GOOGLE NEWS CL, GOOGLE NEWS NZ, GOOGLE NEWS BR, BLUESKY PUBLIC",
+      "location": "Chicago, Illinois, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Southwest flight crew reports large unidentified object near Chicago Midway",
+        "it": "L'equipaggio di un volo Southwest segnala un grande oggetto non identificato vicino a Chicago Midway",
+        "es": "Tripulación de vuelo de Southwest reporta gran objeto no identificado cerca de Chicago Midway",
+        "pt": "Tripulação de voo da Southwest relata grande objeto não identificado perto de Chicago Midway",
+        "fr": "L'équipage d'un vol Southwest signale un grand objet non identifié près de Chicago Midway",
+        "ru": "Экипаж рейса Southwest сообщил о крупном неопознанном объекте рядом с Чикаго Мидуэй",
+        "zh": "西南航空机组人员报告芝加哥中途机场附近出现大型不明物体",
+        "ar": "طاقم رحلة ساوث ويست يبلغ عن جسم كبير مجهول الهوية بالقرب من مطار شيكاغو ميدواي"
+      },
+      "summary": {
+        "en": "The crew of a Southwest Airlines flight reported passing a large unidentified object while on approach to Chicago Midway Airport.",
+        "it": "L'equipaggio di un volo Southwest Airlines ha riferito di aver incrociato un grande oggetto non identificato durante l'avvicinamento all'aeroporto di Chicago Midway.",
+        "es": "La tripulación de un vuelo de Southwest Airlines informó haber pasado junto a un gran objeto no identificado mientras se aproximaba al aeropuerto Chicago Midway.",
+        "pt": "A tripulação de um voo da Southwest Airlines relatou ter passado por um grande objeto não identificado durante a aproximação ao Aeroporto Chicago Midway.",
+        "fr": "L'équipage d'un vol de Southwest Airlines a signalé avoir croisé un grand objet non identifié lors de l'approche de l'aéroport de Chicago Midway.",
+        "ru": "Экипаж рейса Southwest Airlines сообщил, что пролетел мимо крупного неопознанного объекта во время захода на посадку в аэропорт Чикаго Мидуэй.",
+        "zh": "西南航空的一架航班机组人员报告称，在接近芝加哥中途机场时经过了一个大型不明物体。",
+        "ar": "أبلغ طاقم رحلة تابعة لشركة ساوث ويست إيرلاينز عن مروره بجسم كبير مجهول الهوية أثناء اقترابه من مطار شيكاغو ميدواي."
+      },
+      "links": [
+        {
+          "source": "Google News CL",
+          "title": "La tripulación de un Southwest 737 informa de que pasó junto a un objeto no identificado «bastante grande» en la aproximación a Chicago Midway - Avi-Go",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XY2VlZUk3dnZOYklVUkJpM1E0TG1EaW9lbnhzdW54SGlaSDYtdl8tYTdUVk9qb09kYVFQQ3BIaC1GN200T3gzNHNyLTBYSmVhZmZwUVZBeFVxeXRYejdkSExkUXZnOXNRbHFfbXFfa2FWc3dyYjRfR2FiWHVEUQ?oc=5"
+        },
+        {
+          "source": "Google News NZ",
+          "title": "Southwest 737 Pilots Glimpse 'Rather Large' Mystery Object In Landing Lights Near Chicago",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX05MZlhxZ1hxTERSUjZkODBZd0Q3R2FrTEN4VkJ4T2l4MVNrdm1TbV9BdXRLUnBrclJYcFI2UHViNFlWUVhUalRRd2ZjMjNESnZsTVVHUVlLdnFzYWhocVNLS3pQNXdjTkxZdmRwUzMtenRHTGRSN3B5d0ZWZ25FRjVBV3BXNXZ6ZTZTSGZicmd1eXNGanlSS00taUVGUG5HOXc?oc=5"
+        },
+        {
+          "source": "Google News BR",
+          "title": "Tripulação de 737 da Southwest relata ter passado por objeto não identificado “bastante grande” na aproximação a Chicago Midway - Avi-Go",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YS1ZQWmtxOGZJeEstdDNUUllaY0oyMWw5VThuajdNMEprd01vYUpqc3hfZkhhcllwZVU5LUJJUTdzUlFTdDNJUlBSdldtUWhWZk5WYndrLU5HM0dxMllfR3hQMFJrWkpKUWF1T3RDMGlvdUFmanVBSHgtMktVdw?oc=5"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Southwest Airlines pilots reported a “rather large” UFO passing their aircraft at approximately 3,200 feet ...",
+          "url": "https://bsky.app/profile/did:plc:m7ocnguaqzm24zpu3xhj4sbv/post/3n4vojc7iw72r"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-B870AA1C",
       "date": "2026-12-17T22:04:05.000Z",
       "firstSeen": "2026-12-17T22:04:05.000Z",
@@ -950,66 +1072,6 @@
         "ais": "NONE",
         "sat": "MATCH: Starlink satellite train",
         "weather": "AI: Starlink satellite train"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-B94F654A",
-      "date": "2026-12-17T08:12:27.000Z",
-      "firstSeen": "2026-12-17T08:12:27.000Z",
-      "lastSeen": "2026-12-17T08:12:27.000Z",
-      "lat": 41.7868,
-      "lng": -87.7522,
-      "region": "NA",
-      "domain": "air",
-      "state": 2,
-      "sources": 3,
-      "channels": "GOOGLE NEWS CL, GOOGLE NEWS NZ, GOOGLE NEWS BR",
-      "location": "Chicago, Illinois, USA",
-      "sector": "americas",
-      "title": {
-        "en": "Southwest flight crew reports large unidentified object near Chicago Midway",
-        "it": "L'equipaggio di un volo Southwest segnala un grande oggetto non identificato vicino a Chicago Midway",
-        "es": "Tripulación de vuelo de Southwest reporta gran objeto no identificado cerca de Chicago Midway",
-        "pt": "Tripulação de voo da Southwest relata grande objeto não identificado perto de Chicago Midway",
-        "fr": "L'équipage d'un vol Southwest signale un grand objet non identifié près de Chicago Midway",
-        "ru": "Экипаж рейса Southwest сообщил о крупном неопознанном объекте рядом с Чикаго Мидуэй",
-        "zh": "西南航空机组人员报告芝加哥中途机场附近出现大型不明物体",
-        "ar": "طاقم رحلة ساوث ويست يبلغ عن جسم كبير مجهول الهوية بالقرب من مطار شيكاغو ميدواي"
-      },
-      "summary": {
-        "en": "The crew of a Southwest Airlines flight reported passing a large unidentified object while on approach to Chicago Midway Airport.",
-        "it": "L'equipaggio di un volo Southwest Airlines ha riferito di aver incrociato un grande oggetto non identificato durante l'avvicinamento all'aeroporto di Chicago Midway.",
-        "es": "La tripulación de un vuelo de Southwest Airlines informó haber pasado junto a un gran objeto no identificado mientras se aproximaba al aeropuerto Chicago Midway.",
-        "pt": "A tripulação de um voo da Southwest Airlines relatou ter passado por um grande objeto não identificado durante a aproximação ao Aeroporto Chicago Midway.",
-        "fr": "L'équipage d'un vol de Southwest Airlines a signalé avoir croisé un grand objet non identifié lors de l'approche de l'aéroport de Chicago Midway.",
-        "ru": "Экипаж рейса Southwest Airlines сообщил, что пролетел мимо крупного неопознанного объекта во время захода на посадку в аэропорт Чикаго Мидуэй.",
-        "zh": "西南航空的一架航班机组人员报告称，在接近芝加哥中途机场时经过了一个大型不明物体。",
-        "ar": "أبلغ طاقم رحلة تابعة لشركة ساوث ويست إيرلاينز عن مروره بجسم كبير مجهول الهوية أثناء اقترابه من مطار شيكاغو ميدواي."
-      },
-      "links": [
-        {
-          "source": "Google News CL",
-          "title": "La tripulación de un Southwest 737 informa de que pasó junto a un objeto no identificado «bastante grande» en la aproximación a Chicago Midway - Avi-Go",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XY2VlZUk3dnZOYklVUkJpM1E0TG1EaW9lbnhzdW54SGlaSDYtdl8tYTdUVk9qb09kYVFQQ3BIaC1GN200T3gzNHNyLTBYSmVhZmZwUVZBeFVxeXRYejdkSExkUXZnOXNRbHFfbXFfa2FWc3dyYjRfR2FiWHVEUQ?oc=5"
-        },
-        {
-          "source": "Google News NZ",
-          "title": "Southwest 737 Pilots Glimpse 'Rather Large' Mystery Object In Landing Lights Near Chicago",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX05MZlhxZ1hxTERSUjZkODBZd0Q3R2FrTEN4VkJ4T2l4MVNrdm1TbV9BdXRLUnBrclJYcFI2UHViNFlWUVhUalRRd2ZjMjNESnZsTVVHUVlLdnFzYWhocVNLS3pQNXdjTkxZdmRwUzMtenRHTGRSN3B5d0ZWZ25FRjVBV3BXNXZ6ZTZTSGZicmd1eXNGanlSS00taUVGUG5HOXc?oc=5"
-        },
-        {
-          "source": "Google News BR",
-          "title": "Tripulação de 737 da Southwest relata ter passado por objeto não identificado “bastante grande” na aproximação a Chicago Midway - Avi-Go",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YS1ZQWmtxOGZJeEstdDNUUllaY0oyMWw5VThuajdNMEprd01vYUpqc3hfZkhhcllwZVU5LUJJUTdzUlFTdDNJUlBSdldtUWhWZk5WYndrLU5HM0dxMllfR3hQMFJrWkpKUWF1T3RDMGlvdUFmanVBSHgtMktVdw?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
       },
       "notes": [],
       "aiVerified": true
