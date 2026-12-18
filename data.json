@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T09:52:56.668Z",
+  "updatedAt": "2026-12-18T10:04:52.151Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -40,9 +40,9 @@
       "kept": 1
     },
     "eurasia": {
-      "updatedAt": "2026-12-18T09:08:31.683Z",
+      "updatedAt": "2026-12-18T10:04:52.139Z",
       "rawCount": 26,
-      "queued": 3,
+      "queued": 2,
       "kept": 1
     },
     "apac": {
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "bfab006fb792": 1797588288826,
     "3e50ff3671a4": 1797586684740,
     "1d25670565ca": 1797586684740,
     "dbfebdd3c318": 1797586684740,
@@ -633,17 +634,17 @@
   "events": [
     {
       "id": "PYX-5D4D7FB2",
-      "date": "2026-12-18T08:28:50.331Z",
+      "date": "2026-12-18T09:07:26.000Z",
       "firstSeen": "2026-12-18T08:28:50.331Z",
-      "lastSeen": "2026-12-18T08:28:50.331Z",
+      "lastSeen": "2026-12-18T09:07:26.000Z",
       "sightingDate": "2026-12-17",
       "lat": 35.8714,
       "lng": 128.6014,
       "region": "APAC",
       "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "BLUESKY PUBLIC",
+      "state": 2,
+      "sources": 2,
+      "channels": "BLUESKY PUBLIC, GOOGLE NEWS ZH/CN",
       "location": "Daegu, South Korea",
       "sector": "americas",
       "title": {
@@ -671,6 +672,11 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "A 17-second video captioned “UFO in real time” was posted on the Korean online community DogDrip.Net on Thu...",
           "url": "https://bsky.app/profile/did:plc:kimvbh2xwiov42efu6idyfs2/post/3n4wla5o6wh2n"
+        },
+        {
+          "source": "Google News ZH/CN",
+          "title": "[视频] 震撼大邱天空的“17秒不明飞行物（UFO）”视频……究竟是什么来头",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11Qmg1em1zVmRDckpQdk5DZGFkQUpBd2ZoVUN2MU54VnltTnNwb2pYeDJxb0VvaFdGbDVXUHBpb3lQV0dCUDRPM0VBempYY1lpQVZz?oc=5"
         }
       ],
       "checks": {
