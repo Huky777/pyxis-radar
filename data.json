@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:58:23.145Z",
+  "updatedAt": "2026-12-18T13:17:09.794Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 141
+      "count": 138
     },
     "reddit": {
       "ok": true,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-18T11:57:56.860Z",
-      "rawCount": 26,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-18T13:17:09.778Z",
+      "rawCount": 23,
+      "queued": 2,
+      "kept": 1
     },
     "apac": {
       "updatedAt": "2026-12-18T12:09:36.349Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "8c5b96ef8afc": 1797599826573,
     "8bf5f3231dd9": 1797597444498,
     "7ec55340658d": 1797597444498,
     "fff981c992cc": 1797597444498,
@@ -2937,8 +2938,8 @@
       "lng": 56.25,
       "region": "APAC",
       "domain": "air",
-      "state": 1,
-      "sources": 1,
+      "state": 2,
+      "sources": 2,
       "channels": "GOOGLE NEWS ZH/CN",
       "location": "Strait of Hormuz, Iran/Oman",
       "sector": "eurasia",
@@ -2967,6 +2968,11 @@
           "source": "Google News ZH/CN",
           "title": "一油轮在霍尔木兹海峡遭不明飞行物击中",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UQWtTSVQyRWVsXzR5UzY5eDlnRS1UTmx5emNaTHRycXZLUVJzalBPVC1SM241ZVJqRzdkY2hRX1NMRVZxdldGeHgwM2k3eExKR1NEeDF4emljcXYzSlU2ZmR4ZVdhVUEydDlndVN2SjMzQQ?oc=5"
+        },
+        {
+          "source": "Google News ZH/CN",
+          "title": "一油轮在霍尔木兹海峡遭不明飞行物击中",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSXVyaVZuM045UUVzV0xySlpKaV9JNng3QWVaUTVDZk5tT3JFaTVVUkZad3dIeHNzMzd2bmIwMjFEM1h6MjdGc1Z2dk5IZWxRaUpBSzQ5SXVXZGZhVFdpZlc1X29ISkptYVlSbERRcktLZndhS05sUGY0Q1lOQU8tWktTREk2OUFnSmtWTmVveDloZ2M?oc=5"
         }
       ],
       "checks": {
