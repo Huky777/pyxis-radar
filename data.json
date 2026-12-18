@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-18T01:45:45.773Z",
+  "updatedAt": "2026-12-18T01:57:55.016Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 140
+      "count": 141
     },
     "reddit": {
       "ok": true,
@@ -34,10 +34,10 @@
       "kept": 2
     },
     "europe": {
-      "updatedAt": "2026-12-18T01:00:53.757Z",
-      "rawCount": 37,
+      "updatedAt": "2026-12-18T01:57:55.009Z",
+      "rawCount": 38,
       "queued": 2,
-      "kept": 1
+      "kept": 2
     },
     "eurasia": {
       "updatedAt": "2026-12-18T01:25:34.298Z",
@@ -4010,6 +4010,57 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-C684D933",
+      "date": "2026-12-11T06:20:00.000Z",
+      "firstSeen": "2026-12-11T06:20:00.000Z",
+      "lastSeen": "2026-12-11T06:20:00.000Z",
+      "sightingDate": "2026-12-11",
+      "lat": 52.2297,
+      "lng": 21.0122,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS PL",
+      "location": "Warsaw, Poland",
+      "sector": "europe",
+      "title": {
+        "en": "Light pillars observed in the night sky over Warsaw",
+        "it": "Colonne di luce osservate nel cielo notturno sopra Varsavia",
+        "es": "Pilares de luz observados en el cielo nocturno sobre Varsovia",
+        "pt": "Pilares de luz observados no céu noturno sobre Varsóvia",
+        "fr": "Piliers de lumière observés dans le ciel nocturne au-dessus de Varsovie",
+        "ru": "Световые столбы наблюдались в ночном небе над Варшавой",
+        "zh": "华沙夜空中观察到的光柱现象",
+        "ar": "أعمدة ضوئية شوهدت في سماء الليل فوق وارسو"
+      },
+      "summary": {
+        "en": "Residents in Warsaw captured images of light pillars, an atmospheric optical phenomenon, on December 11.",
+        "it": "I residenti di Varsavia hanno catturato immagini di colonne di luce, un fenomeno ottico atmosferico, l'11 dicembre.",
+        "es": "Los residentes de Varsovia capturaron imágenes de pilares de luz, un fenómeno óptico atmosférico, el 11 de diciembre.",
+        "pt": "Residentes em Varsóvia capturaram imagens de pilares de luz, um fenômeno óptico atmosférico, em 11 de dezembro.",
+        "fr": "Les résidents de Varsovie ont capturé des images de piliers de lumière, un phénomène optique atmosphérique, le 11 décembre.",
+        "ru": "Жители Варшавы запечатлели световые столбы, атмосферное оптическое явление, 11 декабря.",
+        "zh": "12月11日，华沙居民拍摄到了光柱现象，这是一种大气光学现象。",
+        "ar": "التقط سكان وارسو صوراً لأعمدة ضوئية، وهي ظاهرة بصرية جوية، في 11 ديسمبر."
+      },
+      "links": [
+        {
+          "source": "Google News PL",
+          "title": "Tajemnicze kolumny światła na niebie. Uchwycili spektakularne zjawisko",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOby1SWlVBZ21rVEZUN0Ffa0E0R2xDa3FZMFh6T2hYYklCZFN0Z2dPQ1pta3FfOENUSW5ORVNINXVUakloVm5jZXd4aUhXVVVITXhaMDdUTDF1SGFELVNkSGh2d0t1a2JZYzU2bXB0ZGF2eUJxckU0TFE1aDFBZWlpX3BaSzdPR1hPMVh6QXUzSW43aE1jRlB1NWh3YlJkS3V1SWFXcGhwN0xjdEFPb2JGRUF2aHAwUHd0eXc?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: Light pillars (atmospheric phenomenon)"
       },
       "notes": [],
       "aiVerified": true
