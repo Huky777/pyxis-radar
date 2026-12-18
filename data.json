@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T00:36:56.612Z",
+  "updatedAt": "2026-12-18T01:00:53.770Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -23,7 +23,7 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 35
+      "count": 36
     }
   },
   "sectors": {
@@ -34,10 +34,10 @@
       "kept": 4
     },
     "europe": {
-      "updatedAt": "2026-12-17T23:38:53.007Z",
-      "rawCount": 36,
+      "updatedAt": "2026-12-18T01:00:53.757Z",
+      "rawCount": 37,
       "queued": 2,
-      "kept": 0
+      "kept": 1
     },
     "eurasia": {
       "updatedAt": "2026-12-17T23:49:20.946Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "9465e64e8691": 1797555650586,
     "1051ddb1292c": 1797554210624,
     "3510d8473e4e": 1797554210624,
     "7ec2ae88ca5c": 1797554210624,
@@ -568,9 +569,9 @@
   "events": [
     {
       "id": "PYX-B9A6C694",
-      "date": "2026-12-18T00:13:56.000Z",
+      "date": "2026-12-18T00:14:28.000Z",
       "firstSeen": "2026-12-18T00:13:56.000Z",
-      "lastSeen": "2026-12-18T00:13:56.000Z",
+      "lastSeen": "2026-12-18T00:14:28.000Z",
       "sightingDate": "2026-12-18",
       "lat": 40.2338,
       "lng": -111.6585,
@@ -578,7 +579,7 @@
       "domain": "air",
       "state": 1,
       "sources": 1,
-      "channels": "GOOGLE NEWS CA",
+      "channels": "GOOGLE NEWS CA, GOOGLE NEWS UK",
       "location": "Provo, Utah, USA",
       "sector": "americas",
       "title": {
