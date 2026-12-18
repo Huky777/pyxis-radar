@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-18T05:33:23.869Z",
+  "updatedAt": "2026-12-18T05:48:02.577Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": true,
+      "ok": false,
       "count": 0
     },
     "gnews": {
@@ -34,10 +34,10 @@
       "kept": 3
     },
     "europe": {
-      "updatedAt": "2026-12-18T04:53:17.263Z",
+      "updatedAt": "2026-12-18T05:48:02.567Z",
       "rawCount": 38,
-      "queued": 1,
-      "kept": 1
+      "queued": 2,
+      "kept": 2
     },
     "eurasia": {
       "updatedAt": "2026-12-18T05:05:25.942Z",
@@ -612,7 +612,7 @@
       "domain": "air",
       "state": 1,
       "sources": 1,
-      "channels": "GOOGLE NEWS MX",
+      "channels": "GOOGLE NEWS MX, GOOGLE NEWS ES",
       "location": "Rome, Italy",
       "sector": "americas",
       "title": {
