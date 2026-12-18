@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:25:34.311Z",
+  "updatedAt": "2026-12-18T01:34:22.364Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 133
+      "count": 143
     },
     "reddit": {
       "ok": true,
@@ -46,10 +46,10 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-17T23:57:51.814Z",
-      "rawCount": 34,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-18T01:34:22.352Z",
+      "rawCount": 44,
+      "queued": 2,
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-18T00:13:05.202Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "e672bb13bb71": 1797557657682,
     "9465e64e8691": 1797555650586,
     "1051ddb1292c": 1797554210624,
     "3510d8473e4e": 1797554210624,
@@ -579,7 +580,7 @@
       "domain": "air",
       "state": 1,
       "sources": 1,
-      "channels": "GOOGLE NEWS CA, GOOGLE NEWS UK",
+      "channels": "GOOGLE NEWS CA, GOOGLE NEWS UK, GOOGLE NEWS NZ",
       "location": "Provo, Utah, USA",
       "sector": "americas",
       "title": {
