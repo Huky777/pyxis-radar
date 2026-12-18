@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:26:07.893Z",
+  "updatedAt": "2026-12-18T05:33:23.869Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 25
+      "count": 23
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-18T04:38:55.364Z",
-      "rawCount": 130,
-      "queued": 9,
-      "kept": 2
+      "updatedAt": "2026-12-18T05:33:23.850Z",
+      "rawCount": 128,
+      "queued": 4,
+      "kept": 3
     },
     "europe": {
       "updatedAt": "2026-12-18T04:53:17.263Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "c2787272e1bc": 1797571999119,
     "7f68cc0dbe23": 1797570972465,
     "817ee95b1eaa": 1797568732141,
     "b797c2d36cba": 1797568732141,
@@ -599,6 +600,57 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-5A4FCE8B",
+      "date": "2026-12-18T04:24:34.000Z",
+      "firstSeen": "2026-12-18T04:24:34.000Z",
+      "lastSeen": "2026-12-18T04:24:34.000Z",
+      "sightingDate": "2026-12-18",
+      "lat": 41.9028,
+      "lng": 12.4964,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS MX",
+      "location": "Rome, Italy",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified object reported by pilot near Rome",
+        "it": "Oggetto non identificato segnalato da un pilota vicino a Roma",
+        "es": "Objeto no identificado reportado por un piloto cerca de Roma",
+        "pt": "Objeto não identificado relatado por piloto perto de Roma",
+        "fr": "Objet non identifié signalé par un pilote près de Rome",
+        "ru": "Неопознанный объект замечен пилотом недалеко от Рима",
+        "zh": "飞行员在罗马附近报告不明飞行物",
+        "ar": "جسم مجهول الهوية أبلغ عنه طيار بالقرب من روما"
+      },
+      "summary": {
+        "en": "A pilot reported an unidentified object shortly after takeoff from Rome, forcing a return to the airport.",
+        "it": "Un pilota ha segnalato un oggetto non identificato poco dopo il decollo da Roma, costringendo al rientro in aeroporto.",
+        "es": "Un piloto reportó un objeto no identificado poco después de despegar de Roma, lo que obligó a regresar al aeropuerto.",
+        "pt": "Um piloto relatou um objeto não identificado logo após a decolagem de Roma, forçando o retorno ao aeroporto.",
+        "fr": "Un pilote a signalé un objet non identifié peu après son décollage de Rome, forçant un retour à l'aéroport.",
+        "ru": "Пилот сообщил о неопознанном объекте вскоре после вылета из Рима, что вынудило самолет вернуться в аэропорт.",
+        "zh": "一名飞行员在从罗马起飞后不久报告了一个不明物体，迫使飞机返回机场。",
+        "ar": "أبلغ طيار عن جسم مجهول الهوية بعد وقت قصير من إقلاعه من روما، مما أجبره على العودة إلى المطار."
+      },
+      "links": [
+        {
+          "source": "Google News MX",
+          "title": "Incidente insólito en un vuelo de Roma a Israel: el piloto encontró objeto no identificado y regresó al aeropuerto -",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQakh6QTFwNEh0Zy1mWG0zZ1g2c3dtMDhac3BaNmZPQjFYMl9maWZRZW5PcEV1Z3A3cS1vbTJxemRwX2tPQ2s4ZU5BUHd6czBwQUdFWEVoTEZ0blJwY0FKLTR4TU5LWkI4QW5wZ2tlVllqMFFGc28tcEdBLVpEb3lTUmtGMVo0c1ZEX0FLbFN6TDFOQlJPSDRrdjljMElkUzF6MTZhbVFFX1IxTkx1c1FzZHRGUXNUYVJuVWtYc0ZQMUtYNU1QWHV4c3V4OUlteGw3cnZLMjVFMnpvT2xZU0NQY24xZ0M2Zw?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-8D58291A",
       "date": "2026-12-18T02:13:47.972Z",
