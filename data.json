@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T01:57:55.016Z",
+  "updatedAt": "2026-12-18T02:16:55.357Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -46,7 +46,7 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-18T01:34:22.352Z",
+      "updatedAt": "2026-12-18T02:16:55.343Z",
       "rawCount": 44,
       "queued": 2,
       "kept": 1
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "36cde11f6a61": 1797560212172,
     "1d78c17300ef": 1797558342680,
     "5d745f0f7e3c": 1797558342680,
     "e775e8b4ad5e": 1797558342680,
