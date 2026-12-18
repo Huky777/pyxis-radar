@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:16:19.680Z",
+  "updatedAt": "2026-12-18T18:32:42.160Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,19 +7,19 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 15
+      "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 159
+      "count": 160
     },
     "reddit": {
       "ok": true,
-      "count": 53
+      "count": 64
     },
     "bluesky": {
       "ok": true,
-      "count": 26
+      "count": 29
     },
     "mastodon": {
       "ok": true,
@@ -28,7 +28,7 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-18T17:27:27.565Z",
+      "updatedAt": "2026-12-18T18:32:42.145Z",
       "rawCount": 142,
       "queued": 10,
       "kept": 2
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "dc44ac622c59": 1797618758353,
+    "052197854c25": 1797618758353,
+    "2dd7c4eb3534": 1797618758353,
+    "f40a1cd240f4": 1797618758353,
+    "544606332eb8": 1797618758353,
+    "2f630273a3ed": 1797618758353,
+    "3723119ea0e7": 1797618758353,
+    "6bce2246e786": 1797618758353,
     "5db554c6ffc1": 1797617776448,
     "ac4331bd329f": 1797616288130,
     "4faecc3b78a8": 1797614843223,
@@ -1878,16 +1886,16 @@
     },
     {
       "id": "PYX-B36F5F22",
-      "date": "2026-12-17T06:25:37.192Z",
+      "date": "2026-12-17T09:02:16.000Z",
       "firstSeen": "2026-12-15T23:14:38.635Z",
-      "lastSeen": "2026-12-17T06:25:37.192Z",
+      "lastSeen": "2026-12-17T09:02:16.000Z",
       "lat": 33.9416,
       "lng": -118.4085,
       "region": "NA",
       "domain": "air",
       "state": 0,
-      "sources": 3,
-      "channels": "BLUESKY PUBLIC, REDDIT r/Skydentify",
+      "sources": 4,
+      "channels": "BLUESKY PUBLIC, REDDIT r/Skydentify, GOOGLE NEWS US",
       "location": "Los Angeles, USA",
       "title": {
         "en": "Jellyfish-shaped object reported over LAX",
@@ -1924,6 +1932,11 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "Did I see a UFO tonight in Torrance??",
           "url": "https://bsky.app/profile/did:plc:6mgk47w7n6ui63cibdccupj4/post/3n4ttuuq53c2z"
+        },
+        {
+          "source": "Google News US",
+          "title": "ummm... UFO sighting in LA?? 🤔🧐🤔🧐 #ufosky",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbUtnNUVReC1NUlMySVZDM1pWSEU2aUJuQmZDb1dFVjltVmc3NXhtZDdIUzZjRnZPcW9nUFg4bE10X1ZiRFNMcTJDVkI4cVVZZ0lYUTczSUtnYkhnWVU0dXdpSy1HOWpBQ0dXVElKRUdlSVBWazR2UEhsTFlFZTFOSl93a0JfRVFTMkVfZmQ1QkJjcEQyLUE?oc=5"
         }
       ],
       "checks": {
