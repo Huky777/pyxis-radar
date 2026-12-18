@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:37:10.159Z",
+  "updatedAt": "2026-12-18T19:49:57.952Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -34,9 +34,9 @@
       "kept": 2
     },
     "europe": {
-      "updatedAt": "2026-12-18T18:53:07.684Z",
+      "updatedAt": "2026-12-18T19:49:57.932Z",
       "rawCount": 43,
-      "queued": 0,
+      "queued": 1,
       "kept": 0
     },
     "eurasia": {
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "fedcbd0d0b4e": 1797623393929,
     "35c99fc57658": 1797622625278,
     "f4113b1d0522": 1797622625278,
     "e917c751f41f": 1797622625278,
