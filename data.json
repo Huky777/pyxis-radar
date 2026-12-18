@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:15:58.135Z",
+  "updatedAt": "2026-12-18T15:25:30.879Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 140
+      "count": 141
     },
     "reddit": {
       "ok": true,
@@ -52,13 +52,14 @@
       "kept": 0
     },
     "africa_mena": {
-      "updatedAt": "2026-12-18T14:30:50.485Z",
-      "rawCount": 28,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-18T15:25:30.866Z",
+      "rawCount": 29,
+      "queued": 3,
+      "kept": 2
     }
   },
   "rejectedCache": {
+    "cb98212ce78f": 1797607525000,
     "edc20a6dd2c2": 1797606081013,
     "60c666a85f61": 1797606081013,
     "41101cd8beb7": 1797605547215,
@@ -745,7 +746,7 @@
       "region": "NA",
       "domain": "air",
       "state": 2,
-      "sources": 6,
+      "sources": 7,
       "channels": "GOOGLE NEWS CL, GOOGLE NEWS NZ, GOOGLE NEWS BR, BLUESKY PUBLIC",
       "location": "Chicago, Illinois, USA",
       "sector": "americas",
@@ -799,6 +800,11 @@
           "source": "Google News PH",
           "title": "Southwest pilots spot mysterious object near Chicago airport. What could it have been?",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMnBDNXBMT3NIMWpYRWprX0xJTTRieFRvT2JIMUhQakpqbUU5UXN6ZU50ai1ua0ZQSFlqeVFiUnNNN1JGejduY0xYMUJ2a2g0RUF4U3RkTzNaakZkeFBTbDgzNUhPeDd5X2hmblJEaWRkMC1XbFhmWmpOYWwwR3IwQ1A2aUNObEl2NFRSNG00RW1hd1ZCclE4UmtEOWtrbzQ1RUlQQ0VYQW5TR0FTTDF0TFFEdkYzb1h0ejhBcjFEWGRQalhPazU00gHbAUFVX3lxTE1uYzdoUTUtWnZBVVdWSnlZN0FOR3E5Y3FIR1hqSk5WTjBGcjJVbzZ5WTdHSG1ERWR3S212aXA0V3FMd0FjY3JlZXZFaldfdTFzTC1jVHByRjcwTUtLWDhtS1VNS1pEcEozcVB0MXFkdW9IME9fUUcwN25DQnpNNE1Sa21obkw0eFZxLV9kdE1JM1MtT3ZEbVBKRmxmOFhLZWg3cGhwcjRheVFINmJ4NTZTMFV2eGp1NlljOUdNbFlHNmNDNXREVm5mWHhNeUZUUGVFNWp2c24zQ0VfYw?oc=5"
+        },
+        {
+          "source": "Google News GH",
+          "title": "Southwest pilots spot \"rather large object\" in landing lights while approaching Chicago Midway Airport",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXZXM0lJRlpOd3JhNFQwWTJsQ05idGNIZC1zdC11Y2NQSFVhNE91VWc0bnlHR3BSSEZPOUU2MlpLRUE0OTJQN0dIOTVKeDdvdGhfTjZpcWxaczA3bGQwdkhmNVE1QUVtVUJ4dEwzNjNOV1hCc1ZFXzdxZ191d29VNTdDdDBHblZOQTIxRkY4SmkxRjRjNy1jejNiZVdrYVBHR2FEZw?oc=5"
         }
       ],
       "checks": {
@@ -872,8 +878,8 @@
       "region": "APAC",
       "domain": "air",
       "state": 2,
-      "sources": 3,
-      "channels": "BLUESKY PUBLIC, GOOGLE NEWS ZH/CN, GOOGLE NEWS JP",
+      "sources": 4,
+      "channels": "BLUESKY PUBLIC, GOOGLE NEWS ZH/CN, GOOGLE NEWS JP, GOOGLE NEWS KE",
       "location": "Daegu, South Korea",
       "sector": "americas",
       "title": {
@@ -911,6 +917,11 @@
           "source": "Google News JP",
           "title": "【映像】大邱の空を揺るがした「17秒間のUFO」映像…いったい正体は何なのか",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfRTVza003MmptVlNadlFTSzhlNDVHOFJxNDhSTVRqUHp6OS1JYjRlVGYwQ1ZVNkdtUDR3UG85M2psQk1DdGoyY3lXdUFPcWhDYXFN?oc=5"
+        },
+        {
+          "source": "Google News KE",
+          "title": "A UFO over Daegu? Video of mystery aircraft sparks speculation.",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTThmNVYtdEJLdm1NaVVPbDZyRWZ4cURTZlJpNWstejdPak1kMHhqTG5SRVJXM3ZoS1c0ZzF0emJ0eEgtZkR1Z1ZNU29aaC1vLU9Fa2czeW02Sms4VHVpMTZNMUU3OEJVLUhHcHFjb1BRNThUQmRIaUstMDNIT05EZU5KbG9tT1JHVHB1WEFKU2pjcHFraEsybHA0Q19ab3gzVUtDRTZydEdkX040a182Sg?oc=5"
         }
       ],
       "checks": {
