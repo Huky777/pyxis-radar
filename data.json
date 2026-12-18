@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:28:45.005Z",
+  "updatedAt": "2026-12-18T11:45:38.101Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 140
+      "count": 137
     },
     "reddit": {
       "ok": true,
@@ -34,10 +34,10 @@
       "kept": 2
     },
     "europe": {
-      "updatedAt": "2026-12-18T10:49:19.062Z",
-      "rawCount": 39,
+      "updatedAt": "2026-12-18T11:45:38.088Z",
+      "rawCount": 36,
       "queued": 1,
-      "kept": 0
+      "kept": 1
     },
     "eurasia": {
       "updatedAt": "2026-12-18T11:00:11.520Z",
@@ -3769,8 +3769,8 @@
       "region": "EU",
       "domain": "air",
       "state": 0,
-      "sources": 2,
-      "channels": "Google News IT",
+      "sources": 3,
+      "channels": "Google News IT, GOOGLE NEWS PL",
       "location": "Lisbon, Portugal",
       "title": {
         "it": "Scia luminosa attraversa i cieli portoghesi",
@@ -3802,6 +3802,11 @@
           "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxONUhOSGkxZnhGNG0wRnJRbDlYQWZWVlNPVm9wZnFqMkN1VGJOZXB2M1R6NEdoZGQwWTBBWlRiZjNnbERhX1lSaWR5X3JEcWtFejBucmFQX3B2TXRsTnVvdjBhTkJVQ0drVGYxWDZkd2gwRThsVjZxYTlOQzRJa1hUZjdScWtGR0I4NjRBSjNxLUg0UTFVc0xINUVLSEF1S3picUFIZ3N4eFZxeDRNblRNNFZoLVNnSGxmTDFaa29OT2NJUFpLcDJaTXVLWFEyY2ZXTjlIdnMzMGd6S3o3c3hyYWdCMFZYblYtRjFkOWU3Y2dmem1VZjV2Y1IwZkFXSUlzOWVKVlgweFM2bjhJU2M4emFxbjN0QnNVbW1xSFBWTFhoNnNYbkRob1pwNW01UmpUM1BKclJEZk9UZ2YzRm5rVloxYw?oc=5",
           "title": "Sono Ufo? | una misteriosa scia di fuoco attraversa il cielo del Portogallo con ",
           "source": "Google News IT"
+        },
+        {
+          "source": "Google News PL",
+          "title": "Coś rozpadało się na niebie nad Portugalią",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb0NBRUcxNlZST2J3eFp3bFgtMnFoNWhvZVdjNkxaZDgzdmRrOEJNZUVVU2pwX0xBSUpNS2dlWmRxMmtMSG1ad2M4ekY1Z2dkUTh6RWhmZ3VMWEZpNUlNMU91elhpQ1Ixal9VOXBFRVA3Vmc2V0xzSDVxUHVPZmRNbFpCdWQ?oc=5"
         }
       ],
       "checks": {
