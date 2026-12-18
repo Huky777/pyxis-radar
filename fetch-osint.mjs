@@ -23,9 +23,9 @@ const MAX_ALL_SECTORS_MS = 7 * 60 * 1000;
 const MAX_SIGHTING_AGE_DAYS = 14;
 
 const RETENTION_DAYS = {
-  0: 30,  // Eventi Spiegati (giada): 30 giorni
-  1: 60,  // Segnali Isolati (arancioni): 60 giorni
-  2: 365  // Eventi Aperti (rossi): 12 mesi
+  0: 15,  // Eventi Spiegati (giada): 15 giorni
+  1: 30,  // Segnali Isolati (arancioni): 30 giorni
+  2: 60   // Eventi Aperti (rossi): 60 giorni
 };
 
 const CLUSTER_RADIUS_KM = 85;
@@ -1962,7 +1962,7 @@ function mergeAndClusterEvents(existingEvents, newEvents, requireAiVerified = fa
     if (isHistoricalOrNoiseEvent(ev)) return false;
     const dt = new Date(ev.lastSeen || ev.date || 0);
     const ageDays = (nowMs - dt.getTime()) / MS_PER_DAY;
-    const maxDays = RETENTION_DAYS[ev.state] ?? 60;
+    const maxDays = RETENTION_DAYS[ev.state] ?? 30;
     return Number.isFinite(ageDays) && ageDays <= maxDays && Number.isFinite(ev.lat) && Number.isFinite(ev.lng) && hasConsistentCountryCoords(ev.location, ev.lat, ev.lng);
   });
 
