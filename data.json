@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T16:56:17.625Z",
+  "updatedAt": "2026-12-18T17:08:24.385Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 156
+      "count": 159
     },
     "reddit": {
       "ok": true,
@@ -46,10 +46,10 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-18T16:10:22.616Z",
-      "rawCount": 48,
-      "queued": 1,
-      "kept": 0
+      "updatedAt": "2026-12-18T17:08:24.371Z",
+      "rawCount": 51,
+      "queued": 7,
+      "kept": 3
     },
     "africa_mena": {
       "updatedAt": "2026-12-18T16:21:34.704Z",
@@ -59,6 +59,10 @@
     }
   },
   "rejectedCache": {
+    "1b99a175a9ed": 1797613697525,
+    "4b4c3edf6f89": 1797613697525,
+    "f40af232120f": 1797613697525,
+    "b893312a969e": 1797613697525,
     "f4e88fe21a81": 1797612975178,
     "5c728d592fe6": 1797612218527,
     "6bfa81d023cf": 1797612218527,
@@ -708,6 +712,57 @@
   },
   "events": [
     {
+      "id": "PYX-FDF457B2",
+      "date": "2026-12-18T16:45:51.000Z",
+      "firstSeen": "2026-12-18T16:45:51.000Z",
+      "lastSeen": "2026-12-18T16:45:51.000Z",
+      "sightingDate": "2026-12-18",
+      "lat": 36.1158,
+      "lng": 32.9647,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS PH",
+      "location": "Bozyazi, Turkey",
+      "sector": "apac",
+      "title": {
+        "en": "Mystery of aerial object in Bozyazi resolved",
+        "it": "Risolto il mistero dell'oggetto aereo a Bozyazi",
+        "es": "Resuelto el misterio del objeto aéreo en Bozyazi",
+        "pt": "Resolvido o mistério do objeto aéreo em Bozyazi",
+        "fr": "Le mystère de l'objet aérien à Bozyazi est résolu",
+        "ru": "Загадка воздушного объекта в Бозязы решена",
+        "zh": "博兹亚兹空中物体之谜已解开",
+        "ar": "تم حل لغز الجسم الجوي في بوزيازي"
+      },
+      "summary": {
+        "en": "Authorities have identified the object previously seen in the skies over Bozyazi. The event has been confirmed as a conventional occurrence.",
+        "it": "Le autorità hanno identificato l'oggetto precedentemente visto nei cieli sopra Bozyazi. L'evento è stato confermato come un evento convenzionale.",
+        "es": "Las autoridades han identificado el objeto visto anteriormente en los cielos sobre Bozyazi. El evento ha sido confirmado como un suceso convencional.",
+        "pt": "As autoridades identificaram o objeto visto anteriormente nos céus sobre Bozyazi. O evento foi confirmado como uma ocorrência convencional.",
+        "fr": "Les autorités ont identifié l'objet précédemment vu dans le ciel au-dessus de Bozyazi. L'événement a été confirmé comme étant un phénomène conventionnel.",
+        "ru": "Власти идентифицировали объект, ранее замеченный в небе над Бозязы. Событие подтверждено как обычное явление.",
+        "zh": "当局已经确定了之前在博兹亚兹上空看到的物体。该事件已被确认为常规现象。",
+        "ar": "حددت السلطات الجسم الذي شوهد سابقاً في سماء بوزيازي. وتم تأكيد الحدث كظاهرة تقليدية."
+      },
+      "links": [
+        {
+          "source": "Google News PH",
+          "title": "The mystery of the mysterious object seen in the skies of Bozyazı has been solved.",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWl9YTU56NTRjRWI0ekE0TndCNWZMX0NFMUJkU3ZrUnFEZFNMSUlGT0VwYVZlZDNpMGplclhrWTVhcHAzTi1HOHQ5SXlVUUpHa1ZBa3piWTlNUE0zSVhlOEVtYTVPOGE4NGRlQmxBOWJheHZkVWx2U1JTUGhvN0wxY0RCLXZPQTQx?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: Unspecified conventional object"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-8D58291A",
       "date": "2026-12-18T15:50:01.000Z",
       "firstSeen": "2026-12-16T11:28:33.000Z",
@@ -980,16 +1035,16 @@
     },
     {
       "id": "PYX-5D4D7FB2",
-      "date": "2026-12-18T09:07:26.000Z",
+      "date": "2026-12-18T10:48:49.000Z",
       "firstSeen": "2026-12-18T08:28:50.331Z",
-      "lastSeen": "2026-12-18T09:07:26.000Z",
+      "lastSeen": "2026-12-18T10:48:49.000Z",
       "sightingDate": "2026-12-17",
       "lat": 35.8714,
       "lng": 128.6014,
       "region": "APAC",
       "domain": "air",
       "state": 2,
-      "sources": 4,
+      "sources": 5,
       "channels": "BLUESKY PUBLIC, GOOGLE NEWS ZH/CN, GOOGLE NEWS JP, GOOGLE NEWS KE",
       "location": "Daegu, South Korea",
       "sector": "americas",
@@ -1033,6 +1088,11 @@
           "source": "Google News KE",
           "title": "A UFO over Daegu? Video of mystery aircraft sparks speculation.",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTThmNVYtdEJLdm1NaVVPbDZyRWZ4cURTZlJpNWstejdPak1kMHhqTG5SRVJXM3ZoS1c0ZzF0emJ0eEgtZkR1Z1ZNU29aaC1vLU9Fa2czeW02Sms4VHVpMTZNMUU3OEJVLUhHcHFjb1BRNThUQmRIaUstMDNIT05EZU5KbG9tT1JHVHB1WEFKU2pjcHFraEsybHA0Q19ab3gzVUtDRTZydEdkX040a182Sg?oc=5"
+        },
+        {
+          "source": "Google News KR",
+          "title": "대구 하늘에 뜬 정체불명 비행체…북한이 두려워하는 전략폭격기?",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16VnFtVGtlUEUxLWVfNmM1Ry1ndk9qQ3BVRmw2UXptbXRHRjlYci1Mbm80QWwtTTBpSmRjeVJTNzloNFpkUmtFa1hPWHJOVV9CQW1XYkoxWjFGRXljd0VhU3Vn?oc=5"
         }
       ],
       "checks": {
@@ -1462,6 +1522,70 @@
           "source": "Bluesky (UFO or UAP)",
           "title": "Pilots spot pill-shaped UFO hovering near their plane over Ohio",
           "url": "https://bsky.app/profile/did:plc:iwxitdswfiexxc4od5bfhjt3/post/3n4vicyn5jg2q"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-7P06-XQS",
+      "date": "2026-12-17T18:39:41.000Z",
+      "firstSeen": "2026-12-13T03:03:46.000Z",
+      "lastSeen": "2026-12-17T18:39:41.000Z",
+      "lat": 33.5902,
+      "lng": 130.4017,
+      "region": "APAC",
+      "domain": "air",
+      "state": 2,
+      "sources": 4,
+      "channels": "GOOGLE NEWS JP",
+      "location": "Fukuoka, Japan",
+      "title": {
+        "en": "Numerous Mysterious Lights Reported in Night Sky Over Fukuoka",
+        "it": "Numerose luci misteriose avvistate nel cielo notturno di Fukuoka",
+        "es": "Reportan múltiples luces misteriosas en el cielo nocturno de Fukuoka",
+        "pt": "Múltiplas luzes misteriosas relatadas no céu noturno de Fukuoka",
+        "fr": "De nombreuses lumières mystérieuses observées dans le ciel nocturne de Fukuoka",
+        "ru": "Многочисленные таинственные огни замечены в ночном небе над Фукуокой",
+        "zh": "福冈夜空出现无数神秘光点引发关注",
+        "ar": "رصد أضواء غريبة متعددة في سماء مدينة فوكوكا ليلاً"
+      },
+      "summary": {
+        "en": "A local report details sightings of numerous mysterious lights floating in the night sky above Fukuoka City, Japan.",
+        "it": "Un rapporto locale descrive l'avvistamento di numerose luci misteriose fluttuanti nel cielo notturno sopra la città di Fukuoka, in Giappone.",
+        "es": "Un informe local detalla el avistamiento de múltiples luces misteriosas flotando en el cielo nocturno sobre la ciudad de Fukuoka, Japón.",
+        "pt": "Um relato local detalha avistamentos de inúmeras luzes misteriosas flutuando no céu noturno sobre a cidade de Fukuoka, no Japão.",
+        "fr": "Un article local rapporte l'observation de nombreuses lumières mystérieuses flottant dans le ciel nocturne au-dessus de la ville de Fukuoka, au Japon.",
+        "ru": "Местное издание сообщает о наблюдениях многочисленных таинственных огней, парящих в ночном небе над японским городом Фукуока.",
+        "zh": "日本福冈市夜空中被目击到有无数神秘光点悬浮和飞行，引发关注。",
+        "ar": "يتناول تقرير محلي تفاصيل مشاهدة أضواء غامضة عديدة تحلق في سماء مدينة فوكوكا باليابان خلال الليل."
+      },
+      "links": [
+        {
+          "source": "Google News JP",
+          "title": "画像10 / 14＞福岡の夜空に浮かぶ無数の光！未知との遭遇!!“UFOを呼べる男”に会いに行ってみた",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TekZwdW90SzJHbFEySGxWazZiTW1wRnFjUjdvU2JfNWh6cXpMcFQtdEtBTE9GaGVFekRhNTZfWUF6Z1lkTmhXV3MzcXluZUlMZC16dWdhZG91NnVMR2hscTNEUXhKM3NCZFhmYWplTGVlb096bWJqNUNxVEg?oc=5"
+        },
+        {
+          "source": "Google News JP",
+          "title": "＜画像5 / 14＞福岡の夜空に浮かぶ無数の光！未知との遭遇!!“UFOを呼べる男”に会いに行ってみた",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XTldQclBZRzRoV1J3VElHNXVscWkwMlNfSy1wTm9sUm9CRm9kLWRHRktMVXQ2azZCMGh1MnlGQ3VyR2hZeURCZXJvVDlHZTRuZ1VKb0lXTHV4UVJxVkhRU0RoWU1KdE81R3VrVlp5LXJJTThPa3VLREdUVQ?oc=5"
+        },
+        {
+          "source": "Google News JP",
+          "title": "玄海原発〝謎の光〟複数の監視カメラが撮影していた 〝ＵＦＯ議員〟浅川義治氏が明かす",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TanVINWJRTzVTU2Z6akozcGNnZ2RURlJtMDcxTVBEdnZKdUVNTUJtNGxMMmlzSFg5VU9sXzhyaUZmamNmaTZ2bTd2SXVRVFRoaWVhY19hdVRYc3RBUC1J?oc=5"
+        },
+        {
+          "source": "Google News JP",
+          "title": "写真：玄海原発〝謎の光〟複数の監視カメラが撮影していた 〝ＵＦＯ議員〟浅川義治氏が明かす",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4yTFVfOWNOMkZUd0ZHbzZQemc3Zl9zMUppUnI2VklTdjBwNVlWUzFVMUtNSmtsR3pycFd1TElFUVhiZlA4T3N6NWtYcEh3dk45S2hVY2pHLXFTUll0STVfaE9R?oc=5"
         }
       ],
       "checks": {
@@ -3593,65 +3717,6 @@
         "sat": "NONE",
         "weather": "CLEAR"
       },
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-7P06-XQS",
-      "date": "2026-12-13T17:51:05.000Z",
-      "firstSeen": "2026-12-13T03:03:46.000Z",
-      "lastSeen": "2026-12-13T17:51:05.000Z",
-      "lat": 33.5902,
-      "lng": 130.4017,
-      "region": "APAC",
-      "domain": "air",
-      "state": 2,
-      "sources": 3,
-      "channels": "GOOGLE NEWS JP",
-      "location": "Fukuoka, Japan",
-      "title": {
-        "en": "Numerous Mysterious Lights Reported in Night Sky Over Fukuoka",
-        "it": "Numerose luci misteriose avvistate nel cielo notturno di Fukuoka",
-        "es": "Reportan múltiples luces misteriosas en el cielo nocturno de Fukuoka",
-        "pt": "Múltiplas luzes misteriosas relatadas no céu noturno de Fukuoka",
-        "fr": "De nombreuses lumières mystérieuses observées dans le ciel nocturne de Fukuoka",
-        "ru": "Многочисленные таинственные огни замечены в ночном небе над Фукуокой",
-        "zh": "福冈夜空出现无数神秘光点引发关注",
-        "ar": "رصد أضواء غريبة متعددة في سماء مدينة فوكوكا ليلاً"
-      },
-      "summary": {
-        "en": "A local report details sightings of numerous mysterious lights floating in the night sky above Fukuoka City, Japan.",
-        "it": "Un rapporto locale descrive l'avvistamento di numerose luci misteriose fluttuanti nel cielo notturno sopra la città di Fukuoka, in Giappone.",
-        "es": "Un informe local detalla el avistamiento de múltiples luces misteriosas flotando en el cielo nocturno sobre la ciudad de Fukuoka, Japón.",
-        "pt": "Um relato local detalha avistamentos de inúmeras luzes misteriosas flutuando no céu noturno sobre a cidade de Fukuoka, no Japão.",
-        "fr": "Un article local rapporte l'observation de nombreuses lumières mystérieuses flottant dans le ciel nocturne au-dessus de la ville de Fukuoka, au Japon.",
-        "ru": "Местное издание сообщает о наблюдениях многочисленных таинственных огней, парящих в ночном небе над японским городом Фукуока.",
-        "zh": "日本福冈市夜空中被目击到有无数神秘光点悬浮和飞行，引发关注。",
-        "ar": "يتناول تقرير محلي تفاصيل مشاهدة أضواء غامضة عديدة تحلق في سماء مدينة فوكوكا باليابان خلال الليل."
-      },
-      "links": [
-        {
-          "source": "Google News JP",
-          "title": "画像10 / 14＞福岡の夜空に浮かぶ無数の光！未知との遭遇!!“UFOを呼べる男”に会いに行ってみた",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TekZwdW90SzJHbFEySGxWazZiTW1wRnFjUjdvU2JfNWh6cXpMcFQtdEtBTE9GaGVFekRhNTZfWUF6Z1lkTmhXV3MzcXluZUlMZC16dWdhZG91NnVMR2hscTNEUXhKM3NCZFhmYWplTGVlb096bWJqNUNxVEg?oc=5"
-        },
-        {
-          "source": "Google News JP",
-          "title": "＜画像5 / 14＞福岡の夜空に浮かぶ無数の光！未知との遭遇!!“UFOを呼べる男”に会いに行ってみた",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XTldQclBZRzRoV1J3VElHNXVscWkwMlNfSy1wTm9sUm9CRm9kLWRHRktMVXQ2azZCMGh1MnlGQ3VyR2hZeURCZXJvVDlHZTRuZ1VKb0lXTHV4UVJxVkhRU0RoWU1KdE81R3VrVlp5LXJJTThPa3VLREdUVQ?oc=5"
-        },
-        {
-          "source": "Google News JP",
-          "title": "玄海原発〝謎の光〟複数の監視カメラが撮影していた 〝ＵＦＯ議員〟浅川義治氏が明かす",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TanVINWJRTzVTU2Z6akozcGNnZ2RURlJtMDcxTVBEdnZKdUVNTUJtNGxMMmlzSFg5VU9sXzhyaUZmamNmaTZ2bTd2SXVRVFRoaWVhY19hdVRYc3RBUC1J?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
       "aiVerified": true
     },
     {
