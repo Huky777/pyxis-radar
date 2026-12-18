@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:34:22.528Z",
+  "updatedAt": "2026-12-18T08:41:38.155Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 27
+      "count": 28
     },
     "mastodon": {
       "ok": true,
-      "count": 37
+      "count": 38
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-18T07:52:51.644Z",
-      "rawCount": 149,
+      "updatedAt": "2026-12-18T08:41:38.143Z",
+      "rawCount": 151,
       "queued": 10,
-      "kept": 2
+      "kept": 4
     },
     "europe": {
       "updatedAt": "2026-12-18T08:09:14.660Z",
@@ -59,6 +59,12 @@
     }
   },
   "rejectedCache": {
+    "e40e8d66979f": 1797583291151,
+    "69d85c273e6d": 1797583291151,
+    "844f52292560": 1797583291151,
+    "623b09f17680": 1797583291151,
+    "28e39bd4d8c8": 1797583291151,
+    "c56106339096": 1797583291151,
     "da2f5d916a62": 1797580360753,
     "59ea5f15a893": 1797580360753,
     "a3b045e2f007": 1797580360753,
@@ -618,6 +624,75 @@
   },
   "events": [
     {
+      "id": "PYX-7P06-DOB",
+      "date": "2026-12-18T07:50:48.000Z",
+      "firstSeen": "2026-12-15T02:24:15.000Z",
+      "lastSeen": "2026-12-18T07:50:48.000Z",
+      "lat": 35.3218,
+      "lng": -80.6546,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 5,
+      "channels": "REDDIT r/Skydentify, REDDIT r/UFOs, BLUESKY PUBLIC",
+      "location": "Harrisburg, United States",
+      "title": {
+        "en": "Mysterious Self-Illuminated Cloud Light Reported in Harrisburg, NC",
+        "it": "Misteriosa luce nei nuvoli osservata a Harrisburg, Carolina del Nord",
+        "es": "Misteriosa luz en las nubes reportada en Harrisburg, Carolina del Norte",
+        "pt": "Luz misteriosa nas nuvens relatada em Harrisburg, Carolina do Norte",
+        "fr": "Lumière mystérieuse dans les nuages observée à Harrisburg, Caroline du Nord",
+        "ru": "Таинственный свет в облаках замечен в Гаррисберге, Северная Каролина",
+        "zh": "北卡罗来纳州哈里斯堡上空目击云层内部自发光异象",
+        "ar": "ضوء غريب يشع داخل السحاب في هاريسبرغ بولاية كارولاينا الشمالية"
+      },
+      "summary": {
+        "en": "A resident in Harrisburg, NC observed a silent, self-illuminating light in overcast clouds NNW of their location early in the morning.",
+        "it": "Un residente di Harrisburg, NC, ha osservato una luce silenziosa e autoiluminante nelle nuvole a NNW della sua posizione al mattino presto.",
+        "es": "Un residente de Harrisburg, NC, observó una luz silenciosa y autoiluminada en las nubes al NNO de su ubicación temprano en la mañana.",
+        "pt": "Um morador de Harrisburg, NC, observou uma luz silenciosa e autoiluminada nas nuvens ao NNW de sua localização de manhã cedo.",
+        "fr": "Un habitant de Harrisburg, NC, a observé une lumière silencieuse et auto-éclairante dans les nuages au NNO de sa position tôt le matin.",
+        "ru": "Житель Гаррисберга, Северная Каролина, рано утром наблюдал бесшумный самосветящийся свет в облаках к ссв-западу от своего местоположения.",
+        "zh": "美国北卡罗来纳州哈里斯堡的一名居民在清晨目击到西北偏北方向的阴沉云层中出现无声且自发光的异常光芒。",
+        "ar": "لاحظ أحد سكان مدينة هاريسبرغ بولاية كارولاينا الشمالية ضوءاً صامتاً ومضيئاً ذاتياً داخل السحاب في الصباح الباكر."
+      },
+      "links": [
+        {
+          "source": "Reddit r/Skydentify",
+          "title": "Weird Sighting In NC 11/24",
+          "url": "https://www.reddit.com/r/Skydentify/comments/1yl53pk/weird_sighting_in_nc_1124/"
+        },
+        {
+          "source": "Reddit r/UFOs",
+          "title": "Three erratic glowing lights dashed and chased each other over Statesville, NC — Dec 15, 2026, 9:17 PM",
+          "url": "https://www.reddit.com/r/UFOs/comments/1ym2qdh/three_erratic_glowing_lights_dashed_and_chased/"
+        },
+        {
+          "source": "Reddit r/UFOs",
+          "title": "Flashing white light hovered in odd patterns over Mooresville, NC — Dec 15, 2026, 7:30 PM",
+          "url": "https://www.reddit.com/r/UFOs/comments/1ylwak8/flashing_white_light_hovered_in_odd_patterns_over/"
+        },
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "Three erratic glowing lights dashed and chased each other over Statesville, NC — Dec 15, 20… 📍 Statesville...",
+          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n4t4peubx52y"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "White synchronized lights danced erratically at high speed over Charlotte, NC — Dec 17, 20… 📍 Charlotte, M...",
+          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n4wj46atku2g"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-5A4FCE8B",
       "date": "2026-12-18T04:24:34.000Z",
       "firstSeen": "2026-12-18T04:24:34.000Z",
@@ -657,6 +732,60 @@
           "source": "Google News MX",
           "title": "Incidente insólito en un vuelo de Roma a Israel: el piloto encontró objeto no identificado y regresó al aeropuerto -",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQakh6QTFwNEh0Zy1mWG0zZ1g2c3dtMDhac3BaNmZPQjFYMl9maWZRZW5PcEV1Z3A3cS1vbTJxemRwX2tPQ2s4ZU5BUHd6czBwQUdFWEVoTEZ0blJwY0FKLTR4TU5LWkI4QW5wZ2tlVllqMFFGc28tcEdBLVpEb3lTUmtGMVo0c1ZEX0FLbFN6TDFOQlJPSDRrdjljMElkUzF6MTZhbVFFX1IxTkx1c1FzZHRGUXNUYVJuVWtYc0ZQMUtYNU1QWHV4c3V4OUlteGw3cnZLMjVFMnpvT2xZU0NQY24xZ0M2Zw?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-04ACD21C",
+      "date": "2026-12-18T04:16:27.000Z",
+      "firstSeen": "2026-12-15T23:30:05.037Z",
+      "lastSeen": "2026-12-18T04:16:27.000Z",
+      "lat": 43.8041,
+      "lng": -120.5542,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "BLUESKY PUBLIC, GDELT 2.0",
+      "location": "Oregon, USA",
+      "title": {
+        "en": "UAP sighting reported in Oregon with associated health effects",
+        "it": "Avvistamento UAP segnalato in Oregon con effetti sulla salute associati",
+        "es": "Avistamiento de UAP reportado en Oregón con efectos de salud asociados",
+        "pt": "Avistamento de UAP relatado no Oregon com efeitos de saúde associados",
+        "fr": "Observation d'un UAP signalée dans l'Oregon avec des effets sur la santé associés",
+        "ru": "Наблюдение НЛО в Орегоне, сопровождавшееся проблемами со здоровьем",
+        "zh": "俄勒冈州报告不明空中现象目击事件及相关健康影响",
+        "ar": "تم الإبلاغ عن رصد ظاهرة جوية مجهولة في ولاية أوريغون مع آثار صحية مرتبطة بها"
+      },
+      "summary": {
+        "en": "A family in Oregon reported a UAP sighting near their home on November 18, 2026, followed by sudden health issues.",
+        "it": "Una famiglia in Oregon ha segnalato un avvistamento UAP vicino alla propria casa il 18 novembre 2026, seguito da improvvisi problemi di salute.",
+        "es": "Una familia en Oregón informó de un avistamiento de UAP cerca de su casa el 18 de noviembre de 2026, seguido de problemas de salud repentinos.",
+        "pt": "Uma família no Oregon relatou um avistamento de UAP perto de sua casa em 18 de novembro de 2026, seguido por problemas de saúde repentinos.",
+        "fr": "Une famille de l'Oregon a signalé l'observation d'un UAP près de son domicile le 18 novembre 2026, suivie de problèmes de santé soudains.",
+        "ru": "Семья в Орегоне сообщила о наблюдении НЛО рядом с домом 18 ноября 2026 года, после чего у них возникли внезапные проблемы со здоровьем.",
+        "zh": "俄勒冈州的一个家庭报告称，2026年11月18日他们在住所附近目击了不明空中现象，随后出现了突发的健康问题。",
+        "ar": "أبلغت عائلة في ولاية أوريغون عن رصد ظاهرة جوية مجهولة بالقرب من منزلهم في 18 نوفمبر 2026، تلا ذلك مشاكل صحية مفاجئة."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "UFO Sighting Near Oregon Home, Family Reports Illness — November 18, 2026 A family in Oregon experienced su...",
+          "url": "https://bsky.app/profile/did:plc:xl4t6log7dir5jjaooeyk2xp/post/3n4qm6wd4422a"
+        },
+        {
+          "source": "GDELT 2.0",
+          "title": "UFO Sightings Daily: UFO Lights Drift Down Like Feathers, Form Cross And Octagon Over Redmond, Oregon, Dec 7, 2026, UAP Sighting News.",
+          "url": "https://www.ufosightingsdaily.com/2026/12/ufo-lights-drift-down-like-feathers.html"
         }
       ],
       "checks": {
@@ -1710,70 +1839,6 @@
       "aiVerified": true
     },
     {
-      "id": "PYX-7P06-DOB",
-      "date": "2026-12-16T23:30:54.000Z",
-      "firstSeen": "2026-12-15T02:24:15.000Z",
-      "lastSeen": "2026-12-16T23:30:54.000Z",
-      "lat": 35.3218,
-      "lng": -80.6546,
-      "region": "NA",
-      "domain": "air",
-      "state": 2,
-      "sources": 4,
-      "channels": "REDDIT r/Skydentify, REDDIT r/UFOs, BLUESKY PUBLIC",
-      "location": "Harrisburg, United States",
-      "title": {
-        "en": "Mysterious Self-Illuminated Cloud Light Reported in Harrisburg, NC",
-        "it": "Misteriosa luce nei nuvoli osservata a Harrisburg, Carolina del Nord",
-        "es": "Misteriosa luz en las nubes reportada en Harrisburg, Carolina del Norte",
-        "pt": "Luz misteriosa nas nuvens relatada em Harrisburg, Carolina do Norte",
-        "fr": "Lumière mystérieuse dans les nuages observée à Harrisburg, Caroline du Nord",
-        "ru": "Таинственный свет в облаках замечен в Гаррисберге, Северная Каролина",
-        "zh": "北卡罗来纳州哈里斯堡上空目击云层内部自发光异象",
-        "ar": "ضوء غريب يشع داخل السحاب في هاريسبرغ بولاية كارولاينا الشمالية"
-      },
-      "summary": {
-        "en": "A resident in Harrisburg, NC observed a silent, self-illuminating light in overcast clouds NNW of their location early in the morning.",
-        "it": "Un residente di Harrisburg, NC, ha osservato una luce silenziosa e autoiluminante nelle nuvole a NNW della sua posizione al mattino presto.",
-        "es": "Un residente de Harrisburg, NC, observó una luz silenciosa y autoiluminada en las nubes al NNO de su ubicación temprano en la mañana.",
-        "pt": "Um morador de Harrisburg, NC, observou uma luz silenciosa e autoiluminada nas nuvens ao NNW de sua localização de manhã cedo.",
-        "fr": "Un habitant de Harrisburg, NC, a observé une lumière silencieuse et auto-éclairante dans les nuages au NNO de sa position tôt le matin.",
-        "ru": "Житель Гаррисберга, Северная Каролина, рано утром наблюдал бесшумный самосветящийся свет в облаках к ссв-западу от своего местоположения.",
-        "zh": "美国北卡罗来纳州哈里斯堡的一名居民在清晨目击到西北偏北方向的阴沉云层中出现无声且自发光的异常光芒。",
-        "ar": "لاحظ أحد سكان مدينة هاريسبرغ بولاية كارولاينا الشمالية ضوءاً صامتاً ومضيئاً ذاتياً داخل السحاب في الصباح الباكر."
-      },
-      "links": [
-        {
-          "source": "Reddit r/Skydentify",
-          "title": "Weird Sighting In NC 11/24",
-          "url": "https://www.reddit.com/r/Skydentify/comments/1yl53pk/weird_sighting_in_nc_1124/"
-        },
-        {
-          "source": "Reddit r/UFOs",
-          "title": "Three erratic glowing lights dashed and chased each other over Statesville, NC — Dec 15, 2026, 9:17 PM",
-          "url": "https://www.reddit.com/r/UFOs/comments/1ym2qdh/three_erratic_glowing_lights_dashed_and_chased/"
-        },
-        {
-          "source": "Reddit r/UFOs",
-          "title": "Flashing white light hovered in odd patterns over Mooresville, NC — Dec 15, 2026, 7:30 PM",
-          "url": "https://www.reddit.com/r/UFOs/comments/1ylwak8/flashing_white_light_hovered_in_odd_patterns_over/"
-        },
-        {
-          "source": "Bluesky (UFO or UAP)",
-          "title": "Three erratic glowing lights dashed and chased each other over Statesville, NC — Dec 15, 20… 📍 Statesville...",
-          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n4t4peubx52y"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
       "id": "PYX-7CEDA596",
       "date": "2026-12-16T18:31:52.000Z",
       "firstSeen": "2026-12-16T18:31:52.000Z",
@@ -2320,55 +2385,6 @@
           "source": "Reddit r/UFOs",
           "title": "Pilots first UFO sighting",
           "url": "https://www.reddit.com/r/UFOs/comments/1ylwwrv/pilots_first_ufo_sighting/"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-04ACD21C",
-      "date": "2026-12-15T23:30:05.037Z",
-      "firstSeen": "2026-12-15T23:30:05.037Z",
-      "lastSeen": "2026-12-15T23:30:05.037Z",
-      "lat": 43.8041,
-      "lng": -120.5542,
-      "region": "NA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Oregon, USA",
-      "title": {
-        "en": "UAP sighting reported in Oregon with associated health effects",
-        "it": "Avvistamento UAP segnalato in Oregon con effetti sulla salute associati",
-        "es": "Avistamiento de UAP reportado en Oregón con efectos de salud asociados",
-        "pt": "Avistamento de UAP relatado no Oregon com efeitos de saúde associados",
-        "fr": "Observation d'un UAP signalée dans l'Oregon avec des effets sur la santé associés",
-        "ru": "Наблюдение НЛО в Орегоне, сопровождавшееся проблемами со здоровьем",
-        "zh": "俄勒冈州报告不明空中现象目击事件及相关健康影响",
-        "ar": "تم الإبلاغ عن رصد ظاهرة جوية مجهولة في ولاية أوريغون مع آثار صحية مرتبطة بها"
-      },
-      "summary": {
-        "en": "A family in Oregon reported a UAP sighting near their home on November 18, 2026, followed by sudden health issues.",
-        "it": "Una famiglia in Oregon ha segnalato un avvistamento UAP vicino alla propria casa il 18 novembre 2026, seguito da improvvisi problemi di salute.",
-        "es": "Una familia en Oregón informó de un avistamiento de UAP cerca de su casa el 18 de noviembre de 2026, seguido de problemas de salud repentinos.",
-        "pt": "Uma família no Oregon relatou um avistamento de UAP perto de sua casa em 18 de novembro de 2026, seguido por problemas de saúde repentinos.",
-        "fr": "Une famille de l'Oregon a signalé l'observation d'un UAP près de son domicile le 18 novembre 2026, suivie de problèmes de santé soudains.",
-        "ru": "Семья в Орегоне сообщила о наблюдении НЛО рядом с домом 18 ноября 2026 года, после чего у них возникли внезапные проблемы со здоровьем.",
-        "zh": "俄勒冈州的一个家庭报告称，2026年11月18日他们在住所附近目击了不明空中现象，随后出现了突发的健康问题。",
-        "ar": "أبلغت عائلة في ولاية أوريغون عن رصد ظاهرة جوية مجهولة بالقرب من منزلهم في 18 نوفمبر 2026، تلا ذلك مشاكل صحية مفاجئة."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO or UAP)",
-          "title": "UFO Sighting Near Oregon Home, Family Reports Illness — November 18, 2026 A family in Oregon experienced su...",
-          "url": "https://bsky.app/profile/did:plc:xl4t6log7dir5jjaooeyk2xp/post/3n4qm6wd4422a"
         }
       ],
       "checks": {
