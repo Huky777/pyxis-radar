@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:30:50.499Z",
+  "updatedAt": "2026-12-18T14:38:47.688Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,27 +11,27 @@
     },
     "gnews": {
       "ok": true,
-      "count": 146
+      "count": 147
     },
     "reddit": {
       "ok": true,
-      "count": 64
+      "count": 51
     },
     "bluesky": {
       "ok": true,
-      "count": 29
+      "count": 33
     },
     "mastodon": {
       "ok": true,
-      "count": 40
+      "count": 41
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-18T13:44:53.830Z",
-      "rawCount": 138,
-      "queued": 9,
-      "kept": 1
+      "updatedAt": "2026-12-18T14:38:47.672Z",
+      "rawCount": 131,
+      "queued": 10,
+      "kept": 3
     },
     "europe": {
       "updatedAt": "2026-12-18T13:58:16.314Z",
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "8beff710ee28": 1797604723719,
+    "3288ea0f61ca": 1797604723719,
+    "18bebf3ef76e": 1797604723719,
+    "90310c655b9f": 1797604723719,
+    "9a269529c81d": 1797604723719,
+    "c12b756101b8": 1797604723719,
+    "fdc918a82b27": 1797604723719,
     "31ddcb713e1c": 1797603644174,
     "fb13b1f1d498": 1797602292411,
     "d210d5d5490e": 1797602292411,
@@ -673,6 +680,57 @@
   },
   "events": [
     {
+      "id": "PYX-7CD05D6A",
+      "date": "2026-12-18T14:05:03.798Z",
+      "firstSeen": "2026-12-18T14:05:03.798Z",
+      "lastSeen": "2026-12-18T14:05:03.798Z",
+      "sightingDate": "2026-12-17",
+      "lat": 51.425,
+      "lng": 3.8583,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Oudelande, Netherlands",
+      "sector": "americas",
+      "title": {
+        "en": "UFO report filed in Oudelande, Netherlands",
+        "it": "Rapporto UFO depositato a Oudelande, Paesi Bassi",
+        "es": "Informe de OVNI presentado en Oudelande, Países Bajos",
+        "pt": "Relatório de OVNI arquivado em Oudelande, Holanda",
+        "fr": "Rapport d'OVNI déposé à Oudelande, Pays-Bas",
+        "ru": "Отчет об НЛО подан в Ауделанде, Нидерланды",
+        "zh": "荷兰奥德兰德提交的UFO报告",
+        "ar": "تقرير عن جسم غامض تم تقديمه في أوديلاند، هولندا"
+      },
+      "summary": {
+        "en": "A sighting of an unidentified object was officially reported to the Dutch registry in Oudelande, Zeeland, on December 17, 2026.",
+        "it": "L'avvistamento di un oggetto non identificato è stato ufficialmente segnalato al registro olandese a Oudelande, Zelanda, il 17 dicembre 2026.",
+        "es": "El avistamiento de un objeto no identificado fue reportado oficialmente al registro holandés en Oudelande, Zelanda, el 17 de diciembre de 2026.",
+        "pt": "O avistamento de um objeto não identificado foi oficialmente relatado ao registro holandês em Oudelande, Zelândia, em 17 de dezembro de 2026.",
+        "fr": "L'observation d'un objet non identifié a été officiellement signalée au registre néerlandais à Oudelande, en Zélande, le 17 décembre 2026.",
+        "ru": "17 декабря 2026 года в голландский реестр в Ауделанде, Зеландия, был официально подан отчет о наблюдении неопознанного объекта.",
+        "zh": "2026年12月17日，荷兰泽兰省奥德兰德正式向荷兰登记处报告了一起不明飞行物目击事件。",
+        "ar": "تم الإبلاغ رسميًا عن مشاهدة جسم غير محدد الهوية إلى السجل الهولندي في أوديلاند، زيلاند، في 17 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "UFO report to the Dutch registry — Oudelande, Zeeland (17 Dec 2026) Full account: lightf1ow.com/case/ae27a43d",
+          "url": "https://bsky.app/profile/did:plc:z4vhqgjx3b3zzuwqgcyicf57/post/3n4x5ze5ryr2o"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-B94F654A",
       "date": "2026-12-18T13:30:00.000Z",
       "firstSeen": "2026-12-17T08:12:27.000Z",
@@ -736,6 +794,57 @@
           "source": "Google News PH",
           "title": "Southwest pilots spot mysterious object near Chicago airport. What could it have been?",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMnBDNXBMT3NIMWpYRWprX0xJTTRieFRvT2JIMUhQakpqbUU5UXN6ZU50ai1ua0ZQSFlqeVFiUnNNN1JGejduY0xYMUJ2a2g0RUF4U3RkTzNaakZkeFBTbDgzNUhPeDd5X2hmblJEaWRkMC1XbFhmWmpOYWwwR3IwQ1A2aUNObEl2NFRSNG00RW1hd1ZCclE4UmtEOWtrbzQ1RUlQQ0VYQW5TR0FTTDF0TFFEdkYzb1h0ejhBcjFEWGRQalhPazU00gHbAUFVX3lxTE1uYzdoUTUtWnZBVVdWSnlZN0FOR3E5Y3FIR1hqSk5WTjBGcjJVbzZ5WTdHSG1ERWR3S212aXA0V3FMd0FjY3JlZXZFaldfdTFzTC1jVHByRjcwTUtLWDhtS1VNS1pEcEozcVB0MXFkdW9IME9fUUcwN25DQnpNNE1Sa21obkw0eFZxLV9kdE1JM1MtT3ZEbVBKRmxmOFhLZWg3cGhwcjRheVFINmJ4NTZTMFV2eGp1NlljOUdNbFlHNmNDNXREVm5mWHhNeUZUUGVFNWp2c24zQ0VfYw?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-C8A7F918",
+      "date": "2026-12-18T12:40:15.949Z",
+      "firstSeen": "2026-12-18T12:40:15.949Z",
+      "lastSeen": "2026-12-18T12:40:15.949Z",
+      "sightingDate": "2026-12-18",
+      "lat": 36.3684,
+      "lng": -93.5686,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Berryville, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Boomerang-shaped object spotted in Berryville",
+        "it": "Oggetto a forma di boomerang avvistato a Berryville",
+        "es": "Objeto en forma de boomerang avistado en Berryville",
+        "pt": "Objeto em forma de bumerangue avistado em Berryville",
+        "fr": "Objet en forme de boomerang repéré à Berryville",
+        "ru": "Объект в форме бумеранга замечен в Берривилле",
+        "zh": "贝里维尔发现回旋镖状物体",
+        "ar": "جسم على شكل بوميرانغ شوهد في بيري فيل"
+      },
+      "summary": {
+        "en": "A dark gray, boomerang-shaped object featuring eight dim lights was observed near a pond in Berryville.",
+        "it": "Un oggetto grigio scuro a forma di boomerang con otto luci fioche è stato osservato vicino a uno stagno a Berryville.",
+        "es": "Se observó un objeto de color gris oscuro en forma de boomerang con ocho luces tenues cerca de un estanque en Berryville.",
+        "pt": "Um objeto cinza escuro em forma de bumerangue com oito luzes fracas foi observado perto de um lago em Berryville.",
+        "fr": "Un objet gris foncé en forme de boomerang doté de huit lumières tamisées a été observé près d'un étang à Berryville.",
+        "ru": "Темно-серый объект в форме бумеранга с восемью тусклыми огнями был замечен возле пруда в Берривилле.",
+        "zh": "在贝里维尔的一个池塘附近，观察到一个带有八个暗光的深灰色回旋镖状物体。",
+        "ar": "تمت مشاهدة جسم رمادي داكن على شكل بوميرانغ مع ثمانية أضواء خافتة بالقرب من بركة في بيري فيل."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "A dark gray giant boomerang shaped UFO with 8 dim lights spotted at Berryville pond.",
+          "url": "https://bsky.app/profile/did:plc:qn3vews2hilvecltbt7gh5yq/post/3n4wzbpo65k2e"
         }
       ],
       "checks": {
