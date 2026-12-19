@@ -1,8 +1,8 @@
 {
   "sector": "eurasia",
-  "updatedAt": "2026-12-19T21:50:25.861Z",
+  "updatedAt": "2026-12-19T22:49:35.976Z",
   "rawCount": 35,
-  "queued": 1,
+  "queued": 3,
   "kept": 1,
   "aiVerifier": {
     "enabled": true,
