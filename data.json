@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:19:23.190Z",
+  "updatedAt": "2026-12-19T23:35:09.271Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 166
+      "count": 168
     },
     "reddit": {
       "ok": true,
@@ -34,10 +34,10 @@
       "kept": 2
     },
     "europe": {
-      "updatedAt": "2026-12-19T22:38:26.747Z",
-      "rawCount": 39,
+      "updatedAt": "2026-12-19T23:35:09.259Z",
+      "rawCount": 41,
       "queued": 1,
-      "kept": 0
+      "kept": 1
     },
     "eurasia": {
       "updatedAt": "2026-12-19T22:49:35.976Z",
@@ -1718,6 +1718,57 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "AI: Unspecified conventional object"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-DBA772F0",
+      "date": "2026-12-18T15:20:01.000Z",
+      "firstSeen": "2026-12-18T15:20:01.000Z",
+      "lastSeen": "2026-12-18T15:20:01.000Z",
+      "sightingDate": "2026-12-18",
+      "lat": 52.731,
+      "lng": 15.238,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS PL",
+      "location": "Gorzow Wielkopolski, Poland",
+      "sector": "europe",
+      "title": {
+        "en": "Purple glow observed over Gorzow Wielkopolski identified as greenhouse lights",
+        "it": "Bagliore viola osservato sopra Gorzow Wielkopolski identificato come luci di serra",
+        "es": "Resplandor púrpura observado sobre Gorzow Wielkopolski identificado como luces de invernadero",
+        "pt": "Brilho roxo observado sobre Gorzow Wielkopolski identificado como luzes de estufa",
+        "fr": "Lueur violette observée au-dessus de Gorzow Wielkopolski identifiée comme des lumières de serre",
+        "ru": "Фиолетовое свечение над Гожувом-Велькопольским оказалось светом теплиц",
+        "zh": "戈茹夫-维尔科波尔斯基上空的紫色光芒被确认为温室灯光",
+        "ar": "تم تحديد التوهج الأرجواني الذي لوحظ فوق غورزوف فيلكوبولسكي على أنه أضواء دفيئة"
+      },
+      "summary": {
+        "en": "Residents reported a strange purple glow in the sky. Local authorities confirmed it was caused by LED lighting from a nearby greenhouse facility.",
+        "it": "I residenti hanno segnalato uno strano bagliore viola nel cielo. Le autorità locali hanno confermato che era causato dall'illuminazione a LED di una serra vicina.",
+        "es": "Los residentes informaron de un extraño resplandor púrpura en el cielo. Las autoridades locales confirmaron que fue causado por la iluminación LED de un invernadero cercano.",
+        "pt": "Os moradores relataram um estranho brilho roxo no céu. As autoridades locais confirmaram que foi causado pela iluminação LED de uma estufa próxima.",
+        "fr": "Les résidents ont signalé une étrange lueur violette dans le ciel. Les autorités locales ont confirmé qu'elle était causée par l'éclairage LED d'une serre voisine.",
+        "ru": "Жители сообщили о странном фиолетовом свечении в небе. Местные власти подтвердили, что оно вызвано светодиодным освещением близлежащей теплицы.",
+        "zh": "居民报告天空中出现奇怪的紫色光芒。当地当局证实这是由附近温室设施的 LED 照明引起的。",
+        "ar": "أبلغ السكان عن توهج أرجواني غريب في السماء. وأكدت السلطات المحلية أنه ناجم عن إضاءة LED من منشأة دفيئة قريبة."
+      },
+      "links": [
+        {
+          "source": "Google News PL",
+          "title": "Fioletowa poświata nad Gorzowem. Wiadomo, skąd biorą się niezwykłe światła",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObUhEODZaYklPemd0YTFDcHE2enQ0RGZEcUItQWFGaXktSk5DMWR5a3NmTFlPVmNxZ0FMeDVzVkllWVhSRldRYkU4aXZWSE1LS1RiRTF3Ymg0UktLS18wd3FDMzZhaU4xUTZpbm1FanBZTUk3dF9VR1hReVJZTnVYMUt5MjdRV3o2YnVoNW5sckYzV2FNeHdZeEVoeVVWSHFOUm0xMWlJOWpibXlwejduTFpySWF1cUlTQURV?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: LED greenhouse lighting"
       },
       "notes": [],
       "aiVerified": true
