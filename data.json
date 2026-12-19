@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:10:30.769Z",
+  "updatedAt": "2026-12-19T18:26:05.810Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -15,11 +15,11 @@
     },
     "reddit": {
       "ok": true,
-      "count": 50
+      "count": 53
     },
     "bluesky": {
       "ok": true,
-      "count": 26
+      "count": 27
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-19T17:21:16.703Z",
-      "rawCount": 123,
+      "updatedAt": "2026-12-19T18:26:05.790Z",
+      "rawCount": 127,
       "queued": 10,
-      "kept": 1
+      "kept": 3
     },
     "europe": {
       "updatedAt": "2026-12-19T17:36:17.724Z",
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "92d541af7553": 1797704760532,
+    "61b9f53a2644": 1797704760532,
+    "405f6b394e93": 1797704760532,
+    "94bf13f05847": 1797704760532,
+    "f633b3b4ffd9": 1797704760532,
+    "9929a2986271": 1797704760532,
+    "56c33f7d496c": 1797704760532,
     "c6d46034298e": 1797703018633,
     "08be8fe3cb45": 1797700867153,
     "92754781dade": 1797700867153,
@@ -851,16 +858,60 @@
     "118bff711c26": 1797354863432,
     "547c3e8bef69": 1797354863432,
     "3a74529144f4": 1797348526902,
-    "b26919e44ccb": 1797348526902,
-    "5f7b51334dad": 1797348526902,
-    "8f7a34c039de": 1797348526902,
-    "abd9d40e9af9": 1797348526902,
-    "6d8840880c20": 1797348526902,
-    "5dacc2eeb702": 1797348526902,
-    "914454cace85": 1797348526902,
-    "79134bde01e3": 1797346358309
+    "b26919e44ccb": 1797348526902
   },
   "events": [
+    {
+      "id": "PYX-1E6F1E2B",
+      "date": "2026-12-19T17:23:25.035Z",
+      "firstSeen": "2026-12-19T17:23:25.035Z",
+      "lastSeen": "2026-12-19T17:23:25.035Z",
+      "sightingDate": "2026-12-18",
+      "lat": 43.1939,
+      "lng": -71.5724,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "New Hampshire, USA",
+      "sector": "americas",
+      "title": {
+        "en": "New aerial detections in New Hampshire",
+        "it": "Nuovi rilevamenti aerei nel New Hampshire",
+        "es": "Nuevas detecciones aéreas en New Hampshire",
+        "pt": "Novas detecções aéreas em New Hampshire",
+        "fr": "Nouvelles détections aériennes dans le New Hampshire",
+        "ru": "Новые воздушные обнаружения в Нью-Гэмпшире",
+        "zh": "新罕布什尔州出现新的空中探测",
+        "ar": "عمليات رصد جوية جديدة في نيو هامبشاير"
+      },
+      "summary": {
+        "en": "UFO tracking groups reported three new aerial detection alerts in New Hampshire on the night of December 18.",
+        "it": "I gruppi di monitoraggio UFO hanno segnalato tre nuovi avvisi di rilevamento aereo nel New Hampshire la notte del 18 dicembre.",
+        "es": "Grupos de seguimiento de OVNIs informaron de tres nuevas alertas de detección aérea en New Hampshire la noche del 18 de diciembre.",
+        "pt": "Grupos de rastreamento de OVNIs relataram três novos alertas de detecção aérea em New Hampshire na noite de 18 de dezembro.",
+        "fr": "Des groupes de suivi d'OVNI ont signalé trois nouvelles alertes de détection aérienne dans le New Hampshire dans la nuit du 18 décembre.",
+        "ru": "Группы по отслеживанию НЛО сообщили о трех новых оповещениях о воздушных обнаружениях в Нью-Гэмпшире в ночь на 18 декабря.",
+        "zh": "UFO追踪小组报告称，12月18日晚，新罕布什尔州出现了三次新的空中探测警报。",
+        "ar": "أبلغت مجموعات تتبع الأجسام الطائرة المجهولة عن ثلاثة تنبيهات رصد جوي جديدة في نيو هامبشاير ليلة 18 ديسمبر."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New detection came in from #NewHampshire last night. This is our current count. Here is the map from sighti...",
+          "url": "https://bsky.app/profile/did:plc:a73aah4xbkmcreikyiqvrscz/post/3n4zzkx4mj22x"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "BSKY-3n4klor2aud26",
       "date": "2026-12-19T14:05:03.875Z",
@@ -4379,6 +4430,57 @@
         "weather": "AI: SpaceX rocket dumping frozen fue"
       },
       "isWitness": true,
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-2C1A13C4",
+      "date": "2026-12-13T05:20:35.000Z",
+      "firstSeen": "2026-12-13T05:20:35.000Z",
+      "lastSeen": "2026-12-13T05:20:35.000Z",
+      "sightingDate": "2026-12-13",
+      "lat": 37.0902,
+      "lng": -95.7129,
+      "region": "NA",
+      "domain": "transmedium",
+      "state": 1,
+      "sources": 1,
+      "channels": "REDDIT r/Skydentify",
+      "location": "Unknown Coastal Location, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Luminous object enters ocean near coast",
+        "it": "Oggetto luminoso entra nell'oceano vicino alla costa",
+        "es": "Objeto luminoso entra en el océano cerca de la costa",
+        "pt": "Objeto luminoso entra no oceano perto da costa",
+        "fr": "Un objet lumineux pénètre dans l'océan près de la côte",
+        "ru": "Светящийся объект вошел в океан у побережья",
+        "zh": "发光物体在海岸附近进入海洋",
+        "ar": "جسم مضيء يدخل المحيط بالقرب من الساحل"
+      },
+      "summary": {
+        "en": "A witness fishing at night reported a ball of light gliding overhead before rapidly descending into the ocean.",
+        "it": "Un testimone che pescava di notte ha riferito di una palla di luce che scivolava sopra la testa prima di scendere rapidamente nell'oceano.",
+        "es": "Un testigo que pescaba de noche informó haber visto una bola de luz deslizándose sobre su cabeza antes de descender rápidamente al océano.",
+        "pt": "Uma testemunha que pescava à noite relatou uma bola de luz deslizando sobre sua cabeça antes de descer rapidamente para o oceano.",
+        "fr": "Un témoin pêchant de nuit a signalé une boule de lumière glissant au-dessus de sa tête avant de descendre rapidement dans l'océan.",
+        "ru": "Рыбак, находившийся ночью на рыбалке, сообщил о шаре света, пролетевшем над головой, а затем быстро погрузившемся в океан.",
+        "zh": "一名夜间垂钓的目击者报告称，一个光球从头顶滑过，随后迅速坠入海洋。",
+        "ar": "أبلغ شاهد كان يصطاد ليلاً عن كرة ضوء تنزلق فوق رأسه قبل أن تهبط بسرعة في المحيط."
+      },
+      "links": [
+        {
+          "source": "Reddit r/Skydentify",
+          "title": "Ball of light at the Beach night time",
+          "url": "https://www.reddit.com/r/Skydentify/comments/1yjn4w8/ball_of_light_at_the_beach_night_time/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "SECTOR WATCH",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
       "aiVerified": true
     },
     {
