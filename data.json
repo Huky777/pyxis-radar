@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T01:00:00.641Z",
+  "updatedAt": "2026-12-19T01:25:00.450Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 135
+      "count": 136
     },
     "reddit": {
       "ok": true,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-18T23:50:05.401Z",
-      "rawCount": 29,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-19T01:25:00.436Z",
+      "rawCount": 30,
+      "queued": 2,
+      "kept": 1
     },
     "apac": {
       "updatedAt": "2026-12-18T23:58:40.669Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "97bf2c1a8607": 1797643497279,
     "a3d821ccc87f": 1797641998631,
     "6373f81e3508": 1797640611375,
     "bd7fef6ba076": 1797640611375,
@@ -781,6 +782,57 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-815B4304",
+      "date": "2026-12-19T01:15:07.000Z",
+      "firstSeen": "2026-12-19T01:15:07.000Z",
+      "lastSeen": "2026-12-19T01:15:07.000Z",
+      "sightingDate": "2026-12-19",
+      "lat": 62.0339,
+      "lng": 129.733,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS RU",
+      "location": "Yakutsk, Russia",
+      "sector": "eurasia",
+      "title": {
+        "en": "Glowing sphere observed over Yakutia",
+        "it": "Sfera luminosa osservata sopra la Yakutia",
+        "es": "Esfera brillante observada sobre Yakutia",
+        "pt": "Esfera brilhante observada sobre a Iacútia",
+        "fr": "Sphère lumineuse observée au-dessus de la Yakoutie",
+        "ru": "Светящийся шар замечен над Якутией",
+        "zh": "雅库特上空观测到发光球体",
+        "ar": "كرة متوهجة رصدت فوق ياقوتيا"
+      },
+      "summary": {
+        "en": "Eyewitnesses reported a glowing sphere in the sky over the Yakutia region. The object's origin remains unidentified.",
+        "it": "I testimoni oculari hanno segnalato una sfera luminosa nel cielo sopra la regione della Yakutia. L'origine dell'oggetto rimane non identificata.",
+        "es": "Testigos presenciales informaron de una esfera brillante en el cielo sobre la región de Yakutia. El origen del objeto sigue sin identificarse.",
+        "pt": "Testemunhas oculares relataram uma esfera brilhante no céu sobre a região da Iacútia. A origem do objeto permanece não identificada.",
+        "fr": "Des témoins oculaires ont signalé une sphère lumineuse dans le ciel au-dessus de la région de Yakoutie. L'origine de l'objet reste non identifiée.",
+        "ru": "Очевидцы сообщили о светящемся шаре в небе над регионом Якутии. Происхождение объекта остается неустановленным.",
+        "zh": "目击者报告称在雅库特地区上空发现一个发光球体。该物体的来源仍未确定。",
+        "ar": "أبلغ شهود عيان عن كرة متوهجة في السماء فوق منطقة ياقوتيا. لا يزال أصل الجسم غير محدد."
+      },
+      "links": [
+        {
+          "source": "Google News RU",
+          "title": "Над Якутией заметили светящийся шар",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLTlzVzFjNjJVUENzY3duRnFjZmZlY1o2NE5OMEFoam93Z0x6N09fUy1nNjhIemlUcGxfY3J4WnpwU1R0Q3pEd3VybVJUVVN3TGxDS2dsTWJCSnpObkZ1VnFNMUV5djF6dkZmaDVNcnJkUW1CeFZYUk8xZ29KUmoxUFMzQ2J1dw?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-B94F654A",
       "date": "2026-12-18T22:08:17.000Z",
