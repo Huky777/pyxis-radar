@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T03:21:40.940Z",
+  "updatedAt": "2026-12-19T03:29:55.202Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 14
     },
     "gnews": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 28
+      "count": 20
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-19T02:33:55.537Z",
-      "rawCount": 142,
-      "queued": 9,
-      "kept": 1
+      "updatedAt": "2026-12-19T03:29:55.187Z",
+      "rawCount": 148,
+      "queued": 5,
+      "kept": 3
     },
     "europe": {
       "updatedAt": "2026-12-19T02:48:59.693Z",
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "2a95fc019cc0": 1797650988009,
+    "1d6ed07fe38e": 1797650988009,
     "f487177dc90d": 1797647626641,
     "a7d748218527": 1797647626641,
     "0311f073baa6": 1797647626641,
@@ -801,6 +803,57 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-F045B0E7",
+      "date": "2026-12-19T01:54:13.909Z",
+      "firstSeen": "2026-12-19T01:54:13.909Z",
+      "lastSeen": "2026-12-19T01:54:13.909Z",
+      "sightingDate": "2026-12-19",
+      "lat": 19.0225,
+      "lng": -98.6278,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Popocatepetl, Mexico",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified object reported near Popocatepetl volcano",
+        "it": "Oggetto non identificato segnalato vicino al vulcano Popocatepetl",
+        "es": "Objeto no identificado reportado cerca del volcán Popocatépetl",
+        "pt": "Objeto não identificado relatado perto do vulcão Popocatépetl",
+        "fr": "Objet non identifié signalé près du volcan Popocatepetl",
+        "ru": "Неопознанный объект замечен возле вулкана Попокатепетль",
+        "zh": "波波卡特佩特火山附近出现不明物体",
+        "ar": "تم الإبلاغ عن جسم مجهول بالقرب من بركان بوبوكاتيبتل"
+      },
+      "summary": {
+        "en": "Social media reports claim a large object entered the Popocatepetl volcano area on December 19, 2026.",
+        "it": "I rapporti sui social media sostengono che un grande oggetto sia entrato nell'area del vulcano Popocatepetl il 19 dicembre 2026.",
+        "es": "Informes en redes sociales afirman que un objeto grande entró en el área del volcán Popocatépetl el 19 de diciembre de 2026.",
+        "pt": "Relatos nas redes sociais afirmam que um grande objeto entrou na área do vulcão Popocatépetl em 19 de dezembro de 2026.",
+        "fr": "Des rapports sur les réseaux sociaux affirment qu'un gros objet est entré dans la zone du volcan Popocatepetl le 19 décembre 2026.",
+        "ru": "В социальных сетях появились сообщения о том, что 19 декабря 2026 года крупный объект вошел в район вулкана Попокатепетль.",
+        "zh": "社交媒体报道称，2026年12月19日有一个大型物体进入了波波卡特佩特火山区域。",
+        "ar": "تزعم تقارير وسائل التواصل الاجتماعي أن جسماً كبيراً دخل منطقة بركان بوبوكاتيبتل في 19 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "No estamos solos en el universo. Algo gigante entró al Popocatepetl. #UFO #OVNI #UAP #Alienígenas #ETs #Ebe...",
+          "url": "https://bsky.app/profile/did:plc:bsr2lipnrdzoe4ak7pb7whgn/post/3n4yfngp7l22h"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-5D4D7FB2",
       "date": "2026-12-19T01:52:53.000Z",
