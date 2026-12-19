@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:15:02.202Z",
+  "updatedAt": "2026-12-19T02:26:14.107Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 161
+      "count": 163
     },
     "reddit": {
       "ok": true,
@@ -52,10 +52,10 @@
       "kept": 1
     },
     "africa_mena": {
-      "updatedAt": "2026-12-19T01:42:04.781Z",
-      "rawCount": 31,
-      "queued": 1,
-      "kept": 0
+      "updatedAt": "2026-12-19T02:26:14.098Z",
+      "rawCount": 33,
+      "queued": 2,
+      "kept": 2
     }
   },
   "rejectedCache": {
@@ -794,6 +794,82 @@
   },
   "events": [
     {
+      "id": "PYX-5D4D7FB2",
+      "date": "2026-12-19T01:52:53.000Z",
+      "firstSeen": "2026-12-18T08:28:50.331Z",
+      "lastSeen": "2026-12-19T01:52:53.000Z",
+      "sightingDate": "2026-12-17",
+      "lat": 35.8714,
+      "lng": 128.6014,
+      "region": "APAC",
+      "domain": "air",
+      "state": 2,
+      "sources": 6,
+      "channels": "BLUESKY PUBLIC, GOOGLE NEWS ZH/CN, GOOGLE NEWS JP, GOOGLE NEWS KE",
+      "location": "Daegu, South Korea",
+      "sector": "americas",
+      "title": {
+        "en": "UFO Video Recorded in Daegu, South Korea",
+        "it": "Video di UFO registrato a Daegu, Corea del Sud",
+        "es": "Video de OVNI grabado en Daegu, Corea del Sur",
+        "pt": "Vídeo de OVNI gravado em Daegu, Coreia do Sul",
+        "fr": "Vidéo d'OVNI enregistrée à Daegu, Corée du Sud",
+        "ru": "Видео НЛО, записанное в Тэгу, Южная Корея",
+        "zh": "韩国大邱录制的不明飞行物视频",
+        "ar": "فيديو لجسم غامض تم تسجيله في دايغو، كوريا الجنوبية"
+      },
+      "summary": {
+        "en": "A 17-second video of an unidentified object was captured in Daegu, South Korea, on December 17, 2026.",
+        "it": "Un video di 17 secondi di un oggetto non identificato è stato catturato a Daegu, in Corea del Sud, il 17 dicembre 2026.",
+        "es": "Un video de 17 segundos de un objeto no identificado fue capturado en Daegu, Corea del Sur, el 17 de diciembre de 2026.",
+        "pt": "Um vídeo de 17 segundos de um objeto não identificado foi capturado em Daegu, Coreia do Sul, em 17 de dezembro de 2026.",
+        "fr": "Une vidéo de 17 secondes d'un objet non identifié a été capturée à Daegu, en Corée du Sud, le 17 décembre 2026.",
+        "ru": "17-секундное видео неопознанного объекта было снято в Тэгу, Южная Корея, 17 декабря 2026 года.",
+        "zh": "2026年12月17日，在韩国大邱拍摄了一段17秒的不明飞行物视频。",
+        "ar": "تم التقاط فيديو مدته 17 ثانية لجسم غير محدد في دايغو، كوريا الجنوبية، في 17 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "A 17-second video captioned “UFO in real time” was posted on the Korean online community DogDrip.Net on Thu...",
+          "url": "https://bsky.app/profile/did:plc:kimvbh2xwiov42efu6idyfs2/post/3n4wla5o6wh2n"
+        },
+        {
+          "source": "Google News ZH/CN",
+          "title": "[视频] 震撼大邱天空的“17秒不明飞行物（UFO）”视频……究竟是什么来头",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11Qmg1em1zVmRDckpQdk5DZGFkQUpBd2ZoVUN2MU54VnltTnNwb2pYeDJxb0VvaFdGbDVXUHBpb3lQV0dCUDRPM0VBempYY1lpQVZz?oc=5"
+        },
+        {
+          "source": "Google News JP",
+          "title": "【映像】大邱の空を揺るがした「17秒間のUFO」映像…いったい正体は何なのか",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfRTVza003MmptVlNadlFTSzhlNDVHOFJxNDhSTVRqUHp6OS1JYjRlVGYwQ1ZVNkdtUDR3UG85M2psQk1DdGoyY3lXdUFPcWhDYXFN?oc=5"
+        },
+        {
+          "source": "Google News KE",
+          "title": "A UFO over Daegu? Video of mystery aircraft sparks speculation.",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTThmNVYtdEJLdm1NaVVPbDZyRWZ4cURTZlJpNWstejdPak1kMHhqTG5SRVJXM3ZoS1c0ZzF0emJ0eEgtZkR1Z1ZNU29aaC1vLU9Fa2czeW02Sms4VHVpMTZNMUU3OEJVLUhHcHFjb1BRNThUQmRIaUstMDNIT05EZU5KbG9tT1JHVHB1WEFKU2pjcHFraEsybHA0Q19ab3gzVUtDRTZydEdkX040a182Sg?oc=5"
+        },
+        {
+          "source": "Google News KR",
+          "title": "대구 하늘에 뜬 정체불명 비행체…북한이 두려워하는 전략폭격기?",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16VnFtVGtlUEUxLWVfNmM1Ry1ndk9qQ3BVRmw2UXptbXRHRjlYci1Mbm80QWwtTTBpSmRjeVJTNzloNFpkUmtFa1hPWHJOVV9CQW1XYkoxWjFGRXljd0VhU3Vn?oc=5"
+        },
+        {
+          "source": "Google News GH",
+          "title": "\"Is That a UFO?\" Unidentified Aircraft Spotted Over Daegu as Stealth Aircraft Theories Spread",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VaG9FeENmSU9IYlVDTTJfVXVjdHZPTUpJS3h3eHNUQkg1WDVOYnRTVG5fX2MyWF9RX2xYcUxfYUxhNUxnc2ZCYVl2TXk5V0NVWnRQOGtWSTNSdFJwNWpoalY3RjM?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-815B4304",
       "date": "2026-12-19T01:15:07.000Z",
       "firstSeen": "2026-12-19T01:15:07.000Z",
@@ -854,7 +930,7 @@
       "region": "NA",
       "domain": "air",
       "state": 2,
-      "sources": 8,
+      "sources": 9,
       "channels": "GOOGLE NEWS CL, GOOGLE NEWS NZ, GOOGLE NEWS BR, BLUESKY PUBLIC",
       "location": "Chicago, Illinois, USA",
       "sector": "americas",
@@ -918,6 +994,11 @@
           "source": "Google News NZ",
           "title": "Southwest Pilots Report Mystery Object Near Chicago Midway",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONTJ4Z2phTFpRaWpSakRwMWxVdmVPaTFHNnhyLThjMnNPVXZTQ1hSUVQ5d0QyeURMNUdnVWI3U2ZGREthUG0xVUI0WF9hQTgwalJUTWdidUxuTU9SVGo3LWxXQjBGdGd3bkFYS0NGbkNTVWRqbEhWY1huSmZ5aEhrcWVvQy13dXRHZEJHOXJlWGZNcUNZTGxFYkVjUG8wZm0waUY1eERyRUc?oc=5"
+        },
+        {
+          "source": "Google News KE",
+          "title": "Pilots spot mysterious, 'large object' in the sky over Chicago",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNUxZY0ZNbFpCWVRsblRjbVladFg4TlZNVVQtb3BWcl81R2REUTQwOWQyXzA5X3NvLThNZS05UWhiOUo2c0NyYTBQSlhrMzZiTjNNMlZYNFpVeFlheUhNZkhWSzlwUXRJRklJamNYaGcwZ05RMVVHaU5OM2libTRUZVpUbzA0YjNCNjhSQ3ptODdiZTViQXFHTVRHMNIBoAFBVV95cUxOeTJ5clBDMFVCQlVVMnY3Rm9sTFVPal9Hc3JPMnBMY2FXSG10RW1wbjRzWDJJWjJGNy03azNibnJ4aVdaQm9wVzBfTmZxa1FVOUhlN1lIOVFPVkdJVUs4UEVLRDA0OWpoaXNZaVVJdnJxSXFhUnRObk9YaDlCeDhJNmVBanE3TVRHVmxRSDM0Z3JheGxJb18tZS1KeEVGTFds?oc=5"
         }
       ],
       "checks": {
@@ -1218,77 +1299,6 @@
           "source": "Bluesky (UFO or UAP)",
           "title": "A dark gray giant boomerang shaped UFO with 8 dim lights spotted at Berryville pond.",
           "url": "https://bsky.app/profile/did:plc:qn3vews2hilvecltbt7gh5yq/post/3n4wzbpo65k2e"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-5D4D7FB2",
-      "date": "2026-12-18T10:48:49.000Z",
-      "firstSeen": "2026-12-18T08:28:50.331Z",
-      "lastSeen": "2026-12-18T10:48:49.000Z",
-      "sightingDate": "2026-12-17",
-      "lat": 35.8714,
-      "lng": 128.6014,
-      "region": "APAC",
-      "domain": "air",
-      "state": 2,
-      "sources": 5,
-      "channels": "BLUESKY PUBLIC, GOOGLE NEWS ZH/CN, GOOGLE NEWS JP, GOOGLE NEWS KE",
-      "location": "Daegu, South Korea",
-      "sector": "americas",
-      "title": {
-        "en": "UFO Video Recorded in Daegu, South Korea",
-        "it": "Video di UFO registrato a Daegu, Corea del Sud",
-        "es": "Video de OVNI grabado en Daegu, Corea del Sur",
-        "pt": "Vídeo de OVNI gravado em Daegu, Coreia do Sul",
-        "fr": "Vidéo d'OVNI enregistrée à Daegu, Corée du Sud",
-        "ru": "Видео НЛО, записанное в Тэгу, Южная Корея",
-        "zh": "韩国大邱录制的不明飞行物视频",
-        "ar": "فيديو لجسم غامض تم تسجيله في دايغو، كوريا الجنوبية"
-      },
-      "summary": {
-        "en": "A 17-second video of an unidentified object was captured in Daegu, South Korea, on December 17, 2026.",
-        "it": "Un video di 17 secondi di un oggetto non identificato è stato catturato a Daegu, in Corea del Sud, il 17 dicembre 2026.",
-        "es": "Un video de 17 segundos de un objeto no identificado fue capturado en Daegu, Corea del Sur, el 17 de diciembre de 2026.",
-        "pt": "Um vídeo de 17 segundos de um objeto não identificado foi capturado em Daegu, Coreia do Sul, em 17 de dezembro de 2026.",
-        "fr": "Une vidéo de 17 secondes d'un objet non identifié a été capturée à Daegu, en Corée du Sud, le 17 décembre 2026.",
-        "ru": "17-секундное видео неопознанного объекта было снято в Тэгу, Южная Корея, 17 декабря 2026 года.",
-        "zh": "2026年12月17日，在韩国大邱拍摄了一段17秒的不明飞行物视频。",
-        "ar": "تم التقاط فيديو مدته 17 ثانية لجسم غير محدد في دايغو، كوريا الجنوبية، في 17 ديسمبر 2026."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "A 17-second video captioned “UFO in real time” was posted on the Korean online community DogDrip.Net on Thu...",
-          "url": "https://bsky.app/profile/did:plc:kimvbh2xwiov42efu6idyfs2/post/3n4wla5o6wh2n"
-        },
-        {
-          "source": "Google News ZH/CN",
-          "title": "[视频] 震撼大邱天空的“17秒不明飞行物（UFO）”视频……究竟是什么来头",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE11Qmg1em1zVmRDckpQdk5DZGFkQUpBd2ZoVUN2MU54VnltTnNwb2pYeDJxb0VvaFdGbDVXUHBpb3lQV0dCUDRPM0VBempYY1lpQVZz?oc=5"
-        },
-        {
-          "source": "Google News JP",
-          "title": "【映像】大邱の空を揺るがした「17秒間のUFO」映像…いったい正体は何なのか",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfRTVza003MmptVlNadlFTSzhlNDVHOFJxNDhSTVRqUHp6OS1JYjRlVGYwQ1ZVNkdtUDR3UG85M2psQk1DdGoyY3lXdUFPcWhDYXFN?oc=5"
-        },
-        {
-          "source": "Google News KE",
-          "title": "A UFO over Daegu? Video of mystery aircraft sparks speculation.",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTThmNVYtdEJLdm1NaVVPbDZyRWZ4cURTZlJpNWstejdPak1kMHhqTG5SRVJXM3ZoS1c0ZzF0emJ0eEgtZkR1Z1ZNU29aaC1vLU9Fa2czeW02Sms4VHVpMTZNMUU3OEJVLUhHcHFjb1BRNThUQmRIaUstMDNIT05EZU5KbG9tT1JHVHB1WEFKU2pjcHFraEsybHA0Q19ab3gzVUtDRTZydEdkX040a182Sg?oc=5"
-        },
-        {
-          "source": "Google News KR",
-          "title": "대구 하늘에 뜬 정체불명 비행체…북한이 두려워하는 전략폭격기?",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16VnFtVGtlUEUxLWVfNmM1Ry1ndk9qQ3BVRmw2UXptbXRHRjlYci1Mbm80QWwtTTBpSmRjeVJTNzloNFpkUmtFa1hPWHJOVV9CQW1XYkoxWjFGRXljd0VhU3Vn?oc=5"
         }
       ],
       "checks": {
