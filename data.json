@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:23:33.698Z",
+  "updatedAt": "2026-12-19T08:30:06.514Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 14
     },
     "gnews": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 27
+      "count": 28
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-19T07:41:01.708Z",
-      "rawCount": 142,
-      "queued": 6,
-      "kept": 1
+      "updatedAt": "2026-12-19T08:30:06.493Z",
+      "rawCount": 157,
+      "queued": 10,
+      "kept": 3
     },
     "europe": {
       "updatedAt": "2026-12-19T07:51:31.428Z",
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "34386690a2a9": 1797669001672,
+    "5dca5e7b92f4": 1797669001672,
+    "fc4449064347": 1797669001672,
+    "5b03e945b72f": 1797669001672,
+    "a3bdd44b01a3": 1797669001672,
+    "2fc0e2d00c61": 1797669001672,
+    "c01156ef3c0c": 1797669001672,
     "d6020600fd7f": 1797667945051,
     "b331d3b705be": 1797666054999,
     "23737de48e16": 1797666054999,
@@ -823,6 +830,57 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-CCCAB695",
+      "date": "2026-12-19T06:36:15.176Z",
+      "firstSeen": "2026-12-19T06:36:15.176Z",
+      "lastSeen": "2026-12-19T06:36:15.176Z",
+      "sightingDate": "2026-12-19",
+      "lat": 32.2226,
+      "lng": -110.9747,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Southern Arizona, USA",
+      "sector": "americas",
+      "title": {
+        "en": "UFO Sighting Reported in Southern Arizona",
+        "it": "Avvistamento UFO segnalato nel sud dell'Arizona",
+        "es": "Avistamiento de OVNIs reportado en el sur de Arizona",
+        "pt": "Avistamento de OVNIs relatado no sul do Arizona",
+        "fr": "Observation d'OVNI signalée dans le sud de l'Arizona",
+        "ru": "Сообщение об НЛО на юге Аризоны",
+        "zh": "亚利桑那州南部报告不明飞行物目击事件",
+        "ar": "تم الإبلاغ عن رصد جسم طائر مجهول في جنوب أريزونا"
+      },
+      "summary": {
+        "en": "An individual reported observing an unidentified flying object while driving on an interstate in Southern Arizona.",
+        "it": "Un individuo ha riferito di aver osservato un oggetto volante non identificato mentre guidava su un'autostrada nel sud dell'Arizona.",
+        "es": "Un individuo informó haber observado un objeto volador no identificado mientras conducía por una carretera interestatal en el sur de Arizona.",
+        "pt": "Um indivíduo relatou ter observado um objeto voador não identificado enquanto dirigia em uma rodovia no sul do Arizona.",
+        "fr": "Un individu a signalé avoir observé un objet volant non identifié alors qu'il conduisait sur une autoroute dans le sud de l'Arizona.",
+        "ru": "Человек сообщил о наблюдении неопознанного летающего объекта во время движения по межштатной автомагистрали на юге Аризоны.",
+        "zh": "一名个人报告称，在亚利桑那州南部的一条州际公路上行驶时，观察到了一个不明飞行物体。",
+        "ar": "أبلغ شخص عن رصد جسم طائر مجهول أثناء القيادة على طريق سريع في جنوب أريزونا."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "Driving down the interstate and seeing a UFO in So. Arizona",
+          "url": "https://bsky.app/profile/did:plc:qn3vews2hilvecltbt7gh5yq/post/3n4yvfq5bzd25"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-8D58291A",
       "date": "2026-12-19T05:12:17.474Z",
