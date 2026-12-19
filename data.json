@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:14:49.510Z",
+  "updatedAt": "2026-12-19T14:22:56.530Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 13
     },
     "gnews": {
       "ok": true,
-      "count": 165
+      "count": 167
     },
     "reddit": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 28
+      "count": 25
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-19T13:31:59.315Z",
-      "rawCount": 140,
-      "queued": 6,
-      "kept": 1
+      "updatedAt": "2026-12-19T14:22:56.511Z",
+      "rawCount": 152,
+      "queued": 10,
+      "kept": 3
     },
     "europe": {
       "updatedAt": "2026-12-19T13:44:33.844Z",
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "5c8ad15ab573": 1797690171411,
+    "17211773b5a5": 1797690171411,
+    "129a564ea48a": 1797690171411,
+    "c72d935c0bb8": 1797690171411,
+    "b7b261df2ca5": 1797690171411,
+    "420c7506723e": 1797690171411,
+    "e189e6333f60": 1797690171411,
     "825fe25d9074": 1797688525718,
     "210430b6b17b": 1797687113391,
     "77464488de1f": 1797687113391,
@@ -851,16 +858,73 @@
     "1738ac8c20ef": 1797342899054,
     "e7814cc151f7": 1797342899054,
     "cccad96bf179": 1797342899054,
-    "7f63bc5261f5": 1797340861257,
-    "30498fac0474": 1797340861257,
-    "cff287f98b96": 1797340861257,
-    "f0624486aac1": 1797340861257,
-    "8ddc726f6568": 1797340861257,
-    "49e700f6c8d1": 1797340861257,
-    "68096a00f070": 1797340861257,
-    "529e7de60977": 1797340861257
+    "7f63bc5261f5": 1797340861257
   },
   "events": [
+    {
+      "id": "BSKY-3n4klor2aud26",
+      "date": "2026-12-19T14:05:03.875Z",
+      "firstSeen": "2026-12-13T14:05:03.993Z",
+      "lastSeen": "2026-12-19T14:05:03.875Z",
+      "lat": 52.0833,
+      "lng": 5.2333,
+      "region": "EU",
+      "domain": "air",
+      "state": 2,
+      "sources": 4,
+      "channels": "Bluesky Witness Feed, REDDIT r/Skydentify, BLUESKY PUBLIC",
+      "location": "Zeist, Utrecht, Netherlands",
+      "title": {
+        "it": "Avvistamento di UFO a Zeist",
+        "en": "UFO Sighting Reported in Zeist",
+        "es": "Avistamiento de ovni en Zeist",
+        "pt": "Avistamento de OVNIs em Zeist",
+        "fr": "Observation d'ovni signalée à Zeist",
+        "ru": "Сообщение об НЛО в Зейсте",
+        "zh": "载斯特目击UFO报告",
+        "ar": "الإبلاغ عن مشاهدة جسم غامض في زايست"
+      },
+      "summary": {
+        "it": "Un nuovo rapporto di avvistamento di oggetti volanti non identificati è stato registrato nel registro olandese per la località di Zeist.",
+        "en": "A new unidentified aerial object sighting report has been submitted to the Dutch registry for the Zeist area.",
+        "es": "Se ha presentado un nuevo informe de avistamiento de objetos aéreos no identificados en el registro holandés para la zona de Zeist.",
+        "pt": "Um novo relatório de avistamento de objetos aéreos não identificados foi enviado ao registro holandês para a área de Zeist.",
+        "fr": "Un nouveau rapport d'observation d'objets volants non identifiés a été soumis au registre néerlandais pour la région de Zeist.",
+        "ru": "Новое сообщение о наблюдении неопознанного воздушного объекта поступило в нидерландский реестр по району Зейст.",
+        "zh": "荷兰登记处收到一份关于载斯特地区的不明飞行物目击报告。",
+        "ar": "تم تقديم تقرير جديد حول مشاهدة جسم طائر مجهول في السجل الهولندي لمنطقة زايست."
+      },
+      "links": [
+        {
+          "url": "https://bsky.app/profile/lightf1ow.com/post/3n4klor2aud26",
+          "title": "Bluesky Public Report",
+          "source": "Bluesky"
+        },
+        {
+          "source": "Reddit r/Skydentify",
+          "title": "Weird Light Over Utrecht",
+          "url": "https://www.reddit.com/r/Skydentify/comments/1yjok8k/weird_light_over_utrecht/"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "UFO report to the Dutch registry — Rotterdam, Zuid-Holland (16 Dec 2026) Full account: lightf1ow.com/case/e...",
+          "url": "https://bsky.app/profile/did:plc:z4vhqgjx3b3zzuwqgcyicf57/post/3n4unkgpovf2l"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "UFO report to the Dutch registry — Nijmegen, Gelderland (19 Dec 2026) Full account: lightf1ow.com/case/5980...",
+          "url": "https://bsky.app/profile/did:plc:z4vhqgjx3b3zzuwqgcyicf57/post/3n4zoibovj72x"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "isWitness": true,
+      "aiVerified": true
+    },
     {
       "id": "PYX-7A6BFD92",
       "date": "2026-12-19T14:01:00.000Z",
@@ -2195,65 +2259,6 @@
         "weather": "CLEAR"
       },
       "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "BSKY-3n4klor2aud26",
-      "date": "2026-12-17T14:05:03.792Z",
-      "firstSeen": "2026-12-13T14:05:03.993Z",
-      "lastSeen": "2026-12-17T14:05:03.792Z",
-      "lat": 52.0833,
-      "lng": 5.2333,
-      "region": "EU",
-      "domain": "air",
-      "state": 2,
-      "sources": 3,
-      "channels": "Bluesky Witness Feed, REDDIT r/Skydentify, BLUESKY PUBLIC",
-      "location": "Zeist, Utrecht, Netherlands",
-      "title": {
-        "it": "Avvistamento di UFO a Zeist",
-        "en": "UFO Sighting Reported in Zeist",
-        "es": "Avistamiento de ovni en Zeist",
-        "pt": "Avistamento de OVNIs em Zeist",
-        "fr": "Observation d'ovni signalée à Zeist",
-        "ru": "Сообщение об НЛО в Зейсте",
-        "zh": "载斯特目击UFO报告",
-        "ar": "الإبلاغ عن مشاهدة جسم غامض في زايست"
-      },
-      "summary": {
-        "it": "Un nuovo rapporto di avvistamento di oggetti volanti non identificati è stato registrato nel registro olandese per la località di Zeist.",
-        "en": "A new unidentified aerial object sighting report has been submitted to the Dutch registry for the Zeist area.",
-        "es": "Se ha presentado un nuevo informe de avistamiento de objetos aéreos no identificados en el registro holandés para la zona de Zeist.",
-        "pt": "Um novo relatório de avistamento de objetos aéreos não identificados foi enviado ao registro holandês para a área de Zeist.",
-        "fr": "Un nouveau rapport d'observation d'objets volants non identifiés a été soumis au registre néerlandais pour la région de Zeist.",
-        "ru": "Новое сообщение о наблюдении неопознанного воздушного объекта поступило в нидерландский реестр по району Зейст.",
-        "zh": "荷兰登记处收到一份关于载斯特地区的不明飞行物目击报告。",
-        "ar": "تم تقديم تقرير جديد حول مشاهدة جسم طائر مجهول في السجل الهولندي لمنطقة زايست."
-      },
-      "links": [
-        {
-          "url": "https://bsky.app/profile/lightf1ow.com/post/3n4klor2aud26",
-          "title": "Bluesky Public Report",
-          "source": "Bluesky"
-        },
-        {
-          "source": "Reddit r/Skydentify",
-          "title": "Weird Light Over Utrecht",
-          "url": "https://www.reddit.com/r/Skydentify/comments/1yjok8k/weird_light_over_utrecht/"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "UFO report to the Dutch registry — Rotterdam, Zuid-Holland (16 Dec 2026) Full account: lightf1ow.com/case/e...",
-          "url": "https://bsky.app/profile/did:plc:z4vhqgjx3b3zzuwqgcyicf57/post/3n4unkgpovf2l"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "isWitness": true,
       "aiVerified": true
     },
     {
