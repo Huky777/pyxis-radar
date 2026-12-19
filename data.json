@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:23:03.129Z",
+  "updatedAt": "2026-12-19T19:27:50.799Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 15
     },
     "gnews": {
       "ok": true,
@@ -15,11 +15,11 @@
     },
     "reddit": {
       "ok": true,
-      "count": 53
+      "count": 64
     },
     "bluesky": {
       "ok": true,
-      "count": 27
+      "count": 26
     },
     "mastodon": {
       "ok": true,
@@ -28,8 +28,8 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-19T18:26:05.790Z",
-      "rawCount": 127,
+      "updatedAt": "2026-12-19T19:27:50.783Z",
+      "rawCount": 152,
       "queued": 10,
       "kept": 3
     },
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "43fbf45d6d3b": 1797708460510,
+    "c2fd3285316c": 1797708460510,
+    "95cdd596648c": 1797708460510,
+    "3a74529144f4": 1797708460510,
+    "1bb6259cc1c6": 1797708460510,
+    "f1198ead0541": 1797708460510,
+    "7490310d3e92": 1797708460510,
     "d02fb603e2bf": 1797706789136,
     "85cff7a817a2": 1797706789136,
     "92d541af7553": 1797704760532,
@@ -851,16 +858,65 @@
     "d69cc3162030": 1797368318661,
     "0bdb1c48599c": 1797368318661,
     "647c57b6d128": 1797368318661,
-    "c5d78b1e49a9": 1797368318661,
-    "e04f039a6eb0": 1797354863432,
-    "8f7e4f71e2d8": 1797354863432,
-    "b918170cae2f": 1797354863432,
-    "8136b41d4af4": 1797354863432,
-    "da244e2e1c5a": 1797354863432,
-    "118bff711c26": 1797354863432,
-    "547c3e8bef69": 1797354863432
+    "c5d78b1e49a9": 1797368318661
   },
   "events": [
+    {
+      "id": "PYX-8242ECD9",
+      "date": "2026-12-19T18:13:11.679Z",
+      "firstSeen": "2026-12-18T06:00:06.000Z",
+      "lastSeen": "2026-12-19T18:13:11.679Z",
+      "sightingDate": "2026-12-18",
+      "lat": 35.1264,
+      "lng": 33.4299,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 2,
+      "channels": "GOOGLE NEWS KE, BLUESKY PUBLIC",
+      "location": "Cyprus",
+      "sector": "africa_mena",
+      "title": {
+        "en": "Bright light trail observed over Cyprus",
+        "it": "Scia luminosa osservata sopra Cipro",
+        "es": "Estela de luz brillante observada sobre Chipre",
+        "pt": "Rastro de luz brilhante observado sobre o Chipre",
+        "fr": "Traînée lumineuse observée au-dessus de Chypre",
+        "ru": "Яркий световой след, наблюдавшийся над Кипром",
+        "zh": "在塞浦路斯上空观察到的明亮光迹",
+        "ar": "أثر ضوئي ساطع شوهد فوق قبرص"
+      },
+      "summary": {
+        "en": "Witnesses reported a bright light trail in the sky over Cyprus, likely associated with a rocket launch.",
+        "it": "I testimoni hanno segnalato una scia luminosa nel cielo sopra Cipro, probabilmente associata a un lancio di razzi.",
+        "es": "Los testigos informaron de una estela de luz brillante en el cielo sobre Chipre, probablemente asociada con un lanzamiento de cohete.",
+        "pt": "Testemunhas relataram um rastro de luz brilhante no céu sobre o Chipre, provavelmente associado a um lançamento de foguete.",
+        "fr": "Des témoins ont signalé une traînée lumineuse dans le ciel au-dessus de Chypre, probablement associée à un lancement de fusée.",
+        "ru": "Очевидцы сообщили о ярком световом следе в небе над Кипром, вероятно, связанном с запуском ракеты.",
+        "zh": "目击者报告称在塞浦路斯上空看到明亮的光迹，可能与火箭发射有关。",
+        "ar": "أبلغ شهود عيان عن وجود أثر ضوئي ساطع في السماء فوق قبرص، من المحتمل أن يكون مرتبطاً بإطلاق صاروخ."
+      },
+      "links": [
+        {
+          "source": "Google News KE",
+          "title": "Bright light trail seen over Cyprus, possibly linked to Ariane 6 launch",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVUQ4RTlDc1pIczNFbDFRSDR4YnVoZEtWV0gxYVFlWXhwak8tOFhNVXBQUmVRX21KeWcwdnVXWHpqdGNwYVo5Nm5DSlk0TDZsVjU4YklqT0QzTUdRdTNZZ2o0SGdBbW1oOENOSjd6b2poSW1MUzRmMEZWdDJ5NFV2Sm56cHBRdHhJcmZrMnN0TkVDMFppNXBZUlUyU1ctSFJacjRqMnhxdlp5dw?oc=5"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Mystery solved: An unusual light formation photographed over Cyprus yesterday sparked considerable speculat...",
+          "url": "https://bsky.app/profile/did:plc:zxpcowijvsrhuqxbdnt5k5wc/post/3n524dxi5xv2z"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "MATCH: Rocket Launch",
+        "weather": "AI: Rocket Launch"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-1E6F1E2B",
       "date": "2026-12-19T17:23:25.035Z",
@@ -1884,57 +1940,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-8242ECD9",
-      "date": "2026-12-18T06:00:06.000Z",
-      "firstSeen": "2026-12-18T06:00:06.000Z",
-      "lastSeen": "2026-12-18T06:00:06.000Z",
-      "sightingDate": "2026-12-18",
-      "lat": 35.1264,
-      "lng": 33.4299,
-      "region": "EU",
-      "domain": "air",
-      "state": 0,
-      "sources": 1,
-      "channels": "GOOGLE NEWS KE",
-      "location": "Cyprus",
-      "sector": "africa_mena",
-      "title": {
-        "en": "Bright light trail observed over Cyprus",
-        "it": "Scia luminosa osservata sopra Cipro",
-        "es": "Estela de luz brillante observada sobre Chipre",
-        "pt": "Rastro de luz brilhante observado sobre o Chipre",
-        "fr": "Traînée lumineuse observée au-dessus de Chypre",
-        "ru": "Яркий световой след, наблюдавшийся над Кипром",
-        "zh": "在塞浦路斯上空观察到的明亮光迹",
-        "ar": "أثر ضوئي ساطع شوهد فوق قبرص"
-      },
-      "summary": {
-        "en": "Witnesses reported a bright light trail in the sky over Cyprus, likely associated with a rocket launch.",
-        "it": "I testimoni hanno segnalato una scia luminosa nel cielo sopra Cipro, probabilmente associata a un lancio di razzi.",
-        "es": "Los testigos informaron de una estela de luz brillante en el cielo sobre Chipre, probablemente asociada con un lanzamiento de cohete.",
-        "pt": "Testemunhas relataram um rastro de luz brilhante no céu sobre o Chipre, provavelmente associado a um lançamento de foguete.",
-        "fr": "Des témoins ont signalé une traînée lumineuse dans le ciel au-dessus de Chypre, probablement associée à un lancement de fusée.",
-        "ru": "Очевидцы сообщили о ярком световом следе в небе над Кипром, вероятно, связанном с запуском ракеты.",
-        "zh": "目击者报告称在塞浦路斯上空看到明亮的光迹，可能与火箭发射有关。",
-        "ar": "أبلغ شهود عيان عن وجود أثر ضوئي ساطع في السماء فوق قبرص، من المحتمل أن يكون مرتبطاً بإطلاق صاروخ."
-      },
-      "links": [
-        {
-          "source": "Google News KE",
-          "title": "Bright light trail seen over Cyprus, possibly linked to Ariane 6 launch",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVUQ4RTlDc1pIczNFbDFRSDR4YnVoZEtWV0gxYVFlWXhwak8tOFhNVXBQUmVRX21KeWcwdnVXWHpqdGNwYVo5Nm5DSlk0TDZsVjU4YklqT0QzTUdRdTNZZ2o0SGdBbW1oOENOSjd6b2poSW1MUzRmMEZWdDJ5NFV2Sm56cHBRdHhJcmZrMnN0TkVDMFppNXBZUlUyU1ctSFJacjRqMnhxdlp5dw?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "MATCH: Rocket Launch",
-        "weather": "AI: Rocket Launch"
       },
       "notes": [],
       "aiVerified": true
