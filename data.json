@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:59:59.814Z",
+  "updatedAt": "2026-12-19T11:13:25.742Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -52,13 +52,15 @@
       "kept": 0
     },
     "africa_mena": {
-      "updatedAt": "2026-12-19T10:15:28.834Z",
+      "updatedAt": "2026-12-19T11:13:25.726Z",
       "rawCount": 29,
-      "queued": 0,
+      "queued": 2,
       "kept": 0
     }
   },
   "rejectedCache": {
+    "2cda8c551b43": 1797678803094,
+    "097aca219e12": 1797678803094,
     "bbde1d1be4d7": 1797677476522,
     "8fd440e38389": 1797675793828,
     "fc6d85a5ffb8": 1797675793828,
