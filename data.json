@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:02:50.938Z",
+  "updatedAt": "2026-12-19T14:14:49.510Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 135
+      "count": 165
     },
     "reddit": {
       "ok": true,
@@ -52,10 +52,10 @@
       "kept": 0
     },
     "africa_mena": {
-      "updatedAt": "2026-12-19T13:26:10.866Z",
-      "rawCount": 0,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-19T14:14:49.495Z",
+      "rawCount": 30,
+      "queued": 1,
+      "kept": 1
     }
   },
   "rejectedCache": {
@@ -861,6 +861,57 @@
     "529e7de60977": 1797340861257
   },
   "events": [
+    {
+      "id": "PYX-7A6BFD92",
+      "date": "2026-12-19T14:01:00.000Z",
+      "firstSeen": "2026-12-19T14:01:00.000Z",
+      "lastSeen": "2026-12-19T14:01:00.000Z",
+      "sightingDate": "2026-12-18",
+      "lat": -1.2921,
+      "lng": 36.8219,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS KE",
+      "location": "Nairobi, Kenya",
+      "sector": "africa_mena",
+      "title": {
+        "en": "Unidentified Aerial Object Observed Over Nairobi",
+        "it": "Oggetto aereo non identificato avvistato sopra Nairobi",
+        "es": "Objeto aéreo no identificado observado sobre Nairobi",
+        "pt": "Objeto aéreo não identificado observado sobre Nairobi",
+        "fr": "Objet aérien non identifié observé au-dessus de Nairobi",
+        "ru": "Неопознанный воздушный объект замечен над Найроби",
+        "zh": "在内罗毕上空观察到的不明飞行物",
+        "ar": "جسم جوي مجهول الهوية شوهد فوق نيروبي"
+      },
+      "summary": {
+        "en": "Witnesses in Nairobi reported an unidentified object in the night sky on Friday, December 18, 2026.",
+        "it": "Testimoni a Nairobi hanno segnalato un oggetto non identificato nel cielo notturno venerdì 18 dicembre 2026.",
+        "es": "Testigos en Nairobi informaron sobre un objeto no identificado en el cielo nocturno el viernes 18 de diciembre de 2026.",
+        "pt": "Testemunhas em Nairobi relataram um objeto não identificado no céu noturno na sexta-feira, 18 de dezembro de 2026.",
+        "fr": "Des témoins à Nairobi ont signalé un objet non identifié dans le ciel nocturne le vendredi 18 décembre 2026.",
+        "ru": "Очевидцы в Найроби сообщили о неопознанном объекте в ночном небе в пятницу, 18 декабря 2026 года.",
+        "zh": "2026年12月18日星期五，内罗毕的目击者报告称夜空中出现了一个不明物体。",
+        "ar": "أبلغ شهود عيان في نيروبي عن جسم مجهول الهوية في سماء الليل يوم الجمعة 18 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Google News KE",
+          "title": "Details of Mysterious Object Spotted in Kenya’s Sky on Friday Night",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUNxdkh6cGtTLXI4dFBXQ09lWVN1aEU1QlZGcVNBc1hrUzhvQnJ6TWlVYk5MVHlmRi1oaXFKWkhsSkxfOGtCWjRJM0RNUFQzVzB4Wmp4UnBhVDMtQzRNSFA2NTFDdnE0QWNSMllDX2lHWE5DSGRvQWNkeTVjWjMyVGd1OXNTeUxPOENYWWEzMEYyNVhoTkROc3dnMWNudFRsSGVxeGV2bzdBMHlEZUE?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-B94F654A",
       "date": "2026-12-19T08:23:55.000Z",
