@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T06:54:17.081Z",
+  "updatedAt": "2026-12-19T07:15:21.609Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 167
+      "count": 172
     },
     "reddit": {
       "ok": true,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-19T05:54:47.287Z",
-      "rawCount": 29,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-19T07:15:21.594Z",
+      "rawCount": 34,
+      "queued": 3,
+      "kept": 2
     },
     "apac": {
       "updatedAt": "2026-12-19T06:03:25.090Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "9f903b0d2c9b": 1797664518245,
     "92da72e4416f": 1797661972599,
     "cd58db687e7c": 1797661972599,
     "5f7e786bc21e": 1797661972599,
@@ -826,7 +827,7 @@
       "region": "NA",
       "domain": "air",
       "state": 0,
-      "sources": 11,
+      "sources": 12,
       "channels": "REDDIT r/HighStrangeness, REDDIT r/UFOs, BLUESKY PUBLIC, MASTODON (mastodon.social)",
       "location": "Oklahoma, USA",
       "title": {
@@ -904,6 +905,11 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "🚨 Delta pilots on flight DL500 just reported multiple mystery objects high above their Airbus over western...",
           "url": "https://bsky.app/profile/did:plc:j73cyaqim6hyoj7fgjdavqxk/post/3n4yqplr3dc2h"
+        },
+        {
+          "source": "Google News KZ",
+          "title": "Экипаж Airbus A350 заметил неопознанные светящиеся объекты над Оклахомой",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU3JUYVB4TkVSVHNxYUxyLXgycnktbnNtQ08wb3ZiQzhVenBhc19aSDJhWHplakxHQ0J0Y0VRSTcxQmY2X0FQUmRfQlc2dGhVd0R2UnVraDNobmJ4YV9rNGZJcUtMck85WXFCbnRtOWp0dFdhMkZUR0NPVEowVFZqVlZOaEZwSlgxTGZUMU01b0lqbDhZaDVGaTVuSTVOSjM2QlhzVUtENzRaV0pJNmxXcNIBtgFBVV95cUxQQk9oVlZEN21QWnlfbWdpTDctc25BU1VFU1ZnMVd6eXBmUER2V1ZwcUJMS3hraHpYY2wxNWV3WXdNekxoVkJrcVVTcjNCVnpEa25RbXg3UUtyS3F4ODFDTXktUkFLOFZhcm1KTnpMQk5oeV9zb2RVaWo0TjJMVm1mRUMyOGZPdHBJZjAzWkxZdHJsN09XTFdQOHk4a0hRZUhQSnBaUS03eENLdXBsLXNsejVMWU50dw?oc=5"
         }
       ],
       "checks": {
