@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-19T04:23:36.304Z",
+  "updatedAt": "2026-12-19T04:30:24.247Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": true,
-      "count": 14
+      "ok": false,
+      "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 166
+      "count": 165
     },
     "reddit": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 20
+      "count": 25
     },
     "mastodon": {
       "ok": true,
@@ -28,9 +28,9 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-19T03:29:55.187Z",
-      "rawCount": 148,
-      "queued": 5,
+      "updatedAt": "2026-12-19T04:30:24.235Z",
+      "rawCount": 138,
+      "queued": 8,
       "kept": 3
     },
     "europe": {
@@ -59,6 +59,11 @@
     }
   },
   "rejectedCache": {
+    "e369ae4915c0": 1797654616303,
+    "56cd854812fb": 1797654616303,
+    "bda8360b067c": 1797654616303,
+    "0f8c968b8f8e": 1797654616303,
+    "adcd3547417a": 1797654616303,
     "506c546ae1c3": 1797653551770,
     "2a95fc019cc0": 1797650988009,
     "1d6ed07fe38e": 1797650988009,
@@ -804,6 +809,108 @@
     "a280cdb8b697": 1797340586268
   },
   "events": [
+    {
+      "id": "PYX-682B8AFF",
+      "date": "2026-12-19T03:32:59.000Z",
+      "firstSeen": "2026-12-19T03:32:59.000Z",
+      "lastSeen": "2026-12-19T03:32:59.000Z",
+      "sightingDate": "2026-12-19",
+      "lat": 44.5,
+      "lng": -89.5,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Wisconsin, United States",
+      "sector": "americas",
+      "title": {
+        "en": "Silent triangular object over Wisconsin",
+        "it": "Oggetto triangolare silenzioso sopra il Wisconsin",
+        "es": "Objeto triangular silencioso sobre Wisconsin",
+        "pt": "Objeto triangular silencioso sobre Wisconsin",
+        "fr": "Objet triangulaire silencieux au-dessus du Wisconsin",
+        "ru": "Бесшумный треугольный объект над Висконсином",
+        "zh": "威斯康星州上空的无声三角形物体",
+        "ar": "جسم مثلث صامت فوق ويسكونسن"
+      },
+      "summary": {
+        "en": "A report describes a silent, triangular object with three lights observed in broad daylight over Wisconsin on December 19, 2026.",
+        "it": "Un rapporto descrive un oggetto triangolare silenzioso con tre luci osservato in pieno giorno sopra il Wisconsin il 19 dicembre 2026.",
+        "es": "Un informe describe un objeto triangular silencioso con tres luces observado a plena luz del día sobre Wisconsin el 19 de diciembre de 2026.",
+        "pt": "Um relatório descreve um objeto triangular silencioso com três luzes observado em plena luz do dia sobre Wisconsin em 19 de dezembro de 2026.",
+        "fr": "Un rapport décrit un objet triangulaire silencieux avec trois lumières observé en plein jour au-dessus du Wisconsin le 19 décembre 2026.",
+        "ru": "В отчете описывается бесшумный треугольный объект с тремя огнями, замеченный средь бела дня над Висконсином 19 декабря 2026 года.",
+        "zh": "一份报告描述了2026年12月19日在威斯康星州上空光天化日之下观察到的一个带有三盏灯的无声三角形物体。",
+        "ar": "يصف تقرير جسماً مثلثاً صامتاً بثلاثة أضواء شوهد في وضح النهار فوق ويسكونسن في 19 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Are black triangles really discs? A silent UFO in broad daylight over Wisconsin had three lights in a trian...",
+          "url": "https://bsky.app/profile/did:plc:k2axcpxcxesartj4ufdj65ff/post/3n4yl62hbfy2j"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-DBCF5040",
+      "date": "2026-12-19T02:42:15.465Z",
+      "firstSeen": "2026-12-19T02:42:15.465Z",
+      "lastSeen": "2026-12-19T02:42:15.465Z",
+      "sightingDate": "2026-12-19",
+      "lat": 38.0714,
+      "lng": -122.7211,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Marin County, United States",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified aerial object reported in Marin County",
+        "it": "Oggetto aereo non identificato segnalato nella contea di Marin",
+        "es": "Objeto aéreo no identificado reportado en el condado de Marin",
+        "pt": "Objeto aéreo não identificado relatado no Condado de Marin",
+        "fr": "Objet aérien non identifié signalé dans le comté de Marin",
+        "ru": "Неопознанный воздушный объект замечен в округе Марин",
+        "zh": "马林县报告不明飞行物体",
+        "ar": "الإبلاغ عن جسم جوي مجهول في مقاطعة مارين"
+      },
+      "summary": {
+        "en": "A public report indicates a potential UFO sighting occurred in Marin County, California, on December 19, 2026.",
+        "it": "Un rapporto pubblico indica che un potenziale avvistamento UFO si è verificato nella contea di Marin, in California, il 19 dicembre 2026.",
+        "es": "Un informe público indica que un posible avistamiento de ovni ocurrió en el condado de Marin, California, el 19 de diciembre de 2026.",
+        "pt": "Um relatório público indica que um possível avistamento de OVNI ocorreu no Condado de Marin, Califórnia, em 19 de dezembro de 2026.",
+        "fr": "Un rapport public indique qu'une observation potentielle d'OVNI a eu lieu dans le comté de Marin, en Californie, le 19 décembre 2026.",
+        "ru": "Публичный отчет указывает на потенциальное наблюдение НЛО в округе Марин, штат Калифорния, 19 декабря 2026 года.",
+        "zh": "一份公开报告显示，2026年12月19日，加利福尼亚州马林县发生了潜在的不明飞行物目击事件。",
+        "ar": "يشير تقرير عام إلى وقوع مشاهدة محتملة لجسم طائر مجهول في مقاطعة مارين، كاليفورنيا، في 19 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "Possbile UFO Sighting In Marin County California",
+          "url": "https://bsky.app/profile/did:plc:qn3vews2hilvecltbt7gh5yq/post/3n4yidct7k62s"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-F045B0E7",
       "date": "2026-12-19T01:54:13.909Z",
