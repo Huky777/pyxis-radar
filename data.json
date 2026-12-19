@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:48:59.713Z",
+  "updatedAt": "2026-12-19T02:59:52.380Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 165
+      "count": 170
     },
     "reddit": {
       "ok": true,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-19T02:07:08.940Z",
-      "rawCount": 25,
+      "updatedAt": "2026-12-19T02:59:52.362Z",
+      "rawCount": 30,
       "queued": 1,
-      "kept": 0
+      "kept": 1
     },
     "apac": {
       "updatedAt": "2026-12-19T02:15:02.187Z",
@@ -812,7 +812,7 @@
       "region": "APAC",
       "domain": "air",
       "state": 2,
-      "sources": 6,
+      "sources": 7,
       "channels": "BLUESKY PUBLIC, GOOGLE NEWS ZH/CN, GOOGLE NEWS JP, GOOGLE NEWS KE",
       "location": "Daegu, South Korea",
       "sector": "americas",
@@ -866,6 +866,11 @@
           "source": "Google News GH",
           "title": "\"Is That a UFO?\" Unidentified Aircraft Spotted Over Daegu as Stealth Aircraft Theories Spread",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5VaG9FeENmSU9IYlVDTTJfVXVjdHZPTUpJS3h3eHNUQkg1WDVOYnRTVG5fX2MyWF9RX2xYcUxfYUxhNUxnc2ZCYVl2TXk5V0NVWnRQOGtWSTNSdFJwNWpoalY3RjM?oc=5"
+        },
+        {
+          "source": "Google News ZH/CN",
+          "title": "“难道不是UFO？”大邱上空现身份不明飞行器，疑似隐形飞机的猜测扩散了开来- 阿视亚经济",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZVER3VmVIdngxZDA1Vl82RXNrUHlSSjRJUFFlMXpPOVZCRzRPU3JxV2EybnlwZ0dKdmxLMXkwTm5JMFM0RUFvaUFQU1l2N3hGZUJkbm9Db0YxbTk3dUZ2RG5lc2w?oc=5"
         }
       ],
       "checks": {
