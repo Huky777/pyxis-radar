@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:46:24.530Z",
+  "updatedAt": "2026-12-19T23:53:58.338Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 168
+      "count": 170
     },
     "reddit": {
       "ok": true,
@@ -46,10 +46,10 @@
       "kept": 1
     },
     "apac": {
-      "updatedAt": "2026-12-19T22:57:59.520Z",
-      "rawCount": 51,
-      "queued": 1,
-      "kept": 0
+      "updatedAt": "2026-12-19T23:53:58.322Z",
+      "rawCount": 53,
+      "queued": 3,
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-19T23:11:40.079Z",
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "d50cbdfd1661": 1797724434348,
+    "d7aedbbce901": 1797724434348,
     "337c19429b6e": 1797722360163,
     "bdf8c5b5849b": 1797722360163,
     "31066b55a7e6": 1797722360163,
@@ -856,11 +858,60 @@
     "8ca2f1349404": 1797399158609,
     "f6610b289959": 1797399158609,
     "c83fc9de18cc": 1797399158609,
-    "c8a548a7af96": 1797395816555,
-    "827792057a4a": 1797395816555,
-    "711b4d121257": 1797395816555
+    "c8a548a7af96": 1797395816555
   },
   "events": [
+    {
+      "id": "PYX-418F50B0",
+      "date": "2026-12-19T19:34:51.000Z",
+      "firstSeen": "2026-12-19T19:34:51.000Z",
+      "lastSeen": "2026-12-19T19:34:51.000Z",
+      "sightingDate": "2026-12-19",
+      "lat": 34.9906,
+      "lng": 126.4786,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS KR",
+      "location": "Muan, South Korea",
+      "sector": "apac",
+      "title": {
+        "en": "Unidentified aerial object reported over Muan, South Korea",
+        "it": "Oggetto aereo non identificato segnalato sopra Muan, Corea del Sud",
+        "es": "Objeto aéreo no identificado reportado sobre Muan, Corea del Sur",
+        "pt": "Objeto aéreo não identificado relatado sobre Muan, Coreia do Sul",
+        "fr": "Objet aérien non identifié signalé au-dessus de Muan, Corée du Sud",
+        "ru": "Неопознанный летающий объект замечен над Муаном, Южная Корея",
+        "zh": "韩国务安上空出现不明飞行物报告",
+        "ar": "تم الإبلاغ عن جسم طائر مجهول الهوية فوق موان، كوريا الجنوبية"
+      },
+      "summary": {
+        "en": "Local authorities in Muan received reports of an unidentified aerial object. CCTV footage is currently under review to determine the nature of the sighting.",
+        "it": "Le autorità locali di Muan hanno ricevuto segnalazioni di un oggetto aereo non identificato. I filmati delle telecamere a circuito chiuso sono in fase di revisione.",
+        "es": "Las autoridades locales de Muan recibieron informes de un objeto aéreo no identificado. Se están revisando las imágenes de CCTV para determinar la naturaleza del avistamiento.",
+        "pt": "As autoridades locais de Muan receberam relatos de um objeto aéreo não identificado. Imagens de CCTV estão sendo analisadas para determinar a natureza do avistamento.",
+        "fr": "Les autorités locales de Muan ont reçu des signalements d'un objet aérien non identifié. Les images de vidéosurveillance sont en cours d'examen pour déterminer la nature de l'observation.",
+        "ru": "Местные власти Муана получили сообщения о неопознанном летающем объекте. Записи с камер видеонаблюдения изучаются для установления природы наблюдения.",
+        "zh": "务安当地政府收到关于不明飞行物的报告。目前正在审查闭路电视录像以确定目击事件的性质。",
+        "ar": "تلقت السلطات المحلية في موان بلاغات عن جسم طائر مجهول الهوية. يجري حالياً مراجعة لقطات كاميرات المراقبة لتحديد طبيعة المشاهدة."
+      },
+      "links": [
+        {
+          "source": "Google News KR",
+          "title": "진짜 UFO 맞을까? \"전남 무안에 떴다\" 신고, CCTV 보니",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nY3lPTlcxMEZLSEdIN2g4Z2Zob3ppUTJZc08wZ0RpMWhLY0g3UVJBdTVWLTl2NGFpU2pXZkMyWFdkRWVZNnRHTllvYnFPSUkyOTJEZw?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-8242ECD9",
       "date": "2026-12-19T18:13:11.679Z",
