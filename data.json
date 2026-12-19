@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:42:43.883Z",
+  "updatedAt": "2026-12-19T09:55:23.826Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 170
+      "count": 169
     },
     "reddit": {
       "ok": true,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-19T08:57:14.352Z",
-      "rawCount": 33,
-      "queued": 4,
-      "kept": 2
+      "updatedAt": "2026-12-19T09:55:23.809Z",
+      "rawCount": 32,
+      "queued": 3,
+      "kept": 1
     },
     "apac": {
       "updatedAt": "2026-12-19T09:08:14.492Z",
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "6232e97e4f6a": 1797674120052,
+    "5e977a170d0f": 1797674120052,
     "1d58d0fb4e6e": 1797672484705,
     "5da14facc229": 1797672484705,
     "a86145651ea5": 1797672484705,
