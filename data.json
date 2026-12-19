@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-19T04:45:27.383Z",
+  "updatedAt": "2026-12-19T04:57:25.068Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     "gnews": {
@@ -40,7 +40,7 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-19T03:59:44.328Z",
+      "updatedAt": "2026-12-19T04:57:25.053Z",
       "rawCount": 29,
       "queued": 0,
       "kept": 0
