@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:22:09.207Z",
+  "updatedAt": "2026-12-20T23:30:03.436Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 15
     },
     "gnews": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 27
+      "count": 24
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-20T22:34:14.593Z",
-      "rawCount": 142,
+      "updatedAt": "2026-12-20T23:30:03.422Z",
+      "rawCount": 154,
       "queued": 9,
-      "kept": 1
+      "kept": 3
     },
     "europe": {
       "updatedAt": "2026-12-20T22:51:30.553Z",
@@ -59,6 +59,12 @@
     }
   },
   "rejectedCache": {
+    "460910300aea": 1797809399500,
+    "30add7ac9f9b": 1797809399500,
+    "2a0f3c255dbe": 1797809399500,
+    "f7bca0a55028": 1797809399500,
+    "fad7ac494956": 1797809399500,
+    "3eb2a5e4ed05": 1797809399500,
     "a01377cd4170": 1797808437552,
     "0d5c240ba1c2": 1797807088658,
     "5246565d7c7e": 1797806044763,
@@ -852,15 +858,116 @@
     "9640b77c6aa5": 1797510950259,
     "a6d116be42a0": 1797510950259,
     "74369d5ae257": 1797510950259,
-    "dec254730ab8": 1797510950259,
-    "db116cc29bbc": 1797510950259,
-    "0cdf64e583e8": 1797510950259,
-    "fdd70f02d972": 1797506866319,
-    "ecdc9ebf9bb0": 1797506866319,
-    "17964c70e3cb": 1797506866319,
-    "238b8fc8246e": 1797506866319
+    "dec254730ab8": 1797510950259
   },
   "events": [
+    {
+      "id": "PYX-7B7D6331",
+      "date": "2026-12-20T23:08:25.589Z",
+      "firstSeen": "2026-12-20T23:08:25.589Z",
+      "lastSeen": "2026-12-20T23:08:25.589Z",
+      "sightingDate": "2026-12-20",
+      "lat": 33.6803,
+      "lng": -117.1736,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Menifee, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Magnetic detection alerts in Menifee",
+        "it": "Avvisi di rilevamento magnetico a Menifee",
+        "es": "Alertas de detección magnética en Menifee",
+        "pt": "Alertas de detecção magnética em Menifee",
+        "fr": "Alertes de détection magnétique à Menifee",
+        "ru": "Оповещения о магнитном обнаружении в Менифи",
+        "zh": "梅尼菲的磁探测警报",
+        "ar": "تنبيهات الكشف المغناطيسي في مينيفي"
+      },
+      "summary": {
+        "en": "Multiple magnetic detection alerts were reported in the Menifee, California area on December 20, 2026.",
+        "it": "Diverse allerte di rilevamento magnetico sono state segnalate nell'area di Menifee, California, il 20 dicembre 2026.",
+        "es": "Se reportaron múltiples alertas de detección magnética en el área de Menifee, California, el 20 de diciembre de 2026.",
+        "pt": "Múltiplos alertas de detecção magnética foram relatados na área de Menifee, Califórnia, em 20 de dezembro de 2026.",
+        "fr": "Plusieurs alertes de détection magnétique ont été signalées dans la région de Menifee, en Californie, le 20 décembre 2026.",
+        "ru": "20 декабря 2026 года в районе Менифи, штат Калифорния, было зафиксировано несколько оповещений о магнитном обнаружении.",
+        "zh": "2026年12月20日，加利福尼亚州梅尼菲地区报告了多次磁探测警报。",
+        "ar": "تم الإبلاغ عن تنبيهات متعددة للكشف المغناطيسي في منطقة مينيفي، كاليفورنيا، في 20 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New UFO-Sense magnetic detection (ufo-track.com/ufo-sense) #UFOsky, #Menifee #California - today! 6 alerts ...",
+          "url": "https://bsky.app/profile/did:plc:a73aah4xbkmcreikyiqvrscz/post/3n555cs63d22l"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-28F209DC",
+      "date": "2026-12-20T22:28:31.999Z",
+      "firstSeen": "2026-12-20T14:53:10.182Z",
+      "lastSeen": "2026-12-20T22:28:31.999Z",
+      "sightingDate": "2026-12-20",
+      "lat": 49.4778,
+      "lng": 10.9913,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 2,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Fürth, Germany",
+      "sector": "americas",
+      "title": {
+        "en": "Pink light reported over Furth",
+        "it": "Luce rosa segnalata sopra Furth",
+        "es": "Luz rosa reportada sobre Furth",
+        "pt": "Luz rosa relatada sobre Furth",
+        "fr": "Lumière rose signalée au-dessus de Furth",
+        "ru": "Розовый свет замечен над Фюртом",
+        "zh": "菲尔特上空出现粉色光",
+        "ar": "ضوء وردي تم الإبلاغ عنه فوق فورث"
+      },
+      "summary": {
+        "en": "Residents in Furth, Germany, reported an unidentified pink light in the sky on December 20, 2026.",
+        "it": "I residenti di Furth, in Germania, hanno segnalato una luce rosa non identificata nel cielo il 20 dicembre 2026.",
+        "es": "Los residentes en Furth, Alemania, informaron de una luz rosa no identificada en el cielo el 20 de diciembre de 2026.",
+        "pt": "Residentes em Furth, Alemanha, relataram uma luz rosa não identificada no céu em 20 de dezembro de 2026.",
+        "fr": "Des résidents de Furth, en Allemagne, ont signalé une lumière rose non identifiée dans le ciel le 20 décembre 2026.",
+        "ru": "Жители Фюрта, Германия, сообщили о неопознанном розовом свете в небе 20 декабря 2026 года.",
+        "zh": "2026年12月20日，德国菲尔特的居民报告称天空中出现了一道不明粉色光。",
+        "ar": "أبلغ سكان في فورث، ألمانيا، عن ضوء وردي مجهول في السماء في 20 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "Franken mal wieder 😀 Ufo über Fürth? Pinkes Licht am Himmel sorgt für Aufregung www.br.de/nachrichten/...",
+          "url": "https://bsky.app/profile/did:plc:q3fxabng6keqqcigahmg2t2z/post/3n54bn7dt6c2r"
+        },
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "Ufo über Fürth? Pinkes Licht am Himmel sorgt für Aufregung https://www.br.de/nachrichten/bayern/ufo-ueber-f...",
+          "url": "https://bsky.app/profile/did:plc:e55pvhbtywxa3hbsnrtdxh44/post/3n5533hhk2s2h"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: LED greenhouse lighting malfunction"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-8CC29E69",
       "date": "2026-12-20T18:07:17.509Z",
@@ -908,57 +1015,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "AI: octopus kite"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-28F209DC",
-      "date": "2026-12-20T14:53:10.182Z",
-      "firstSeen": "2026-12-20T14:53:10.182Z",
-      "lastSeen": "2026-12-20T14:53:10.182Z",
-      "sightingDate": "2026-12-20",
-      "lat": 49.4778,
-      "lng": 10.9913,
-      "region": "EU",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Fürth, Germany",
-      "sector": "americas",
-      "title": {
-        "en": "Pink light reported over Furth",
-        "it": "Luce rosa segnalata sopra Furth",
-        "es": "Luz rosa reportada sobre Furth",
-        "pt": "Luz rosa relatada sobre Furth",
-        "fr": "Lumière rose signalée au-dessus de Furth",
-        "ru": "Розовый свет замечен над Фюртом",
-        "zh": "菲尔特上空出现粉色光",
-        "ar": "ضوء وردي تم الإبلاغ عنه فوق فورث"
-      },
-      "summary": {
-        "en": "Residents in Furth, Germany, reported an unidentified pink light in the sky on December 20, 2026.",
-        "it": "I residenti di Furth, in Germania, hanno segnalato una luce rosa non identificata nel cielo il 20 dicembre 2026.",
-        "es": "Los residentes en Furth, Alemania, informaron de una luz rosa no identificada en el cielo el 20 de diciembre de 2026.",
-        "pt": "Residentes em Furth, Alemanha, relataram uma luz rosa não identificada no céu em 20 de dezembro de 2026.",
-        "fr": "Des résidents de Furth, en Allemagne, ont signalé une lumière rose non identifiée dans le ciel le 20 décembre 2026.",
-        "ru": "Жители Фюрта, Германия, сообщили о неопознанном розовом свете в небе 20 декабря 2026 года.",
-        "zh": "2026年12月20日，德国菲尔特的居民报告称天空中出现了一道不明粉色光。",
-        "ar": "أبلغ سكان في فورث، ألمانيا، عن ضوء وردي مجهول في السماء في 20 ديسمبر 2026."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO or UAP)",
-          "title": "Franken mal wieder 😀 Ufo über Fürth? Pinkes Licht am Himmel sorgt für Aufregung www.br.de/nachrichten/...",
-          "url": "https://bsky.app/profile/did:plc:q3fxabng6keqqcigahmg2t2z/post/3n54bn7dt6c2r"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
       },
       "notes": [],
       "aiVerified": true
