@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:29:37.489Z",
+  "updatedAt": "2026-12-20T18:39:02.322Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 16
     },
     "gnews": {
       "ok": true,
-      "count": 171
+      "count": 170
     },
     "reddit": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 29
+      "count": 30
     },
     "mastodon": {
       "ok": true,
@@ -28,8 +28,8 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-20T17:44:58.157Z",
-      "rawCount": 142,
+      "updatedAt": "2026-12-20T18:39:02.306Z",
+      "rawCount": 158,
       "queued": 10,
       "kept": 2
     },
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "25b2ffd8e574": 1797791936565,
+    "77011f3518f6": 1797791936565,
+    "f7c4c2eeb00d": 1797791936565,
+    "087e055b19a8": 1797791936565,
+    "6f49ce92f729": 1797791936565,
+    "8b1a0dd1ae43": 1797791936565,
+    "f6e284157f07": 1797791936565,
+    "6bf029659c3f": 1797791936565,
     "d8138a3b0770": 1797788694086,
     "f2906a42b5d9": 1797788694086,
     "4445b5656cac": 1797788694086,
@@ -850,17 +858,60 @@
     "b841f7b62f48": 1797478332388,
     "758373db2a3f": 1797478332388,
     "907b28e0ca8d": 1797478332388,
-    "f90407f74dd7": 1797478332388,
-    "010fdc6dcdfa": 1797478332388,
-    "55ac7b460c6b": 1797475042116,
-    "380583dda7b0": 1797475042116,
-    "7de66cb1a374": 1797475042116,
-    "3db2971a6529": 1797475042116,
-    "67cd1363ca25": 1797475042116,
-    "19eda473594a": 1797475042116,
-    "b5bbb7880cd4": 1797475042116
+    "f90407f74dd7": 1797478332388
   },
   "events": [
+    {
+      "id": "PYX-8CC29E69",
+      "date": "2026-12-20T18:07:17.509Z",
+      "firstSeen": "2026-12-20T18:07:17.509Z",
+      "lastSeen": "2026-12-20T18:07:17.509Z",
+      "sightingDate": "2026-12-20",
+      "lat": 61.2181,
+      "lng": -149.9003,
+      "region": "NA",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Anchorage, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Anchorage object identified as kite",
+        "it": "Oggetto di Anchorage identificato come aquilone",
+        "es": "Objeto de Anchorage identificado como cometa",
+        "pt": "Objeto de Anchorage identificado como pipa",
+        "fr": "Objet d'Anchorage identifié comme un cerf-volant",
+        "ru": "Объект в Анкоридже идентифицирован как воздушный змей",
+        "zh": "安克雷奇物体被确认为风筝",
+        "ar": "تم تحديد جسم أنكوراج كطائرة ورقية"
+      },
+      "summary": {
+        "en": "Analysis suggests the object sighted in Anchorage was an octopus-shaped kite, consistent with local wind conditions.",
+        "it": "L'analisi suggerisce che l'oggetto avvistato ad Anchorage fosse un aquilone a forma di polpo, coerente con le condizioni del vento locali.",
+        "es": "El análisis sugiere que el objeto avistado en Anchorage era una cometa con forma de pulpo, consistente con las condiciones de viento locales.",
+        "pt": "A análise sugere que o objeto avistado em Anchorage era uma pipa em forma de polvo, consistente com as condições locais de vento.",
+        "fr": "L'analyse suggère que l'objet aperçu à Anchorage était un cerf-volant en forme de pieuvre, conforme aux conditions de vent locales.",
+        "ru": "Анализ показывает, что объект, замеченный в Анкоридже, был воздушным змеем в форме осьминога, что соответствует местным ветровым условиям.",
+        "zh": "分析表明，在安克雷奇目击的物体是一个章鱼形状的风筝，这与当地的风力条件相符。",
+        "ar": "يشير التحليل إلى أن الجسم الذي شوهد في أنكوراج كان طائرة ورقية على شكل أخطبوط، وهو ما يتوافق مع ظروف الرياح المحلية."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Claimed: the Anchorage object was an octopus kite. On the record: four airports reported a west wind of 7 t...",
+          "url": "https://bsky.app/profile/did:plc:6akqxirjabl5ze6uncoru3ce/post/3n54mid42wc2c"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: octopus kite"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-28F209DC",
       "date": "2026-12-20T14:53:10.182Z",
