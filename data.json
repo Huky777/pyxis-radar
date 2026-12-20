@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-20T16:37:37.613Z",
+  "updatedAt": "2026-12-20T16:46:10.552Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": true,
-      "count": 15
+      "ok": false,
+      "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 168
+      "count": 169
     },
     "reddit": {
       "ok": true,
-      "count": 64
+      "count": 51
     },
     "bluesky": {
       "ok": true,
-      "count": 27
+      "count": 23
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-20T15:28:34.278Z",
-      "rawCount": 155,
+      "updatedAt": "2026-12-20T16:46:10.539Z",
+      "rawCount": 124,
       "queued": 10,
-      "kept": 1
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-20T15:43:14.387Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "a9b3fede6814": 1797785162219,
+    "be0cdae13ad6": 1797785162219,
+    "ac2f4ed3c922": 1797785162219,
+    "8709570e6d8c": 1797785162219,
+    "4435e7a54f54": 1797785162219,
+    "779a103367de": 1797785162219,
+    "818a8f6dcc4e": 1797785162219,
+    "c924008913f5": 1797785162219,
     "dacee27fd9c5": 1797784655600,
     "cdd6c39fa8ff": 1797782702833,
     "9435223b2143": 1797780503706,
@@ -850,17 +858,60 @@
     "e5cb5bf64b74": 1797471952438,
     "3e8e4434db96": 1797471952438,
     "673d8960953d": 1797471952438,
-    "488b18675dc6": 1797467939094,
-    "13992f20a78a": 1797467939094,
-    "b6195ab04f74": 1797467939094,
-    "d697f3b1238f": 1797467939094,
-    "ad4717580392": 1797467939094,
-    "4445b5656cac": 1797467939094,
-    "1a17cda17e08": 1797467939094,
-    "1a6a110eb24a": 1797467939094,
-    "0bc6c854a8be": 1797463440241
+    "488b18675dc6": 1797467939094
   },
   "events": [
+    {
+      "id": "PYX-28F209DC",
+      "date": "2026-12-20T14:53:10.182Z",
+      "firstSeen": "2026-12-20T14:53:10.182Z",
+      "lastSeen": "2026-12-20T14:53:10.182Z",
+      "sightingDate": "2026-12-20",
+      "lat": 49.4778,
+      "lng": 10.9913,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Fürth, Germany",
+      "sector": "americas",
+      "title": {
+        "en": "Pink light reported over Furth",
+        "it": "Luce rosa segnalata sopra Furth",
+        "es": "Luz rosa reportada sobre Furth",
+        "pt": "Luz rosa relatada sobre Furth",
+        "fr": "Lumière rose signalée au-dessus de Furth",
+        "ru": "Розовый свет замечен над Фюртом",
+        "zh": "菲尔特上空出现粉色光",
+        "ar": "ضوء وردي تم الإبلاغ عنه فوق فورث"
+      },
+      "summary": {
+        "en": "Residents in Furth, Germany, reported an unidentified pink light in the sky on December 20, 2026.",
+        "it": "I residenti di Furth, in Germania, hanno segnalato una luce rosa non identificata nel cielo il 20 dicembre 2026.",
+        "es": "Los residentes en Furth, Alemania, informaron de una luz rosa no identificada en el cielo el 20 de diciembre de 2026.",
+        "pt": "Residentes em Furth, Alemanha, relataram uma luz rosa não identificada no céu em 20 de dezembro de 2026.",
+        "fr": "Des résidents de Furth, en Allemagne, ont signalé une lumière rose non identifiée dans le ciel le 20 décembre 2026.",
+        "ru": "Жители Фюрта, Германия, сообщили о неопознанном розовом свете в небе 20 декабря 2026 года.",
+        "zh": "2026年12月20日，德国菲尔特的居民报告称天空中出现了一道不明粉色光。",
+        "ar": "أبلغ سكان في فورث، ألمانيا، عن ضوء وردي مجهول في السماء في 20 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "Franken mal wieder 😀 Ufo über Fürth? Pinkes Licht am Himmel sorgt für Aufregung www.br.de/nachrichten/...",
+          "url": "https://bsky.app/profile/did:plc:q3fxabng6keqqcigahmg2t2z/post/3n54bn7dt6c2r"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-47605ECA",
       "date": "2026-12-20T14:07:10.000Z",
