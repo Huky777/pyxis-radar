@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:13:35.221Z",
+  "updatedAt": "2026-12-20T11:22:44.953Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 25
+      "count": 24
     },
     "mastodon": {
       "ok": true,
-      "count": 38
+      "count": 37
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-20T10:25:24.830Z",
-      "rawCount": 140,
-      "queued": 5,
-      "kept": 1
+      "updatedAt": "2026-12-20T11:22:44.931Z",
+      "rawCount": 138,
+      "queued": 9,
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-20T10:39:35.594Z",
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "46708ee62fd5": 1797765762004,
+    "6e8c498fc69c": 1797765762004,
+    "f2114113b6c7": 1797765762004,
+    "4bd2742c9835": 1797765762004,
+    "b9ea2cada1d5": 1797765762004,
+    "ec17feb60c18": 1797765762004,
+    "dff21116dc05": 1797765762004,
     "2006cf997766": 1797762318556,
     "5b18ba09f27a": 1797762318556,
     "48bd916c157b": 1797762318556,
@@ -851,14 +858,7 @@
     "272a04b53315": 1797445897984,
     "dada2d1024c7": 1797445897984,
     "22838e5b7206": 1797445897984,
-    "a9af3e721e7d": 1797442029501,
-    "2504c2ac7ce2": 1797442029501,
-    "617be27ba4f9": 1797442029501,
-    "2d58879ed558": 1797442029501,
-    "3fb8200fd920": 1797442029501,
-    "1470304d1a0d": 1797442029501,
-    "0375aedb755e": 1797442029501,
-    "55dc0bc0d4b0": 1797442029501
+    "a9af3e721e7d": 1797442029501
   },
   "events": [
     {
@@ -3451,6 +3451,57 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "Hancock Says Some Objects Over New Jersey Weren’t Drones The FAA said it found no evidence of drone activit...",
           "url": "https://bsky.app/profile/did:plc:s7bgbxltarbauk6igm46ogek/post/3n4saq3bvrs2l"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-3E3DB976",
+      "date": "2026-12-16T14:57:25.000Z",
+      "firstSeen": "2026-12-16T14:57:25.000Z",
+      "lastSeen": "2026-12-16T14:57:25.000Z",
+      "sightingDate": "2026-12-15",
+      "lat": 39.8283,
+      "lng": -98.5795,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "REDDIT r/UFOB",
+      "location": "Unknown, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Delta pilots report unidentified aerial objects",
+        "it": "Piloti Delta segnalano oggetti aerei non identificati",
+        "es": "Pilotos de Delta reportan objetos aéreos no identificados",
+        "pt": "Pilotos da Delta relatam objetos aéreos não identificados",
+        "fr": "Des pilotes de Delta signalent des objets aériens non identifiés",
+        "ru": "Пилоты Delta сообщают о неопознанных воздушных объектах",
+        "zh": "达美航空飞行员报告不明飞行物",
+        "ar": "طيارو دلتا يبلغون عن أجسام جوية مجهولة"
+      },
+      "summary": {
+        "en": "Delta Airlines pilots reported observing unidentified objects moving at high speeds on December 15, 2026.",
+        "it": "I piloti della Delta Airlines hanno riferito di aver osservato oggetti non identificati muoversi ad alta velocità il 15 dicembre 2026.",
+        "es": "Pilotos de Delta Airlines informaron haber observado objetos no identificados moviéndose a altas velocidades el 15 de diciembre de 2026.",
+        "pt": "Pilotos da Delta Airlines relataram ter observado objetos não identificados movendo-se em altas velocidades em 15 de dezembro de 2026.",
+        "fr": "Des pilotes de Delta Airlines ont signalé avoir observé des objets non identifiés se déplaçant à grande vitesse le 15 décembre 2026.",
+        "ru": "Пилоты Delta Airlines сообщили о наблюдении неопознанных объектов, движущихся на высокой скорости 15 декабря 2026 года.",
+        "zh": "达美航空飞行员报告称，2026年12月15日观察到不明物体以高速移动。",
+        "ar": "أبلغ طيارو خطوط دلتا الجوية عن رصد أجسام مجهولة تتحرك بسرعات عالية في 15 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Reddit r/UFOB",
+          "title": "Delta Pilots Report UFOs Flying Faster Than Any Aircraft! | December 15, 2026",
+          "url": "https://www.reddit.com/r/UFOB/comments/1ymbkv5/delta_pilots_report_ufos_flying_faster_than_any/"
         }
       ],
       "checks": {
