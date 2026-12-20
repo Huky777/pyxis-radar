@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:29:13.995Z",
+  "updatedAt": "2026-12-20T21:36:17.711Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 16
+      "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 169
+      "count": 168
     },
     "reddit": {
       "ok": true,
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 33
+      "count": 32
     },
     "mastodon": {
       "ok": true,
-      "count": 39
+      "count": 40
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-20T20:34:58.376Z",
-      "rawCount": 164,
+      "updatedAt": "2026-12-20T21:36:17.694Z",
+      "rawCount": 147,
       "queued": 10,
-      "kept": 1
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-20T20:59:59.433Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "9e209fa19d2c": 1797802566366,
+    "a3ef48746b8e": 1797802566366,
+    "c80fba1120d3": 1797802566366,
+    "e113b44ce32a": 1797802566366,
+    "a3ba7f65f124": 1797802566366,
+    "e0644d45d002": 1797802566366,
+    "18dc8240458d": 1797802566366,
+    "20dc8cdbe4eb": 1797802566366,
     "72af20f8a46e": 1797802152033,
     "366764cf08ac": 1797801736612,
     "55990ebfb75a": 1797801736612,
@@ -850,15 +858,7 @@
     "7b3fca59a1cb": 1797496881897,
     "908c312b7a64": 1797496881897,
     "87764e74999b": 1797496881897,
-    "55604895115d": 1797496881897,
-    "82459a84f6b1": 1797496881897,
-    "c2a52eb1e605": 1797496881897,
-    "78ba7f98a989": 1797496881897,
-    "63c6abcc2c22": 1797493774811,
-    "f0dfdf7b56b8": 1797493774811,
-    "a69dfc174f0a": 1797493774811,
-    "76dd6d818c2a": 1797493774811,
-    "15319d7a03fb": 1797493774811
+    "55604895115d": 1797496881897
   },
   "events": [
     {
@@ -3289,9 +3289,9 @@
       "lng": -127.6476,
       "region": "NA",
       "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "REDDIT r/UFOs",
+      "state": 2,
+      "sources": 2,
+      "channels": "REDDIT r/UFOs, REDDIT r/UAP",
       "location": "British Columbia, Canada",
       "title": {
         "en": "UAP Sighting Reported in British Columbia",
@@ -3318,6 +3318,11 @@
           "source": "Reddit r/UFOs",
           "title": "Unexplained … Thing.",
           "url": "https://www.reddit.com/r/UFOs/comments/1ymt9t2/unexplained_thing/"
+        },
+        {
+          "source": "Reddit r/UAP",
+          "title": "UNEXPLAINED… THING.",
+          "url": "https://www.reddit.com/r/UAP/comments/1ymt7b0/unexplained_thing/"
         }
       ],
       "checks": {
