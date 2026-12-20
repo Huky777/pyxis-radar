@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T09:18:18.668Z",
+  "updatedAt": "2026-12-20T09:27:11.274Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 15
     },
     "gnews": {
       "ok": true,
-      "count": 173
+      "count": 172
     },
     "reddit": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 25
+      "count": 24
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-20T08:35:04.143Z",
-      "rawCount": 140,
-      "queued": 10,
-      "kept": 1
+      "updatedAt": "2026-12-20T09:27:11.255Z",
+      "rawCount": 153,
+      "queued": 6,
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-20T08:48:43.246Z",
@@ -59,6 +59,10 @@
     }
   },
   "rejectedCache": {
+    "a384c94d3728": 1797758824716,
+    "7455f78caae7": 1797758824716,
+    "5ffca365cb09": 1797758824716,
+    "e9409a0734d7": 1797758824716,
     "66ed813f5466": 1797757795489,
     "0bed72152f5b": 1797757795489,
     "8fa9ab8c1eac": 1797757137339,
@@ -854,13 +858,60 @@
     "0358eafc059a": 1797435161981,
     "4bd2742c9835": 1797435161981,
     "08b28ce53588": 1797435161981,
-    "c249fa0bccbf": 1797435161981,
-    "5b18ba09f27a": 1797435161981,
-    "b6a792135bd6": 1797435161981,
-    "b008cc5fa9ee": 1797432136223,
-    "a614027f6dcb": 1797432136223
+    "c249fa0bccbf": 1797435161981
   },
   "events": [
+    {
+      "id": "PYX-B0E919D3",
+      "date": "2026-12-20T09:12:57.000Z",
+      "firstSeen": "2026-12-20T09:12:57.000Z",
+      "lastSeen": "2026-12-20T09:12:57.000Z",
+      "sightingDate": "2026-12-11",
+      "lat": 33.0645,
+      "lng": -99.2454,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Woodson, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Two white light entities sighted in Woodson",
+        "it": "Due entità di luce bianca avvistate a Woodson",
+        "es": "Dos entidades de luz blanca avistadas en Woodson",
+        "pt": "Duas entidades de luz branca avistadas em Woodson",
+        "fr": "Deux entités de lumière blanche aperçues à Woodson",
+        "ru": "Две сущности белого света замечены в Вудсоне",
+        "zh": "在伍德森发现两个白光实体",
+        "ar": "تم رصد كيانين من الضوء الأبيض في وودسون"
+      },
+      "summary": {
+        "en": "Witnesses reported two silent white light entities streaking across the sky and hovering over Woodson, Texas, on December 11, 2026.",
+        "it": "I testimoni hanno riferito di due entità di luce bianca silenziosa che hanno attraversato il cielo e sono rimaste sospese sopra Woodson, Texas, l'11 dicembre 2026.",
+        "es": "Los testigos informaron de dos entidades de luz blanca silenciosa que cruzaron el cielo y se mantuvieron sobre Woodson, Texas, el 11 de diciembre de 2026.",
+        "pt": "Testemunhas relataram duas entidades de luz branca silenciosa cruzando o céu e pairando sobre Woodson, Texas, em 11 de dezembro de 2026.",
+        "fr": "Des témoins ont signalé deux entités de lumière blanche silencieuse traversant le ciel et planant au-dessus de Woodson, au Texas, le 11 décembre 2026.",
+        "ru": "Свидетели сообщили о двух бесшумных сущностях белого света, пронесшихся по небу и зависших над Вудсоном, штат Техас, 11 декабря 2026 года.",
+        "zh": "目击者报告称，2026年12月11日，两个无声的白光实体划过天空并悬停在德克萨斯州伍德森上空。",
+        "ar": "أبلغ شهود عن كيانين من الضوء الأبيض الصامت يعبران السماء ويحومان فوق وودسون، تكساس، في 11 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: OMG Rare Catch! Two Silent White Light Entities Streak Across Sky Then Stop And Ho...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n53omubeyd2b"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-FB450A1B",
       "date": "2026-12-20T04:23:11.401Z",
