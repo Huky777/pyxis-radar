@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:56:07.996Z",
+  "updatedAt": "2026-12-20T16:05:06.966Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 170
+      "count": 168
     },
     "reddit": {
       "ok": true,
@@ -46,10 +46,10 @@
       "kept": 2
     },
     "apac": {
-      "updatedAt": "2026-12-20T15:14:13.275Z",
-      "rawCount": 51,
-      "queued": 1,
-      "kept": 0
+      "updatedAt": "2026-12-20T16:05:06.948Z",
+      "rawCount": 49,
+      "queued": 2,
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-20T15:24:10.549Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "cdd6c39fa8ff": 1797782702833,
     "9435223b2143": 1797780503706,
     "812fe444b8ed": 1797780503706,
     "0cffe298f301": 1797780503706,
@@ -857,8 +858,7 @@
     "1a17cda17e08": 1797467939094,
     "1a6a110eb24a": 1797467939094,
     "0bc6c854a8be": 1797463440241,
-    "a15d02bb0073": 1797463440241,
-    "f13f349c0b74": 1797463440241
+    "a15d02bb0073": 1797463440241
   },
   "events": [
     {
@@ -1460,7 +1460,7 @@
       "region": "NA",
       "domain": "air",
       "state": 2,
-      "sources": 10,
+      "sources": 11,
       "channels": "GOOGLE NEWS CL, GOOGLE NEWS NZ, GOOGLE NEWS BR, BLUESKY PUBLIC",
       "location": "Chicago, Illinois, USA",
       "sector": "americas",
@@ -1534,6 +1534,11 @@
           "source": "Google News ZH/TW",
           "title": "那是什麼？美客機降落芝加哥 機師驚見空中有大型不明物體",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVU2I2aWw4LXlOQ2hWNjg1NkZzVDlOSHZEVDFVTk8xSFRhQ0lUZTkya0t0Z2NvQ29rRTRTMnNpdjhveGlieml6T0hrTjBPaWxQcmZ4UW5GeTQzVUlvUnQ3cGlNdkJRdXlD0gFuQVVfeXFMUGxXQzdSbS1VclNNdEhpdkRQRHNtbzFmcU9iUG13MmJxZWN4MXV1elFWZDdmWWY4LUxzTHY2cnY4NTFseXFsb2d1c0RUTkhlWXlBRHluUmJtN3ZfV0YyaGtfLUtwdjhtTTFuRW1KbUE?oc=5"
+        },
+        {
+          "source": "Google News PH",
+          "title": "Southwest pilots spotted something strange near Chicago Midway — and nobody can explain what it was",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVWtRdWRsam9pUnR2bjh6ZDBfVHN0aGp4azVHQjRQREw1cl9WNjlSNjF0bThraGNRNFZINjROano0aFFVNGZsbXVRdmZYWHBERFZRZk9KM2RRbWtyZlpSa3ByZW1tdEJTR2dyQUM3N3M2NzV4OGk2TDN0WWJEdnY5UmNWMUZuU21VQXl1UjUyVzhORXV6cUJ5MWxPZ2VtcFhheXpTZHpJd1ZIWGVLbVdVOVB5ZmJNOENXQWtWYkZYalhLRkNST01aWkxaWQ?oc=5"
         }
       ],
       "checks": {
