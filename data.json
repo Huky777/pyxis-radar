@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:59:00.290Z",
+  "updatedAt": "2026-12-20T09:09:59.647Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 170
+      "count": 172
     },
     "reddit": {
       "ok": true,
@@ -46,10 +46,10 @@
       "kept": 1
     },
     "apac": {
-      "updatedAt": "2026-12-20T08:12:35.289Z",
-      "rawCount": 50,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-20T09:09:59.632Z",
+      "rawCount": 52,
+      "queued": 3,
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-20T08:26:51.061Z",
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "66ed813f5466": 1797757795489,
+    "0bed72152f5b": 1797757795489,
     "8fa9ab8c1eac": 1797757137339,
     "6ec4ed3d3dbd": 1797755696297,
     "6b3263ba3594": 1797755696297,
@@ -856,9 +858,7 @@
     "5b18ba09f27a": 1797435161981,
     "b6a792135bd6": 1797435161981,
     "b008cc5fa9ee": 1797432136223,
-    "a614027f6dcb": 1797432136223,
-    "182772b920c7": 1797432136223,
-    "91963204a8bb": 1797432136223
+    "a614027f6dcb": 1797432136223
   },
   "events": [
     {
@@ -959,6 +959,57 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-E4167B18",
+      "date": "2026-12-20T01:40:51.000Z",
+      "firstSeen": "2026-12-20T01:40:51.000Z",
+      "lastSeen": "2026-12-20T01:40:51.000Z",
+      "sightingDate": "2026-12-19",
+      "lat": 33.3617,
+      "lng": 126.5292,
+      "region": "APAC",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS KR",
+      "location": "Jeju Island, South Korea",
+      "sector": "apac",
+      "title": {
+        "en": "Multiple light columns observed over Jeju Island night sky",
+        "it": "Molteplici colonne di luce osservate nel cielo notturno sopra l'isola di Jeju",
+        "es": "Múltiples columnas de luz observadas sobre el cielo nocturno de la isla de Jeju",
+        "pt": "Múltiplas colunas de luz observadas sobre o céu noturno da ilha de Jeju",
+        "fr": "Multiples colonnes de lumière observées dans le ciel nocturne au-dessus de l'île de Jeju",
+        "ru": "Множественные световые столбы наблюдались в ночном небе над островом Чеджу",
+        "zh": "济州岛夜空出现多道光柱",
+        "ar": "تم رصد أعمدة ضوئية متعددة فوق سماء جزيرة جيجو ليلاً"
+      },
+      "summary": {
+        "en": "Residents in Jeju reported seeing mysterious light columns in the sky. Authorities confirmed they were caused by fishing boat lights reflecting off low clouds.",
+        "it": "I residenti di Jeju hanno segnalato misteriose colonne di luce nel cielo. Le autorità hanno confermato che erano causate dalle luci dei pescherecci riflesse sulle nuvole basse.",
+        "es": "Los residentes de Jeju informaron haber visto misteriosas columnas de luz en el cielo. Las autoridades confirmaron que fueron causadas por las luces de los barcos pesqueros reflejadas en las nubes bajas.",
+        "pt": "Residentes em Jeju relataram ter visto misteriosas colunas de luz no céu. As autoridades confirmaram que foram causadas pelas luzes dos barcos de pesca refletidas nas nuvens baixas.",
+        "fr": "Des résidents de Jeju ont signalé avoir vu de mystérieuses colonnes de lumière dans le ciel. Les autorités ont confirmé qu'elles étaient causées par les lumières des bateaux de pêche se reflétant sur les nuages bas.",
+        "ru": "Жители Чеджу сообщили о наблюдении загадочных световых столбов в небе. Власти подтвердили, что они были вызваны светом рыболовецких судов, отражающимся от низких облаков.",
+        "zh": "济州岛居民报告称天空中出现了神秘的光柱。当局证实这是由渔船灯光在低云层上的反射引起的。",
+        "ar": "أبلغ سكان جيجو عن رؤية أعمدة ضوئية غامضة في السماء. وأكدت السلطات أنها ناجمة عن أضواء قوارب الصيد المنعكسة على السحب المنخفضة."
+      },
+      "links": [
+        {
+          "source": "Google News KR",
+          "title": "[D:이슈] \"UFO인 줄\" 제주 밤하늘에 뜬 수십 개 ‘빛기둥’ 정체는?",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBwVUI1bnA4N2JVaWp6OGZzZmI5THBfSk1BMy1XcTN0bzl0S2NFcjVTNlNKV1FpcXc0S3Q1RWhCWkd1aUJObEx0WjAzMlZ1QXpUVFI5eQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: fishing boat lights"
       },
       "notes": [],
       "aiVerified": true
