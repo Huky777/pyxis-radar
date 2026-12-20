@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:19:02.208Z",
+  "updatedAt": "2026-12-20T05:27:04.319Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,19 +7,19 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 16
+      "count": 15
     },
     "gnews": {
       "ok": true,
-      "count": 173
+      "count": 172
     },
     "reddit": {
       "ok": true,
-      "count": 53
+      "count": 64
     },
     "bluesky": {
       "ok": true,
-      "count": 21
+      "count": 22
     },
     "mastodon": {
       "ok": true,
@@ -28,9 +28,9 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-20T04:29:45.512Z",
-      "rawCount": 141,
-      "queued": 7,
+      "updatedAt": "2026-12-20T05:27:04.303Z",
+      "rawCount": 151,
+      "queued": 9,
       "kept": 2
     },
     "europe": {
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "d25fbd7d77df": 1797744418403,
+    "0320ee1238f4": 1797744418403,
+    "6fa535e55fe4": 1797744418403,
+    "59cb87e1aa12": 1797744418403,
+    "e12130a1b62c": 1797744418403,
+    "b3c67f977a2d": 1797744418403,
+    "3541a17f5bdd": 1797744418403,
     "3404f28b5820": 1797740977979,
     "8a28c11b57d4": 1797740977979,
     "bd5546e72fd2": 1797740977979,
@@ -851,16 +858,60 @@
     "3cea84230793": 1797424891522,
     "b60bf847fbbb": 1797424891522,
     "3b8989c5ddf5": 1797424891522,
-    "984649d0fbab": 1797424891522,
-    "8cfbeeca7241": 1797424891522,
-    "1d8ba72f252e": 1797421009475,
-    "fc9ae5b94e5a": 1797421009475,
-    "f2d484494fb8": 1797421009475,
-    "a1f167a1eb1e": 1797421009475,
-    "3670f903acd2": 1797421009475,
-    "605f9453cdec": 1797421009475
+    "984649d0fbab": 1797424891522
   },
   "events": [
+    {
+      "id": "PYX-FB450A1B",
+      "date": "2026-12-20T04:23:11.401Z",
+      "firstSeen": "2026-12-20T04:23:11.401Z",
+      "lastSeen": "2026-12-20T04:23:11.401Z",
+      "sightingDate": "2026-12-17",
+      "lat": -15.7801,
+      "lng": -47.9292,
+      "region": "SA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Brazil",
+      "sector": "americas",
+      "title": {
+        "en": "UFO sighting reported in Brazil",
+        "it": "Avvistamento UFO segnalato in Brasile",
+        "es": "Avistamiento de OVNI reportado en Brasil",
+        "pt": "Avistamento de OVNI relatado no Brasil",
+        "fr": "Observation d'OVNI signalée au Brésil",
+        "ru": "Сообщение о наблюдении НЛО в Бразилии",
+        "zh": "巴西报告不明飞行物目击事件",
+        "ar": "تم الإبلاغ عن مشاهدة جسم طائر مجهول في البرازيل"
+      },
+      "summary": {
+        "en": "A report of an unidentified aerial phenomenon was documented in Brazil on December 17, 2026.",
+        "it": "Un rapporto di un fenomeno aereo non identificato è stato documentato in Brasile il 17 dicembre 2026.",
+        "es": "Un informe de un fenómeno aéreo no identificado fue documentado en Brasil el 17 de diciembre de 2026.",
+        "pt": "Um relatório de um fenômeno aéreo não identificado foi documentado no Brasil em 17 de dezembro de 2026.",
+        "fr": "Un rapport sur un phénomène aérien non identifié a été documenté au Brésil le 17 décembre 2026.",
+        "ru": "Сообщение о неопознанном воздушном явлении было задокументировано в Бразилии 17 декабря 2026 года.",
+        "zh": "2026年12月17日，巴西记录了一起不明空中现象的报告。",
+        "ar": "تم توثيق تقرير عن ظاهرة جوية مجهولة الهوية في البرازيل في 17 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "OVNI en Brasil. 🇧🇷 17.12.2026. #ufo #uap",
+          "url": "https://bsky.app/profile/did:plc:ppd773d4wnof6p7moqfnaj5g/post/3n536gpmuuk2a"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-3AB7E2D6",
       "date": "2026-12-20T02:51:32.632Z",
