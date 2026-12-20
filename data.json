@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:43:14.402Z",
+  "updatedAt": "2026-12-20T15:56:07.996Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 169
+      "count": 170
     },
     "reddit": {
       "ok": true,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-20T15:01:49.558Z",
-      "rawCount": 35,
-      "queued": 1,
-      "kept": 1
+      "updatedAt": "2026-12-20T15:56:07.985Z",
+      "rawCount": 36,
+      "queued": 2,
+      "kept": 2
     },
     "apac": {
       "updatedAt": "2026-12-20T15:14:13.275Z",
@@ -1026,6 +1026,57 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "New on Unexplained Feed: OMG Rare Catch! Two Silent White Light Entities Streak Across Sky Then Stop And Ho...",
           "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n53omubeyd2b"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-494F67D8",
+      "date": "2026-12-20T08:52:00.000Z",
+      "firstSeen": "2026-12-20T08:52:00.000Z",
+      "lastSeen": "2026-12-20T08:52:00.000Z",
+      "sightingDate": "2026-12-20",
+      "lat": 43.6481,
+      "lng": 51.1722,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS KZ",
+      "location": "Aktau, Kazakhstan",
+      "sector": "eurasia",
+      "title": {
+        "en": "Unidentified object with appendages spotted over Aktau",
+        "it": "Oggetto non identificato con appendici avvistato sopra Aktau",
+        "es": "Objeto no identificado con apéndices avistado sobre Aktau",
+        "pt": "Objeto não identificado com apêndices avistado sobre Aktau",
+        "fr": "Objet non identifié avec des appendices aperçu au-dessus d'Aktau",
+        "ru": "Неопознанный объект с отростками замечен над Актау",
+        "zh": "阿克套上空发现带有附属物的不明物体",
+        "ar": "رصد جسم مجهول الهوية له زوائد فوق مدينة أكتاو"
+      },
+      "summary": {
+        "en": "An unusual object featuring tentacle-like appendages was reported over the sea near Aktau. Authorities have not confirmed if it is a kite or an anomalous craft.",
+        "it": "Un oggetto insolito con appendici simili a tentacoli è stato segnalato sul mare vicino ad Aktau. Le autorità non hanno confermato se si tratti di un aquilone o di un velivolo anomalo.",
+        "es": "Se informó de un objeto inusual con apéndices similares a tentáculos sobre el mar cerca de Aktau. Las autoridades no han confirmado si se trata de una cometa o de una nave anómala.",
+        "pt": "Um objeto incomum com apêndices semelhantes a tentáculos foi relatado sobre o mar perto de Aktau. As autoridades não confirmaram se é uma pipa ou uma aeronave anômala.",
+        "fr": "Un objet inhabituel doté d'appendices ressemblant à des tentacules a été signalé au-dessus de la mer près d'Aktau. Les autorités n'ont pas confirmé s'il s'agissait d'un cerf-volant ou d'un engin anormal.",
+        "ru": "Над морем недалеко от Актау был замечен необычный объект с отростками, похожими на щупальца. Власти не подтвердили, является ли это воздушным змеем или аномальным аппаратом.",
+        "zh": "在阿克套附近的海面上空发现了一个带有类似触手附属物的异常物体。当局尚未确认它是风筝还是异常飞行器。",
+        "ar": "تم الإبلاغ عن جسم غير عادي له زوائد تشبه المجسات فوق البحر بالقرب من أكتاو. لم تؤكد السلطات ما إذا كان طائرة ورقية أم مركبة غير طبيعية."
+      },
+      "links": [
+        {
+          "source": "Google News KZ",
+          "title": "НЛО или воздушный змей? Необычный объект с «щупальцами» заметили над морем в Актау",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPakdkRVduUFRteHRSTHdGSUJLeTJfZnVkVWhxZEpUT3NVbnlZOE4yUmRuMnRKUERBbnJ4dTlwREluSDNuX1VOVDR4aGk5SWdJU0xiTlRlR00ycHpMYlNYcWNxSVlmVkI4dExzTEtBdzZ1TG84OXdsV3NHQ0F4Z3hrMXlPYWNhc01EYzJsMDhkWlI1THM3ajctcU9YNnhHcWdiQnZlOTY5czRadTFTZWV6ajVEOEVhVVN3Wl9RMDQwOUtBOHVfNWhpalAyV1I5Vk0?oc=5"
         }
       ],
       "checks": {
