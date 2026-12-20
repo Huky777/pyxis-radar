@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:19:45.394Z",
+  "updatedAt": "2026-12-20T07:29:38.050Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -46,10 +46,10 @@
       "kept": 1
     },
     "apac": {
-      "updatedAt": "2026-12-20T06:02:42.880Z",
+      "updatedAt": "2026-12-20T07:29:38.035Z",
       "rawCount": 51,
-      "queued": 0,
-      "kept": 0
+      "queued": 2,
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-20T06:17:09.311Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "02735cda94ac": 1797751775286,
     "98548a8062b2": 1797748593727,
     "1d8ba72f252e": 1797748593727,
     "7116e7402f29": 1797748593727,
@@ -857,8 +858,7 @@
     "0240ef9560be": 1797428829664,
     "9f333b35af92": 1797428829664,
     "974bb70bda0e": 1797424891522,
-    "2d77f9bec085": 1797424891522,
-    "b448ca8a0980": 1797424891522
+    "2d77f9bec085": 1797424891522
   },
   "events": [
     {
@@ -4992,6 +4992,57 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-509B7770",
+      "date": "2026-12-12T22:04:09.000Z",
+      "firstSeen": "2026-12-12T22:04:09.000Z",
+      "lastSeen": "2026-12-12T22:04:09.000Z",
+      "sightingDate": "2026-12-12",
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "region": "APAC",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "MASTODON (mstdn.jp)",
+      "location": "Tokyo, Japan",
+      "sector": "apac",
+      "title": {
+        "en": "Inflatable decoration mistaken for UAP",
+        "it": "Decorazione gonfiabile scambiata per UAP",
+        "es": "Decoración inflable confundida con UAP",
+        "pt": "Decoração inflável confundida com UAP",
+        "fr": "Décoration gonflable prise pour un UAP",
+        "ru": "Надувное украшение, принятое за НАЯ",
+        "zh": "充气装饰被误认为是UAP",
+        "ar": "زينة قابلة للنفخ تم الخلط بينها وبين ظاهرة جوية غير محددة"
+      },
+      "summary": {
+        "en": "An inflatable cow decoration in a front yard was misidentified as an anomalous aerial object.",
+        "it": "Una decorazione gonfiabile a forma di mucca in un giardino è stata erroneamente identificata come un oggetto aereo anomalo.",
+        "es": "Una decoración inflable de una vaca en un jardín delantero fue identificada erróneamente como un objeto aéreo anómalo.",
+        "pt": "Uma decoração inflável de vaca num jardim da frente foi identificada erroneamente como um objeto aéreo anómalo.",
+        "fr": "Une décoration gonflable en forme de vache dans un jardin a été identifiée à tort comme un objet aérien anormal.",
+        "ru": "Надувное украшение в виде коровы во дворе было ошибочно принято за аномальный воздушный объект.",
+        "zh": "院子里的一个充气牛装饰被误认为是异常空中物体。",
+        "ar": "تم التعرف بشكل خاطئ على زينة قابلة للنفخ على شكل بقرة في فناء أمامي كجسم جوي غير طبيعي."
+      },
+      "links": [
+        {
+          "source": "Mastodon #ufo",
+          "title": "inflatable abduction... # inflatable # cow # ufo # abduction # frontyard # brickwall # fence # lawn # grass...",
+          "url": "https://mastodon.cloud/@atomjack/117775600829170991"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: inflatable decoration"
       },
       "notes": [],
       "aiVerified": true
