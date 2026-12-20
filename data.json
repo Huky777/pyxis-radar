@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T03:20:46.114Z",
+  "updatedAt": "2026-12-20T03:31:11.365Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 16
+      "count": 0
     },
     "gnews": {
       "ok": true,
@@ -19,18 +19,18 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 23
+      "count": 21
     },
     "mastodon": {
       "ok": true,
-      "count": 37
+      "count": 38
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-20T02:29:34.387Z",
-      "rawCount": 152,
-      "queued": 9,
+      "updatedAt": "2026-12-20T03:31:11.349Z",
+      "rawCount": 135,
+      "queued": 7,
       "kept": 2
     },
     "europe": {
@@ -59,6 +59,11 @@
     }
   },
   "rejectedCache": {
+    "18add7cca27c": 1797737464342,
+    "898384bef034": 1797737464342,
+    "81828297e6cc": 1797737464342,
+    "bf04a2f255bf": 1797737464342,
+    "045eca91dcc9": 1797737464342,
     "3859e93af115": 1797733771099,
     "d49559807710": 1797733771099,
     "086a4c6a68bd": 1797733771099,
@@ -853,14 +858,60 @@
     "13932bcc22ce": 1797421009475,
     "a78286cc5b21": 1797417583450,
     "31af6ee7934f": 1797417583450,
-    "0320ee1238f4": 1797417583450,
-    "879b21d3297b": 1797417583450,
-    "9995aee27435": 1797417583450,
-    "55b947d81ab2": 1797417583450,
-    "9eec73dbfb4f": 1797417583450,
-    "9244fe64f26d": 1797417583450
+    "0320ee1238f4": 1797417583450
   },
   "events": [
+    {
+      "id": "PYX-3AB7E2D6",
+      "date": "2026-12-20T02:51:32.632Z",
+      "firstSeen": "2026-12-20T02:51:32.632Z",
+      "lastSeen": "2026-12-20T02:51:32.632Z",
+      "sightingDate": "2026-12-20",
+      "lat": 37.5407,
+      "lng": -77.436,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Richmond, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Two fireballs observed over Richmond",
+        "it": "Due palle di fuoco osservate sopra Richmond",
+        "es": "Dos bolas de fuego observadas sobre Richmond",
+        "pt": "Duas bolas de fogo observadas sobre Richmond",
+        "fr": "Deux boules de feu observées au-dessus de Richmond",
+        "ru": "Две огненные шары замечены над Ричмондом",
+        "zh": "里士满上空出现两个火球",
+        "ar": "كرتان ناريتان شوهدتا فوق ريتشموند"
+      },
+      "summary": {
+        "en": "An eyewitness reported two silent fireballs moving west to east over Richmond, Virginia, on December 20, 2026.",
+        "it": "Un testimone oculare ha riferito di due palle di fuoco silenziose che si muovevano da ovest a est sopra Richmond, Virginia, il 20 dicembre 2026.",
+        "es": "Un testigo informó haber visto dos bolas de fuego silenciosas moviéndose de oeste a este sobre Richmond, Virginia, el 20 de diciembre de 2026.",
+        "pt": "Uma testemunha relatou duas bolas de fogo silenciosas movendo-se de oeste para leste sobre Richmond, Virgínia, em 20 de dezembro de 2026.",
+        "fr": "Un témoin a rapporté deux boules de feu silencieuses se déplaçant d'ouest en est au-dessus de Richmond, en Virginie, le 20 décembre 2026.",
+        "ru": "Очевидец сообщил о двух бесшумных огненных шарах, движущихся с запада на восток над Ричмондом, штат Вирджиния, 20 декабря 2026 года.",
+        "zh": "一名目击者报告称，2026年12月20日，两个无声火球从西向东飞过弗吉尼亚州里士满上空。",
+        "ar": "أبلغ شاهد عيان عن كرتين ناريتين صامتتين تتحركان من الغرب إلى الشرق فوق ريتشموند، فيرجينيا، في 20 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "What the heck did I just witness? Two silent fireballs moving through the sky over in RVA moving from west ...",
+          "url": "https://bsky.app/profile/did:plc:acjklalnpptxamznuwaneqgk/post/3n52zctlodk2q"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-418F50B0",
       "date": "2026-12-19T19:34:51.000Z",
