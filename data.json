@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:13:58.375Z",
+  "updatedAt": "2026-12-20T14:25:15.329Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 169
+      "count": 170
     },
     "reddit": {
       "ok": true,
@@ -46,10 +46,10 @@
       "kept": 1
     },
     "apac": {
-      "updatedAt": "2026-12-20T13:22:47.244Z",
-      "rawCount": 51,
+      "updatedAt": "2026-12-20T14:25:15.316Z",
+      "rawCount": 52,
       "queued": 1,
-      "kept": 0
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-20T13:34:14.859Z",
@@ -863,16 +863,16 @@
   "events": [
     {
       "id": "PYX-47605ECA",
-      "date": "2026-12-20T10:46:54.000Z",
+      "date": "2026-12-20T14:07:10.000Z",
       "firstSeen": "2026-12-20T10:46:54.000Z",
-      "lastSeen": "2026-12-20T10:46:54.000Z",
+      "lastSeen": "2026-12-20T14:07:10.000Z",
       "sightingDate": "2026-12-20",
       "lat": 43.8533,
       "lng": 20.1436,
       "region": "EU",
       "domain": "air",
-      "state": 1,
-      "sources": 1,
+      "state": 2,
+      "sources": 2,
       "channels": "GOOGLE NEWS NZ",
       "location": "Lucani, Serbia",
       "sector": "apac",
@@ -901,6 +901,11 @@
           "source": "Google News NZ",
           "title": "Moment mystery object flies towards Serbian munitions factory before apocalyptic explosion",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdFlrQUs1cmFBbGlTbGYwLWxFOTh2d211aHZvbmxmUExqaFVIZXdQM0RLNUhnb0sxbkhIT1FyMWRaR2kyREx4LV9ob0oyZ2NRZ2R4OTloMU5IZ3gwbFFiOUFmWWRrNHVWcV9iQjY4cUZ5VzVBd29QSmFHMjNpNUx2SjN1TFc3ZmRRYWpHNGpaZnU3czNJaFItR0Z5UXkwWHQ2U3ZmWTN3?oc=5"
+        },
+        {
+          "source": "Google News NZ",
+          "title": "New CCTV shows mystery object flying over houses before Serbian weapons factory blast",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeGFQS3BZSm5mTkJwMFdveFcxQ0FNZXo3TE1GQ1Q3ZDRMcUFHVzlBWEdMYjdQZHBXYVBLT2dQVDNVQzkzTGhTWUZkYzM4Vmkya0JTU0N4dUtmRkYzX0pYQ3huRXBvZHhUSkFUQzZfTEsxMG1YQWNXd1N6bmQwMHZqOGtkdks?oc=5"
         }
       ],
       "checks": {
