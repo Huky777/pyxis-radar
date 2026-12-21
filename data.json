@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T14:35:20.087Z",
+  "updatedAt": "2026-12-21T14:44:03.700Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.5-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 11
+      "count": 12
     },
     "gnews": {
       "ok": true,
@@ -19,17 +19,17 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 27
+      "count": 31
     },
     "mastodon": {
       "ok": true,
-      "count": 41
+      "count": 40
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-21T13:52:16.912Z",
-      "rawCount": 153,
+      "updatedAt": "2026-12-21T14:44:03.687Z",
+      "rawCount": 157,
       "queued": 10,
       "kept": 0
     },
