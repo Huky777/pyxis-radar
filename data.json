@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T04:44:54.568Z",
+  "updatedAt": "2026-12-21T04:51:35.114Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 11
     },
     "gnews": {
       "ok": true,
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 25
+      "count": 26
     },
     "mastodon": {
       "ok": true,
-      "count": 39
+      "count": 40
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-21T03:47:03.524Z",
-      "rawCount": 138,
+      "updatedAt": "2026-12-21T04:51:35.099Z",
+      "rawCount": 151,
       "queued": 10,
-      "kept": 1
+      "kept": 3
     },
     "europe": {
       "updatedAt": "2026-12-21T03:58:49.312Z",
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "e2460cda8be3": 1797828690871,
+    "ef1bda2850f8": 1797828690871,
+    "8014d83e9ab7": 1797828690871,
+    "db9d5aa59565": 1797828690871,
+    "8924e203c19d": 1797828690871,
+    "c1651e69e9ef": 1797828690871,
+    "fef5ffee2289": 1797828690871,
     "72bd117bab18": 1797828249868,
     "83b205c12043": 1797825525753,
     "8e59f51814c7": 1797824803931,
@@ -851,16 +858,111 @@
     "7a60148c03d4": 1797524430903,
     "0c83651e89d5": 1797524138215,
     "f516f7e7d3eb": 1797524138215,
-    "520cb8b3943c": 1797524138215,
-    "a0cc68c239b4": 1797524138215,
-    "e393fd41ad37": 1797524138215,
-    "d7a5aefe5423": 1797524138215,
-    "fc7da53ddc9e": 1797524138215,
-    "df69cbb333fc": 1797524138215,
-    "4dd970620b13": 1797524020529,
-    "1d7391c6df89": 1797524020529
+    "520cb8b3943c": 1797524138215
   },
   "events": [
+    {
+      "id": "PYX-9CB0A85A",
+      "date": "2026-12-21T03:26:29.237Z",
+      "firstSeen": "2026-12-21T03:26:29.237Z",
+      "lastSeen": "2026-12-21T03:26:29.237Z",
+      "sightingDate": "2026-12-16",
+      "lat": 36.668,
+      "lng": 117.02,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Shandong, China",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified aerial phenomenon in Shandong",
+        "it": "Fenomeno aereo non identificato nello Shandong",
+        "es": "Fenómeno aéreo no identificado en Shandong",
+        "pt": "Fenômeno aéreo não identificado em Shandong",
+        "fr": "Phénomène aérien non identifié dans le Shandong",
+        "ru": "Неопознанное воздушное явление в Шаньдуне",
+        "zh": "山东上空出现不明空中现象",
+        "ar": "ظاهرة جوية غير محددة في شاندونغ"
+      },
+      "summary": {
+        "en": "An unidentified aerial phenomenon was reported in the Shandong province of China on December 16, 2026.",
+        "it": "Un fenomeno aereo non identificato è stato segnalato nella provincia cinese dello Shandong il 16 dicembre 2026.",
+        "es": "Se informó de un fenómeno aéreo no identificado en la provincia china de Shandong el 16 de diciembre de 2026.",
+        "pt": "Um fenômeno aéreo não identificado foi relatado na província chinesa de Shandong em 16 de dezembro de 2026.",
+        "fr": "Un phénomène aérien non identifié a été signalé dans la province chinoise du Shandong le 16 décembre 2026.",
+        "ru": "О неопознанном воздушном явлении сообщили в провинции Шаньдун, Китай, 16 декабря 2026 года.",
+        "zh": "2026年12月16日，中国山东省报告出现了一起不明空中现象。",
+        "ar": "تم الإبلاغ عن ظاهرة جوية غير محددة في مقاطعة شاندونغ الصينية في 16 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "OVNI en Shandong, China. 🇨🇳 16.12.2026. #ufo #uap",
+          "url": "https://bsky.app/profile/did:plc:ppd773d4wnof6p7moqfnaj5g/post/3n55lqajv222i"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-CC995BB1",
+      "date": "2026-12-21T02:34:18.150Z",
+      "firstSeen": "2026-12-21T02:34:18.150Z",
+      "lastSeen": "2026-12-21T02:34:18.150Z",
+      "sightingDate": "2026-12-21",
+      "lat": 50.267,
+      "lng": -119.272,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Vernon, Canada",
+      "sector": "americas",
+      "title": {
+        "en": "Star-like object sighted over Vernon",
+        "it": "Oggetto simile a una stella avvistato sopra Vernon",
+        "es": "Objeto similar a una estrella avistado sobre Vernon",
+        "pt": "Objeto semelhante a uma estrela avistado sobre Vernon",
+        "fr": "Objet semblable à une étoile aperçu au-dessus de Vernon",
+        "ru": "Объект, похожий на звезду, замечен над Верноном",
+        "zh": "在弗农上空发现类似恒星的物体",
+        "ar": "جسم يشبه النجم شوهد فوق فيرنون"
+      },
+      "summary": {
+        "en": "A witness reported seeing a globe-shaped object, similar in brightness to Jupiter, flying over Vernon on December 21, 2026.",
+        "it": "Un testimone ha riferito di aver visto un oggetto a forma di globo, simile per luminosità a Giove, volare sopra Vernon il 21 dicembre 2026.",
+        "es": "Un testigo informó haber visto un objeto en forma de globo, similar en brillo a Júpiter, volando sobre Vernon el 21 de diciembre de 2026.",
+        "pt": "Uma testemunha relatou ter visto um objeto em forma de globo, semelhante em brilho a Júpiter, voando sobre Vernon em 21 de dezembro de 2026.",
+        "fr": "Un témoin a signalé avoir vu un objet en forme de globe, similaire en luminosité à Jupiter, survolant Vernon le 21 décembre 2026.",
+        "ru": "Свидетель сообщил, что видел объект в форме шара, похожий по яркости на Юпитер, пролетающий над Верноном 21 декабря 2026 года.",
+        "zh": "一名目击者报告称，2026年12月21日，一个亮度类似于木星的球状物体飞越了弗农上空。",
+        "ar": "أبلغ شاهد عن رؤية جسم على شكل كرة، يشبه كوكب المشتري في سطوعه، يطير فوق فيرنون في 21 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "HBCCUFO CANADIAN REPORT: I saw a globe \"star\" about the brightness of Jupiter and similar in size fly over ...",
+          "url": "https://bsky.app/profile/did:plc:qn3vews2hilvecltbt7gh5yq/post/3n55iswkf7m2p"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-7B7D6331",
       "date": "2026-12-20T23:08:25.589Z",
