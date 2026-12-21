@@ -1,18 +1,18 @@
 {
   "sector": "africa_mena",
-  "updatedAt": "2026-12-21T00:28:31.823Z",
+  "updatedAt": "2026-12-21T02:04:21.678Z",
   "rawCount": 32,
-  "queued": 0,
-  "kept": 0,
+  "queued": 1,
+  "kept": 1,
   "aiVerifier": {
-    "enabled": false,
-    "model": "idle",
-    "idle": true
+    "enabled": true,
+    "model": "gemini-3.1-flash-lite",
+    "idle": false
   },
   "sources": {
     "gdelt": {
       "queried": true,
-      "ok": true,
+      "ok": false,
       "count": 0
     },
     "gnews": {
