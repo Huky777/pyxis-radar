@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T08:05:55.297Z",
+  "updatedAt": "2026-12-21T08:26:02.763Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,15 +7,15 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 10
     },
     "gnews": {
       "ok": true,
-      "count": 165
+      "count": 166
     },
     "reddit": {
       "ok": true,
-      "count": 64
+      "count": 63
     },
     "bluesky": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-21T07:01:02.319Z",
-      "rawCount": 144,
+      "updatedAt": "2026-12-21T08:26:02.746Z",
+      "rawCount": 154,
       "queued": 7,
-      "kept": 1
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-21T07:27:40.981Z",
@@ -59,6 +59,11 @@
     }
   },
   "rejectedCache": {
+    "a8c4bb6bf191": 1797841550763,
+    "650010cc9831": 1797841550763,
+    "f454f203d919": 1797841550763,
+    "d8d157fdcb35": 1797841550763,
+    "a351be59b67c": 1797841550763,
     "06b67cc76aad": 1797840350495,
     "823c92a2345d": 1797839703884,
     "1c49bcd96835": 1797839276760,
@@ -853,12 +858,7 @@
     "a212195eb771": 1797525064440,
     "5ce8d471ff42": 1797525064440,
     "8b80464eeac3": 1797525003205,
-    "ef7c1153ded2": 1797524929625,
-    "6c9fd6442c46": 1797524929625,
-    "71828dd6d542": 1797524929625,
-    "577485364ef1": 1797524929625,
-    "afbc174a63f5": 1797524929625,
-    "0e06891e37de": 1797524929625
+    "ef7c1153ded2": 1797524929625
   },
   "events": [
     {
@@ -3180,6 +3180,65 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-332C405D",
+      "date": "2026-12-17T09:18:27.000Z",
+      "firstSeen": "2026-12-16T11:47:10.000Z",
+      "lastSeen": "2026-12-17T09:18:27.000Z",
+      "lat": 37.5,
+      "lng": 124.5,
+      "region": "APAC",
+      "domain": "air",
+      "state": 2,
+      "sources": 3,
+      "channels": "GOOGLE NEWS PT, GOOGLE NEWS DE, GOOGLE NEWS BR",
+      "location": "Yellow Sea, North Korea/International Waters",
+      "title": {
+        "en": "Unidentified Object Launched by North Korea",
+        "it": "Oggetto non identificato lanciato dalla Corea del Nord",
+        "es": "Objeto no identificado lanzado por Corea del Norte",
+        "pt": "Objeto não identificado lançado pela Coreia do Norte",
+        "fr": "Objet non identifié lancé par la Corée du Nord",
+        "ru": "Неопознанный объект, запущенный Северной Кореей",
+        "zh": "朝鲜发射不明飞行物",
+        "ar": "جسم مجهول الهوية أطلقته كوريا الشمالية"
+      },
+      "summary": {
+        "en": "North Korea has launched an unidentified object, prompting heightened military monitoring in the region.",
+        "it": "La Corea del Nord ha lanciato un oggetto non identificato, provocando un maggiore monitoraggio militare nella regione.",
+        "es": "Corea del Norte ha lanzado un objeto no identificado, lo que ha provocado una mayor vigilancia militar en la región.",
+        "pt": "A Coreia do Norte lançou um objeto não identificado, provocando um maior monitoramento militar na região.",
+        "fr": "La Corée du Nord a lancé un objet non identifié, ce qui a entraîné une surveillance militaire accrue dans la région.",
+        "ru": "Северная Корея запустила неопознанный объект, что вызвало усиление военного мониторинга в регионе.",
+        "zh": "朝鲜发射了一个不明物体，引发了该地区加强军事监测。",
+        "ar": "أطلقت كوريا الشمالية جسماً مجهول الهوية، مما أدى إلى تكثيف المراقبة العسكرية في المنطقة."
+      },
+      "links": [
+        {
+          "source": "Google News PT",
+          "title": "A Coreia do Norte lançou um objeto não identificado, ampliando uma série de fortes sinais militares.",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVm1RQ2Z4UEprSkcxVFNiZnAtVy1IQnlBanZKRjBXZHIzeEVnd3N5WTRqR0ctREMzd0o5Rm9TMHJNWThadW5BN0R4UVlZc0VwV2cxWTBtUExVdGtGaWUxQ256cFVIWWw0anhiUllrNWNlWVZfaDJCV3Z4OWpaMVowU3VMUW5LSHNRS1BtQUY5OGpFeHM3OE95ZFp0T0ZYdnFUaEZITFpWNA?oc=5"
+        },
+        {
+          "source": "Google News DE",
+          "title": "Nordkorea feuert unbekanntes Flugobjekt in Richtung Gelbes Meer ab… Militär \"analysiert derzeit die Daten\"",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iTTI2cUdxZjg3V1V2dHNMUzA5eEp0elgwcVBNMWRwY1dBMmxmN2RMTjByWEpTYU0yZ1lBNVI3OHgtUFJjYThHVElycEE3RzBpbm1tWjRlcVh3ejJTd0diNg?oc=5"
+        },
+        {
+          "source": "Google News BR",
+          "title": "A Coreia do Norte lançou um objeto não identificado em direção ao Mar Amarelo.",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWDBJT1FHWTlwQ3loemNsd2lPeWQtZFJJRE9kSkxWTlU1SkZKQS1vRVc2bVp2ZkwwVldZcVRJZDVna201WlJISWJmb1Y0eUsyTTA1Sm0xcm4yLTlYeXdUYk8tbUQ2YmxBMDNZeHV1VFFvcHVwNUlBWWRmeWxPZEk0dzk0YXRmMFg5a09DeXUwX1A?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-B36F5F22",
       "date": "2026-12-17T09:02:16.000Z",
       "firstSeen": "2026-12-15T23:14:38.635Z",
@@ -3853,60 +3912,6 @@
           "source": "Reddit r/UFOB",
           "title": "Delta Pilots Report UFOs Flying Faster Than Any Aircraft! | December 15, 2026",
           "url": "https://www.reddit.com/r/UFOB/comments/1ymbkv5/delta_pilots_report_ufos_flying_faster_than_any/"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-332C405D",
-      "date": "2026-12-16T11:47:10.000Z",
-      "firstSeen": "2026-12-16T11:47:10.000Z",
-      "lastSeen": "2026-12-16T11:47:10.000Z",
-      "lat": 37.5,
-      "lng": 124.5,
-      "region": "APAC",
-      "domain": "air",
-      "state": 2,
-      "sources": 2,
-      "channels": "GOOGLE NEWS PT, GOOGLE NEWS DE",
-      "location": "Yellow Sea, North Korea/International Waters",
-      "title": {
-        "en": "Unidentified Object Launched by North Korea",
-        "it": "Oggetto non identificato lanciato dalla Corea del Nord",
-        "es": "Objeto no identificado lanzado por Corea del Norte",
-        "pt": "Objeto não identificado lançado pela Coreia do Norte",
-        "fr": "Objet non identifié lancé par la Corée du Nord",
-        "ru": "Неопознанный объект, запущенный Северной Кореей",
-        "zh": "朝鲜发射不明飞行物",
-        "ar": "جسم مجهول الهوية أطلقته كوريا الشمالية"
-      },
-      "summary": {
-        "en": "North Korea has launched an unidentified object, prompting heightened military monitoring in the region.",
-        "it": "La Corea del Nord ha lanciato un oggetto non identificato, provocando un maggiore monitoraggio militare nella regione.",
-        "es": "Corea del Norte ha lanzado un objeto no identificado, lo que ha provocado una mayor vigilancia militar en la región.",
-        "pt": "A Coreia do Norte lançou um objeto não identificado, provocando um maior monitoramento militar na região.",
-        "fr": "La Corée du Nord a lancé un objet non identifié, ce qui a entraîné une surveillance militaire accrue dans la région.",
-        "ru": "Северная Корея запустила неопознанный объект, что вызвало усиление военного мониторинга в регионе.",
-        "zh": "朝鲜发射了一个不明物体，引发了该地区加强军事监测。",
-        "ar": "أطلقت كوريا الشمالية جسماً مجهول الهوية، مما أدى إلى تكثيف المراقبة العسكرية في المنطقة."
-      },
-      "links": [
-        {
-          "source": "Google News PT",
-          "title": "A Coreia do Norte lançou um objeto não identificado, ampliando uma série de fortes sinais militares.",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVm1RQ2Z4UEprSkcxVFNiZnAtVy1IQnlBanZKRjBXZHIzeEVnd3N5WTRqR0ctREMzd0o5Rm9TMHJNWThadW5BN0R4UVlZc0VwV2cxWTBtUExVdGtGaWUxQ256cFVIWWw0anhiUllrNWNlWVZfaDJCV3Z4OWpaMVowU3VMUW5LSHNRS1BtQUY5OGpFeHM3OE95ZFp0T0ZYdnFUaEZITFpWNA?oc=5"
-        },
-        {
-          "source": "Google News DE",
-          "title": "Nordkorea feuert unbekanntes Flugobjekt in Richtung Gelbes Meer ab… Militär \"analysiert derzeit die Daten\"",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iTTI2cUdxZjg3V1V2dHNMUzA5eEp0elgwcVBNMWRwY1dBMmxmN2RMTjByWEpTYU0yZ1lBNVI3OHgtUFJjYThHVElycEE3RzBpbm1tWjRlcVh3ejJTd0diNg?oc=5"
         }
       ],
       "checks": {
