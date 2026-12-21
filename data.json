@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:30:06.983Z",
+  "updatedAt": "2026-12-21T12:44:26.145Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 31
+      "count": 30
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-21T11:38:01.492Z",
-      "rawCount": 155,
-      "queued": 9,
-      "kept": 1
+      "updatedAt": "2026-12-21T12:44:26.127Z",
+      "rawCount": 154,
+      "queued": 10,
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-21T11:53:02.237Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "dbf2903a2974": 1797857062188,
+    "ad48280e2917": 1797857062188,
+    "9319383ed803": 1797857062188,
+    "0830dc30e876": 1797857062188,
+    "fd34edbc1409": 1797857062188,
+    "72c3470fdd92": 1797857062188,
+    "ee21a63005a3": 1797857062188,
+    "7ca6527b2bf7": 1797857062188,
     "eac4291e0546": 1797856202752,
     "c8d81bb295c6": 1797853072986,
     "278f37d31bf3": 1797853072986,
@@ -850,17 +858,60 @@
     "35a81fd839f0": 1797526774795,
     "ff8a7024e349": 1797526774795,
     "4ab0fceae5c4": 1797526774795,
-    "a89bbcddd06e": 1797526774795,
-    "50a8aeb36a55": 1797526774795,
-    "40343720d4c7": 1797526699890,
-    "55f6ded5fb10": 1797526699890,
-    "b136adb9fbe0": 1797526699890,
-    "70939a905370": 1797526699890,
-    "67586ebcb93b": 1797526699890,
-    "41848e29392f": 1797526699890,
-    "5e4bf3b27a25": 1797526634528
+    "a89bbcddd06e": 1797526774795
   },
   "events": [
+    {
+      "id": "PYX-4F61C4CA",
+      "date": "2026-12-21T12:13:52.685Z",
+      "firstSeen": "2026-12-21T12:13:52.685Z",
+      "lastSeen": "2026-12-21T12:13:52.685Z",
+      "sightingDate": "2026-12-21",
+      "lat": 56.1304,
+      "lng": -106.3468,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Canada",
+      "sector": "americas",
+      "title": {
+        "en": "Multiple UFO encounters reported in Canada",
+        "it": "Segnalati molteplici incontri UFO in Canada",
+        "es": "Múltiples encuentros con OVNIs reportados en Canadá",
+        "pt": "Múltiplos encontros com OVNIs relatados no Canadá",
+        "fr": "Multiples rencontres avec des OVNIs signalées au Canada",
+        "ru": "В Канаде сообщается о многочисленных встречах с НЛО",
+        "zh": "加拿大报告多起不明飞行物目击事件",
+        "ar": "الإبلاغ عن مواجهات متعددة مع أجسام طائرة مجهولة في كندا"
+      },
+      "summary": {
+        "en": "Witnesses in Canada reported multiple encounters with an unidentified aerial object on the morning of December 21, 2026.",
+        "it": "Testimoni in Canada hanno riferito di molteplici incontri con un oggetto aereo non identificato la mattina del 21 dicembre 2026.",
+        "es": "Testigos en Canadá informaron de múltiples encuentros con un objeto aéreo no identificado la mañana del 21 de diciembre de 2026.",
+        "pt": "Testemunhas no Canadá relataram múltiplos encontros com um objeto aéreo não identificado na manhã de 21 de dezembro de 2026.",
+        "fr": "Des témoins au Canada ont signalé de multiples rencontres avec un objet aérien non identifié le matin du 21 décembre 2026.",
+        "ru": "Очевидцы в Канаде сообщили о многочисленных встречах с неопознанным летающим объектом утром 21 декабря 2026 года.",
+        "zh": "加拿大目击者报告称，2026年12月21日上午多次目击到不明飞行物。",
+        "ar": "أبلغ شهود في كندا عن مواجهات متعددة مع جسم طائر مجهول الهوية في صباح يوم 21 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "A Regular Visiting UFO Temporarily Manifests Multiple encounters this morning. #UFO #UAP #disclosure #newea...",
+          "url": "https://bsky.app/profile/did:plc:p3qd7wvgivat2dk4bste3hlv/post/3n56j7c2zw22y"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-C703AE6A",
       "date": "2026-12-21T11:30:52.000Z",
