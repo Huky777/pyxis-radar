@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:28:23.121Z",
+  "updatedAt": "2026-12-21T13:37:54.405Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 121
+      "count": 142
     },
     "reddit": {
       "ok": true,
@@ -46,8 +46,8 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-21T12:17:07.901Z",
-      "rawCount": 33,
+      "updatedAt": "2026-12-21T13:37:54.385Z",
+      "rawCount": 54,
       "queued": 1,
       "kept": 1
     },
@@ -2306,7 +2306,7 @@
       "region": "APAC",
       "domain": "air",
       "state": 2,
-      "sources": 7,
+      "sources": 8,
       "channels": "BLUESKY PUBLIC, GOOGLE NEWS ZH/CN, GOOGLE NEWS JP, GOOGLE NEWS KE",
       "location": "Daegu, South Korea",
       "sector": "americas",
@@ -2365,6 +2365,11 @@
           "source": "Google News ZH/CN",
           "title": "“难道不是UFO？”大邱上空现身份不明飞行器，疑似隐形飞机的猜测扩散了开来- 阿视亚经济",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZVER3VmVIdngxZDA1Vl82RXNrUHlSSjRJUFFlMXpPOVZCRzRPU3JxV2EybnlwZ0dKdmxLMXkwTm5JMFM0RUFvaUFQU1l2N3hGZUJkbm9Db0YxbTk3dUZ2RG5lc2w?oc=5"
+        },
+        {
+          "source": "Google News KR",
+          "title": "[이슈&논란] ‘UFO 실시간’ 자막 붙은 17초 영상…대구 비행체 정체는 왜 못 밝히나",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tTTJjZ09ubTNOVTFRN0lOYmxWTlN4SWl1SGh1T3FlaVhxMlhMb2lueTQybGVIZEdyMUVxamdqaGl0bFBqZ2ZTckJuTzRDZ1FaNWNLUWRHOXJiT3BnZUlkQQ?oc=5"
         }
       ],
       "checks": {
