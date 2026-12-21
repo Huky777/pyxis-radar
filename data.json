@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T11:38:01.554Z",
+  "updatedAt": "2026-12-21T11:53:02.251Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 167
+      "count": 166
     },
     "reddit": {
       "ok": true,
@@ -34,10 +34,10 @@
       "kept": 1
     },
     "europe": {
-      "updatedAt": "2026-12-21T10:58:08.901Z",
-      "rawCount": 37,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-21T11:53:02.237Z",
+      "rawCount": 36,
+      "queued": 1,
+      "kept": 1
     },
     "eurasia": {
       "updatedAt": "2026-12-21T11:10:00.670Z",
@@ -861,6 +861,57 @@
     "ea7e6556c00f": 1797526634528
   },
   "events": [
+    {
+      "id": "PYX-C703AE6A",
+      "date": "2026-12-21T11:30:52.000Z",
+      "firstSeen": "2026-12-21T11:30:52.000Z",
+      "lastSeen": "2026-12-21T11:30:52.000Z",
+      "sightingDate": "2026-12-21",
+      "lat": -23.6524,
+      "lng": -70.3954,
+      "region": "SA",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "MASTODON (mastodon.social)",
+      "location": "Antofagasta, Chile",
+      "sector": "europe",
+      "title": {
+        "en": "Unidentified aerial object reported over northern Chile identified as rocket",
+        "it": "Oggetto aereo non identificato segnalato sopra il Cile settentrionale identificato come razzo",
+        "es": "Objeto aéreo no identificado reportado sobre el norte de Chile identificado como cohete",
+        "pt": "Objeto aéreo não identificado relatado sobre o norte do Chile identificado como foguete",
+        "fr": "Objet aérien non identifié signalé au-dessus du nord du Chili identifié comme une fusée",
+        "ru": "Неопознанный летающий объект над северным Чили идентифицирован как ракета",
+        "zh": "智利北部上空报告的不明飞行物被确认为火箭",
+        "ar": "تم التعرف على جسم طائر مجهول الهوية تم الإبلاغ عنه فوق شمال تشيلي على أنه صاروخ"
+      },
+      "summary": {
+        "en": "Residents in northern Chile reported a bright aerial object on December 21, 2026. Authorities confirmed it was a Chinese rocket launch.",
+        "it": "I residenti nel nord del Cile hanno segnalato un oggetto aereo luminoso il 21 dicembre 2026. Le autorità hanno confermato che si trattava di un lancio di razzi cinesi.",
+        "es": "Residentes en el norte de Chile reportaron un objeto aéreo brillante el 21 de diciembre de 2026. Las autoridades confirmaron que fue un lanzamiento de cohete chino.",
+        "pt": "Residentes no norte do Chile relataram um objeto aéreo brilhante em 21 de dezembro de 2026. As autoridades confirmaram que foi um lançamento de foguete chinês.",
+        "fr": "Des résidents du nord du Chili ont signalé un objet aérien brillant le 21 décembre 2026. Les autorités ont confirmé qu'il s'agissait d'un lancement de fusée chinoise.",
+        "ru": "Жители северного Чили сообщили о ярком воздушном объекте 21 декабря 2026 года. Власти подтвердили, что это был запуск китайской ракеты.",
+        "zh": "2026年12月21日，智利北部居民报告了一个明亮的空中物体。当局证实这是中国火箭发射。",
+        "ar": "أبلغ سكان شمال تشيلي عن جسم جوي ساطع في 21 ديسمبر 2026. وأكدت السلطات أنه كان إطلاق صاروخ صيني."
+      },
+      "links": [
+        {
+          "source": "Mastodon #ovni",
+          "title": "📰 Reportan avistamiento de \"ovni\" en ciudades del norte de Chile: se trataría de cohete chino 🔗 https://w...",
+          "url": "https://mastodon.cl/@biobiochile/117824071414867850"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "MATCH: Chinese rocket launch",
+        "weather": "AI: Chinese rocket launch"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-F17FCC95",
       "date": "2026-12-21T07:38:30.000Z",
