@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T00:28:31.840Z",
+  "updatedAt": "2026-12-21T00:44:45.068Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 15
+      "count": 16
     },
     "gnews": {
       "ok": true,
-      "count": 167
+      "count": 166
     },
     "reddit": {
       "ok": true,
@@ -23,15 +23,15 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 40
+      "count": 39
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-20T23:30:03.422Z",
-      "rawCount": 154,
-      "queued": 9,
-      "kept": 3
+      "updatedAt": "2026-12-21T00:44:45.046Z",
+      "rawCount": 153,
+      "queued": 8,
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-20T23:45:45.762Z",
@@ -59,6 +59,12 @@
     }
   },
   "rejectedCache": {
+    "e3760370f686": 1797813877526,
+    "6e3dcfe911c5": 1797813877526,
+    "e7680e70dc22": 1797813877526,
+    "17964c70e3cb": 1797813877526,
+    "dc1b4803c18d": 1797813877526,
+    "db116cc29bbc": 1797813877526,
     "bb1685d9fd40": 1797811834075,
     "e3bb2cf104f8": 1797811043348,
     "460910300aea": 1797809399500,
@@ -852,13 +858,7 @@
     "ac45a8de451c": 1797518380173,
     "b54fb7792f02": 1797518380173,
     "604dbb341a59": 1797515312192,
-    "846620e27db4": 1797515312192,
-    "df794ab81d8f": 1797515312192,
-    "f64d30986e02": 1797515312192,
-    "bf8f7f904e29": 1797515312192,
-    "159929da45e3": 1797515312192,
-    "9640b77c6aa5": 1797510950259,
-    "a6d116be42a0": 1797510950259
+    "846620e27db4": 1797515312192
   },
   "events": [
     {
@@ -1623,7 +1623,7 @@
       "region": "NA",
       "domain": "air",
       "state": 2,
-      "sources": 11,
+      "sources": 12,
       "channels": "GOOGLE NEWS CL, GOOGLE NEWS NZ, GOOGLE NEWS BR, BLUESKY PUBLIC",
       "location": "Chicago, Illinois, USA",
       "sector": "americas",
@@ -1702,6 +1702,11 @@
           "source": "Google News PH",
           "title": "Southwest pilots spotted something strange near Chicago Midway — and nobody can explain what it was",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVWtRdWRsam9pUnR2bjh6ZDBfVHN0aGp4azVHQjRQREw1cl9WNjlSNjF0bThraGNRNFZINjROano0aFFVNGZsbXVRdmZYWHBERFZRZk9KM2RRbWtyZlpSa3ByZW1tdEJTR2dyQUM3N3M2NzV4OGk2TDN0WWJEdnY5UmNWMUZuU21VQXl1UjUyVzhORXV6cUJ5MWxPZ2VtcFhheXpTZHpJd1ZIWGVLbVdVOVB5ZmJNOENXQWtWYkZYalhLRkNST01aWkxaWQ?oc=5"
+        },
+        {
+          "source": "Google News BR",
+          "title": "Pilotos relatam passagem por OVNI a 3.200 pés durante aproximação para pouso em Chicago",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SeHM2RDVCVlJXeVFiRTBRbFJrQW5xX2g0V3M4Ry1fZzZFTTQ0MTNCcW45VGxHalRvS29DUlhzTkh5YU1NanFZbVRGVnl1N1VvbUxzU3BqSFNHbUZtclA0RTFwQ3FtQlI3UjhMcDh3?oc=5"
         }
       ],
       "checks": {
