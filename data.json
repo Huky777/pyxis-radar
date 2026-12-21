@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:23:21.771Z",
+  "updatedAt": "2026-12-21T21:29:56.639Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 11
     },
     "gnews": {
       "ok": true,
-      "count": 165
+      "count": 166
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 25
+      "count": 28
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-21T20:30:18.809Z",
-      "rawCount": 74,
+      "updatedAt": "2026-12-21T21:29:56.523Z",
+      "rawCount": 89,
       "queued": 10,
-      "kept": 0
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-21T20:47:40.393Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "76d269f679dc": 1797888591954,
+    "182772b920c7": 1797888591954,
+    "6f8591be1497": 1797888591954,
+    "7f64fd64005e": 1797888591954,
+    "1497f722e68d": 1797888591954,
+    "33e8044845b1": 1797888591954,
+    "2277145f21e6": 1797888591954,
+    "a2f396179b00": 1797888591954,
     "02793a831a45": 1797887708608,
     "92c3010db20b": 1797887708608,
     "beeb37d5474d": 1797886058741,
@@ -850,17 +858,111 @@
     "3b0975d7f651": 1797550730555,
     "49e0ae8594f7": 1797550730555,
     "c1f971371b1f": 1797549910282,
-    "c6bc59d272ce": 1797549910282,
-    "59f60ded83b9": 1797549910282,
-    "21eedeb00f13": 1797549910282,
-    "c7f2ae4abac9": 1797549910282,
-    "ca2b969fcd16": 1797549910282,
-    "e8d6672e3c40": 1797549910282,
-    "5d55e96fd570": 1797548428663,
-    "a0e662700f8f": 1797546393435,
-    "57e5bdc3cf73": 1797546393435
+    "c6bc59d272ce": 1797549910282
   },
   "events": [
+    {
+      "id": "PYX-D8F38DC0",
+      "date": "2026-12-21T20:30:34.989Z",
+      "firstSeen": "2026-12-21T20:30:34.989Z",
+      "lastSeen": "2026-12-21T20:30:34.989Z",
+      "sightingDate": "2026-12-21",
+      "lat": 43.222,
+      "lng": 76.8512,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Almaty, Kazakhstan",
+      "sector": "americas",
+      "title": {
+        "en": "Vertical Light Columns Observed Over Almaty Foothills",
+        "it": "Colonne di luce verticali osservate sulle colline di Almaty",
+        "es": "Columnas de luz verticales observadas sobre las colinas de Almaty",
+        "pt": "Colunas de luz verticais observadas sobre as colinas de Almaty",
+        "fr": "Colonnes de lumière verticales observées au-dessus des collines d'Almaty",
+        "ru": "Вертикальные световые столбы замечены над предгорьями Алматы",
+        "zh": "阿拉木图山麓上空观测到垂直光柱",
+        "ar": "أعمدة ضوئية عمودية تمت ملاحظتها فوق سفوح ألماتي"
+      },
+      "summary": {
+        "en": "Witnesses in Almaty, Kazakhstan, reported seeing unexplained vertical light columns over the city's foothills. The phenomenon has sparked local discussions regarding potential aerial anomalies.",
+        "it": "Testimoni ad Almaty, in Kazakistan, hanno riferito di aver visto inspiegabili colonne di luce verticali sopra le colline della città. Il fenomeno ha suscitato discussioni locali su potenziali anomalie aeree.",
+        "es": "Testigos en Almaty, Kazajistán, informaron haber visto columnas de luz verticales inexplicables sobre las colinas de la ciudad. El fenómeno ha provocado discusiones locales sobre posibles anomalías aéreas.",
+        "pt": "Testemunhas em Almaty, Cazaquistão, relataram ter visto colunas de luz verticais inexplicáveis sobre as colinas da cidade. O fenômeno gerou discussões locais sobre possíveis anomalias aéreas.",
+        "fr": "Des témoins à Almaty, au Kazakhstan, ont signalé avoir vu des colonnes de lumière verticales inexpliquées au-dessus des contreforts de la ville. Le phénomène a suscité des discussions locales sur d'éventuelles anomalies aériennes.",
+        "ru": "Очевидцы в Алматы, Казахстан, сообщили о наблюдении необъяснимых вертикальных световых столбов над предгорьями города. Явление вызвало местные дискуссии о возможных воздушных аномалиях.",
+        "zh": "哈萨克斯坦阿拉木图的目击者报告称，在城市山麓上空看到了无法解释的垂直光柱。这一现象引发了当地关于潜在空中异常的讨论。",
+        "ar": "أبلغ شهود عيان في ألماتي بكازاخستان عن رؤية أعمدة ضوئية عمودية غير مفسرة فوق سفوح المدينة. وقد أثارت هذه الظاهرة نقاشات محلية حول احتمالية وجود ظواهر جوية غير طبيعية."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "🛸 Vertical Light Columns Over Almaty's Foothills Spark UFO Talk in Kazakhstan 📍 Almaty, Kazakhstan 📰 Rep...",
+          "url": "https://bsky.app/profile/did:plc:ryghxvusbiklqo2sqokg2sno/post/3n57exhwybk2g"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-BC5C1F68",
+      "date": "2026-12-21T19:00:00.000Z",
+      "firstSeen": "2026-12-21T19:00:00.000Z",
+      "lastSeen": "2026-12-21T19:00:00.000Z",
+      "sightingDate": "2026-12-21",
+      "lat": 57.7089,
+      "lng": 11.9746,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "MASTODON (mastodon.social)",
+      "location": "Gothenburg, Sweden",
+      "sector": "americas",
+      "title": {
+        "en": "Glowing Orb Reported Over Gothenburg Cemetery",
+        "it": "Globo luminoso segnalato sopra il cimitero di Göteborg",
+        "es": "Orbe brillante reportado sobre el cementerio de Gotemburgo",
+        "pt": "Orbe brilhante relatado sobre o cemitério de Gotemburgo",
+        "fr": "Orbe lumineux signalé au-dessus du cimetière de Göteborg",
+        "ru": "Светящийся шар замечен над кладбищем в Гетеборге",
+        "zh": "哥德堡墓地上空出现发光球体报告",
+        "ar": "الإبلاغ عن جسم كروي متوهج فوق مقبرة غوتنبرغ"
+      },
+      "summary": {
+        "en": "A glowing orb was observed hovering over a cemetery in Gothenburg, Sweden, during the night. Local investigators are currently examining the site following reports of physical markings found afterward.",
+        "it": "Un globo luminoso è stato osservato librarsi sopra un cimitero a Göteborg, in Svezia, durante la notte. Gli investigatori locali stanno esaminando il sito in seguito alle segnalazioni di segni fisici trovati successivamente.",
+        "es": "Un orbe brillante fue observado flotando sobre un cementerio en Gotemburgo, Suecia, durante la noche. Los investigadores locales están examinando el sitio tras los informes de marcas físicas encontradas posteriormente.",
+        "pt": "Um orbe brilhante foi observado pairando sobre um cemitério em Gotemburgo, Suécia, durante a noite. Investigadores locais estão examinando o local após relatos de marcas físicas encontradas posteriormente.",
+        "fr": "Un orbe lumineux a été observé planant au-dessus d'un cimetière à Göteborg, en Suède, pendant la nuit. Les enquêteurs locaux examinent actuellement le site suite à des rapports faisant état de marques physiques trouvées par la suite.",
+        "ru": "Ночью над кладбищем в Гетеборге, Швеция, был замечен светящийся шар. Местные исследователи в настоящее время осматривают место происшествия после сообщений об обнаружении физических следов.",
+        "zh": "夜间，瑞典哥德堡的一处墓地上空观测到一个发光球体。当地调查人员正在检查现场，此前有报告称随后发现了物理痕迹。",
+        "ar": "تمت ملاحظة جسم كروي متوهج يحوم فوق مقبرة في غوتنبرغ بالسويد خلال الليل. ويقوم المحققون المحليون حالياً بفحص الموقع بعد تقارير عن العثور على علامات مادية في وقت لاحق."
+      },
+      "links": [
+        {
+          "source": "Mastodon #ufo",
+          "title": "Mysteriskt eldklot över kyrkogård förbryllar ufo-jägare Ett glödande klot över en kyrkogård i Göteborg – mi...",
+          "url": "https://friendica.helvetet.eu/display/a7e70941-1c58a19d-5be1e07fcd041912"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-7963C8EE",
       "date": "2026-12-21T18:01:26.353Z",
