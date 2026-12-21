@@ -1,8 +1,8 @@
 {
   "sector": "americas",
-  "updatedAt": "2026-12-21T09:48:04.930Z",
-  "rawCount": 153,
-  "queued": 8,
+  "updatedAt": "2026-12-21T10:44:15.052Z",
+  "rawCount": 144,
+  "queued": 9,
   "kept": 1,
   "aiVerifier": {
     "enabled": true,
@@ -12,8 +12,8 @@
   "sources": {
     "gdelt": {
       "queried": true,
-      "ok": true,
-      "count": 10
+      "ok": false,
+      "count": 0
     },
     "gnews": {
       "queried": true,
@@ -28,7 +28,7 @@
     "bluesky": {
       "queried": true,
       "ok": true,
-      "count": 30
+      "count": 31
     },
     "mastodon": {
       "queried": true,
