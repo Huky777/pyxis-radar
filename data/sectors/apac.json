@@ -1,8 +1,8 @@
 {
   "sector": "apac",
-  "updatedAt": "2026-12-21T06:28:27.013Z",
+  "updatedAt": "2026-12-21T07:55:06.698Z",
   "rawCount": 54,
-  "queued": 5,
+  "queued": 1,
   "kept": 0,
   "aiVerifier": {
     "enabled": true,
