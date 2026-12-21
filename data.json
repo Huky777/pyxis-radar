@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T16:29:35.327Z",
+  "updatedAt": "2026-12-21T16:37:39.438Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 11
     },
     "gnews": {
       "ok": true,
@@ -19,17 +19,17 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 33
+      "count": 30
     },
     "mastodon": {
       "ok": true,
-      "count": 41
+      "count": 39
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-21T15:40:52.299Z",
-      "rawCount": 147,
+      "updatedAt": "2026-12-21T16:37:39.423Z",
+      "rawCount": 153,
       "queued": 10,
       "kept": 1
     },
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "cc9a4be9603d": 1797871047426,
+    "f5f7453226eb": 1797871047426,
+    "8b4fb1413dbc": 1797871047426,
+    "63ad89f1b3bd": 1797871047426,
+    "3373763b8948": 1797871047426,
+    "e11ec8790a2a": 1797871047426,
+    "11cc93aa0d87": 1797871047426,
+    "4eaf33ec88ca": 1797871047426,
+    "6d2acaaf3905": 1797871047426,
     "e6490ab8bb68": 1797867635726,
     "7cf4465aa56d": 1797867635726,
     "5d9979e0c990": 1797867635726,
@@ -849,16 +858,7 @@
     "c5f1b18be79f": 1797536168133,
     "02793a831a45": 1797535204276,
     "9bff9e535913": 1797534455879,
-    "554ec6ecfb0b": 1797534455879,
-    "cc29bfb14223": 1797532180793,
-    "df4409d78c83": 1797532180793,
-    "ed0c52e11024": 1797532180793,
-    "167226c78cde": 1797532180793,
-    "7179866a4ee7": 1797532180793,
-    "9ab1cd05de71": 1797532180793,
-    "fc992b665865": 1797532180793,
-    "a3ee5f214da0": 1797532180793,
-    "dc84cfb2eaac": 1797530049963
+    "554ec6ecfb0b": 1797534455879
   },
   "events": [
     {
@@ -4664,8 +4664,8 @@
       "region": "APAC",
       "domain": "sea",
       "state": 2,
-      "sources": 6,
-      "channels": "GOOGLE NEWS PT, GOOGLE NEWS ES, GOOGLE NEWS BR",
+      "sources": 7,
+      "channels": "GOOGLE NEWS PT, GOOGLE NEWS ES, GOOGLE NEWS BR, GOOGLE NEWS CL",
       "location": "Strait of Hormuz",
       "title": {
         "en": "Qatari Vessel Struck by Unidentified Object in Strait of Hormuz",
@@ -4717,6 +4717,11 @@
           "source": "Google News ES",
           "title": "Nakilat informa de que su metanero Al Kharsaah fue alcanzado por un objeto no identificado en el estrecho de Ormuz el 14 de diciembre, sin heridos en la tripulación",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdjlCVUh6NVVRY050MkxCUlBKbGpuZ0o2Y3hPaFMxRC1KMWZ1bzRQX2FQSkJDS3R0cWJYOXM1Y0N2YmlrZ3ZQajJ6dmh1eGNQbHg0TU5UVlZBSTlRSjNjaWt0NlVFdXUwVE12bWxvNXZfU2diVFVycElzMGFyb1I5LTlOS05feDhmdzZEUzNoTzh2aml5VS1GTG9MeTk3NHpOenJCelRzRWVzaEIxc0NVak5WOXpZdzVvQ3c2bWtVMzJFN2pRY3dmbjlVNzJiQXBqUGVIaTRWaXU0WWY1YlNoc01rRnp2TG5pVHJnSg?oc=5"
+        },
+        {
+          "source": "Google News CL",
+          "title": "Empresa qatarí denuncia que uno de sus metaneros en Ormuz fue impacto por \"un objeto no identificado\"",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOSEhERFZPT0ZfWnFzY3UzZEUzOVI0ZmlvclpEQnlOOU82Sl9DSU1yb2F4dE5YY2Ffei1mN1hEQ3d6cGNJT1J3OXVuR0lYU1poYTg1NE0ycFB3OFlESEMwdTh1TUNGWm1vMWxYZnZrZEg0Mnl5WjZPNVRsSnFHTUpmeEk1QzhPQjl4azlqX2s4QXYzTkNXSENITWdTcDZJM1dwRS1JR1VhcEdGaGVxRzRYVk8xMmJqa2Q3RWE2TXRzOFJueGVvMkFKbnpvXy0yUUFlVVZIUXlNcVo3RkNJeTBZaVE5YUQxbEFwc1luZW8zQmVtSVVNc0kxSnJnbXQ0UjRGOWRDdGswNktNekU?oc=5"
         }
       ],
       "checks": {
