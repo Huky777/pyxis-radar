@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T12:01:20.904Z",
+  "updatedAt": "2026-12-21T12:17:07.919Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 166
+      "count": 146
     },
     "reddit": {
       "ok": true,
@@ -46,10 +46,10 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-21T11:20:41.238Z",
-      "rawCount": 53,
+      "updatedAt": "2026-12-21T12:17:07.901Z",
+      "rawCount": 33,
       "queued": 1,
-      "kept": 0
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-21T11:30:59.587Z",
@@ -913,6 +913,72 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-47605ECA",
+      "date": "2026-12-21T11:24:00.000Z",
+      "firstSeen": "2026-12-20T10:46:54.000Z",
+      "lastSeen": "2026-12-21T11:24:00.000Z",
+      "sightingDate": "2026-12-20",
+      "lat": 43.8533,
+      "lng": 20.1436,
+      "region": "EU",
+      "domain": "air",
+      "state": 2,
+      "sources": 4,
+      "channels": "GOOGLE NEWS NZ",
+      "location": "Lucani, Serbia",
+      "sector": "apac",
+      "title": {
+        "en": "Unidentified object observed near Serbian munitions facility explosion",
+        "it": "Oggetto non identificato osservato vicino all'esplosione di una fabbrica di munizioni serba",
+        "es": "Objeto no identificado observado cerca de la explosión de una fábrica de municiones serbia",
+        "pt": "Objeto não identificado observado perto da explosão de uma fábrica de munições sérvia",
+        "fr": "Objet non identifié observé près de l'explosion d'une usine de munitions serbe",
+        "ru": "Неопознанный объект замечен рядом с местом взрыва на сербском заводе боеприпасов",
+        "zh": "塞尔维亚弹药厂爆炸附近发现不明飞行物",
+        "ar": "جسم مجهول الهوية شوهد بالقرب من انفجار مصنع ذخيرة صربي"
+      },
+      "summary": {
+        "en": "Witnesses reported an unidentified aerial object approaching a munitions factory in Lucani shortly before a massive explosion occurred today.",
+        "it": "I testimoni hanno riferito di un oggetto aereo non identificato che si avvicinava a una fabbrica di munizioni a Lucani poco prima di una massiccia esplosione avvenuta oggi.",
+        "es": "Testigos informaron de un objeto aéreo no identificado acercándose a una fábrica de municiones en Lucani poco antes de que ocurriera una explosión masiva hoy.",
+        "pt": "Testemunhas relataram um objeto aéreo não identificado se aproximando de uma fábrica de munições em Lucani pouco antes de uma enorme explosão ocorrer hoje.",
+        "fr": "Des témoins ont signalé un objet aérien non identifié s'approchant d'une usine de munitions à Lucani peu avant qu'une explosion massive ne se produise aujourd'hui.",
+        "ru": "Очевидцы сообщили о неопознанном воздушном объекте, приближавшемся к заводу боеприпасов в Лучани незадолго до мощного взрыва, произошедшего сегодня.",
+        "zh": "目击者报告称，今天在卢查尼的一家弹药厂发生大规模爆炸前不久，有一个不明飞行物靠近该工厂。",
+        "ar": "أفاد شهود عيان بوجود جسم جوي مجهول الهوية يقترب من مصنع ذخيرة في لوتشاني قبل وقت قصير من وقوع انفجار هائل اليوم."
+      },
+      "links": [
+        {
+          "source": "Google News NZ",
+          "title": "Moment mystery object flies towards Serbian munitions factory before apocalyptic explosion",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdFlrQUs1cmFBbGlTbGYwLWxFOTh2d211aHZvbmxmUExqaFVIZXdQM0RLNUhnb0sxbkhIT1FyMWRaR2kyREx4LV9ob0oyZ2NRZ2R4OTloMU5IZ3gwbFFiOUFmWWRrNHVWcV9iQjY4cUZ5VzVBd29QSmFHMjNpNUx2SjN1TFc3ZmRRYWpHNGpaZnU3czNJaFItR0Z5UXkwWHQ2U3ZmWTN3?oc=5"
+        },
+        {
+          "source": "Google News NZ",
+          "title": "New CCTV shows mystery object flying over houses before Serbian weapons factory blast",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeGFQS3BZSm5mTkJwMFdveFcxQ0FNZXo3TE1GQ1Q3ZDRMcUFHVzlBWEdMYjdQZHBXYVBLT2dQVDNVQzkzTGhTWUZkYzM4Vmkya0JTU0N4dUtmRkYzX0pYQ3huRXBvZHhUSkFUQzZfTEsxMG1YQWNXd1N6bmQwMHZqOGtkdks?oc=5"
+        },
+        {
+          "source": "Google News NZ",
+          "title": "Video: Mystery object flies towards Serbian munitions factory before huge explosion",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZVIzamFnUTNtSnlmTXZQaEEtaUdQSXM5ZVJPZF9qQ2pENXY5RUdlY2NnT0xScDkxQkdqckVXSlNXNXpkaWxsbU9IMl8zdTU4bkZ3NGJKbzlrdjFSN2p5Tld3cENGOUlHRmVnTWtwdUVockNzU3R1U1lIWnZuWFllZTM2ZGhUVDk3TWY3WXFKU1V2ZWEta2R6dlg3bHMydkZ1NzE2cg?oc=5"
+        },
+        {
+          "source": "Google News NZ",
+          "title": "Security footage reveals mystery object flying over houses before Serbian arms factory blast",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUnZOT1dUSXFPd29WMnZINGtxUmxaTllkc0psaThrci12N25mdGNIM29rZDFxd0VZU2hRSjdUYjlJdkMwcFdFcmNWa3F3aDZYXy1EeUdkNXljYlJ1Y2ZSRU9PakVZZ1R6TkxQc0pvckFMNFktUDNWVzhTRllSNnRiLUY1cGdqRXBCb3F2RXpLNGTSAZYBQVVfeXFMTjRPWXR1X0dtRVJET1dEdG9wRTZaYU9PeTN6N2FLRnZIU0pkRXRaX1RUN0ppM1dCVklkTXV4aWRLTlIyei1Rem9KUTZhbTdXT2dZMTdkZHo0LUo2Tml2TkRXU1BYcUdJbGdubFhuYWU1bXJlcEdCUkU4OFJ3T0pKb0QxOWYxdFE5NGs0R3V6ZTZlTHQwX05n?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-F17FCC95",
       "date": "2026-12-21T07:38:30.000Z",
       "firstSeen": "2026-12-17T13:17:26.000Z",
@@ -1228,67 +1294,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "AI: octopus kite"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-47605ECA",
-      "date": "2026-12-20T14:07:10.000Z",
-      "firstSeen": "2026-12-20T10:46:54.000Z",
-      "lastSeen": "2026-12-20T14:07:10.000Z",
-      "sightingDate": "2026-12-20",
-      "lat": 43.8533,
-      "lng": 20.1436,
-      "region": "EU",
-      "domain": "air",
-      "state": 2,
-      "sources": 3,
-      "channels": "GOOGLE NEWS NZ",
-      "location": "Lucani, Serbia",
-      "sector": "apac",
-      "title": {
-        "en": "Unidentified object observed near Serbian munitions facility explosion",
-        "it": "Oggetto non identificato osservato vicino all'esplosione di una fabbrica di munizioni serba",
-        "es": "Objeto no identificado observado cerca de la explosión de una fábrica de municiones serbia",
-        "pt": "Objeto não identificado observado perto da explosão de uma fábrica de munições sérvia",
-        "fr": "Objet non identifié observé près de l'explosion d'une usine de munitions serbe",
-        "ru": "Неопознанный объект замечен рядом с местом взрыва на сербском заводе боеприпасов",
-        "zh": "塞尔维亚弹药厂爆炸附近发现不明飞行物",
-        "ar": "جسم مجهول الهوية شوهد بالقرب من انفجار مصنع ذخيرة صربي"
-      },
-      "summary": {
-        "en": "Witnesses reported an unidentified aerial object approaching a munitions factory in Lucani shortly before a massive explosion occurred today.",
-        "it": "I testimoni hanno riferito di un oggetto aereo non identificato che si avvicinava a una fabbrica di munizioni a Lucani poco prima di una massiccia esplosione avvenuta oggi.",
-        "es": "Testigos informaron de un objeto aéreo no identificado acercándose a una fábrica de municiones en Lucani poco antes de que ocurriera una explosión masiva hoy.",
-        "pt": "Testemunhas relataram um objeto aéreo não identificado se aproximando de uma fábrica de munições em Lucani pouco antes de uma enorme explosão ocorrer hoje.",
-        "fr": "Des témoins ont signalé un objet aérien non identifié s'approchant d'une usine de munitions à Lucani peu avant qu'une explosion massive ne se produise aujourd'hui.",
-        "ru": "Очевидцы сообщили о неопознанном воздушном объекте, приближавшемся к заводу боеприпасов в Лучани незадолго до мощного взрыва, произошедшего сегодня.",
-        "zh": "目击者报告称，今天在卢查尼的一家弹药厂发生大规模爆炸前不久，有一个不明飞行物靠近该工厂。",
-        "ar": "أفاد شهود عيان بوجود جسم جوي مجهول الهوية يقترب من مصنع ذخيرة في لوتشاني قبل وقت قصير من وقوع انفجار هائل اليوم."
-      },
-      "links": [
-        {
-          "source": "Google News NZ",
-          "title": "Moment mystery object flies towards Serbian munitions factory before apocalyptic explosion",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdFlrQUs1cmFBbGlTbGYwLWxFOTh2d211aHZvbmxmUExqaFVIZXdQM0RLNUhnb0sxbkhIT1FyMWRaR2kyREx4LV9ob0oyZ2NRZ2R4OTloMU5IZ3gwbFFiOUFmWWRrNHVWcV9iQjY4cUZ5VzVBd29QSmFHMjNpNUx2SjN1TFc3ZmRRYWpHNGpaZnU3czNJaFItR0Z5UXkwWHQ2U3ZmWTN3?oc=5"
-        },
-        {
-          "source": "Google News NZ",
-          "title": "New CCTV shows mystery object flying over houses before Serbian weapons factory blast",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeGFQS3BZSm5mTkJwMFdveFcxQ0FNZXo3TE1GQ1Q3ZDRMcUFHVzlBWEdMYjdQZHBXYVBLT2dQVDNVQzkzTGhTWUZkYzM4Vmkya0JTU0N4dUtmRkYzX0pYQ3huRXBvZHhUSkFUQzZfTEsxMG1YQWNXd1N6bmQwMHZqOGtkdks?oc=5"
-        },
-        {
-          "source": "Google News NZ",
-          "title": "Video: Mystery object flies towards Serbian munitions factory before huge explosion",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZVIzamFnUTNtSnlmTXZQaEEtaUdQSXM5ZVJPZF9qQ2pENXY5RUdlY2NnT0xScDkxQkdqckVXSlNXNXpkaWxsbU9IMl8zdTU4bkZ3NGJKbzlrdjFSN2p5Tld3cENGOUlHRmVnTWtwdUVockNzU3R1U1lIWnZuWFllZTM2ZGhUVDk3TWY3WXFKU1V2ZWEta2R6dlg3bHMydkZ1NzE2cg?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
       },
       "notes": [],
       "aiVerified": true
