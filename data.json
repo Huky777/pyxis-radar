@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T18:19:52.494Z",
+  "updatedAt": "2026-12-21T18:34:40.552Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 30
+      "count": 27
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-21T17:31:37.815Z",
-      "rawCount": 79,
-      "queued": 6,
-      "kept": 0
+      "updatedAt": "2026-12-21T18:34:40.529Z",
+      "rawCount": 76,
+      "queued": 10,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-21T17:48:09.149Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "218605bfe60e": 1797878077388,
+    "ae2996b85ee4": 1797878077388,
+    "47c7ae415d29": 1797878077388,
+    "6d9d95fef5b4": 1797878077388,
+    "2218dfcf9cb1": 1797878077388,
+    "b14a00eece3a": 1797878077388,
+    "814cf8f4ac4b": 1797878077388,
+    "f2aad49f8a33": 1797878077388,
+    "4f029ef49471": 1797878077388,
     "8af03035eb94": 1797877188681,
     "b6bac14c0b89": 1797876596195,
     "80adc27e032a": 1797874290614,
@@ -849,18 +858,60 @@
     "2daef743624e": 1797539357507,
     "50f4032ee706": 1797539357507,
     "3d111dac6ec9": 1797539357507,
-    "6e46a9ee0fce": 1797539357507,
-    "6cf82ff6aa8b": 1797539357507,
-    "02a921b6878d": 1797539357507,
-    "176fab693e47": 1797539357507,
-    "8e14981f1169": 1797538723556,
-    "fc62d19c5c7c": 1797537277187,
-    "89024e3597ca": 1797536168133,
-    "df23984d921a": 1797536168133,
-    "b4e414c33cd3": 1797536168133,
-    "98f6d3723c59": 1797536168133
+    "6e46a9ee0fce": 1797539357507
   },
   "events": [
+    {
+      "id": "PYX-7963C8EE",
+      "date": "2026-12-21T18:01:26.353Z",
+      "firstSeen": "2026-12-21T18:01:26.353Z",
+      "lastSeen": "2026-12-21T18:01:26.353Z",
+      "sightingDate": "2026-12-12",
+      "lat": 42.4072,
+      "lng": -71.3824,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Massachusetts, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Multiple witnesses report black triangular object over Massachusetts",
+        "it": "Testimoni multipli segnalano un oggetto triangolare nero sopra il Massachusetts",
+        "es": "Múltiples testigos reportan un objeto triangular negro sobre Massachusetts",
+        "pt": "Múltiplas testemunhas relatam objeto triangular preto sobre Massachusetts",
+        "fr": "De multiples témoins signalent un objet triangulaire noir au-dessus du Massachusetts",
+        "ru": "Многочисленные свидетели сообщают о черном треугольном объекте над Массачусетсом",
+        "zh": "多名目击者报告马萨诸塞州上空出现黑色三角形物体",
+        "ar": "شهود متعددون يبلغون عن جسم مثلث أسود فوق ماساتشوستس"
+      },
+      "summary": {
+        "en": "Witnesses observed a black triangular object over eastern Massachusetts on December 12. The object appeared translucent and vanished within seconds.",
+        "it": "I testimoni hanno osservato un oggetto triangolare nero sopra il Massachusetts orientale il 12 dicembre. L'oggetto appariva traslucido ed è svanito in pochi secondi.",
+        "es": "Testigos observaron un objeto triangular negro sobre el este de Massachusetts el 12 de diciembre. El objeto parecía translúcido y desapareció en segundos.",
+        "pt": "Testemunhas observaram um objeto triangular preto sobre o leste de Massachusetts em 12 de dezembro. O objeto parecia translúcido e desapareceu em segundos.",
+        "fr": "Des témoins ont observé un objet triangulaire noir au-dessus de l'est du Massachusetts le 12 décembre. L'objet semblait translucide et a disparu en quelques secondes.",
+        "ru": "12 декабря свидетели наблюдали черный треугольный объект над восточной частью Массачусетса. Объект выглядел полупрозрачным и исчез за считанные секунды.",
+        "zh": "12月12日，目击者在马萨诸塞州东部上空观察到一个黑色三角形物体。该物体呈半透明状，并在几秒钟内消失。",
+        "ar": "شاهد شهود عيان جسماً مثلثاً أسود فوق شرق ماساتشوستس في 12 ديسمبر. بدا الجسم شفافاً واختفى في غضون ثوانٍ."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "A black triangular UFO over eastern Massachusetts was reported by multiple witnesses on December 12, vanish...",
+          "url": "https://bsky.app/profile/did:plc:zlxwgkchnvfhh6vxz6tphwby/post/3n574mrqcpd2l"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-F4221F2D",
       "date": "2026-12-21T16:26:20.000Z",
