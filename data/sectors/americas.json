@@ -1,7 +1,7 @@
 {
   "sector": "americas",
-  "updatedAt": "2026-12-21T10:44:15.052Z",
-  "rawCount": 144,
+  "updatedAt": "2026-12-21T11:38:01.492Z",
+  "rawCount": 155,
   "queued": 9,
   "kept": 1,
   "aiVerifier": {
@@ -12,13 +12,13 @@
   "sources": {
     "gdelt": {
       "queried": true,
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 10
     },
     "gnews": {
       "queried": true,
       "ok": true,
-      "count": 29
+      "count": 30
     },
     "reddit": {
       "queried": true,
