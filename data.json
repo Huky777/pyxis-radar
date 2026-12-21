@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:57:26.164Z",
+  "updatedAt": "2026-12-21T00:10:36.912Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -46,10 +46,10 @@
       "kept": 1
     },
     "apac": {
-      "updatedAt": "2026-12-20T23:13:59.418Z",
+      "updatedAt": "2026-12-21T00:10:36.897Z",
       "rawCount": 52,
-      "queued": 1,
-      "kept": 0
+      "queued": 2,
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-20T23:22:09.188Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "bb1685d9fd40": 1797811834075,
     "e3bb2cf104f8": 1797811043348,
     "460910300aea": 1797809399500,
     "30add7ac9f9b": 1797809399500,
@@ -857,8 +858,7 @@
     "bf8f7f904e29": 1797515312192,
     "159929da45e3": 1797515312192,
     "9640b77c6aa5": 1797510950259,
-    "a6d116be42a0": 1797510950259,
-    "74369d5ae257": 1797510950259
+    "a6d116be42a0": 1797510950259
   },
   "events": [
     {
@@ -1030,7 +1030,7 @@
       "region": "EU",
       "domain": "air",
       "state": 2,
-      "sources": 2,
+      "sources": 3,
       "channels": "GOOGLE NEWS NZ",
       "location": "Lucani, Serbia",
       "sector": "apac",
@@ -1064,6 +1064,11 @@
           "source": "Google News NZ",
           "title": "New CCTV shows mystery object flying over houses before Serbian weapons factory blast",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeGFQS3BZSm5mTkJwMFdveFcxQ0FNZXo3TE1GQ1Q3ZDRMcUFHVzlBWEdMYjdQZHBXYVBLT2dQVDNVQzkzTGhTWUZkYzM4Vmkya0JTU0N4dUtmRkYzX0pYQ3huRXBvZHhUSkFUQzZfTEsxMG1YQWNXd1N6bmQwMHZqOGtkdks?oc=5"
+        },
+        {
+          "source": "Google News NZ",
+          "title": "Video: Mystery object flies towards Serbian munitions factory before huge explosion",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZVIzamFnUTNtSnlmTXZQaEEtaUdQSXM5ZVJPZF9qQ2pENXY5RUdlY2NnT0xScDkxQkdqckVXSlNXNXpkaWxsbU9IMl8zdTU4bkZ3NGJKbzlrdjFSN2p5Tld3cENGOUlHRmVnTWtwdUVockNzU3R1U1lIWnZuWFllZTM2ZGhUVDk3TWY3WXFKU1V2ZWEta2R6dlg3bHMydkZ1NzE2cg?oc=5"
         }
       ],
       "checks": {
