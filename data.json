@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T16:53:43.920Z",
+  "updatedAt": "2026-12-21T17:06:47.353Z",
   "aiVerifier": {
     "enabled": true,
-    "model": "gemini-3.1-flash-lite"
+    "model": "gemini-3.8-flash"
   },
   "sources": {
     "gdelt": {
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 131
+      "count": 162
     },
     "reddit": {
       "ok": true,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-21T16:06:15.195Z",
-      "rawCount": 0,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-21T17:06:47.334Z",
+      "rawCount": 31,
+      "queued": 2,
+      "kept": 2
     },
     "apac": {
       "updatedAt": "2026-12-21T16:19:35.704Z",
@@ -862,6 +862,57 @@
   },
   "events": [
     {
+      "id": "PYX-F4221F2D",
+      "date": "2026-12-21T16:26:20.000Z",
+      "firstSeen": "2026-12-21T16:26:20.000Z",
+      "lastSeen": "2026-12-21T16:26:20.000Z",
+      "sightingDate": "2026-12-21",
+      "lat": 45.0355,
+      "lng": 38.9753,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS RU",
+      "location": "Krasnodar Krai, Russia",
+      "sector": "eurasia",
+      "title": {
+        "en": "Luminous Fireball Observed in Krasnodar Sky",
+        "it": "Palla di fuoco luminosa avvistata nei cieli di Krasnodar",
+        "es": "Bola de fuego luminosa observada en el cielo de Krasnodar",
+        "pt": "Bola de fogo luminosa observada no ceu de Krasnodar",
+        "fr": "Boule de feu lumineuse observee dans le ciel de Krasnodar",
+        "ru": "В небе над Кубанью замечен светящийся огненный шар",
+        "zh": "克拉斯诺达尔夜空出现明亮火球",
+        "ar": "كرة نارية مضيئة شوهدت في سماء كراسنودار"
+      },
+      "summary": {
+        "en": "Residents reported observing a giant glowing aerial sphere traversing the night sky over the Kuban region on December 21, 2026.",
+        "it": "I residenti hanno riferito di una sfera aerea luminosa che ha attraversato il cielo notturno del Kuban il 21 dicembre 2026.",
+        "es": "Los residentes informaron haber visto una esfera aerea brillante cruzando el cielo nocturno sobre el Kuban el 21 de diciembre de 2026.",
+        "pt": "Moradores relataram ter visto uma esfera aerea brilhante cruzando o ceu noturno sobre o Kuban em 21 de dezembro de 2026.",
+        "fr": "Des habitants ont rapporte avoir vu une sphere aerienne brillante traverser le ciel nocturne du Kouban le 21 decembre 2026.",
+        "ru": "Жители Кубани сообщили о наблюдении гигантского светящегося шара, пролетевшего в ночном небе 21 декабря 2026 года.",
+        "zh": "居民报告称于2026年12月21日在库班上空的夜空中目击到一个巨大的发光飞行球体。",
+        "ar": "أفاد سكان بمشاهدة كرة جوية متوهجة ضخمة تعبر سماء الليل فوق منطقة كوبان في 21 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Google News RU",
+          "title": "НЛО? Что за гигантский огненный шар увидели россияне в ночном небе сегодня?",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0NJRTFCMkVDS2xFbzZlekNUaDNKdF9fVzBkaFF5LUI3ZXRobDlGX3FmQ2NWZk1zTmZKVHFHN0RqQ0Qxc2dINnJ3RXdNUWpqMnBPWmx5Y2pET215bUx0SzVWd0ltc3J6OHl5bGpLckdQQUN6QjlQTF9NNklRQmNGR050OHlmTjMzRU9ZaDMwVEdlVm5qQ2FJRU9SWEpUUFBjQkMzSE1hVWl0aWNsOXhrcThWN0I?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "BSKY-3n4klor2aud26",
       "date": "2026-12-21T14:05:03.493Z",
       "firstSeen": "2026-12-13T14:05:03.993Z",
@@ -933,6 +984,71 @@
         "weather": "CLEAR"
       },
       "isWitness": true,
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-F17FCC95",
+      "date": "2026-12-21T12:17:00.000Z",
+      "firstSeen": "2026-12-17T13:17:26.000Z",
+      "lastSeen": "2026-12-21T12:17:00.000Z",
+      "lat": 56.8389,
+      "lng": 60.6057,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 4,
+      "channels": "GOOGLE NEWS RU, GOOGLE NEWS KZ",
+      "location": "Yekaterinburg, Russia",
+      "sector": "eurasia",
+      "title": {
+        "en": "Bright meteor observed over Yekaterinburg",
+        "it": "Luminosa meteora osservata sopra Ekaterinburg",
+        "es": "Brillante meteoro observado sobre Ekaterimburgo",
+        "pt": "Meteoro brilhante observado sobre Ecaterimburgo",
+        "fr": "Météore brillant observé au-dessus d'Ekaterinbourg",
+        "ru": "Яркий метеор замечен над Екатеринбургом",
+        "zh": "叶卡捷琳堡上空观测到明亮流星",
+        "ar": "رصد نيزك ساطع فوق يكاترينبورغ"
+      },
+      "summary": {
+        "en": "Residents of Yekaterinburg reported seeing a bright meteor streaking across the evening sky. Local authorities confirmed the event as a natural astronomical phenomenon.",
+        "it": "I residenti di Ekaterinburg hanno riferito di aver visto una meteora luminosa attraversare il cielo serale. Le autorità locali hanno confermato l'evento come un fenomeno astronomico naturale.",
+        "es": "Los residentes de Ekaterimburgo informaron haber visto un meteoro brillante cruzando el cielo nocturno. Las autoridades locales confirmaron el evento como un fenómeno astronómico natural.",
+        "pt": "Moradores de Ecaterimburgo relataram ter visto um meteoro brilhante cruzando o céu noturno. As autoridades locais confirmaram o evento como um fenômeno astronômico natural.",
+        "fr": "Les habitants d'Ekaterinbourg ont signalé avoir vu un météore brillant traverser le ciel nocturne. Les autorités locales ont confirmé l'événement comme un phénomène astronomique naturel.",
+        "ru": "Жители Екатеринбурга сообщили о наблюдении яркого метеора в вечернем небе. Местные власти подтвердили, что это было естественное астрономическое явление.",
+        "zh": "叶卡捷琳堡居民报告称在夜空中看到一颗明亮的流星划过。当地有关部门已确认该事件为自然天文现象。",
+        "ar": "أبلغ سكان يكاترينبورغ عن رؤية نيزك ساطع يعبر سماء المساء. وأكدت السلطات المحلية أن الحدث ظاهرة فلكية طبيعية."
+      },
+      "links": [
+        {
+          "source": "Google News RU",
+          "title": "Жители Екатеринбурга сняли яркий метеор в вечернем небе. Видео",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOLWRwLTFzcHFXMGE0MkhxYVpVaklfZ29UQkZwSUQ1X0pNZDdONUliVXF6Q0dGbkIzcTRKNjQ4c2FwWTkxNVYyMWJ1YkxTQQ?oc=5"
+        },
+        {
+          "source": "Google News KZ",
+          "title": "В Екатеринбурге утром 21 декабря заметили падение светящегося объекта",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KNWNZbm1MTVIyMHd3RGVLYW80ZW1lblNTZWFRUlA2Wjdob255TURWZUxFc2tSVmctbTFKWFdYOGJfeE9HeUUtT1lnalZqMXhtR29yNWgtOTlXOWlwWGdkYmZnUnUxMXhCejZUeUVKem0?oc=5"
+        },
+        {
+          "source": "Google News KZ",
+          "title": "Жители Екатеринбурга увидели в небе редкий светящийся объект",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONDBLazZzOG1aLU50bGJGdEM5Rl92ckowUTA4TmdVS2VkSDJyZk1udXBoeGMzSy1hX2RITHMtcmtoMjFISHdBeWZUSU1ibGVyQ1FQYlh5bTNDcUxMejZ2LXN4OFhZVFJ4VkRKVkxsd0hjVWF5dTdDalhnV3FYeUdwUmluWXZ6QllwUC1QTzA3N2g0MTQ?oc=5"
+        },
+        {
+          "source": "Google News KZ",
+          "title": "Над Свердловской областью пролетел светящийся объект, 21 декабря 2026 года",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM3prSUlDdUdjNldXMnNxekVucE9HaHNKd1BiRHc3Rk01cHhzQldwMXpFMDAxQkpyMW0tNXo2bmtROWlfWHNkZWs5WVBmOVFGcjZrYzVrSHppaE5VQW1RUVJfemZLWUFCcGhNdjJUNGFiMElRM0VNUGlKdXJHNG14QXFYMTBOcVFrNjBPQm01ZWxaaHhnNHM2ZVJ0ZDYyc1ZRRmsxV2txTQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: meteor"
+      },
+      "notes": [],
       "aiVerified": true
     },
     {
@@ -1150,66 +1266,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-F17FCC95",
-      "date": "2026-12-21T07:38:30.000Z",
-      "firstSeen": "2026-12-17T13:17:26.000Z",
-      "lastSeen": "2026-12-21T07:38:30.000Z",
-      "lat": 56.8389,
-      "lng": 60.6057,
-      "region": "EU",
-      "domain": "air",
-      "state": 0,
-      "sources": 3,
-      "channels": "GOOGLE NEWS RU, GOOGLE NEWS KZ",
-      "location": "Yekaterinburg, Russia",
-      "sector": "eurasia",
-      "title": {
-        "en": "Bright meteor observed over Yekaterinburg",
-        "it": "Luminosa meteora osservata sopra Ekaterinburg",
-        "es": "Brillante meteoro observado sobre Ekaterimburgo",
-        "pt": "Meteoro brilhante observado sobre Ecaterimburgo",
-        "fr": "Météore brillant observé au-dessus d'Ekaterinbourg",
-        "ru": "Яркий метеор замечен над Екатеринбургом",
-        "zh": "叶卡捷琳堡上空观测到明亮流星",
-        "ar": "رصد نيزك ساطع فوق يكاترينبورغ"
-      },
-      "summary": {
-        "en": "Residents of Yekaterinburg reported seeing a bright meteor streaking across the evening sky. Local authorities confirmed the event as a natural astronomical phenomenon.",
-        "it": "I residenti di Ekaterinburg hanno riferito di aver visto una meteora luminosa attraversare il cielo serale. Le autorità locali hanno confermato l'evento come un fenomeno astronomico naturale.",
-        "es": "Los residentes de Ekaterimburgo informaron haber visto un meteoro brillante cruzando el cielo nocturno. Las autoridades locales confirmaron el evento como un fenómeno astronómico natural.",
-        "pt": "Moradores de Ecaterimburgo relataram ter visto um meteoro brilhante cruzando o céu noturno. As autoridades locais confirmaram o evento como um fenômeno astronômico natural.",
-        "fr": "Les habitants d'Ekaterinbourg ont signalé avoir vu un météore brillant traverser le ciel nocturne. Les autorités locales ont confirmé l'événement comme un phénomène astronomique naturel.",
-        "ru": "Жители Екатеринбурга сообщили о наблюдении яркого метеора в вечернем небе. Местные власти подтвердили, что это было естественное астрономическое явление.",
-        "zh": "叶卡捷琳堡居民报告称在夜空中看到一颗明亮的流星划过。当地有关部门已确认该事件为自然天文现象。",
-        "ar": "أبلغ سكان يكاترينبورغ عن رؤية نيزك ساطع يعبر سماء المساء. وأكدت السلطات المحلية أن الحدث ظاهرة فلكية طبيعية."
-      },
-      "links": [
-        {
-          "source": "Google News RU",
-          "title": "Жители Екатеринбурга сняли яркий метеор в вечернем небе. Видео",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOLWRwLTFzcHFXMGE0MkhxYVpVaklfZ29UQkZwSUQ1X0pNZDdONUliVXF6Q0dGbkIzcTRKNjQ4c2FwWTkxNVYyMWJ1YkxTQQ?oc=5"
-        },
-        {
-          "source": "Google News KZ",
-          "title": "В Екатеринбурге утром 21 декабря заметили падение светящегося объекта",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KNWNZbm1MTVIyMHd3RGVLYW80ZW1lblNTZWFRUlA2Wjdob255TURWZUxFc2tSVmctbTFKWFdYOGJfeE9HeUUtT1lnalZqMXhtR29yNWgtOTlXOWlwWGdkYmZnUnUxMXhCejZUeUVKem0?oc=5"
-        },
-        {
-          "source": "Google News KZ",
-          "title": "Жители Екатеринбурга увидели в небе редкий светящийся объект",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONDBLazZzOG1aLU50bGJGdEM5Rl92ckowUTA4TmdVS2VkSDJyZk1udXBoeGMzSy1hX2RITHMtcmtoMjFISHdBeWZUSU1ibGVyQ1FQYlh5bTNDcUxMejZ2LXN4OFhZVFJ4VkRKVkxsd0hjVWF5dTdDalhnV3FYeUdwUmluWXZ6QllwUC1QTzA3N2g0MTQ?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "AI: meteor"
       },
       "notes": [],
       "aiVerified": true
