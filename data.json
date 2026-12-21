@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T10:22:11.755Z",
+  "updatedAt": "2026-12-21T10:25:46.035Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -46,10 +46,10 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-21T09:32:40.678Z",
+      "updatedAt": "2026-12-21T10:25:46.011Z",
       "rawCount": 53,
-      "queued": 0,
-      "kept": 0
+      "queued": 2,
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-21T09:40:24.356Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "b6da2e9de811": 1797848741766,
     "5ce8d471ff42": 1797848527854,
     "9878d1309997": 1797848527854,
     "ee17b4fe4839": 1797848527854,
@@ -857,8 +858,7 @@
     "f3ce1ff2439f": 1797525128390,
     "df4a7a523eff": 1797525128390,
     "837bb2049d1d": 1797525128390,
-    "c7cd1f3f140c": 1797525128390,
-    "ed34c5699b03": 1797525128390
+    "c7cd1f3f140c": 1797525128390
   },
   "events": [
     {
@@ -3724,6 +3724,62 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-509B7770",
+      "date": "2026-12-16T21:00:00.000Z",
+      "firstSeen": "2026-12-12T22:04:09.000Z",
+      "lastSeen": "2026-12-16T21:00:00.000Z",
+      "sightingDate": "2026-12-12",
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "region": "APAC",
+      "domain": "air",
+      "state": 0,
+      "sources": 2,
+      "channels": "MASTODON (mstdn.jp), GOOGLE NEWS JP",
+      "location": "Tokyo, Japan",
+      "sector": "apac",
+      "title": {
+        "en": "Inflatable decoration mistaken for UAP",
+        "it": "Decorazione gonfiabile scambiata per UAP",
+        "es": "Decoración inflable confundida con UAP",
+        "pt": "Decoração inflável confundida com UAP",
+        "fr": "Décoration gonflable prise pour un UAP",
+        "ru": "Надувное украшение, принятое за НАЯ",
+        "zh": "充气装饰被误认为是UAP",
+        "ar": "زينة قابلة للنفخ تم الخلط بينها وبين ظاهرة جوية غير محددة"
+      },
+      "summary": {
+        "en": "An inflatable cow decoration in a front yard was misidentified as an anomalous aerial object.",
+        "it": "Una decorazione gonfiabile a forma di mucca in un giardino è stata erroneamente identificata come un oggetto aereo anomalo.",
+        "es": "Una decoración inflable de una vaca en un jardín delantero fue identificada erróneamente como un objeto aéreo anómalo.",
+        "pt": "Uma decoração inflável de vaca num jardim da frente foi identificada erroneamente como um objeto aéreo anómalo.",
+        "fr": "Une décoration gonflable en forme de vache dans un jardin a été identifiée à tort comme un objet aérien anormal.",
+        "ru": "Надувное украшение в виде коровы во дворе было ошибочно принято за аномальный воздушный объект.",
+        "zh": "院子里的一个充气牛装饰被误认为是异常空中物体。",
+        "ar": "تم التعرف بشكل خاطئ على زينة قابلة للنفخ على شكل بقرة في فناء أمامي كجسم جوي غير طبيعي."
+      },
+      "links": [
+        {
+          "source": "Mastodon #ufo",
+          "title": "inflatable abduction... # inflatable # cow # ufo # abduction # frontyard # brickwall # fence # lawn # grass...",
+          "url": "https://mastodon.cloud/@atomjack/117775600829170991"
+        },
+        {
+          "source": "Google News JP",
+          "title": "夕暮れ時の空に現れた「謎の青い柱」目撃情報相次ぐ…「青い渦巻」「青い光？虹？」「地震雲かな？」「新しい宇宙兵器？」「UFOからの飛来？」 正体は？",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Pa0o0bkMxV2dqRDI1X1V1SDVkY2pxdElDMDVpTm1FMFlEeHZvLVdrNnNYaHo5MEk1TUhVTC1ZODc3cEd1VnlkdWdDYmlzQ2lYejk3T2lNdC04OTlxSWFj?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: inflatable decoration"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-7CEDA596",
       "date": "2026-12-16T18:31:52.000Z",
       "firstSeen": "2026-12-16T18:31:52.000Z",
@@ -5613,57 +5669,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-509B7770",
-      "date": "2026-12-12T22:04:09.000Z",
-      "firstSeen": "2026-12-12T22:04:09.000Z",
-      "lastSeen": "2026-12-12T22:04:09.000Z",
-      "sightingDate": "2026-12-12",
-      "lat": 35.6762,
-      "lng": 139.6503,
-      "region": "APAC",
-      "domain": "air",
-      "state": 0,
-      "sources": 1,
-      "channels": "MASTODON (mstdn.jp)",
-      "location": "Tokyo, Japan",
-      "sector": "apac",
-      "title": {
-        "en": "Inflatable decoration mistaken for UAP",
-        "it": "Decorazione gonfiabile scambiata per UAP",
-        "es": "Decoración inflable confundida con UAP",
-        "pt": "Decoração inflável confundida com UAP",
-        "fr": "Décoration gonflable prise pour un UAP",
-        "ru": "Надувное украшение, принятое за НАЯ",
-        "zh": "充气装饰被误认为是UAP",
-        "ar": "زينة قابلة للنفخ تم الخلط بينها وبين ظاهرة جوية غير محددة"
-      },
-      "summary": {
-        "en": "An inflatable cow decoration in a front yard was misidentified as an anomalous aerial object.",
-        "it": "Una decorazione gonfiabile a forma di mucca in un giardino è stata erroneamente identificata come un oggetto aereo anomalo.",
-        "es": "Una decoración inflable de una vaca en un jardín delantero fue identificada erróneamente como un objeto aéreo anómalo.",
-        "pt": "Uma decoração inflável de vaca num jardim da frente foi identificada erroneamente como um objeto aéreo anómalo.",
-        "fr": "Une décoration gonflable en forme de vache dans un jardin a été identifiée à tort comme un objet aérien anormal.",
-        "ru": "Надувное украшение в виде коровы во дворе было ошибочно принято за аномальный воздушный объект.",
-        "zh": "院子里的一个充气牛装饰被误认为是异常空中物体。",
-        "ar": "تم التعرف بشكل خاطئ على زينة قابلة للنفخ على شكل بقرة في فناء أمامي كجسم جوي غير طبيعي."
-      },
-      "links": [
-        {
-          "source": "Mastodon #ufo",
-          "title": "inflatable abduction... # inflatable # cow # ufo # abduction # frontyard # brickwall # fence # lawn # grass...",
-          "url": "https://mastodon.cloud/@atomjack/117775600829170991"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "AI: inflatable decoration"
       },
       "notes": [],
       "aiVerified": true
