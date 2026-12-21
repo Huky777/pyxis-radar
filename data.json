@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:10:43.174Z",
+  "updatedAt": "2026-12-21T15:18:55.509Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -46,9 +46,9 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-21T13:37:54.385Z",
+      "updatedAt": "2026-12-21T15:18:55.489Z",
       "rawCount": 54,
-      "queued": 1,
+      "queued": 4,
       "kept": 1
     },
     "africa_mena": {
@@ -59,6 +59,9 @@
     }
   },
   "rejectedCache": {
+    "67612181aa0e": 1797866324381,
+    "53ea96bf5aeb": 1797866324381,
+    "c4b8b69bc62b": 1797866324381,
     "91d4f877e088": 1797865839302,
     "35a81fd839f0": 1797865839302,
     "226ab29807f0": 1797865839302,
@@ -855,10 +858,7 @@
     "a17da9f9e249": 1797528404427,
     "fec353ebe55f": 1797528404427,
     "174bd99b09b3": 1797528404427,
-    "cc9a4be9603d": 1797528404427,
-    "d1b431c51754": 1797528404427,
-    "7cf4465aa56d": 1797528404427,
-    "c2094a23d7ef": 1797528404427
+    "cc9a4be9603d": 1797528404427
   },
   "events": [
     {
@@ -1018,6 +1018,57 @@
           "source": "Google News NZ",
           "title": "Security footage reveals mystery object flying over houses before Serbian arms factory blast",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUnZOT1dUSXFPd29WMnZINGtxUmxaTllkc0psaThrci12N25mdGNIM29rZDFxd0VZU2hRSjdUYjlJdkMwcFdFcmNWa3F3aDZYXy1EeUdkNXljYlJ1Y2ZSRU9PakVZZ1R6TkxQc0pvckFMNFktUDNWVzhTRllSNnRiLUY1cGdqRXBCb3F2RXpLNGTSAZYBQVVfeXFMTjRPWXR1X0dtRVJET1dEdG9wRTZaYU9PeTN6N2FLRnZIU0pkRXRaX1RUN0ppM1dCVklkTXV4aWRLTlIyei1Rem9KUTZhbTdXT2dZMTdkZHo0LUo2Tml2TkRXU1BYcUdJbGdubFhuYWU1bXJlcEdCUkU4OFJ3T0pKb0QxOWYxdFE5NGs0R3V6ZTZlTHQwX05n?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-DB079AD1",
+      "date": "2026-12-21T11:18:12.000Z",
+      "firstSeen": "2026-12-21T11:18:12.000Z",
+      "lastSeen": "2026-12-21T11:18:12.000Z",
+      "sightingDate": "2026-12-21",
+      "lat": 26.647,
+      "lng": 106.63,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS KR",
+      "location": "Guizhou, China",
+      "sector": "apac",
+      "title": {
+        "en": "Unidentified stealth aircraft observed over Guizhou skies",
+        "it": "Velivolo stealth non identificato avvistato nei cieli di Guizhou",
+        "es": "Aeronave furtiva no identificada observada sobre los cielos de Guizhou",
+        "pt": "Aeronave furtiva não identificada observada sobre os céus de Guizhou",
+        "fr": "Aéronef furtif non identifié observé au-dessus du ciel de Guizhou",
+        "ru": "Неопознанный стелс-самолет замечен в небе над Гуйчжоу",
+        "zh": "贵州上空出现不明隐形飞行器",
+        "ar": "طائرة شبح مجهولة الهوية شوهدت فوق سماء قويتشو"
+      },
+      "summary": {
+        "en": "Witnesses in Guizhou reported a single-engine stealth aircraft of unknown origin. The object's design has sparked speculation regarding advanced military technology.",
+        "it": "Testimoni a Guizhou hanno segnalato un velivolo stealth monomotore di origine sconosciuta. Il design dell'oggetto ha suscitato speculazioni su tecnologie militari avanzate.",
+        "es": "Testigos en Guizhou informaron sobre una aeronave furtiva monomotor de origen desconocido. El diseño del objeto ha generado especulaciones sobre tecnología militar avanzada.",
+        "pt": "Testemunhas em Guizhou relataram uma aeronave furtiva monomotor de origem desconhecida. O design do objeto gerou especulações sobre tecnologia militar avançada.",
+        "fr": "Des témoins à Guizhou ont signalé un aéronef furtif monomoteur d'origine inconnue. La conception de l'objet a suscité des spéculations sur une technologie militaire avancée.",
+        "ru": "Очевидцы в Гуйчжоу сообщили об однодвигательном стелс-самолете неизвестного происхождения. Конструкция объекта вызвала предположения о передовых военных технологиях.",
+        "zh": "贵州目击者报告了一架来源不明的单引擎隐形飞行器。该物体的设计引发了关于先进军事技术的猜测。",
+        "ar": "أبلغ شهود عيان في قويتشو عن طائرة شبح ذات محرك واحد مجهولة المصدر. أثار تصميم الجسم تكهنات حول تكنولوجيا عسكرية متقدمة."
+      },
+      "links": [
+        {
+          "source": "Google News KR",
+          "title": "[이슈&논란] 中 구이저우 상공 정체불명 단발 스텔스기…LDMF 실기냐 '중국판 F-35B'냐",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CaU5sMWdxUEJtajQ5TDJ0U08wa2VBRUI5YjBOa2ttU2ptUE1XNWMtb0dHOUpaZGc1QW9pVVhxdmp3anp0TXVON3BMOEUtQXhSUlNLWHNqRWo0UzQ?oc=5"
         }
       ],
       "checks": {
