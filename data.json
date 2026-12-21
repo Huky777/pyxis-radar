@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T04:51:35.114Z",
+  "updatedAt": "2026-12-21T05:03:44.385Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -34,10 +34,10 @@
       "kept": 3
     },
     "europe": {
-      "updatedAt": "2026-12-21T03:58:49.312Z",
+      "updatedAt": "2026-12-21T05:03:44.377Z",
       "rawCount": 38,
-      "queued": 1,
-      "kept": 0
+      "queued": 2,
+      "kept": 2
     },
     "eurasia": {
       "updatedAt": "2026-12-21T04:17:23.638Z",
@@ -4425,7 +4425,7 @@
       "region": "APAC",
       "domain": "sea",
       "state": 2,
-      "sources": 4,
+      "sources": 6,
       "channels": "GOOGLE NEWS PT, GOOGLE NEWS ES, GOOGLE NEWS BR",
       "location": "Strait of Hormuz",
       "title": {
@@ -4468,6 +4468,16 @@
           "source": "Google News BR",
           "title": "Nakilat denuncia danos em um metaneiro após o impacto de um objeto não identificado em Ormuz",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONVNNTnU0aFZPY2VleFJGX1JKcVlXWWdIVzhiaEVXYlQ5WXFZZnpmUzVfZ0FCTkZ0R0NhSVU4ZW4xdFlQRkdodlRFYjNxVkxJLXV2b2d1aUwyTW9nTTNnOF84ZklCeUJyMjU5cDBrS3pGTVRfZ2sweDF5X3JnQndVOVBfMDNnSGNidXYzUTdBVTNURlo4d3ByNmRTbW1vQ3pWY3dhNzFvQ2hNU3ZfcnNLX0pkVWZRbFNDbHhONUpjNkZQcmRmbjZMQ0pkUjBZQzI00gHWAUFVX3lxTFBlZGxCcnhGbWdfMGh0YXo0Zjhna1ctY2tLeVBFQl9XeDlXaENzc2pHakI0YkFQUTdmR1dxRUVnTFJqWGVsVkZpaXZlcU1oM1hTdnowUzFIRmx6SEd3WHVuM0xtc0tvZU1sVU04dnU2M3F6NmZyM0pzRFF2VC1zMGJ0a3pxaWNiZExTamRZajU3RWE3cXR0RHZzblZ4WVg5NFNDS3MwSDZiRWRUbTJBeHRDMmZzUFdDdXpRVGhicllzaTY4cTVUMkxTNHI1Mzl6bGpFQlhodEE?oc=5"
+        },
+        {
+          "source": "Google News ES",
+          "title": "Nakilat denuncia daños en un metanero tras el impacto de un objeto no identificado en Ormuz",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWmd5OVhna0tlUTY4RUsxczlxakI1TlZBMzdGQ1J4RkFPUHY3c05JSHRtLS1vUldHaHNfWVNJTDU4bGplVUhsSklwSEF4Y3JZR1ZHdXFzYWkxR01ELTg3ZnZXeWhQenR2TTBJWE9nSUZKSEJWaGZleXRhQ1lUS3hkejFfMkwwczA5RkstalQ2LWdpenkwNl9DQTYzZHhRRlgzcWNOcG5BU09FREQzSFNvakhSMlllVnBVREVtTWpaWnpsOHNzUElVVm96c9IB0AFBVV95cUxPYTM2bW5walRzVHRlZXZVMmtJcTlTT20yS0lHdmFVcmNlQVJiUmhnSHVPbUZDWGpLa2ZFOGJwVkNkLXpJcjhmamJoUWxlN3JheWpmNE5ic181LS13cDlGRG5UYkV6REhnN2NOV2lhMmJCTFhoT3dIREpKZmJkMFNUQzI0VHhTeWYxUS1Ya3ZYWHBEV21lVHAxWEp2b3hfaGktLWJBNnZXdGduZmRtTVVCSXJBMGZPVWdzTUxnQnhKNF9RaXpQcEppTDBuQjFLM2hx?oc=5"
+        },
+        {
+          "source": "Google News ES",
+          "title": "Nakilat informa de que su metanero Al Kharsaah fue alcanzado por un objeto no identificado en el estrecho de Ormuz el 14 de diciembre, sin heridos en la tripulación",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdjlCVUh6NVVRY050MkxCUlBKbGpuZ0o2Y3hPaFMxRC1KMWZ1bzRQX2FQSkJDS3R0cWJYOXM1Y0N2YmlrZ3ZQajJ6dmh1eGNQbHg0TU5UVlZBSTlRSjNjaWt0NlVFdXUwVE12bWxvNXZfU2diVFVycElzMGFyb1I5LTlOS05feDhmdzZEUzNoTzh2aml5VS1GTG9MeTk3NHpOenJCelRzRWVzaEIxc0NVak5WOXpZdzVvQ3c2bWtVMzJFN2pRY3dmbjlVNzJiQXBqUGVIaTRWaXU0WWY1YlNoc01rRnp2TG5pVHJnSg?oc=5"
         }
       ],
       "checks": {
