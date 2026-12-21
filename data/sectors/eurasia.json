@@ -1,9 +1,9 @@
 {
   "sector": "eurasia",
-  "updatedAt": "2026-12-21T06:18:47.958Z",
+  "updatedAt": "2026-12-21T07:48:00.140Z",
   "rawCount": 33,
-  "queued": 1,
-  "kept": 1,
+  "queued": 3,
+  "kept": 2,
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite",

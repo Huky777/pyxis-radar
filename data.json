@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T07:27:40.998Z",
+  "updatedAt": "2026-12-21T07:48:00.162Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-21T06:18:47.958Z",
+      "updatedAt": "2026-12-21T07:48:00.140Z",
       "rawCount": 33,
-      "queued": 1,
-      "kept": 1
+      "queued": 3,
+      "kept": 2
     },
     "apac": {
       "updatedAt": "2026-12-21T06:28:27.013Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "1c49bcd96835": 1797839276760,
     "78b3a4da3a89": 1797836454145,
     "673461acb0ad": 1797836454145,
     "32b808c134c9": 1797836454145,
@@ -857,21 +858,20 @@
     "afbc174a63f5": 1797524929625,
     "0e06891e37de": 1797524929625,
     "a8c4bb6bf191": 1797524929625,
-    "f454f203d919": 1797524929625,
-    "cca63cb73058": 1797524929625
+    "f454f203d919": 1797524929625
   },
   "events": [
     {
       "id": "PYX-F17FCC95",
-      "date": "2026-12-21T04:26:01.000Z",
+      "date": "2026-12-21T07:38:30.000Z",
       "firstSeen": "2026-12-17T13:17:26.000Z",
-      "lastSeen": "2026-12-21T04:26:01.000Z",
+      "lastSeen": "2026-12-21T07:38:30.000Z",
       "lat": 56.8389,
       "lng": 60.6057,
       "region": "EU",
       "domain": "air",
       "state": 0,
-      "sources": 2,
+      "sources": 3,
       "channels": "GOOGLE NEWS RU, GOOGLE NEWS KZ",
       "location": "Yekaterinburg, Russia",
       "sector": "eurasia",
@@ -905,6 +905,11 @@
           "source": "Google News KZ",
           "title": "В Екатеринбурге утром 21 декабря заметили падение светящегося объекта",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KNWNZbm1MTVIyMHd3RGVLYW80ZW1lblNTZWFRUlA2Wjdob255TURWZUxFc2tSVmctbTFKWFdYOGJfeE9HeUUtT1lnalZqMXhtR29yNWgtOTlXOWlwWGdkYmZnUnUxMXhCejZUeUVKem0?oc=5"
+        },
+        {
+          "source": "Google News KZ",
+          "title": "Жители Екатеринбурга увидели в небе редкий светящийся объект",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONDBLazZzOG1aLU50bGJGdEM5Rl92ckowUTA4TmdVS2VkSDJyZk1udXBoeGMzSy1hX2RITHMtcmtoMjFISHdBeWZUSU1ibGVyQ1FQYlh5bTNDcUxMejZ2LXN4OFhZVFJ4VkRKVkxsd0hjVWF5dTdDalhnV3FYeUdwUmluWXZ6QllwUC1QTzA3N2g0MTQ?oc=5"
         }
       ],
       "checks": {
