@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:24:11.625Z",
+  "updatedAt": "2026-12-21T22:30:33.704Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 11
+      "count": 0
     },
     "gnews": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 28
+      "count": 29
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-21T21:29:56.523Z",
-      "rawCount": 89,
+      "updatedAt": "2026-12-21T22:30:33.683Z",
+      "rawCount": 79,
       "queued": 10,
-      "kept": 2
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-21T21:46:38.116Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "a8eabc5ec285": 1797892224507,
+    "7b8f1e6c46cc": 1797892224507,
+    "2d75b0d58b86": 1797892224507,
+    "a1e7b9627c7e": 1797892224507,
+    "b2ca9cea6576": 1797892224507,
+    "c16dc265b6f2": 1797892224507,
+    "e8da6ebf21fc": 1797892224507,
+    "0d0f4453f3a4": 1797892224507,
+    "d3e19269da03": 1797892224507,
     "d59a9e65b613": 1797891847948,
     "0df58dfc4b90": 1797890259546,
     "5dc8bd7f7982": 1797889595110,
@@ -849,18 +858,60 @@
     "ed1f29d3f5c9": 1797558342680,
     "a552e93fc778": 1797558342680,
     "da16786e59ae": 1797558342680,
-    "e5cc2980122f": 1797558342680,
-    "e672bb13bb71": 1797557657682,
-    "9465e64e8691": 1797555650586,
-    "1051ddb1292c": 1797554210624,
-    "3510d8473e4e": 1797554210624,
-    "7ec2ae88ca5c": 1797554210624,
-    "7aadd5657fa0": 1797554210624,
-    "fda486fcf445": 1797554210624,
-    "c4bc45c90321": 1797554210624,
-    "3b0975d7f651": 1797550730555
+    "e5cc2980122f": 1797558342680
   },
   "events": [
+    {
+      "id": "PYX-9891B1A0",
+      "date": "2026-12-21T21:20:57.000Z",
+      "firstSeen": "2026-12-21T21:20:57.000Z",
+      "lastSeen": "2026-12-21T21:20:57.000Z",
+      "sightingDate": "2026-12-18",
+      "lat": 28.4556,
+      "lng": -80.7753,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Port St. John, Florida, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Metallic sphere observed over Grissom Parkway in Florida",
+        "it": "Sfera metallica avvistata sopra Grissom Parkway in Florida",
+        "es": "Esfera metálica avistada sobre Grissom Parkway en Florida",
+        "pt": "Esfera metálica avistada sobre Grissom Parkway na Flórida",
+        "fr": "Sphère métallique aperçue au-dessus de Grissom Parkway en Floride",
+        "ru": "Металлический шар замечен над Гриссом-Паркуэй во Флориде",
+        "zh": "佛罗里达州格里森大道上空发现金属球体",
+        "ar": "رصد جسم كروي معدني فوق طريق غريسوم باركواي في فلوريدا"
+      },
+      "summary": {
+        "en": "Multiple witnesses reported observing a metallic spherical object hovering over Grissom Parkway on December 18, 2026.",
+        "it": "Diversi testimoni hanno riferito di aver osservato un oggetto sferico metallico in volo sopra Grissom Parkway il 18 dicembre 2026.",
+        "es": "Múltiples testigos informaron haber observado un objeto esférico metálico sobrevolando Grissom Parkway el 18 de diciembre de 2026.",
+        "pt": "Várias testemunhas relataram ter observado um objeto esférico metálico pairando sobre Grissom Parkway em 18 de dezembro de 2026.",
+        "fr": "Plusieurs témoins ont rapporté avoir observé un objet sphérique métallique survolant Grissom Parkway le 18 décembre 2026.",
+        "ru": "Несколько свидетелей сообщили о наблюдении металлического сферического объекта над Гриссом-Паркуэй 18 декабря 2026 года.",
+        "zh": "多名目击者报告称，2026年12月18日，在格里森大道上空观察到一个金属球体。",
+        "ar": "أبلغ شهود متعددون عن رصد جسم كروي معدني يحوم فوق طريق غريسوم باركواي في 18 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Metallic sphere spotted over Grissom Parkway in Port St. John, Florida – Multiple recordings reportedly exi...",
+          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n57hrlkro72d"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-D8F38DC0",
       "date": "2026-12-21T20:30:34.989Z",
