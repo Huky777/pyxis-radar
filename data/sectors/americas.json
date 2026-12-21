@@ -1,7 +1,7 @@
 {
   "sector": "americas",
-  "updatedAt": "2026-12-21T19:37:36.937Z",
-  "rawCount": 65,
+  "updatedAt": "2026-12-21T20:30:18.809Z",
+  "rawCount": 74,
   "queued": 10,
   "kept": 0,
   "aiVerifier": {
@@ -33,7 +33,7 @@
     "mastodon": {
       "queried": true,
       "ok": true,
-      "count": 9
+      "count": 18
     }
   }
 }
