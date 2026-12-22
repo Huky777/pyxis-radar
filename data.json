@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-22T07:51:36.709Z",
+  "updatedAt": "2026-12-22T07:57:40.846Z",
   "aiVerifier": {
     "enabled": true,
-    "model": "gemini-3.1-flash-lite"
+    "model": "gemini-3.5-flash-lite"
   },
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 12
     },
     "gnews": {
       "ok": true,
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 22
+      "count": 23
     },
     "mastodon": {
       "ok": true,
-      "count": 39
+      "count": 40
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-22T06:47:56.067Z",
-      "rawCount": 133,
-      "queued": 1,
-      "kept": 1
+      "updatedAt": "2026-12-22T07:57:40.828Z",
+      "rawCount": 147,
+      "queued": 6,
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-22T07:08:26.609Z",
@@ -59,6 +59,10 @@
     }
   },
   "rejectedCache": {
+    "35067819aa0c": 1797926200843,
+    "0377a783bda0": 1797926200843,
+    "379b4efc245c": 1797926200843,
+    "1bd2de9a6369": 1797926200843,
     "36cde11f6a61": 1797925409682,
     "cedf51283f5f": 1797924862661,
     "c58107104ae9": 1797923304070,
@@ -854,11 +858,7 @@
     "2f197ccafe58": 1797590042966,
     "5dcf7536147c": 1797590042966,
     "bae05ed96a2a": 1797590042966,
-    "fbebfcbcfe40": 1797590042966,
-    "37a2da97e406": 1797590042966,
-    "7bdd2a70f16f": 1797590042966,
-    "affa1745efca": 1797590042966,
-    "a407e80aa086": 1797590042966
+    "fbebfcbcfe40": 1797590042966
   },
   "events": [
     {
