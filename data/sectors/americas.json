@@ -1,8 +1,8 @@
 {
   "sector": "americas",
-  "updatedAt": "2026-12-22T05:40:46.331Z",
+  "updatedAt": "2026-12-22T06:47:56.067Z",
   "rawCount": 133,
-  "queued": 4,
+  "queued": 1,
   "kept": 1,
   "aiVerifier": {
     "enabled": true,
