@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:31:42.866Z",
+  "updatedAt": "2026-12-22T16:40:49.751Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,25 +11,25 @@
     },
     "gnews": {
       "ok": true,
-      "count": 134
+      "count": 135
     },
     "reddit": {
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 63
     },
     "bluesky": {
       "ok": true,
-      "count": 28
+      "count": 27
     },
     "mastodon": {
       "ok": true,
-      "count": 38
+      "count": 37
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-22T15:39:12.851Z",
-      "rawCount": 72,
+      "updatedAt": "2026-12-22T16:40:49.740Z",
+      "rawCount": 134,
       "queued": 10,
       "kept": 2
     },
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "adfafc3cb19e": 1797957638342,
+    "2331fc636d83": 1797957638342,
+    "7e7960e8c0cd": 1797957638342,
+    "c91751257cf7": 1797957638342,
+    "0fad167a022f": 1797957638342,
+    "327f93c29429": 1797957638342,
+    "f404011d976d": 1797957638342,
+    "1576a4adf6c1": 1797957638342,
     "d25758a14552": 1797957087641,
     "185c47cc8f53": 1797957087641,
     "9248bff90237": 1797956529302,
@@ -850,17 +858,60 @@
     "ac4331bd329f": 1797616288130,
     "4faecc3b78a8": 1797614843223,
     "e9b620eb038a": 1797614843223,
-    "d6c5d2e7b4cf": 1797614843223,
-    "6c3590080243": 1797614843223,
-    "422d3df7515d": 1797614843223,
-    "3dac52b84024": 1797614843223,
-    "98c7455c4964": 1797614843223,
-    "8007027b8789": 1797614843223,
-    "1b99a175a9ed": 1797613697525,
-    "4b4c3edf6f89": 1797613697525,
-    "f40af232120f": 1797613697525
+    "d6c5d2e7b4cf": 1797614843223
   },
   "events": [
+    {
+      "id": "PYX-2BB3C186",
+      "date": "2026-12-22T15:43:06.903Z",
+      "firstSeen": "2026-12-22T15:43:06.903Z",
+      "lastSeen": "2026-12-22T15:43:06.903Z",
+      "sightingDate": "2026-12-22",
+      "lat": 35.5281,
+      "lng": -108.7426,
+      "region": "NA",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Gallup, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Starlink Satellites Identified Near Gallup",
+        "it": "Satelliti Starlink identificati vicino a Gallup",
+        "es": "Satélites Starlink identificados cerca de Gallup",
+        "pt": "Satelites Starlink identificados perto de Gallup",
+        "fr": "Satellites Starlink identifies pres de Gallup",
+        "ru": "Спутники Starlink идентифицированы рядом с Гэллапом",
+        "zh": "在盖洛普附近识别出星链卫星",
+        "ar": "تم تحديد أقمار ستارلينك الصناعية بالقرب من غالوب"
+      },
+      "summary": {
+        "en": "A pilot's sighting near Gallup was analyzed and attributed to Starlink satellites based on orbital calculations.",
+        "it": "L'avvistamento di un pilota vicino a Gallup è stato analizzato e attribuito ai satelliti Starlink sulla base di calcoli orbitali.",
+        "es": "El avistamiento de un piloto cerca de Gallup fue analizado y atribuido a satélites Starlink basándose en cálculos orbitales.",
+        "pt": "O avistamento de um piloto perto de Gallup foi analisado e atribuído a satélites Starlink com base em cálculos orbitais.",
+        "fr": "L'observation d'un pilote près de Gallup a été analysée et attribuée aux satellites Starlink sur la base de calculs orbitaux.",
+        "ru": "Наблюдение пилота рядом с Гэллапом было проанализировано и приписано спутникам Starlink на основе орбитальных расчетов.",
+        "zh": "对盖洛普附近一名飞行员的目击报告进行了分析，根据轨道计算将其归因于星链卫星。",
+        "ar": "تم تحليل مشاهدة طيار بالقرب من غالوب وعُزيت إلى أقمار ستارلينك الصناعية بناءً على حسابات مدارية."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Starlink Satellites May Explain Pilot’s Sighting Near Gallup Researchers calculated the sun’s position at t...",
+          "url": "https://bsky.app/profile/did:plc:s7bgbxltarbauk6igm46ogek/post/3n5bfefcb272e"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "MATCH: Starlink satellites",
+        "weather": "AI: Starlink satellites"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-9891B1A0",
       "date": "2026-12-22T15:00:15.736Z",
