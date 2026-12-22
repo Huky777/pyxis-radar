@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:49:02.586Z",
+  "updatedAt": "2026-12-22T01:53:34.091Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -23,13 +23,13 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 37
+      "count": 38
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-22T00:37:37.433Z",
-      "rawCount": 152,
+      "updatedAt": "2026-12-22T01:53:34.076Z",
+      "rawCount": 153,
       "queued": 10,
       "kept": 2
     },
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "bddc128e0b9a": 1797904409427,
+    "29e31eed47dc": 1797904409427,
+    "8f26295782d1": 1797904409427,
+    "c0ce3cf25ed7": 1797904409427,
+    "966e5558f839": 1797904409427,
+    "9215de0c9147": 1797904409427,
+    "ef84e7f07196": 1797904409427,
+    "60a1661aee5b": 1797904409427,
     "a298efa79edd": 1797899853843,
     "a889c7082ca8": 1797899853843,
     "98f6d3723c59": 1797899853843,
@@ -850,17 +858,63 @@
     "f217777d2966": 1797574319217,
     "c2787272e1bc": 1797571999119,
     "7f68cc0dbe23": 1797570972465,
-    "817ee95b1eaa": 1797568732141,
-    "b797c2d36cba": 1797568732141,
-    "98876616ade7": 1797568732141,
-    "ae983871e5ca": 1797568732141,
-    "dc2d17bf9a34": 1797568732141,
-    "df98605f2843": 1797568732141,
-    "7004a230c271": 1797568732141,
-    "023198cb24fc": 1797565041402,
-    "ea34737a80fd": 1797565041402
+    "817ee95b1eaa": 1797568732141
   },
   "events": [
+    {
+      "id": "PYX-29132CEE",
+      "date": "2026-12-22T03:01:06.000Z",
+      "firstSeen": "2026-12-15T13:25:51.893Z",
+      "lastSeen": "2026-12-22T03:01:06.000Z",
+      "lat": 4.5709,
+      "lng": -74.2973,
+      "region": "SA",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Colombia",
+      "title": {
+        "en": "UAP Sighting with Glowing Bottom in Colombia",
+        "it": "Avvistamento UAP con fondo luminoso in Colombia",
+        "es": "Avistamiento de UAP con fondo brillante en Colombia",
+        "pt": "Avistamento de UAP com fundo brilhante na Colômbia",
+        "fr": "Observation d'un UAP avec un fond lumineux en Colombie",
+        "ru": "Наблюдение НАЯ со светящимся дном в Колумбии",
+        "zh": "哥伦比亚出现带有发光底部的UAP目击事件",
+        "ar": "مشاهدة ظاهرة جوية غير محددة ذات قاعدة متوهجة في كولومبيا"
+      },
+      "summary": {
+        "en": "A family in Colombia filmed an unidentified aerial object characterized by a glowing underside.",
+        "it": "Una famiglia in Colombia ha filmato un oggetto aereo non identificato caratterizzato da una parte inferiore luminosa.",
+        "es": "Una familia en Colombia filmó un objeto aéreo no identificado caracterizado por una parte inferior brillante.",
+        "pt": "Uma família na Colômbia filmou um objeto aéreo não identificado caracterizado por uma parte inferior brilhante.",
+        "fr": "Une famille en Colombie a filmé un objet aérien non identifié caractérisé par une face inférieure lumineuse.",
+        "ru": "Семья в Колумбии сняла на видео неопознанный воздушный объект, отличающийся светящейся нижней частью.",
+        "zh": "哥伦比亚的一个家庭拍摄到了一个以底部发光为特征的未识别空中物体。",
+        "ar": "قامت عائلة في كولومبيا بتصوير جسم جوي غير محدد يتميز بجانب سفلي متوهج."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "Family Films UFO with 'GLOWING BOTTOM' in Colombia! #UFO #UAP #OVNI #ColombiaUFO www.youtube.com/watch?v=TK...",
+          "url": "https://bsky.app/profile/did:plc:zfwaia2acjz2m4tttvcwku6a/post/3n4pkgig6l224"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "UFO syöksyy maahan Kolumbiassa",
+          "url": "https://bsky.app/profile/did:plc:f5txtbqbtte3ifuynrucado5/post/3n57u37hw762j"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-4F61C4CA",
       "date": "2026-12-21T23:42:36.829Z",
@@ -4822,55 +4876,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "AI: Christmas lights"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-29132CEE",
-      "date": "2026-12-15T13:25:51.893Z",
-      "firstSeen": "2026-12-15T13:25:51.893Z",
-      "lastSeen": "2026-12-15T13:25:51.893Z",
-      "lat": 4.5709,
-      "lng": -74.2973,
-      "region": "SA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Colombia",
-      "title": {
-        "en": "UAP Sighting with Glowing Bottom in Colombia",
-        "it": "Avvistamento UAP con fondo luminoso in Colombia",
-        "es": "Avistamiento de UAP con fondo brillante en Colombia",
-        "pt": "Avistamento de UAP com fundo brilhante na Colômbia",
-        "fr": "Observation d'un UAP avec un fond lumineux en Colombie",
-        "ru": "Наблюдение НАЯ со светящимся дном в Колумбии",
-        "zh": "哥伦比亚出现带有发光底部的UAP目击事件",
-        "ar": "مشاهدة ظاهرة جوية غير محددة ذات قاعدة متوهجة في كولومبيا"
-      },
-      "summary": {
-        "en": "A family in Colombia filmed an unidentified aerial object characterized by a glowing underside.",
-        "it": "Una famiglia in Colombia ha filmato un oggetto aereo non identificato caratterizzato da una parte inferiore luminosa.",
-        "es": "Una familia en Colombia filmó un objeto aéreo no identificado caracterizado por una parte inferior brillante.",
-        "pt": "Uma família na Colômbia filmou um objeto aéreo não identificado caracterizado por uma parte inferior brilhante.",
-        "fr": "Une famille en Colombie a filmé un objet aérien non identifié caractérisé par une face inférieure lumineuse.",
-        "ru": "Семья в Колумбии сняла на видео неопознанный воздушный объект, отличающийся светящейся нижней частью.",
-        "zh": "哥伦比亚的一个家庭拍摄到了一个以底部发光为特征的未识别空中物体。",
-        "ar": "قامت عائلة في كولومبيا بتصوير جسم جوي غير محدد يتميز بجانب سفلي متوهج."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO or UAP)",
-          "title": "Family Films UFO with 'GLOWING BOTTOM' in Colombia! #UFO #UAP #OVNI #ColombiaUFO www.youtube.com/watch?v=TK...",
-          "url": "https://bsky.app/profile/did:plc:zfwaia2acjz2m4tttvcwku6a/post/3n4pkgig6l224"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
       },
       "notes": [],
       "aiVerified": true
