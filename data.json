@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T12:26:35.993Z",
+  "updatedAt": "2026-12-22T12:43:13.339Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 154
+      "count": 149
     },
     "reddit": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 26
+      "count": 27
     },
     "mastodon": {
       "ok": true,
@@ -28,9 +28,9 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-22T11:33:35.295Z",
-      "rawCount": 136,
-      "queued": 7,
+      "updatedAt": "2026-12-22T12:43:13.324Z",
+      "rawCount": 132,
+      "queued": 9,
       "kept": 2
     },
     "europe": {
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "885dfb054c8c": 1797943346916,
+    "48bc122cca1b": 1797943346916,
+    "260871d846fd": 1797943346916,
+    "7a0ff1a341e2": 1797943346916,
+    "59de04728939": 1797943346916,
+    "0f0a810149c8": 1797943346916,
+    "98080c2a2821": 1797943346916,
     "a5e4af6a5e43": 1797939212019,
     "cd2130bde0b8": 1797939212019,
     "cb95cb92ff35": 1797939212019,
@@ -851,16 +858,60 @@
     "8beff710ee28": 1797604723719,
     "3288ea0f61ca": 1797604723719,
     "18bebf3ef76e": 1797604723719,
-    "90310c655b9f": 1797604723719,
-    "9a269529c81d": 1797604723719,
-    "c12b756101b8": 1797604723719,
-    "fdc918a82b27": 1797604723719,
-    "31ddcb713e1c": 1797603644174,
-    "fb13b1f1d498": 1797602292411,
-    "d210d5d5490e": 1797602292411,
-    "b5011f5ec4b6": 1797601484421
+    "90310c655b9f": 1797604723719
   },
   "events": [
+    {
+      "id": "PYX-3DB984FA",
+      "date": "2026-12-22T11:15:12.749Z",
+      "firstSeen": "2026-12-22T11:15:12.749Z",
+      "lastSeen": "2026-12-22T11:15:12.749Z",
+      "sightingDate": "2026-12-22",
+      "lat": 36.5271,
+      "lng": -6.2886,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Cadiz, Spain",
+      "sector": "americas",
+      "title": {
+        "en": "UAP Observation Reported in Cadiz",
+        "it": "Osservazione di UAP segnalata a Cadice",
+        "es": "Observación de UAP reportada en Cádiz",
+        "pt": "Observação de UAP relatada em Cádis",
+        "fr": "Observation d'un PAN signalée à Cadix",
+        "ru": "Наблюдение НАЯ в Кадисе",
+        "zh": "加的斯报告不明空中现象观测",
+        "ar": "تم الإبلاغ عن رصد ظاهرة جوية مجهولة في قادس"
+      },
+      "summary": {
+        "en": "A local observer reported an encounter with an unidentified aerial phenomenon in the city of Cadiz, Spain.",
+        "it": "Un osservatore locale ha segnalato un incontro con un fenomeno aereo non identificato nella città di Cadice, in Spagna.",
+        "es": "Un observador local informó de un encuentro con un fenómeno aéreo no identificado en la ciudad de Cádiz, España.",
+        "pt": "Um observador local relatou um encontro com um fenômeno aéreo não identificado na cidade de Cádis, Espanha.",
+        "fr": "Un observateur local a signalé une rencontre avec un phénomène aérien non identifié dans la ville de Cadix, en Espagne.",
+        "ru": "Местный наблюдатель сообщил о встрече с неопознанным воздушным явлением в городе Кадис, Испания.",
+        "zh": "一名当地观察员报告在西班牙加的斯市遭遇不明空中现象。",
+        "ar": "أبلغ مراقب محلي عن مواجهة مع ظاهرة جوية مجهولة في مدينة قادس، إسبانيا."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "uno dia más de pelear con uapt en cádiz",
+          "url": "https://bsky.app/profile/did:plc:alpscbe4zl47qc4ndmgvlvh6/post/3n5awfcnqj22b"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-655748EE",
       "date": "2026-12-22T05:00:00.000Z",
