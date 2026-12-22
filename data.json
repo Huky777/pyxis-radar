@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-22T21:01:14.607Z",
+  "updatedAt": "2026-12-22T21:13:58.816Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     "gnews": {
@@ -46,10 +46,10 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-22T20:17:24.798Z",
+      "updatedAt": "2026-12-22T21:13:58.797Z",
       "rawCount": 55,
-      "queued": 0,
-      "kept": 0
+      "queued": 1,
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-22T20:28:38.207Z",
@@ -3144,7 +3144,7 @@
       "region": "APAC",
       "domain": "air",
       "state": 2,
-      "sources": 8,
+      "sources": 9,
       "channels": "BLUESKY PUBLIC, GOOGLE NEWS ZH/CN, GOOGLE NEWS JP, GOOGLE NEWS KE",
       "location": "Daegu, South Korea",
       "sector": "americas",
@@ -3208,6 +3208,11 @@
           "source": "Google News KR",
           "title": "[이슈&논란] ‘UFO 실시간’ 자막 붙은 17초 영상…대구 비행체 정체는 왜 못 밝히나",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tTTJjZ09ubTNOVTFRN0lOYmxWTlN4SWl1SGh1T3FlaVhxMlhMb2lueTQybGVIZEdyMUVxamdqaGl0bFBqZ2ZTckJuTzRDZ1FaNWNLUWRHOXJiT3BnZUlkQQ?oc=5"
+        },
+        {
+          "source": "Google News KR",
+          "title": "[영상] 대구 하늘 뒤흔든 ‘17초 UFO’ 영상…도대체 정체가 뭐길래",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uTlhiakU0WDhqbXlpVm9OeEhCbjVSVUx1Yy1hSkhKaVk3a001M1M4YU9lVnBOaGtWSUlVZjYzN1lQSUtNcXg5M1MzbW5pczNFeGdRanZ3?oc=5"
         }
       ],
       "checks": {
