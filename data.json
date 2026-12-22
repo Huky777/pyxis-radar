@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:31:01.042Z",
+  "updatedAt": "2026-12-22T15:39:12.870Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -14,8 +14,8 @@
       "count": 154
     },
     "reddit": {
-      "ok": true,
-      "count": 63
+      "ok": false,
+      "count": 0
     },
     "bluesky": {
       "ok": true,
@@ -23,13 +23,13 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 37
+      "count": 38
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-22T14:41:17.846Z",
-      "rawCount": 134,
+      "updatedAt": "2026-12-22T15:39:12.851Z",
+      "rawCount": 72,
       "queued": 10,
       "kept": 2
     },
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "3a705dfdd683": 1797953922120,
+    "e9236b55b035": 1797953922120,
+    "1786afb085e6": 1797953922120,
+    "76ce41f1b7f9": 1797953922120,
+    "4ee38368adba": 1797953922120,
+    "a2a512656799": 1797953922120,
+    "016da6c52451": 1797953922120,
+    "ff9c048edef7": 1797953922120,
     "41101cd8beb7": 1797951368488,
     "300a3c24af33": 1797950472840,
     "ab313b56305c": 1797950472840,
@@ -850,17 +858,65 @@
     "b893312a969e": 1797613697525,
     "f4e88fe21a81": 1797612975178,
     "5c728d592fe6": 1797612218527,
-    "6bfa81d023cf": 1797612218527,
-    "3dae03ed31c6": 1797612218527,
-    "b248ea1d54e6": 1797611222532,
-    "920657b8b154": 1797611222532,
-    "a70b129c48bd": 1797611222532,
-    "2768911cbb99": 1797611222532,
-    "ea0dba623482": 1797611222532,
-    "92d5f6d46894": 1797611222532,
-    "7fc0c75d1404": 1797611222532
+    "6bfa81d023cf": 1797612218527
   },
   "events": [
+    {
+      "id": "PYX-9891B1A0",
+      "date": "2026-12-22T15:00:15.736Z",
+      "firstSeen": "2026-12-21T21:20:57.000Z",
+      "lastSeen": "2026-12-22T15:00:15.736Z",
+      "sightingDate": "2026-12-18",
+      "lat": 28.4556,
+      "lng": -80.7753,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Port St. John, Florida, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Metallic sphere observed over Grissom Parkway in Florida",
+        "it": "Sfera metallica avvistata sopra Grissom Parkway in Florida",
+        "es": "Esfera metálica avistada sobre Grissom Parkway en Florida",
+        "pt": "Esfera metálica avistada sobre Grissom Parkway na Flórida",
+        "fr": "Sphère métallique aperçue au-dessus de Grissom Parkway en Floride",
+        "ru": "Металлический шар замечен над Гриссом-Паркуэй во Флориде",
+        "zh": "佛罗里达州格里森大道上空发现金属球体",
+        "ar": "رصد جسم كروي معدني فوق طريق غريسوم باركواي في فلوريدا"
+      },
+      "summary": {
+        "en": "Multiple witnesses reported observing a metallic spherical object hovering over Grissom Parkway on December 18, 2026.",
+        "it": "Diversi testimoni hanno riferito di aver osservato un oggetto sferico metallico in volo sopra Grissom Parkway il 18 dicembre 2026.",
+        "es": "Múltiples testigos informaron haber observado un objeto esférico metálico sobrevolando Grissom Parkway el 18 de diciembre de 2026.",
+        "pt": "Várias testemunhas relataram ter observado um objeto esférico metálico pairando sobre Grissom Parkway em 18 de dezembro de 2026.",
+        "fr": "Plusieurs témoins ont rapporté avoir observé un objet sphérique métallique survolant Grissom Parkway le 18 décembre 2026.",
+        "ru": "Несколько свидетелей сообщили о наблюдении металлического сферического объекта над Гриссом-Паркуэй 18 декабря 2026 года.",
+        "zh": "多名目击者报告称，2026年12月18日，在格里森大道上空观察到一个金属球体。",
+        "ar": "أبلغ شهود متعددون عن رصد جسم كروي معدني يحوم فوق طريق غريسوم باركواي في 18 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Metallic sphere spotted over Grissom Parkway in Port St. John, Florida – Multiple recordings reportedly exi...",
+          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n57hrlkro72d"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Top post from r/UFOs in the last day. #UFOSky: Metallic sphere spotted over Grissom Parkway in Port St. Joh...",
+          "url": "https://bsky.app/profile/did:plc:tvh2rhc4ijxbvbwllxdscqxw/post/3n5bcxq5iud2n"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-7963C8EE",
       "date": "2026-12-22T14:14:06.111Z",
@@ -1357,57 +1413,6 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "UFO syöksyy maahan Kolumbiassa",
           "url": "https://bsky.app/profile/did:plc:f5txtbqbtte3ifuynrucado5/post/3n57u37hw762j"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-9891B1A0",
-      "date": "2026-12-21T21:20:57.000Z",
-      "firstSeen": "2026-12-21T21:20:57.000Z",
-      "lastSeen": "2026-12-21T21:20:57.000Z",
-      "sightingDate": "2026-12-18",
-      "lat": 28.4556,
-      "lng": -80.7753,
-      "region": "NA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Port St. John, Florida, USA",
-      "sector": "americas",
-      "title": {
-        "en": "Metallic sphere observed over Grissom Parkway in Florida",
-        "it": "Sfera metallica avvistata sopra Grissom Parkway in Florida",
-        "es": "Esfera metálica avistada sobre Grissom Parkway en Florida",
-        "pt": "Esfera metálica avistada sobre Grissom Parkway na Flórida",
-        "fr": "Sphère métallique aperçue au-dessus de Grissom Parkway en Floride",
-        "ru": "Металлический шар замечен над Гриссом-Паркуэй во Флориде",
-        "zh": "佛罗里达州格里森大道上空发现金属球体",
-        "ar": "رصد جسم كروي معدني فوق طريق غريسوم باركواي في فلوريدا"
-      },
-      "summary": {
-        "en": "Multiple witnesses reported observing a metallic spherical object hovering over Grissom Parkway on December 18, 2026.",
-        "it": "Diversi testimoni hanno riferito di aver osservato un oggetto sferico metallico in volo sopra Grissom Parkway il 18 dicembre 2026.",
-        "es": "Múltiples testigos informaron haber observado un objeto esférico metálico sobrevolando Grissom Parkway el 18 de diciembre de 2026.",
-        "pt": "Várias testemunhas relataram ter observado um objeto esférico metálico pairando sobre Grissom Parkway em 18 de dezembro de 2026.",
-        "fr": "Plusieurs témoins ont rapporté avoir observé un objet sphérique métallique survolant Grissom Parkway le 18 décembre 2026.",
-        "ru": "Несколько свидетелей сообщили о наблюдении металлического сферического объекта над Гриссом-Паркуэй 18 декабря 2026 года.",
-        "zh": "多名目击者报告称，2026年12月18日，在格里森大道上空观察到一个金属球体。",
-        "ar": "أبلغ شهود متعددون عن رصد جسم كروي معدني يحوم فوق طريق غريسوم باركواي في 18 ديسمبر 2026."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Metallic sphere spotted over Grissom Parkway in Port St. John, Florida – Multiple recordings reportedly exi...",
-          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n57hrlkro72d"
         }
       ],
       "checks": {
