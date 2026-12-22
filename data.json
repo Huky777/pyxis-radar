@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T01:41:58.757Z",
+  "updatedAt": "2026-12-22T01:49:02.586Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -52,7 +52,7 @@
       "kept": 0
     },
     "africa_mena": {
-      "updatedAt": "2026-12-22T00:18:14.396Z",
+      "updatedAt": "2026-12-22T01:49:02.570Z",
       "rawCount": 32,
       "queued": 0,
       "kept": 0
