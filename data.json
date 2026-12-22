@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T22:23:44.963Z",
+  "updatedAt": "2026-12-22T22:29:44.610Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,15 +7,15 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 11
+      "count": 10
     },
     "gnews": {
       "ok": true,
-      "count": 157
+      "count": 164
     },
     "reddit": {
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 62
     },
     "bluesky": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-22T21:26:44.862Z",
-      "rawCount": 85,
+      "updatedAt": "2026-12-22T22:29:44.586Z",
+      "rawCount": 153,
       "queued": 10,
-      "kept": 1
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-22T21:44:00.695Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "ab41c97da1ba": 1797978581881,
+    "2b2065a686f3": 1797978581881,
+    "97486da27505": 1797978581881,
+    "98614e7e08f2": 1797978581881,
+    "ad3c74fb79ae": 1797978581881,
+    "7c75e0940ed9": 1797978581881,
+    "20a28f39e9a5": 1797978581881,
+    "0630863fe3ac": 1797978581881,
     "16f6944279ca": 1797977430701,
     "28fd3d61c50a": 1797975838590,
     "f2254629cea5": 1797974792668,
@@ -850,17 +858,90 @@
     "c81f228fc247": 1797638318656,
     "c75e2b146e95": 1797636071479,
     "e81a6198ae4e": 1797636071479,
-    "51ddaa50ae18": 1797636071479,
-    "a9bd03fae6a0": 1797636071479,
-    "3e0fdea55325": 1797636071479,
-    "c52d96c091f1": 1797636071479,
-    "77a9bd6ba909": 1797636071479,
-    "b0f3cdb1a42b": 1797635644578,
-    "cd5e89e12747": 1797632691957,
-    "8ea1f3c55402": 1797632691957,
-    "fdaffb59bcee": 1797632691957
+    "51ddaa50ae18": 1797636071479
   },
   "events": [
+    {
+      "id": "PYX-7963C8EE",
+      "date": "2026-12-22T21:39:47.000Z",
+      "firstSeen": "2026-12-21T18:01:26.353Z",
+      "lastSeen": "2026-12-22T21:39:47.000Z",
+      "sightingDate": "2026-12-12",
+      "lat": 42.4072,
+      "lng": -71.3824,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 7,
+      "channels": "BLUESKY PUBLIC, MASTODON (mastodon.social), GOOGLE NEWS ID",
+      "location": "Massachusetts, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Multiple witnesses report black triangular object over Massachusetts",
+        "it": "Testimoni multipli segnalano un oggetto triangolare nero sopra il Massachusetts",
+        "es": "Múltiples testigos reportan un objeto triangular negro sobre Massachusetts",
+        "pt": "Múltiplas testemunhas relatam objeto triangular preto sobre Massachusetts",
+        "fr": "De multiples témoins signalent un objet triangulaire noir au-dessus du Massachusetts",
+        "ru": "Многочисленные свидетели сообщают о черном треугольном объекте над Массачусетсом",
+        "zh": "多名目击者报告马萨诸塞州上空出现黑色三角形物体",
+        "ar": "شهود متعددون يبلغون عن جسم مثلث أسود فوق ماساتشوستس"
+      },
+      "summary": {
+        "en": "Witnesses observed a black triangular object over eastern Massachusetts on December 12. The object appeared translucent and vanished within seconds.",
+        "it": "I testimoni hanno osservato un oggetto triangolare nero sopra il Massachusetts orientale il 12 dicembre. L'oggetto appariva traslucido ed è svanito in pochi secondi.",
+        "es": "Testigos observaron un objeto triangular negro sobre el este de Massachusetts el 12 de diciembre. El objeto parecía translúcido y desapareció en segundos.",
+        "pt": "Testemunhas observaram um objeto triangular preto sobre o leste de Massachusetts em 12 de dezembro. O objeto parecia translúcido e desapareceu em segundos.",
+        "fr": "Des témoins ont observé un objet triangulaire noir au-dessus de l'est du Massachusetts le 12 décembre. L'objet semblait translucide et a disparu en quelques secondes.",
+        "ru": "12 декабря свидетели наблюдали черный треугольный объект над восточной частью Массачусетса. Объект выглядел полупрозрачным и исчез за считанные секунды.",
+        "zh": "12月12日，目击者在马萨诸塞州东部上空观察到一个黑色三角形物体。该物体呈半透明状，并在几秒钟内消失。",
+        "ar": "شاهد شهود عيان جسماً مثلثاً أسود فوق شرق ماساتشوستس في 12 ديسمبر. بدا الجسم شفافاً واختفى في غضون ثوانٍ."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "A black triangular UFO over eastern Massachusetts was reported by multiple witnesses on December 12, vanish...",
+          "url": "https://bsky.app/profile/did:plc:zlxwgkchnvfhh6vxz6tphwby/post/3n574mrqcpd2l"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Two Photos of the Same Massachusetts Object Don’t Match One photo shows a glowing triangle; the other appea...",
+          "url": "https://bsky.app/profile/did:plc:s7bgbxltarbauk6igm46ogek/post/3n57nv2uknv2x"
+        },
+        {
+          "source": "Google News ID",
+          "title": "Penampakan UFO Segitiga Hitam Raksasa di Massachusetts AS",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcjBTMlI3aXYtVXRKcDQ3UTk4UWNCNG9ZeEJINkZFTGIyMDYyUVh1TVdtTHlHbDU1M0w2QXExU2NZZlItNkJjaUJURnVOUkk5Wjg5SnJleUFRX3lXYUR6TVJJSDVXMlF3ZnhMMW9KMHBvQWhwSWVGLTNqMGxyYTY2SjJQVFV0RUswbndReDVCWHZDelB1RnVzVVpSTnRYd01CczhRSmdqbGs?oc=5"
+        },
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "A large triangular UFO has been spotted over Massachusetts and reported by five separate witnesses to NUFOR...",
+          "url": "https://bsky.app/profile/did:plc:beclsti4thck2kx6xykfudjv/post/3n5a276ebqk24"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New File Drop: a black triangle over Winchester and Arlington, Massachusetts, 12 Dec. ON THE RECORD: five N...",
+          "url": "https://bsky.app/profile/did:plc:6akqxirjabl5ze6uncoru3ce/post/3n5baf6rxdk2n"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Residents report a silent, semi-transparent black triangle over Massachusetts, while an intelligence source...",
+          "url": "https://bsky.app/profile/did:plc:wimxhyj6jm3v7rs72wouqpf3/post/3n5buejjmei27"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Twelve people reported a triangular object over two Massachusetts towns on December 12. Galileo Project tel...",
+          "url": "https://bsky.app/profile/did:plc:wokwic37hign4dx6goca4u6n/post/3n5bzc5iqqe22"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-5D4D7FB2",
       "date": "2026-12-22T21:20:29.721Z",
@@ -958,70 +1039,99 @@
       "aiVerified": true
     },
     {
-      "id": "PYX-7963C8EE",
-      "date": "2026-12-22T20:11:38.461Z",
-      "firstSeen": "2026-12-21T18:01:26.353Z",
-      "lastSeen": "2026-12-22T20:11:38.461Z",
-      "sightingDate": "2026-12-12",
-      "lat": 42.4072,
-      "lng": -71.3824,
+      "id": "PYX-B94F654A",
+      "date": "2026-12-22T20:33:05.000Z",
+      "firstSeen": "2026-12-17T08:12:27.000Z",
+      "lastSeen": "2026-12-22T20:33:05.000Z",
+      "lat": 41.7868,
+      "lng": -87.7522,
       "region": "NA",
       "domain": "air",
       "state": 2,
-      "sources": 6,
-      "channels": "BLUESKY PUBLIC, MASTODON (mastodon.social), GOOGLE NEWS ID",
-      "location": "Massachusetts, USA",
+      "sources": 12,
+      "channels": "GOOGLE NEWS CL, GOOGLE NEWS NZ, GOOGLE NEWS BR, BLUESKY PUBLIC",
+      "location": "Chicago, Illinois, USA",
       "sector": "americas",
       "title": {
-        "en": "Multiple witnesses report black triangular object over Massachusetts",
-        "it": "Testimoni multipli segnalano un oggetto triangolare nero sopra il Massachusetts",
-        "es": "Múltiples testigos reportan un objeto triangular negro sobre Massachusetts",
-        "pt": "Múltiplas testemunhas relatam objeto triangular preto sobre Massachusetts",
-        "fr": "De multiples témoins signalent un objet triangulaire noir au-dessus du Massachusetts",
-        "ru": "Многочисленные свидетели сообщают о черном треугольном объекте над Массачусетсом",
-        "zh": "多名目击者报告马萨诸塞州上空出现黑色三角形物体",
-        "ar": "شهود متعددون يبلغون عن جسم مثلث أسود فوق ماساتشوستس"
+        "en": "Southwest flight crew reports large unidentified object near Chicago Midway",
+        "it": "L'equipaggio di un volo Southwest segnala un grande oggetto non identificato vicino a Chicago Midway",
+        "es": "Tripulación de vuelo de Southwest reporta gran objeto no identificado cerca de Chicago Midway",
+        "pt": "Tripulação de voo da Southwest relata grande objeto não identificado perto de Chicago Midway",
+        "fr": "L'équipage d'un vol Southwest signale un grand objet non identifié près de Chicago Midway",
+        "ru": "Экипаж рейса Southwest сообщил о крупном неопознанном объекте рядом с Чикаго Мидуэй",
+        "zh": "西南航空机组人员报告芝加哥中途机场附近出现大型不明物体",
+        "ar": "طاقم رحلة ساوث ويست يبلغ عن جسم كبير مجهول الهوية بالقرب من مطار شيكاغو ميدواي"
       },
       "summary": {
-        "en": "Witnesses observed a black triangular object over eastern Massachusetts on December 12. The object appeared translucent and vanished within seconds.",
-        "it": "I testimoni hanno osservato un oggetto triangolare nero sopra il Massachusetts orientale il 12 dicembre. L'oggetto appariva traslucido ed è svanito in pochi secondi.",
-        "es": "Testigos observaron un objeto triangular negro sobre el este de Massachusetts el 12 de diciembre. El objeto parecía translúcido y desapareció en segundos.",
-        "pt": "Testemunhas observaram um objeto triangular preto sobre o leste de Massachusetts em 12 de dezembro. O objeto parecia translúcido e desapareceu em segundos.",
-        "fr": "Des témoins ont observé un objet triangulaire noir au-dessus de l'est du Massachusetts le 12 décembre. L'objet semblait translucide et a disparu en quelques secondes.",
-        "ru": "12 декабря свидетели наблюдали черный треугольный объект над восточной частью Массачусетса. Объект выглядел полупрозрачным и исчез за считанные секунды.",
-        "zh": "12月12日，目击者在马萨诸塞州东部上空观察到一个黑色三角形物体。该物体呈半透明状，并在几秒钟内消失。",
-        "ar": "شاهد شهود عيان جسماً مثلثاً أسود فوق شرق ماساتشوستس في 12 ديسمبر. بدا الجسم شفافاً واختفى في غضون ثوانٍ."
+        "en": "The crew of a Southwest Airlines flight reported passing a large unidentified object while on approach to Chicago Midway Airport.",
+        "it": "L'equipaggio di un volo Southwest Airlines ha riferito di aver incrociato un grande oggetto non identificato durante l'avvicinamento all'aeroporto di Chicago Midway.",
+        "es": "La tripulación de un vuelo de Southwest Airlines informó haber pasado junto a un gran objeto no identificado mientras se aproximaba al aeropuerto Chicago Midway.",
+        "pt": "A tripulação de um voo da Southwest Airlines relatou ter passado por um grande objeto não identificado durante a aproximação ao Aeroporto Chicago Midway.",
+        "fr": "L'équipage d'un vol de Southwest Airlines a signalé avoir croisé un grand objet non identifié lors de l'approche de l'aéroport de Chicago Midway.",
+        "ru": "Экипаж рейса Southwest Airlines сообщил, что пролетел мимо крупного неопознанного объекта во время захода на посадку в аэропорт Чикаго Мидуэй.",
+        "zh": "西南航空的一架航班机组人员报告称，在接近芝加哥中途机场时经过了一个大型不明物体。",
+        "ar": "أبلغ طاقم رحلة تابعة لشركة ساوث ويست إيرلاينز عن مروره بجسم كبير مجهول الهوية أثناء اقترابه من مطار شيكاغو ميدواي."
       },
       "links": [
         {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "A black triangular UFO over eastern Massachusetts was reported by multiple witnesses on December 12, vanish...",
-          "url": "https://bsky.app/profile/did:plc:zlxwgkchnvfhh6vxz6tphwby/post/3n574mrqcpd2l"
+          "source": "Google News CL",
+          "title": "La tripulación de un Southwest 737 informa de que pasó junto a un objeto no identificado «bastante grande» en la aproximación a Chicago Midway - Avi-Go",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XY2VlZUk3dnZOYklVUkJpM1E0TG1EaW9lbnhzdW54SGlaSDYtdl8tYTdUVk9qb09kYVFQQ3BIaC1GN200T3gzNHNyLTBYSmVhZmZwUVZBeFVxeXRYejdkSExkUXZnOXNRbHFfbXFfa2FWc3dyYjRfR2FiWHVEUQ?oc=5"
+        },
+        {
+          "source": "Google News NZ",
+          "title": "Southwest 737 Pilots Glimpse 'Rather Large' Mystery Object In Landing Lights Near Chicago",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX05MZlhxZ1hxTERSUjZkODBZd0Q3R2FrTEN4VkJ4T2l4MVNrdm1TbV9BdXRLUnBrclJYcFI2UHViNFlWUVhUalRRd2ZjMjNESnZsTVVHUVlLdnFzYWhocVNLS3pQNXdjTkxZdmRwUzMtenRHTGRSN3B5d0ZWZ25FRjVBV3BXNXZ6ZTZTSGZicmd1eXNGanlSS00taUVGUG5HOXc?oc=5"
+        },
+        {
+          "source": "Google News BR",
+          "title": "Tripulação de 737 da Southwest relata ter passado por objeto não identificado “bastante grande” na aproximação a Chicago Midway - Avi-Go",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YS1ZQWmtxOGZJeEstdDNUUllaY0oyMWw5VThuajdNMEprd01vYUpqc3hfZkhhcllwZVU5LUJJUTdzUlFTdDNJUlBSdldtUWhWZk5WYndrLU5HM0dxMllfR3hQMFJrWkpKUWF1T3RDMGlvdUFmanVBSHgtMktVdw?oc=5"
         },
         {
           "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Two Photos of the Same Massachusetts Object Don’t Match One photo shows a glowing triangle; the other appea...",
-          "url": "https://bsky.app/profile/did:plc:s7bgbxltarbauk6igm46ogek/post/3n57nv2uknv2x"
-        },
-        {
-          "source": "Google News ID",
-          "title": "Penampakan UFO Segitiga Hitam Raksasa di Massachusetts AS",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcjBTMlI3aXYtVXRKcDQ3UTk4UWNCNG9ZeEJINkZFTGIyMDYyUVh1TVdtTHlHbDU1M0w2QXExU2NZZlItNkJjaUJURnVOUkk5Wjg5SnJleUFRX3lXYUR6TVJJSDVXMlF3ZnhMMW9KMHBvQWhwSWVGLTNqMGxyYTY2SjJQVFV0RUswbndReDVCWHZDelB1RnVzVVpSTnRYd01CczhRSmdqbGs?oc=5"
+          "title": "Southwest Airlines pilots reported a “rather large” UFO passing their aircraft at approximately 3,200 feet ...",
+          "url": "https://bsky.app/profile/did:plc:m7ocnguaqzm24zpu3xhj4sbv/post/3n4vojc7iw72r"
         },
         {
           "source": "Bluesky (UFO or UAP)",
-          "title": "A large triangular UFO has been spotted over Massachusetts and reported by five separate witnesses to NUFOR...",
-          "url": "https://bsky.app/profile/did:plc:beclsti4thck2kx6xykfudjv/post/3n5a276ebqk24"
+          "title": "Just two days after the UFO sightings by Delta pilots over Oklahoma, there was another incident, reportet b...",
+          "url": "https://bsky.app/profile/did:plc:beclsti4thck2kx6xykfudjv/post/3n4vvenrwbc2z"
         },
         {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "New File Drop: a black triangle over Winchester and Arlington, Massachusetts, 12 Dec. ON THE RECORD: five N...",
-          "url": "https://bsky.app/profile/did:plc:6akqxirjabl5ze6uncoru3ce/post/3n5baf6rxdk2n"
+          "source": "Google News PH",
+          "title": "Southwest pilots spot mysterious object near Chicago airport. What could it have been?",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMnBDNXBMT3NIMWpYRWprX0xJTTRieFRvT2JIMUhQakpqbUU5UXN6ZU50ai1ua0ZQSFlqeVFiUnNNN1JGejduY0xYMUJ2a2g0RUF4U3RkTzNaakZkeFBTbDgzNUhPeDd5X2hmblJEaWRkMC1XbFhmWmpOYWwwR3IwQ1A2aUNObEl2NFRSNG00RW1hd1ZCclE4UmtEOWtrbzQ1RUlQQ0VYQW5TR0FTTDF0TFFEdkYzb1h0ejhBcjFEWGRQalhPazU00gHbAUFVX3lxTE1uYzdoUTUtWnZBVVdWSnlZN0FOR3E5Y3FIR1hqSk5WTjBGcjJVbzZ5WTdHSG1ERWR3S212aXA0V3FMd0FjY3JlZXZFaldfdTFzTC1jVHByRjcwTUtLWDhtS1VNS1pEcEozcVB0MXFkdW9IME9fUUcwN25DQnpNNE1Sa21obkw0eFZxLV9kdE1JM1MtT3ZEbVBKRmxmOFhLZWg3cGhwcjRheVFINmJ4NTZTMFV2eGp1NlljOUdNbFlHNmNDNXREVm5mWHhNeUZUUGVFNWp2c24zQ0VfYw?oc=5"
         },
         {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Residents report a silent, semi-transparent black triangle over Massachusetts, while an intelligence source...",
-          "url": "https://bsky.app/profile/did:plc:wimxhyj6jm3v7rs72wouqpf3/post/3n5buejjmei27"
+          "source": "Google News GH",
+          "title": "Southwest pilots spot \"rather large object\" in landing lights while approaching Chicago Midway Airport",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXZXM0lJRlpOd3JhNFQwWTJsQ05idGNIZC1zdC11Y2NQSFVhNE91VWc0bnlHR3BSSEZPOUU2MlpLRUE0OTJQN0dIOTVKeDdvdGhfTjZpcWxaczA3bGQwdkhmNVE1QUVtVUJ4dEwzNjNOV1hCc1ZFXzdxZ191d29VNTdDdDBHblZOQTIxRkY4SmkxRjRjNy1jejNiZVdrYVBHR2FEZw?oc=5"
+        },
+        {
+          "source": "Google News NZ",
+          "title": "Southwest Pilots Report Mystery Object Near Chicago Midway",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONTJ4Z2phTFpRaWpSakRwMWxVdmVPaTFHNnhyLThjMnNPVXZTQ1hSUVQ5d0QyeURMNUdnVWI3U2ZGREthUG0xVUI0WF9hQTgwalJUTWdidUxuTU9SVGo3LWxXQjBGdGd3bkFYS0NGbkNTVWRqbEhWY1huSmZ5aEhrcWVvQy13dXRHZEJHOXJlWGZNcUNZTGxFYkVjUG8wZm0waUY1eERyRUc?oc=5"
+        },
+        {
+          "source": "Google News KE",
+          "title": "Pilots spot mysterious, 'large object' in the sky over Chicago",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNUxZY0ZNbFpCWVRsblRjbVladFg4TlZNVVQtb3BWcl81R2REUTQwOWQyXzA5X3NvLThNZS05UWhiOUo2c0NyYTBQSlhrMzZiTjNNMlZYNFpVeFlheUhNZkhWSzlwUXRJRklJamNYaGcwZ05RMVVHaU5OM2libTRUZVpUbzA0YjNCNjhSQ3ptODdiZTViQXFHTVRHMNIBoAFBVV95cUxOeTJ5clBDMFVCQlVVMnY3Rm9sTFVPal9Hc3JPMnBMY2FXSG10RW1wbjRzWDJJWjJGNy03azNibnJ4aVdaQm9wVzBfTmZxa1FVOUhlN1lIOVFPVkdJVUs4UEVLRDA0OWpoaXNZaVVJdnJxSXFhUnRObk9YaDlCeDhJNmVBanE3TVRHVmxRSDM0Z3JheGxJb18tZS1KeEVGTFds?oc=5"
+        },
+        {
+          "source": "Google News ZH/TW",
+          "title": "那是什麼？美客機降落芝加哥 機師驚見空中有大型不明物體",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVU2I2aWw4LXlOQ2hWNjg1NkZzVDlOSHZEVDFVTk8xSFRhQ0lUZTkya0t0Z2NvQ29rRTRTMnNpdjhveGlieml6T0hrTjBPaWxQcmZ4UW5GeTQzVUlvUnQ3cGlNdkJRdXlD0gFuQVVfeXFMUGxXQzdSbS1VclNNdEhpdkRQRHNtbzFmcU9iUG13MmJxZWN4MXV1elFWZDdmWWY4LUxzTHY2cnY4NTFseXFsb2d1c0RUTkhlWXlBRHluUmJtN3ZfV0YyaGtfLUtwdjhtTTFuRW1KbUE?oc=5"
+        },
+        {
+          "source": "Google News PH",
+          "title": "Southwest pilots spotted something strange near Chicago Midway — and nobody can explain what it was",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVWtRdWRsam9pUnR2bjh6ZDBfVHN0aGp4azVHQjRQREw1cl9WNjlSNjF0bThraGNRNFZINjROano0aFFVNGZsbXVRdmZYWHBERFZRZk9KM2RRbWtyZlpSa3ByZW1tdEJTR2dyQUM3N3M2NzV4OGk2TDN0WWJEdnY5UmNWMUZuU21VQXl1UjUyVzhORXV6cUJ5MWxPZ2VtcFhheXpTZHpJd1ZIWGVLbVdVOVB5ZmJNOENXQWtWYkZYalhLRkNST01aWkxaWQ?oc=5"
+        },
+        {
+          "source": "Google News BR",
+          "title": "Pilotos relatam passagem por OVNI a 3.200 pés durante aproximação para pouso em Chicago",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SeHM2RDVCVlJXeVFiRTBRbFJrQW5xX2g0V3M4Ry1fZzZFTTQ0MTNCcW45VGxHalRvS29DUlhzTkh5YU1NanFZbVRGVnl1N1VvbUxzU3BqSFNHbUZtclA0RTFwQ3FtQlI3UjhMcDh3?oc=5"
         }
       ],
       "checks": {
@@ -2805,111 +2915,6 @@
           "source": "Google News KE",
           "title": "Details of Mysterious Object Spotted in Kenya’s Sky on Friday Night",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTUNxdkh6cGtTLXI4dFBXQ09lWVN1aEU1QlZGcVNBc1hrUzhvQnJ6TWlVYk5MVHlmRi1oaXFKWkhsSkxfOGtCWjRJM0RNUFQzVzB4Wmp4UnBhVDMtQzRNSFA2NTFDdnE0QWNSMllDX2lHWE5DSGRvQWNkeTVjWjMyVGd1OXNTeUxPOENYWWEzMEYyNVhoTkROc3dnMWNudFRsSGVxeGV2bzdBMHlEZUE?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-B94F654A",
-      "date": "2026-12-19T08:23:55.000Z",
-      "firstSeen": "2026-12-17T08:12:27.000Z",
-      "lastSeen": "2026-12-19T08:23:55.000Z",
-      "lat": 41.7868,
-      "lng": -87.7522,
-      "region": "NA",
-      "domain": "air",
-      "state": 2,
-      "sources": 12,
-      "channels": "GOOGLE NEWS CL, GOOGLE NEWS NZ, GOOGLE NEWS BR, BLUESKY PUBLIC",
-      "location": "Chicago, Illinois, USA",
-      "sector": "americas",
-      "title": {
-        "en": "Southwest flight crew reports large unidentified object near Chicago Midway",
-        "it": "L'equipaggio di un volo Southwest segnala un grande oggetto non identificato vicino a Chicago Midway",
-        "es": "Tripulación de vuelo de Southwest reporta gran objeto no identificado cerca de Chicago Midway",
-        "pt": "Tripulação de voo da Southwest relata grande objeto não identificado perto de Chicago Midway",
-        "fr": "L'équipage d'un vol Southwest signale un grand objet non identifié près de Chicago Midway",
-        "ru": "Экипаж рейса Southwest сообщил о крупном неопознанном объекте рядом с Чикаго Мидуэй",
-        "zh": "西南航空机组人员报告芝加哥中途机场附近出现大型不明物体",
-        "ar": "طاقم رحلة ساوث ويست يبلغ عن جسم كبير مجهول الهوية بالقرب من مطار شيكاغو ميدواي"
-      },
-      "summary": {
-        "en": "The crew of a Southwest Airlines flight reported passing a large unidentified object while on approach to Chicago Midway Airport.",
-        "it": "L'equipaggio di un volo Southwest Airlines ha riferito di aver incrociato un grande oggetto non identificato durante l'avvicinamento all'aeroporto di Chicago Midway.",
-        "es": "La tripulación de un vuelo de Southwest Airlines informó haber pasado junto a un gran objeto no identificado mientras se aproximaba al aeropuerto Chicago Midway.",
-        "pt": "A tripulação de um voo da Southwest Airlines relatou ter passado por um grande objeto não identificado durante a aproximação ao Aeroporto Chicago Midway.",
-        "fr": "L'équipage d'un vol de Southwest Airlines a signalé avoir croisé un grand objet non identifié lors de l'approche de l'aéroport de Chicago Midway.",
-        "ru": "Экипаж рейса Southwest Airlines сообщил, что пролетел мимо крупного неопознанного объекта во время захода на посадку в аэропорт Чикаго Мидуэй.",
-        "zh": "西南航空的一架航班机组人员报告称，在接近芝加哥中途机场时经过了一个大型不明物体。",
-        "ar": "أبلغ طاقم رحلة تابعة لشركة ساوث ويست إيرلاينز عن مروره بجسم كبير مجهول الهوية أثناء اقترابه من مطار شيكاغو ميدواي."
-      },
-      "links": [
-        {
-          "source": "Google News CL",
-          "title": "La tripulación de un Southwest 737 informa de que pasó junto a un objeto no identificado «bastante grande» en la aproximación a Chicago Midway - Avi-Go",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XY2VlZUk3dnZOYklVUkJpM1E0TG1EaW9lbnhzdW54SGlaSDYtdl8tYTdUVk9qb09kYVFQQ3BIaC1GN200T3gzNHNyLTBYSmVhZmZwUVZBeFVxeXRYejdkSExkUXZnOXNRbHFfbXFfa2FWc3dyYjRfR2FiWHVEUQ?oc=5"
-        },
-        {
-          "source": "Google News NZ",
-          "title": "Southwest 737 Pilots Glimpse 'Rather Large' Mystery Object In Landing Lights Near Chicago",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX05MZlhxZ1hxTERSUjZkODBZd0Q3R2FrTEN4VkJ4T2l4MVNrdm1TbV9BdXRLUnBrclJYcFI2UHViNFlWUVhUalRRd2ZjMjNESnZsTVVHUVlLdnFzYWhocVNLS3pQNXdjTkxZdmRwUzMtenRHTGRSN3B5d0ZWZ25FRjVBV3BXNXZ6ZTZTSGZicmd1eXNGanlSS00taUVGUG5HOXc?oc=5"
-        },
-        {
-          "source": "Google News BR",
-          "title": "Tripulação de 737 da Southwest relata ter passado por objeto não identificado “bastante grande” na aproximação a Chicago Midway - Avi-Go",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YS1ZQWmtxOGZJeEstdDNUUllaY0oyMWw5VThuajdNMEprd01vYUpqc3hfZkhhcllwZVU5LUJJUTdzUlFTdDNJUlBSdldtUWhWZk5WYndrLU5HM0dxMllfR3hQMFJrWkpKUWF1T3RDMGlvdUFmanVBSHgtMktVdw?oc=5"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Southwest Airlines pilots reported a “rather large” UFO passing their aircraft at approximately 3,200 feet ...",
-          "url": "https://bsky.app/profile/did:plc:m7ocnguaqzm24zpu3xhj4sbv/post/3n4vojc7iw72r"
-        },
-        {
-          "source": "Bluesky (UFO or UAP)",
-          "title": "Just two days after the UFO sightings by Delta pilots over Oklahoma, there was another incident, reportet b...",
-          "url": "https://bsky.app/profile/did:plc:beclsti4thck2kx6xykfudjv/post/3n4vvenrwbc2z"
-        },
-        {
-          "source": "Google News PH",
-          "title": "Southwest pilots spot mysterious object near Chicago airport. What could it have been?",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMnBDNXBMT3NIMWpYRWprX0xJTTRieFRvT2JIMUhQakpqbUU5UXN6ZU50ai1ua0ZQSFlqeVFiUnNNN1JGejduY0xYMUJ2a2g0RUF4U3RkTzNaakZkeFBTbDgzNUhPeDd5X2hmblJEaWRkMC1XbFhmWmpOYWwwR3IwQ1A2aUNObEl2NFRSNG00RW1hd1ZCclE4UmtEOWtrbzQ1RUlQQ0VYQW5TR0FTTDF0TFFEdkYzb1h0ejhBcjFEWGRQalhPazU00gHbAUFVX3lxTE1uYzdoUTUtWnZBVVdWSnlZN0FOR3E5Y3FIR1hqSk5WTjBGcjJVbzZ5WTdHSG1ERWR3S212aXA0V3FMd0FjY3JlZXZFaldfdTFzTC1jVHByRjcwTUtLWDhtS1VNS1pEcEozcVB0MXFkdW9IME9fUUcwN25DQnpNNE1Sa21obkw0eFZxLV9kdE1JM1MtT3ZEbVBKRmxmOFhLZWg3cGhwcjRheVFINmJ4NTZTMFV2eGp1NlljOUdNbFlHNmNDNXREVm5mWHhNeUZUUGVFNWp2c24zQ0VfYw?oc=5"
-        },
-        {
-          "source": "Google News GH",
-          "title": "Southwest pilots spot \"rather large object\" in landing lights while approaching Chicago Midway Airport",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXZXM0lJRlpOd3JhNFQwWTJsQ05idGNIZC1zdC11Y2NQSFVhNE91VWc0bnlHR3BSSEZPOUU2MlpLRUE0OTJQN0dIOTVKeDdvdGhfTjZpcWxaczA3bGQwdkhmNVE1QUVtVUJ4dEwzNjNOV1hCc1ZFXzdxZ191d29VNTdDdDBHblZOQTIxRkY4SmkxRjRjNy1jejNiZVdrYVBHR2FEZw?oc=5"
-        },
-        {
-          "source": "Google News NZ",
-          "title": "Southwest Pilots Report Mystery Object Near Chicago Midway",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONTJ4Z2phTFpRaWpSakRwMWxVdmVPaTFHNnhyLThjMnNPVXZTQ1hSUVQ5d0QyeURMNUdnVWI3U2ZGREthUG0xVUI0WF9hQTgwalJUTWdidUxuTU9SVGo3LWxXQjBGdGd3bkFYS0NGbkNTVWRqbEhWY1huSmZ5aEhrcWVvQy13dXRHZEJHOXJlWGZNcUNZTGxFYkVjUG8wZm0waUY1eERyRUc?oc=5"
-        },
-        {
-          "source": "Google News KE",
-          "title": "Pilots spot mysterious, 'large object' in the sky over Chicago",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNUxZY0ZNbFpCWVRsblRjbVladFg4TlZNVVQtb3BWcl81R2REUTQwOWQyXzA5X3NvLThNZS05UWhiOUo2c0NyYTBQSlhrMzZiTjNNMlZYNFpVeFlheUhNZkhWSzlwUXRJRklJamNYaGcwZ05RMVVHaU5OM2libTRUZVpUbzA0YjNCNjhSQ3ptODdiZTViQXFHTVRHMNIBoAFBVV95cUxOeTJ5clBDMFVCQlVVMnY3Rm9sTFVPal9Hc3JPMnBMY2FXSG10RW1wbjRzWDJJWjJGNy03azNibnJ4aVdaQm9wVzBfTmZxa1FVOUhlN1lIOVFPVkdJVUs4UEVLRDA0OWpoaXNZaVVJdnJxSXFhUnRObk9YaDlCeDhJNmVBanE3TVRHVmxRSDM0Z3JheGxJb18tZS1KeEVGTFds?oc=5"
-        },
-        {
-          "source": "Google News ZH/TW",
-          "title": "那是什麼？美客機降落芝加哥 機師驚見空中有大型不明物體",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVU2I2aWw4LXlOQ2hWNjg1NkZzVDlOSHZEVDFVTk8xSFRhQ0lUZTkya0t0Z2NvQ29rRTRTMnNpdjhveGlieml6T0hrTjBPaWxQcmZ4UW5GeTQzVUlvUnQ3cGlNdkJRdXlD0gFuQVVfeXFMUGxXQzdSbS1VclNNdEhpdkRQRHNtbzFmcU9iUG13MmJxZWN4MXV1elFWZDdmWWY4LUxzTHY2cnY4NTFseXFsb2d1c0RUTkhlWXlBRHluUmJtN3ZfV0YyaGtfLUtwdjhtTTFuRW1KbUE?oc=5"
-        },
-        {
-          "source": "Google News PH",
-          "title": "Southwest pilots spotted something strange near Chicago Midway — and nobody can explain what it was",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVWtRdWRsam9pUnR2bjh6ZDBfVHN0aGp4azVHQjRQREw1cl9WNjlSNjF0bThraGNRNFZINjROano0aFFVNGZsbXVRdmZYWHBERFZRZk9KM2RRbWtyZlpSa3ByZW1tdEJTR2dyQUM3N3M2NzV4OGk2TDN0WWJEdnY5UmNWMUZuU21VQXl1UjUyVzhORXV6cUJ5MWxPZ2VtcFhheXpTZHpJd1ZIWGVLbVdVOVB5ZmJNOENXQWtWYkZYalhLRkNST01aWkxaWQ?oc=5"
-        },
-        {
-          "source": "Google News BR",
-          "title": "Pilotos relatam passagem por OVNI a 3.200 pés durante aproximação para pouso em Chicago",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SeHM2RDVCVlJXeVFiRTBRbFJrQW5xX2g0V3M4Ry1fZzZFTTQ0MTNCcW45VGxHalRvS29DUlhzTkh5YU1NanFZbVRGVnl1N1VvbUxzU3BqSFNHbUZtclA0RTFwQ3FtQlI3UjhMcDh3?oc=5"
         }
       ],
       "checks": {
