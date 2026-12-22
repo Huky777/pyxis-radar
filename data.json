@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T13:45:54.233Z",
+  "updatedAt": "2026-12-22T13:52:03.318Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,27 +11,27 @@
     },
     "gnews": {
       "ok": true,
-      "count": 152
+      "count": 158
     },
     "reddit": {
-      "ok": true,
-      "count": 63
+      "ok": false,
+      "count": 0
     },
     "bluesky": {
       "ok": true,
-      "count": 27
+      "count": 26
     },
     "mastodon": {
       "ok": true,
-      "count": 40
+      "count": 38
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-22T12:43:13.324Z",
-      "rawCount": 132,
-      "queued": 9,
-      "kept": 2
+      "updatedAt": "2026-12-22T13:52:03.305Z",
+      "rawCount": 72,
+      "queued": 10,
+      "kept": 4
     },
     "europe": {
       "updatedAt": "2026-12-22T13:00:00.501Z",
@@ -59,6 +59,12 @@
     }
   },
   "rejectedCache": {
+    "87c9806ce8aa": 1797947517623,
+    "10d7bf16ea3f": 1797947517623,
+    "482be70558d0": 1797947517623,
+    "b189ddcaadf0": 1797947517623,
+    "0def750e642b": 1797947517623,
+    "75d360fc683a": 1797947517623,
     "bf479d16d756": 1797947151923,
     "31ddcb713e1c": 1797946526862,
     "f2c04b59a1bf": 1797946526862,
@@ -852,15 +858,121 @@
     "04b783e12005": 1797607854195,
     "afd064e57e8c": 1797607854195,
     "225a17f9ae1f": 1797607854195,
-    "92d5f38812c4": 1797607854195,
-    "a929d714ff12": 1797607854195,
-    "b6c069d12a68": 1797607854195,
-    "cb98212ce78f": 1797607525000,
-    "edc20a6dd2c2": 1797606081013,
-    "60c666a85f61": 1797606081013,
-    "41101cd8beb7": 1797605547215
+    "92d5f38812c4": 1797607854195
   },
   "events": [
+    {
+      "id": "PYX-762EE504",
+      "date": "2026-12-22T12:44:00.000Z",
+      "firstSeen": "2026-12-22T12:44:00.000Z",
+      "lastSeen": "2026-12-22T12:44:00.000Z",
+      "sightingDate": "2026-12-22",
+      "lat": -7,
+      "lng": -43,
+      "region": "SA",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS BR",
+      "location": "Piaui, Brazil",
+      "sector": "americas",
+      "title": {
+        "en": "SpaceX rocket observed over Piaui",
+        "it": "Razzo SpaceX avvistato sopra Piaui",
+        "es": "Cohete de SpaceX observado sobre Piaui",
+        "pt": "Foguete da SpaceX observado sobre o Piaui",
+        "fr": "Fusee SpaceX observee au-dessus de Piaui",
+        "ru": "Ракета SpaceX замечена над Пиауи",
+        "zh": "SpaceX火箭在皮奥伊上空被观测到",
+        "ar": "تم رصد صاروخ سبيس إكس فوق بياوي"
+      },
+      "summary": {
+        "en": "A SpaceX rocket was filmed crossing the sky over the state of Piaui, Brazil. The event was identified as a scheduled launch.",
+        "it": "Un razzo SpaceX è stato filmato mentre attraversava il cielo sopra lo stato di Piaui, in Brasile. L'evento è stato identificato come un lancio programmato.",
+        "es": "Un cohete de SpaceX fue filmado cruzando el cielo sobre el estado de Piaui, Brasil. El evento fue identificado como un lanzamiento programado.",
+        "pt": "Um foguete da SpaceX foi filmado cruzando o céu sobre o estado do Piauí, Brasil. O evento foi identificado como um lançamento programado.",
+        "fr": "Une fusée SpaceX a été filmée traversant le ciel au-dessus de l'État de Piaui, au Brésil. L'événement a été identifié comme un lancement programmé.",
+        "ru": "Ракета SpaceX была снята на видео при пролете над штатом Пиауи, Бразилия. Событие было идентифицировано как запланированный запуск.",
+        "zh": "一枚SpaceX火箭被拍摄到飞越巴西皮奥伊州上空。该事件已被确认为一次预定发射。",
+        "ar": "تم تصوير صاروخ سبيس إكس وهو يعبر السماء فوق ولاية بياوي، البرازيل. تم تحديد الحدث على أنه إطلاق مجدول."
+      },
+      "links": [
+        {
+          "source": "Google News BR",
+          "title": "Vídeo de foguete da SpaceX cruzando o céu do Piauí viraliza nas redes sociais",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbGszempRV01KN2FHZUNJYk92cURidnFZazN1YlpwQ0dGS29udjBsT1RzcGVzdlJWM19kUTNZOXBfMVZZMVlGWmRuZ3A4YjV6N2tOVjBtakpKRTJVTkZTdjhDVmpEY0VPSUVMekpkQ1I0Y0RrYTF0bEw0ZTh1NEotX3lKSzEzcldBbHE3Z21MazhVQVhJS3FBZXZZQW0zR2MwdEVtdDJwWXRLeklmSEFlV2luSVJnbTg?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "MATCH: SpaceX rocket launch",
+        "weather": "AI: SpaceX rocket launch"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-4F61C4CA",
+      "date": "2026-12-22T12:25:10.396Z",
+      "firstSeen": "2026-12-21T12:13:52.685Z",
+      "lastSeen": "2026-12-22T12:25:10.396Z",
+      "sightingDate": "2026-12-21",
+      "lat": 56.1304,
+      "lng": -106.3468,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 3,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Canada",
+      "sector": "americas",
+      "title": {
+        "en": "Multiple UFO encounters reported in Canada",
+        "it": "Segnalati molteplici incontri UFO in Canada",
+        "es": "Múltiples encuentros con OVNIs reportados en Canadá",
+        "pt": "Múltiplos encontros com OVNIs relatados no Canadá",
+        "fr": "Multiples rencontres avec des OVNIs signalées au Canada",
+        "ru": "В Канаде сообщается о многочисленных встречах с НЛО",
+        "zh": "加拿大报告多起不明飞行物目击事件",
+        "ar": "الإبلاغ عن مواجهات متعددة مع أجسام طائرة مجهولة في كندا"
+      },
+      "summary": {
+        "en": "Witnesses in Canada reported multiple encounters with an unidentified aerial object on the morning of December 21, 2026.",
+        "it": "Testimoni in Canada hanno riferito di molteplici incontri con un oggetto aereo non identificato la mattina del 21 dicembre 2026.",
+        "es": "Testigos en Canadá informaron de múltiples encuentros con un objeto aéreo no identificado la mañana del 21 de diciembre de 2026.",
+        "pt": "Testemunhas no Canadá relataram múltiplos encontros com um objeto aéreo não identificado na manhã de 21 de dezembro de 2026.",
+        "fr": "Des témoins au Canada ont signalé de multiples rencontres avec un objet aérien non identifié le matin du 21 décembre 2026.",
+        "ru": "Очевидцы в Канаде сообщили о многочисленных встречах с неопознанным летающим объектом утром 21 декабря 2026 года.",
+        "zh": "加拿大目击者报告称，2026年12月21日上午多次目击到不明飞行物。",
+        "ar": "أبلغ شهود في كندا عن مواجهات متعددة مع جسم طائر مجهول الهوية في صباح يوم 21 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "A Regular Visiting UFO Temporarily Manifests Multiple encounters this morning. #UFO #UAP #disclosure #newea...",
+          "url": "https://bsky.app/profile/did:plc:p3qd7wvgivat2dk4bste3hlv/post/3n56j7c2zw22y"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "A Regular Visiting UFO Responds by Powering Up @ 45 Seconds The triangle powered up within moments. A cloak...",
+          "url": "https://bsky.app/profile/did:plc:p3qd7wvgivat2dk4bste3hlv/post/3n57pottscs2f"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Multiple Objects & the Black Triangle Powers Up Brighter than a Star The second object appears @ 13 secs, t...",
+          "url": "https://bsky.app/profile/did:plc:p3qd7wvgivat2dk4bste3hlv/post/3n5b2cftwzc2g"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-3DB984FA",
       "date": "2026-12-22T11:15:12.749Z",
@@ -1240,62 +1352,6 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "UFO syöksyy maahan Kolumbiassa",
           "url": "https://bsky.app/profile/did:plc:f5txtbqbtte3ifuynrucado5/post/3n57u37hw762j"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-4F61C4CA",
-      "date": "2026-12-21T23:42:36.829Z",
-      "firstSeen": "2026-12-21T12:13:52.685Z",
-      "lastSeen": "2026-12-21T23:42:36.829Z",
-      "sightingDate": "2026-12-21",
-      "lat": 56.1304,
-      "lng": -106.3468,
-      "region": "NA",
-      "domain": "air",
-      "state": 2,
-      "sources": 2,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Canada",
-      "sector": "americas",
-      "title": {
-        "en": "Multiple UFO encounters reported in Canada",
-        "it": "Segnalati molteplici incontri UFO in Canada",
-        "es": "Múltiples encuentros con OVNIs reportados en Canadá",
-        "pt": "Múltiplos encontros com OVNIs relatados no Canadá",
-        "fr": "Multiples rencontres avec des OVNIs signalées au Canada",
-        "ru": "В Канаде сообщается о многочисленных встречах с НЛО",
-        "zh": "加拿大报告多起不明飞行物目击事件",
-        "ar": "الإبلاغ عن مواجهات متعددة مع أجسام طائرة مجهولة في كندا"
-      },
-      "summary": {
-        "en": "Witnesses in Canada reported multiple encounters with an unidentified aerial object on the morning of December 21, 2026.",
-        "it": "Testimoni in Canada hanno riferito di molteplici incontri con un oggetto aereo non identificato la mattina del 21 dicembre 2026.",
-        "es": "Testigos en Canadá informaron de múltiples encuentros con un objeto aéreo no identificado la mañana del 21 de diciembre de 2026.",
-        "pt": "Testemunhas no Canadá relataram múltiplos encontros com um objeto aéreo não identificado na manhã de 21 de dezembro de 2026.",
-        "fr": "Des témoins au Canada ont signalé de multiples rencontres avec un objet aérien non identifié le matin du 21 décembre 2026.",
-        "ru": "Очевидцы в Канаде сообщили о многочисленных встречах с неопознанным летающим объектом утром 21 декабря 2026 года.",
-        "zh": "加拿大目击者报告称，2026年12月21日上午多次目击到不明飞行物。",
-        "ar": "أبلغ شهود في كندا عن مواجهات متعددة مع جسم طائر مجهول الهوية في صباح يوم 21 ديسمبر 2026."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "A Regular Visiting UFO Temporarily Manifests Multiple encounters this morning. #UFO #UAP #disclosure #newea...",
-          "url": "https://bsky.app/profile/did:plc:p3qd7wvgivat2dk4bste3hlv/post/3n56j7c2zw22y"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "A Regular Visiting UFO Responds by Powering Up @ 45 Seconds The triangle powered up within moments. A cloak...",
-          "url": "https://bsky.app/profile/did:plc:p3qd7wvgivat2dk4bste3hlv/post/3n57pottscs2f"
         }
       ],
       "checks": {
