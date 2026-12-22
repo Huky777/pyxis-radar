@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T03:33:10.107Z",
+  "updatedAt": "2026-12-22T03:41:23.494Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 12
+      "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 134
+      "count": 133
     },
     "reddit": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 29
+      "count": 23
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-22T02:43:11.746Z",
-      "rawCount": 153,
-      "queued": 10,
-      "kept": 1
+      "updatedAt": "2026-12-22T03:41:23.478Z",
+      "rawCount": 134,
+      "queued": 6,
+      "kept": 3
     },
     "europe": {
       "updatedAt": "2026-12-22T02:56:28.817Z",
@@ -59,6 +59,9 @@
     }
   },
   "rejectedCache": {
+    "237f62dfcbf3": 1797910879205,
+    "a6a6d3d3bf7f": 1797910879205,
+    "5b13e5d45908": 1797910879205,
     "92b469775fd1": 1797909624353,
     "dbbc9930218e": 1797909624353,
     "7f68cc0dbe23": 1797909624353,
@@ -855,12 +858,118 @@
     "59ea5f15a893": 1797580360753,
     "a3b045e2f007": 1797580360753,
     "30080800b9df": 1797580360753,
-    "f842079967f7": 1797580360753,
-    "a011ce58763d": 1797580360753,
-    "b87cd55ee673": 1797580360753,
-    "a5b981cf065f": 1797580360753
+    "f842079967f7": 1797580360753
   },
   "events": [
+    {
+      "id": "GNEWS-qrcp-18",
+      "date": "2026-12-22T03:01:13.000Z",
+      "firstSeen": "2026-12-13T01:25:37.000Z",
+      "lastSeen": "2026-12-22T03:01:13.000Z",
+      "lat": 39.0997,
+      "lng": -94.5786,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 3,
+      "channels": "Google News US, GOOGLE NEWS NZ, BLUESKY PUBLIC",
+      "location": "Kansas City, USA",
+      "title": {
+        "it": "Luci insolite nei cieli di Kansas City",
+        "en": "Unusual Lights Spotted Over Kansas City",
+        "es": "Luces inusuales avistadas sobre Kansas City",
+        "pt": "Luzes incomuns avistadas sobre Kansas City",
+        "fr": "Lumières insolites aperçues au-dessus de Kansas City",
+        "ru": "Необычные огни замечены над Канзас-Сити",
+        "zh": "堪萨斯城上空发现异常光芒",
+        "ar": "رصد أضواء غير عادية فوق كانساس سيتي"
+      },
+      "summary": {
+        "it": "Residenti locali hanno segnalato il passaggio di misteriose luci nel cielo notturno di Kansas City.",
+        "en": "Local residents reported observing mysterious glowing lights moving across the night sky in Kansas City.",
+        "es": "Residentes locales informaron haber observado misteriosas luces brillantes moviéndose por el cielo nocturno en Kansas City.",
+        "pt": "Residentes locais relataram ter observado luzes brilhantes misteriosas se movendo pelo céu notturno em Kansas City.",
+        "fr": "Des résidents locaux ont signalé avoir observé de mystérieuses lumières brillantes se déplaçant dans le ciel nocturne à Kansas City.",
+        "ru": "Местные жители сообщили, что наблюдали таинственные светящиеся огни, движущиеся по ночному небу в Канзас-Сити.",
+        "zh": "当地居民报告称，在堪萨斯城的夜空中观察到神秘的发光体移动。",
+        "ar": "أبلغ سكان محليون عن مراقبة أضواء ساطعة غامضة تتحرك عبر سماء الليل في كانساس سيتي."
+      },
+      "links": [
+        {
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbmtMeVJJN1BiTlNzeWFuNXlxeUtrMnE0Q2FiSElLSGYzbjZVVXhrQmVCMno3QzZXNFRMb0VQc0l0M0NwZ0hMY1hnWnVCWFgxc19lZFhQRFBONE53MzhuZmphT3h1TG5mb05NOGdxaTNFcHg3bHpkVGsyY1c0SHFPdExkWHdJQ0VXRUNpQ21YdHpnTjVkNm9UdE5qMnZEYTFPSGpNN3pZcF85alZ5STZpc2I2U3FIOEZLQVNB?oc=5",
+          "title": "What Was That? Strange Lights Spotted Over Kansas City",
+          "source": "Google News US"
+        },
+        {
+          "source": "Google News NZ",
+          "title": "Missouri Residents Report Strange Lights Near Lake Winnebago",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fdVg2dDJZbWNId0UzMTBBRlNsbWY3SUVPaGU0VEkwQTFLV216d01oejZGbDk5WWd2MVJyX1BRZXpnZ3BpQ1g2Ri1hRnFmMngxQWFDOG9IVWI0WDRNTGdiaXVKUjZ2eElVbkxrU3FTR3VSNzZZbEhFV1hQUQ?oc=5"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: Massive Football Field Sized Chevron UFO With Flapping Circle Lights Flies Over Fo...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5a2rz4pzu23"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-EC86C2A1",
+      "date": "2026-12-22T03:01:12.000Z",
+      "firstSeen": "2026-12-22T03:01:12.000Z",
+      "lastSeen": "2026-12-22T03:01:12.000Z",
+      "sightingDate": "2026-12-10",
+      "lat": 42.5534,
+      "lng": -73.3751,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Berlin, New York, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Three Orange Light Bars Observed Over Berlin, New York",
+        "it": "Tre barre luminose arancioni avvistate sopra Berlin, New York",
+        "es": "Tres barras de luz naranja observadas sobre Berlin, Nueva York",
+        "pt": "Três barras de luz laranja observadas sobre Berlin, Nova York",
+        "fr": "Trois barres lumineuses orange observées au-dessus de Berlin, New York",
+        "ru": "Три оранжевые световые полосы замечены над Берлином, штат Нью-Йорк",
+        "zh": "在纽约州柏林上空观察到三条橙色光条",
+        "ar": "تم رصد ثلاثة أشرطة ضوئية برتقالية فوق برلين، نيويورك"
+      },
+      "summary": {
+        "en": "Witnesses reported three silent, orange light bars in formation gliding below cloud cover on December 10, 2026.",
+        "it": "Testimoni hanno segnalato tre barre luminose arancioni silenziose in formazione che scivolavano sotto la copertura nuvolosa il 10 dicembre 2026.",
+        "es": "Testigos informaron de tres barras de luz naranja silenciosas en formación deslizándose bajo la capa de nubes el 10 de diciembre de 2026.",
+        "pt": "Testemunhas relataram três barras de luz laranja silenciosas em formação deslizando sob a cobertura de nuvens em 10 de dezembro de 2026.",
+        "fr": "Des témoins ont signalé trois barres lumineuses orange silencieuses en formation glissant sous la couverture nuageuse le 10 décembre 2026.",
+        "ru": "Свидетели сообщили о трех бесшумных оранжевых световых полосах, летевших в строю под облаками 10 декабря 2026 года.",
+        "zh": "目击者报告称，2026年12月10日，三条无声的橙色光条在云层下编队滑行。",
+        "ar": "أبلغ شهود عيان عن رؤية ثلاثة أشرطة ضوئية برتقالية صامتة في تشكيل تنزلق تحت الغطاء السحابي في 10 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: Three Orange Light Bars In Tight Formation Glide Silently Below Clouds Over Berlin...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5a2rxmvxw2o"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-29132CEE",
       "date": "2026-12-22T03:01:06.000Z",
@@ -2810,59 +2919,6 @@
         "weather": "CLEAR"
       },
       "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "GNEWS-qrcp-18",
-      "date": "2026-12-18T18:15:19.000Z",
-      "firstSeen": "2026-12-13T01:25:37.000Z",
-      "lastSeen": "2026-12-18T18:15:19.000Z",
-      "lat": 39.0997,
-      "lng": -94.5786,
-      "region": "NA",
-      "domain": "air",
-      "state": 2,
-      "sources": 2,
-      "channels": "Google News US, GOOGLE NEWS NZ",
-      "location": "Kansas City, USA",
-      "title": {
-        "it": "Luci insolite nei cieli di Kansas City",
-        "en": "Unusual Lights Spotted Over Kansas City",
-        "es": "Luces inusuales avistadas sobre Kansas City",
-        "pt": "Luzes incomuns avistadas sobre Kansas City",
-        "fr": "Lumières insolites aperçues au-dessus de Kansas City",
-        "ru": "Необычные огни замечены над Канзас-Сити",
-        "zh": "堪萨斯城上空发现异常光芒",
-        "ar": "رصد أضواء غير عادية فوق كانساس سيتي"
-      },
-      "summary": {
-        "it": "Residenti locali hanno segnalato il passaggio di misteriose luci nel cielo notturno di Kansas City.",
-        "en": "Local residents reported observing mysterious glowing lights moving across the night sky in Kansas City.",
-        "es": "Residentes locales informaron haber observado misteriosas luces brillantes moviéndose por el cielo nocturno en Kansas City.",
-        "pt": "Residentes locais relataram ter observado luzes brilhantes misteriosas se movendo pelo céu notturno em Kansas City.",
-        "fr": "Des résidents locaux ont signalé avoir observé de mystérieuses lumières brillantes se déplaçant dans le ciel nocturne à Kansas City.",
-        "ru": "Местные жители сообщили, что наблюдали таинственные светящиеся огни, движущиеся по ночному небу в Канзас-Сити.",
-        "zh": "当地居民报告称，在堪萨斯城的夜空中观察到神秘的发光体移动。",
-        "ar": "أبلغ سكان محليون عن مراقبة أضواء ساطعة غامضة تتحرك عبر سماء الليل في كانساس سيتي."
-      },
-      "links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbmtMeVJJN1BiTlNzeWFuNXlxeUtrMnE0Q2FiSElLSGYzbjZVVXhrQmVCMno3QzZXNFRMb0VQc0l0M0NwZ0hMY1hnWnVCWFgxc19lZFhQRFBONE53MzhuZmphT3h1TG5mb05NOGdxaTNFcHg3bHpkVGsyY1c0SHFPdExkWHdJQ0VXRUNpQ21YdHpnTjVkNm9UdE5qMnZEYTFPSGpNN3pZcF85alZ5STZpc2I2U3FIOEZLQVNB?oc=5",
-          "title": "What Was That? Strange Lights Spotted Over Kansas City",
-          "source": "Google News US"
-        },
-        {
-          "source": "Google News NZ",
-          "title": "Missouri Residents Report Strange Lights Near Lake Winnebago",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9fdVg2dDJZbWNId0UzMTBBRlNsbWY3SUVPaGU0VEkwQTFLV216d01oejZGbDk5WWd2MVJyX1BRZXpnZ3BpQ1g2Ri1hRnFmMngxQWFDOG9IVWI0WDRNTGdiaXVKUjZ2eElVbkxrU3FTR3VSNzZZbEhFV1hQUQ?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
       "aiVerified": true
     },
     {
