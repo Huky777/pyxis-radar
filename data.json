@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:28:59.476Z",
+  "updatedAt": "2026-12-22T17:35:29.053Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,15 +11,15 @@
     },
     "gnews": {
       "ok": true,
-      "count": 155
+      "count": 157
     },
     "reddit": {
-      "ok": true,
-      "count": 63
+      "ok": false,
+      "count": 0
     },
     "bluesky": {
       "ok": true,
-      "count": 27
+      "count": 24
     },
     "mastodon": {
       "ok": true,
@@ -28,9 +28,9 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-22T16:40:49.740Z",
-      "rawCount": 134,
-      "queued": 10,
+      "updatedAt": "2026-12-22T17:35:29.037Z",
+      "rawCount": 70,
+      "queued": 5,
       "kept": 2
     },
     "europe": {
@@ -59,6 +59,9 @@
     }
   },
   "rejectedCache": {
+    "d21ab6c64024": 1797960909494,
+    "19c3cb3a9f76": 1797960909494,
+    "0189c89d81cd": 1797960909494,
     "adfafc3cb19e": 1797957638342,
     "2331fc636d83": 1797957638342,
     "7e7960e8c0cd": 1797957638342,
@@ -855,17 +858,14 @@
     "3723119ea0e7": 1797618758353,
     "6bce2246e786": 1797618758353,
     "5db554c6ffc1": 1797617776448,
-    "ac4331bd329f": 1797616288130,
-    "4faecc3b78a8": 1797614843223,
-    "e9b620eb038a": 1797614843223,
-    "d6c5d2e7b4cf": 1797614843223
+    "ac4331bd329f": 1797616288130
   },
   "events": [
     {
       "id": "PYX-2BB3C186",
-      "date": "2026-12-22T15:43:06.903Z",
+      "date": "2026-12-22T15:43:09.108Z",
       "firstSeen": "2026-12-22T15:43:06.903Z",
-      "lastSeen": "2026-12-22T15:43:06.903Z",
+      "lastSeen": "2026-12-22T15:43:09.108Z",
       "sightingDate": "2026-12-22",
       "lat": 35.5281,
       "lng": -108.7426,
@@ -873,7 +873,7 @@
       "domain": "air",
       "state": 0,
       "sources": 1,
-      "channels": "BLUESKY PUBLIC",
+      "channels": "BLUESKY PUBLIC, MASTODON (mastodon.social)",
       "location": "Gallup, USA",
       "sector": "americas",
       "title": {
@@ -1079,6 +1079,57 @@
           "source": "Google News BR",
           "title": "Vídeo de foguete da SpaceX cruzando o céu do Piauí viraliza nas redes sociais",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNbGszempRV01KN2FHZUNJYk92cURidnFZazN1YlpwQ0dGS29udjBsT1RzcGVzdlJWM19kUTNZOXBfMVZZMVlGWmRuZ3A4YjV6N2tOVjBtakpKRTJVTkZTdjhDVmpEY0VPSUVMekpkQ1I0Y0RrYTF0bEw0ZTh1NEotX3lKSzEzcldBbHE3Z21MazhVQVhJS3FBZXZZQW0zR2MwdEVtdDJwWXRLeklmSEFlV2luSVJnbTg?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "MATCH: SpaceX rocket launch",
+        "weather": "AI: SpaceX rocket launch"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-D1910AFC",
+      "date": "2026-12-22T12:44:00.000Z",
+      "firstSeen": "2026-12-22T12:44:00.000Z",
+      "lastSeen": "2026-12-22T12:44:00.000Z",
+      "sightingDate": "2026-12-22",
+      "lat": -7.7183,
+      "lng": -42.7289,
+      "region": "SA",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS BR",
+      "location": "Piaui, Brazil",
+      "sector": "americas",
+      "title": {
+        "en": "SpaceX rocket observed over Piaui",
+        "it": "Razzo SpaceX avvistato sopra il Piaui",
+        "es": "Cohete de SpaceX observado sobre Piaui",
+        "pt": "Foguete da SpaceX observado sobre o Piaui",
+        "fr": "Fusee SpaceX observee au-dessus du Piaui",
+        "ru": "Ракета SpaceX замечена над Пиауи",
+        "zh": "SpaceX火箭在皮奥伊上空被观测到",
+        "ar": "تم رصد صاروخ سبيس إكس فوق بياوي"
+      },
+      "summary": {
+        "en": "Residents in Piaui, Brazil, reported seeing a SpaceX rocket crossing the sky on December 22, 2026.",
+        "it": "I residenti nel Piaui, in Brasile, hanno riferito di aver visto un razzo SpaceX attraversare il cielo il 22 dicembre 2026.",
+        "es": "Residentes en Piaui, Brasil, informaron haber visto un cohete de SpaceX cruzando el cielo el 22 de diciembre de 2026.",
+        "pt": "Moradores do Piaui, Brasil, relataram ter visto um foguete da SpaceX cruzando o céu em 22 de dezembro de 2026.",
+        "fr": "Des residents du Piaui, au Bresil, ont signale avoir vu une fusee SpaceX traverser le ciel le 22 decembre 2026.",
+        "ru": "Жители Пиауи, Бразилия, сообщили, что видели ракету SpaceX, пересекающую небо 22 декабря 2026 года.",
+        "zh": "2026年12月22日，巴西皮奥伊的居民报告称看到一枚SpaceX火箭划过天空。",
+        "ar": "أبلغ سكان في بياوي، البرازيل، عن رؤية صاروخ سبيس إكس يعبر السماء في 22 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Google News BR",
+          "title": "Vídeo de foguete da SpaceX cruzando o céu do Piauí viraliza nas redes sociais",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOYWM2ZjFvMjBqbFFCLVhLQU9YQ2lOY1o4WjJKSU84ejNVTzdydERZMEVPcUR6dTZwcTlBQVo5NHZDU0ZEMWw1eW44ZXlmb3BiNXFYb2dld24xWTZCMnBWajVZMVhxdDJ0RzdMbzh2UEhSakY0RWtsMFFIYlU0RERRZVBXZWVhYmU5VVFpOGMzNVhIbW0tX01JZU9wMl9aUDhnX1lEbWFhSXFlb1pKZi1WNkVUVWZiMkU?oc=5"
         }
       ],
       "checks": {
