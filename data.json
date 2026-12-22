@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T05:11:36.823Z",
+  "updatedAt": "2026-12-22T05:23:31.826Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -46,9 +46,9 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-22T04:23:13.209Z",
+      "updatedAt": "2026-12-22T05:23:31.752Z",
       "rawCount": 53,
-      "queued": 2,
+      "queued": 1,
       "kept": 1
     },
     "africa_mena": {
@@ -861,6 +861,57 @@
     "911938cde1fb": 1797584907534
   },
   "events": [
+    {
+      "id": "PYX-32CD3DB6",
+      "date": "2026-12-22T05:00:00.000Z",
+      "firstSeen": "2026-12-22T05:00:00.000Z",
+      "lastSeen": "2026-12-22T05:00:00.000Z",
+      "sightingDate": "2026-12-22",
+      "lat": -36.8509,
+      "lng": 174.7645,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS NZ",
+      "location": "Bexley, New Zealand",
+      "sector": "apac",
+      "title": {
+        "en": "Unidentified lights observed over Bexley, New Zealand",
+        "it": "Luci non identificate osservate sopra Bexley, Nuova Zelanda",
+        "es": "Luces no identificadas observadas sobre Bexley, Nueva Zelanda",
+        "pt": "Luzes não identificadas observadas sobre Bexley, Nova Zelândia",
+        "fr": "Lumières non identifiées observées au-dessus de Bexley, Nouvelle-Zélande",
+        "ru": "Неопознанные огни замечены над Бексли, Новая Зеландия",
+        "zh": "新西兰贝克斯利上空出现不明光点",
+        "ar": "أضواء مجهولة الهوية شوهدت فوق بيكسلي، نيوزيلندا"
+      },
+      "summary": {
+        "en": "Witnesses reported strange lights in the sky over Bexley on December 22. The nature of the aerial phenomenon remains unidentified.",
+        "it": "Testimoni hanno segnalato strane luci nel cielo sopra Bexley il 22 dicembre. La natura del fenomeno aereo rimane non identificata.",
+        "es": "Testigos informaron de luces extrañas en el cielo sobre Bexley el 22 de diciembre. La naturaleza del fenómeno aéreo sigue sin identificarse.",
+        "pt": "Testemunhas relataram luzes estranhas no céu sobre Bexley em 22 de dezembro. A natureza do fenômeno aéreo permanece não identificada.",
+        "fr": "Des témoins ont signalé d'étranges lumières dans le ciel au-dessus de Bexley le 22 décembre. La nature du phénomène aérien reste non identifiée.",
+        "ru": "22 декабря очевидцы сообщили о странных огнях в небе над Бексли. Природа этого воздушного явления остается невыясненной.",
+        "zh": "12月22日，目击者报告称贝克斯利上空出现奇异光点。该空中现象的性质目前尚不明确。",
+        "ar": "أبلغ شهود عيان عن أضواء غريبة في السماء فوق بيكسلي في 22 ديسمبر. لا تزال طبيعة هذه الظاهرة الجوية غير محددة."
+      },
+      "links": [
+        {
+          "source": "Google News NZ",
+          "title": "'Santa doing a recce' or E.T - Speculation after strange lights spotted over Bexley",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN0hwUnRLX2hWeFhaS21GX05DYzRkdEx4alljUjNkU0lDaTRQemVBRlpfejNSaGJ4d21kYkJxWDM1OWdWdU40Nk1EX1hDQWhaeGZkWFVMWjJJRUtrSmNScVBEc0pQN3E1bTltbVM0UUNZZW5HTTVUVGVidjBraU1UYkJvLVQwemxLVENBLTYzUEdZYUEtendYTG1aYlZOdjVtbUxQNXNXeF9IaEV3OXJ2WVZPRkhBZlMx?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-7963C8EE",
       "date": "2026-12-22T03:23:00.000Z",
