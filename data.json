@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T07:08:26.870Z",
+  "updatedAt": "2026-12-22T07:34:25.756Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 159
+      "count": 160
     },
     "reddit": {
       "ok": true,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-22T06:06:26.431Z",
-      "rawCount": 33,
-      "queued": 1,
-      "kept": 0
+      "updatedAt": "2026-12-22T07:34:25.741Z",
+      "rawCount": 34,
+      "queued": 2,
+      "kept": 1
     },
     "apac": {
       "updatedAt": "2026-12-22T06:19:34.726Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "cedf51283f5f": 1797924862661,
     "c58107104ae9": 1797923304070,
     "ed34c5699b03": 1797923304070,
     "09759ca03b15": 1797920371885,
@@ -857,8 +858,7 @@
     "7bdd2a70f16f": 1797590042966,
     "affa1745efca": 1797590042966,
     "a407e80aa086": 1797590042966,
-    "9248bff90237": 1797589009765,
-    "bfab006fb792": 1797588288826
+    "9248bff90237": 1797589009765
   },
   "events": [
     {
@@ -1872,8 +1872,8 @@
       "region": "EU",
       "domain": "air",
       "state": 0,
-      "sources": 2,
-      "channels": "BLUESKY PUBLIC",
+      "sources": 3,
+      "channels": "BLUESKY PUBLIC, GOOGLE NEWS ZH/TW",
       "location": "Fürth, Germany",
       "sector": "americas",
       "title": {
@@ -1906,6 +1906,11 @@
           "source": "Bluesky (UFO or UAP)",
           "title": "Ufo über Fürth? Pinkes Licht am Himmel sorgt für Aufregung https://www.br.de/nachrichten/bayern/ufo-ueber-f...",
           "url": "https://bsky.app/profile/did:plc:e55pvhbtywxa3hbsnrtdxh44/post/3n5533hhk2s2h"
+        },
+        {
+          "source": "Google News ZH/TW",
+          "title": "紐倫堡天空UFO大戰 上千人目睹圓盤飛碟戰勝雪茄型",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5pb1ZCaEZlaUlsS3FSbWtVYjJfMU9TeWhLdjRiN0Q3MHlIMG9aUzdFYzFVZGtWRUpnRUFSWEY0bU5IU1Y2QThZ0gFLQVVfeXFMTW5YdDhrVDFCUUpHaHYyWTFFVE1PLXNsLVh5Wm5hT29lZENTaXdPV3RMdXZGRHR0d2tDM0FZS2hSckNrZktoaTVoM3pR?oc=5"
         }
       ],
       "checks": {
