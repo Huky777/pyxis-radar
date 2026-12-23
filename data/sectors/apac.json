@@ -1,7 +1,7 @@
 {
   "sector": "apac",
-  "updatedAt": "2026-12-23T10:20:16.274Z",
-  "rawCount": 53,
+  "updatedAt": "2026-12-23T11:15:01.299Z",
+  "rawCount": 45,
   "queued": 0,
   "kept": 0,
   "aiVerifier": {
@@ -12,13 +12,13 @@
   "sources": {
     "gdelt": {
       "queried": true,
-      "ok": true,
+      "ok": false,
       "count": 0
     },
     "gnews": {
       "queried": true,
       "ok": true,
-      "count": 46
+      "count": 38
     },
     "reddit": {
       "queried": false,
