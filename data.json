@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:20:44.112Z",
+  "updatedAt": "2026-12-23T21:29:40.927Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 174
+      "count": 173
     },
     "reddit": {
       "ok": true,
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 26
+      "count": 24
     },
     "mastodon": {
       "ok": true,
-      "count": 38
+      "count": 40
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-23T20:29:49.480Z",
-      "rawCount": 134,
+      "updatedAt": "2026-12-23T21:29:40.909Z",
+      "rawCount": 133,
       "queued": 10,
-      "kept": 1
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-23T20:47:10.528Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "bdf8c5b5849b": 1798061377376,
+    "a6b51dfa2fb6": 1798061377376,
+    "32450a6f6e50": 1798061377376,
+    "a7b673aff825": 1798061377376,
+    "7bef347a074b": 1798061377376,
+    "b21e311e1aad": 1798061377376,
+    "beae3d6ec7c5": 1798061377376,
+    "af151dc45ff9": 1798061377376,
     "1ef8e4538a68": 1798060840599,
     "506c546ae1c3": 1798060353831,
     "d6020600fd7f": 1798060353831,
@@ -850,17 +858,60 @@
     "5cd6eb48c393": 1797732517262,
     "d591abdeac4e": 1797730773188,
     "eb45e20c527f": 1797730773188,
-    "ea16f06e0b96": 1797730773188,
-    "0b6bcf7bf67f": 1797730773188,
-    "5904f129d059": 1797730773188,
-    "7c14770604a1": 1797730773188,
-    "9fb918119b98": 1797730773188,
-    "c641df99bea9": 1797730773188,
-    "ff9630f2ba69": 1797730053646,
-    "b7df1afa9e48": 1797728360586,
-    "ec33eed74fcb": 1797726458856
+    "ea16f06e0b96": 1797730773188
   },
   "events": [
+    {
+      "id": "PYX-D321EDD9",
+      "date": "2026-12-23T20:30:55.820Z",
+      "firstSeen": "2026-12-23T20:30:55.820Z",
+      "lastSeen": "2026-12-23T20:30:55.820Z",
+      "sightingDate": "2026-12-23",
+      "lat": 35.1833,
+      "lng": -106.4458,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Sandia Mountains, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Military Helicopter Near-Miss with Black Cylinder UAP",
+        "it": "Quasi collisione tra elicottero militare e UAP cilindrico nero",
+        "es": "Casi colisión de helicóptero militar con UAP cilíndrico negro",
+        "pt": "Quase colisão de helicóptero militar com UAP cilíndrico preto",
+        "fr": "Quasi-collision entre un hélicoptère militaire et un UAP cylindrique noir",
+        "ru": "Опасное сближение военного вертолета с черным цилиндрическим НЛО",
+        "zh": "军用直升机与黑色圆柱形不明飞行物险些相撞",
+        "ar": "مروحية عسكرية تتجنب اصطداماً وشيكاً مع جسم طائر مجهول أسطواني أسود"
+      },
+      "summary": {
+        "en": "A report indicates a military helicopter nearly collided with a black, cylindrical unidentified aerial phenomenon near the Sandia Mountains. The incident is currently under review.",
+        "it": "Un rapporto indica che un elicottero militare ha quasi colliso con un fenomeno aereo non identificato cilindrico e nero vicino alle montagne Sandia. L'incidente è attualmente sotto esame.",
+        "es": "Un informe indica que un helicóptero militar casi colisiona con un fenómeno aéreo no identificado cilíndrico y negro cerca de las montañas Sandia. El incidente está bajo revisión.",
+        "pt": "Um relatório indica que um helicóptero militar quase colidiu com um fenômeno aéreo não identificado cilíndrico e preto perto das montanhas Sandia. O incidente está sob revisão.",
+        "fr": "Un rapport indique qu'un hélicoptère militaire a failli entrer en collision avec un phénomène aérien non identifié cylindrique et noir près des montagnes Sandia. L'incident est en cours d'examen.",
+        "ru": "В отчете говорится, что военный вертолет едва избежал столкновения с черным цилиндрическим неопознанным воздушным явлением недалеко от гор Сандия. Инцидент расследуется.",
+        "zh": "报告显示，一架军用直升机在桑迪亚山脉附近与一个黑色圆柱形不明空中现象险些相撞。该事件目前正在审查中。",
+        "ar": "يشير تقرير إلى أن مروحية عسكرية كادت تصطدم بظاهرة جوية مجهولة أسطوانية سوداء بالقرب من جبال سانديا. الحادث قيد المراجعة حالياً."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Helicóptero militar quase colidiu com UAP em forma de cilindro preto, diz relatório https://vigilia.com.br/...",
+          "url": "https://bsky.app/profile/did:plc:73cqijqer7d7jq3aggk3egxd/post/3n5efvwsonp2e"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-90117D2C",
       "date": "2026-12-23T19:31:48.000Z",
