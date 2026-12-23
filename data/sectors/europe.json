@@ -1,6 +1,6 @@
 {
   "sector": "europe",
-  "updatedAt": "2026-12-23T03:55:29.071Z",
+  "updatedAt": "2026-12-23T04:57:51.631Z",
   "rawCount": 36,
   "queued": 0,
   "kept": 0,
@@ -12,7 +12,7 @@
   "sources": {
     "gdelt": {
       "queried": true,
-      "ok": true,
+      "ok": false,
       "count": 0
     },
     "gnews": {
