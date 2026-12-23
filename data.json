@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-23T19:51:45.736Z",
+  "updatedAt": "2026-12-23T20:00:14.398Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 1
     },
     "gnews": {
       "ok": true,
@@ -40,10 +40,10 @@
       "kept": 1
     },
     "eurasia": {
-      "updatedAt": "2026-12-23T19:16:19.896Z",
-      "rawCount": 37,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-23T20:00:14.383Z",
+      "rawCount": 38,
+      "queued": 3,
+      "kept": 1
     },
     "apac": {
       "updatedAt": "2026-12-23T19:26:38.449Z",
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "416c488c3a84": 1798055968052,
+    "6fa7b2ed9c9c": 1798055968052,
     "8b8838f4a500": 1798055502380,
     "2ee65a765eb1": 1798054830747,
     "12bfdf79b248": 1798054830747,
@@ -856,11 +858,65 @@
     "bdf8c5b5849b": 1797722360163,
     "31066b55a7e6": 1797722360163,
     "f20473d095ab": 1797722360163,
-    "bb0be5a45944": 1797722360163,
-    "25fd58d1c7c2": 1797722360163,
-    "beb15b61f763": 1797722360163
+    "bb0be5a45944": 1797722360163
   },
   "events": [
+    {
+      "id": "PYX-90117D2C",
+      "date": "2026-12-23T19:31:48.000Z",
+      "firstSeen": "2026-12-23T17:58:20.002Z",
+      "lastSeen": "2026-12-23T19:31:48.000Z",
+      "sightingDate": "2026-12-23",
+      "lat": 62.5833,
+      "lng": 29.75,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 2,
+      "channels": "BLUESKY PUBLIC, GDELT 2.0",
+      "location": "Havukkamäki, Finland",
+      "sector": "americas",
+      "title": {
+        "en": "Finnish Defense Forces Intercept Unidentified Object Over Havukkamäki",
+        "it": "Le forze di difesa finlandesi intercettano un oggetto non identificato sopra Havukkamäki",
+        "es": "Las fuerzas de defensa finlandesas interceptan un objeto no identificado sobre Havukkamäki",
+        "pt": "Forças de defesa finlandesas interceptam objeto não identificado sobre Havukkamäki",
+        "fr": "Les forces de défense finlandaises interceptent un objet non identifié au-dessus de Havukkamäki",
+        "ru": "Силы обороны Финляндии перехватили неопознанный объект над Хавуккамяки",
+        "zh": "芬兰国防军在哈武卡迈基上空拦截不明物体",
+        "ar": "قوات الدفاع الفنلندية تعترض جسماً مجهول الهوية فوق هافوكاماكي"
+      },
+      "summary": {
+        "en": "Finnish authorities shot down an unidentified object near Havukkamäki on December 23 after a 30-minute tracking operation.",
+        "it": "Le autorità finlandesi hanno abbattuto un oggetto non identificato vicino a Havukkamäki il 23 dicembre dopo un'operazione di tracciamento di 30 minuti.",
+        "es": "Las autoridades finlandesas derribaron un objeto no identificado cerca de Havukkamäki el 23 de diciembre tras una operación de seguimiento de 30 minutos.",
+        "pt": "As autoridades finlandesas abateram um objeto não identificado perto de Havukkamäki em 23 de dezembro após uma operação de rastreamento de 30 minutos.",
+        "fr": "Les autorités finlandaises ont abattu un objet non identifié près de Havukkamäki le 23 décembre après une opération de suivi de 30 minutes.",
+        "ru": "Финские власти сбили неопознанный объект недалеко от Хавуккамяки 23 декабря после 30-минутного отслеживания.",
+        "zh": "12月23日，芬兰当局在追踪30分钟后，于哈武卡迈基附近击落了一个不明物体。",
+        "ar": "أسقطت السلطات الفنلندية جسماً مجهول الهوية بالقرب من هافوكاماكي في 23 ديسمبر بعد عملية تتبع استمرت 30 دقيقة."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Finland shot down an unidentified flying object on December 23 after tracking it for over 30 minutes near H...",
+          "url": "https://bsky.app/profile/did:plc:52daja3jg62kyfsvu26lnwlh/post/3n5e5f3bstn2w"
+        },
+        {
+          "source": "GDELT 2.0",
+          "title": "Finland Shoots Down Unidentified Aerial Object Entering From Russia",
+          "url": "https://www.kyivpost.com/post/93789"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: drone"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-8776FD77",
       "date": "2026-12-23T19:01:50.000Z",
@@ -908,57 +964,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-90117D2C",
-      "date": "2026-12-23T17:58:20.002Z",
-      "firstSeen": "2026-12-23T17:58:20.002Z",
-      "lastSeen": "2026-12-23T17:58:20.002Z",
-      "sightingDate": "2026-12-23",
-      "lat": 62.5833,
-      "lng": 29.75,
-      "region": "EU",
-      "domain": "air",
-      "state": 0,
-      "sources": 1,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Havukkamäki, Finland",
-      "sector": "americas",
-      "title": {
-        "en": "Finnish Defense Forces Intercept Unidentified Object Over Havukkamäki",
-        "it": "Le forze di difesa finlandesi intercettano un oggetto non identificato sopra Havukkamäki",
-        "es": "Las fuerzas de defensa finlandesas interceptan un objeto no identificado sobre Havukkamäki",
-        "pt": "Forças de defesa finlandesas interceptam objeto não identificado sobre Havukkamäki",
-        "fr": "Les forces de défense finlandaises interceptent un objet non identifié au-dessus de Havukkamäki",
-        "ru": "Силы обороны Финляндии перехватили неопознанный объект над Хавуккамяки",
-        "zh": "芬兰国防军在哈武卡迈基上空拦截不明物体",
-        "ar": "قوات الدفاع الفنلندية تعترض جسماً مجهول الهوية فوق هافوكاماكي"
-      },
-      "summary": {
-        "en": "Finnish authorities shot down an unidentified object near Havukkamäki on December 23 after a 30-minute tracking operation.",
-        "it": "Le autorità finlandesi hanno abbattuto un oggetto non identificato vicino a Havukkamäki il 23 dicembre dopo un'operazione di tracciamento di 30 minuti.",
-        "es": "Las autoridades finlandesas derribaron un objeto no identificado cerca de Havukkamäki el 23 de diciembre tras una operación de seguimiento de 30 minutos.",
-        "pt": "As autoridades finlandesas abateram um objeto não identificado perto de Havukkamäki em 23 de dezembro após uma operação de rastreamento de 30 minutos.",
-        "fr": "Les autorités finlandaises ont abattu un objet non identifié près de Havukkamäki le 23 décembre après une opération de suivi de 30 minutes.",
-        "ru": "Финские власти сбили неопознанный объект недалеко от Хавуккамяки 23 декабря после 30-минутного отслеживания.",
-        "zh": "12月23日，芬兰当局在追踪30分钟后，于哈武卡迈基附近击落了一个不明物体。",
-        "ar": "أسقطت السلطات الفنلندية جسماً مجهول الهوية بالقرب من هافوكاماكي في 23 ديسمبر بعد عملية تتبع استمرت 30 دقيقة."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Finland shot down an unidentified flying object on December 23 after tracking it for over 30 minutes near H...",
-          "url": "https://bsky.app/profile/did:plc:52daja3jg62kyfsvu26lnwlh/post/3n5e5f3bstn2w"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "AI: drone"
       },
       "notes": [],
       "aiVerified": true
