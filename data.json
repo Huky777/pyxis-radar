@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T12:41:51.753Z",
+  "updatedAt": "2026-12-23T13:00:54.053Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 163
+      "count": 165
     },
     "reddit": {
       "ok": true,
@@ -34,10 +34,10 @@
       "kept": 1
     },
     "europe": {
-      "updatedAt": "2026-12-23T11:48:45.027Z",
-      "rawCount": 35,
+      "updatedAt": "2026-12-23T13:00:54.038Z",
+      "rawCount": 37,
       "queued": 1,
-      "kept": 0
+      "kept": 1
     },
     "eurasia": {
       "updatedAt": "2026-12-23T11:59:23.820Z",
@@ -861,6 +861,57 @@
     "8c9fd9412fc1": 1797693849223
   },
   "events": [
+    {
+      "id": "PYX-645A5A48",
+      "date": "2026-12-23T12:47:13.000Z",
+      "firstSeen": "2026-12-23T12:47:13.000Z",
+      "lastSeen": "2026-12-23T12:47:13.000Z",
+      "sightingDate": "2026-12-23",
+      "lat": 67.9222,
+      "lng": 26.5046,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS DE",
+      "location": "Lapland, Finland",
+      "sector": "europe",
+      "title": {
+        "en": "Finnish fighter jets intercept and destroy drone over Lapland",
+        "it": "Caccia finlandesi intercettano e distruggono un drone sopra la Lapponia",
+        "es": "Cazas finlandeses interceptan y destruyen un dron sobre Laponia",
+        "pt": "Caças finlandeses interceptam e destroem drone sobre a Lapônia",
+        "fr": "Des avions de chasse finlandais interceptent et détruisent un drone au-dessus de la Laponie",
+        "ru": "Финские истребители перехватили и уничтожили беспилотник над Лапландией",
+        "zh": "芬兰战斗机在拉普兰上空拦截并摧毁了一架无人机",
+        "ar": "مقاتلات فنلندية تعترض وتدمر طائرة بدون طيار فوق لابلاند"
+      },
+      "summary": {
+        "en": "Finnish Air Force jets engaged and neutralized an unidentified drone detected in northern Finnish airspace earlier today.",
+        "it": "I jet dell'aeronautica finlandese hanno ingaggiato e neutralizzato un drone non identificato rilevato nello spazio aereo finlandese settentrionale oggi.",
+        "es": "Aviones de la Fuerza Aérea finlandesa interceptaron y neutralizaron un dron no identificado detectado en el espacio aéreo del norte de Finlandia hoy.",
+        "pt": "Jatos da Força Aérea finlandesa engajaram e neutralizaram um drone não identificado detectado no espaço aéreo do norte da Finlândia hoje.",
+        "fr": "Des avions de l'armée de l'air finlandaise ont engagé et neutralisé un drone non identifié détecté dans l'espace aérien du nord de la Finlande aujourd'hui.",
+        "ru": "Самолеты ВВС Финляндии перехватили и нейтрализовали неопознанный беспилотник, обнаруженный сегодня в воздушном пространстве на севере страны.",
+        "zh": "芬兰空军喷气式飞机今天在芬兰北部领空拦截并摧毁了一架身份不明的无人机。",
+        "ar": "اشتبكت طائرات تابعة للقوات الجوية الفنلندية مع طائرة بدون طيار مجهولة الهوية تم رصدها في المجال الجوي لشمال فنلندا اليوم وقامت بتحييدها."
+      },
+      "links": [
+        {
+          "source": "Google News DE",
+          "title": "Mitten in Nato-Land Finnland: Kampfjets schießen mutmaßliche Drohne ab - T-Online",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVWRQWmxjVnhfc3J2YkU1S3pYS2VwdFRjNE5BS28yU2hyb3BVa0FpNEtCYXcyM1MzVWdxY1Q1cVpaWnQ3eTk3U1lVMEhpcHZuRnBuOGptZjY3RDBmTmRwQS00Z0NoYUhsYlZQY044eHpqX3ZRS29QaGVRV01ncFRhNEtSVTFjT2FSU3ZLYkVDVGlGaXVJMGFBNUZkOEtzdnkxaC1rOGtqcnROc2RSX2loUmp5TlRKVW9WNzJVbWJGa1lLdU5lcWxhem1hZlVwNFdNa0Q3YVVZRk9udDFGYWpHRGxiZ2JhOHYw?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: military drone"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-B94F654A",
       "date": "2026-12-23T03:01:04.000Z",

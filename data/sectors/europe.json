@@ -1,9 +1,9 @@
 {
   "sector": "europe",
-  "updatedAt": "2026-12-23T11:48:45.027Z",
-  "rawCount": 35,
+  "updatedAt": "2026-12-23T13:00:54.038Z",
+  "rawCount": 37,
   "queued": 1,
-  "kept": 0,
+  "kept": 1,
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite",
@@ -18,7 +18,7 @@
     "gnews": {
       "queried": true,
       "ok": true,
-      "count": 23
+      "count": 25
     },
     "reddit": {
       "queried": false,
