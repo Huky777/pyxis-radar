@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:37:39.907Z",
+  "updatedAt": "2026-12-23T18:56:38.226Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 173
+      "count": 174
     },
     "reddit": {
       "ok": true,
@@ -34,8 +34,8 @@
       "kept": 2
     },
     "europe": {
-      "updatedAt": "2026-12-23T17:51:31.664Z",
-      "rawCount": 40,
+      "updatedAt": "2026-12-23T18:56:38.207Z",
+      "rawCount": 41,
       "queued": 1,
       "kept": 1
     },
@@ -1116,6 +1116,62 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-05AC801E",
+      "date": "2026-12-23T15:49:00.000Z",
+      "firstSeen": "2026-12-23T12:20:52.000Z",
+      "lastSeen": "2026-12-23T15:49:00.000Z",
+      "sightingDate": "2026-12-23",
+      "lat": 60.1699,
+      "lng": 24.9384,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 2,
+      "channels": "GOOGLE NEWS SA, GOOGLE NEWS DE",
+      "location": "Helsinki, Finland",
+      "sector": "africa_mena",
+      "title": {
+        "en": "Finland reports downing of unidentified aerial object",
+        "it": "La Finlandia segnala l'abbattimento di un oggetto aereo non identificato",
+        "es": "Finlandia informa sobre el derribo de un objeto aéreo no identificado",
+        "pt": "Finlândia relata a derrubada de objeto aéreo não identificado",
+        "fr": "La Finlande signale l'abattage d'un objet aérien non identifié",
+        "ru": "Финляндия сообщила о сбитии неопознанного воздушного объекта",
+        "zh": "芬兰报告击落一个不明飞行物",
+        "ar": "فنلندا تعلن عن إسقاط جسم طائر مجهول الهوية"
+      },
+      "summary": {
+        "en": "Finnish authorities confirmed the interception and downing of an unidentified aerial object suspected to be a drone near Helsinki.",
+        "it": "Le autorità finlandesi hanno confermato l'intercettazione e l'abbattimento di un oggetto aereo non identificato sospettato di essere un drone vicino a Helsinki.",
+        "es": "Las autoridades finlandesas confirmaron la interceptación y el derribo de un objeto aéreo no identificado sospechoso de ser un dron cerca de Helsinki.",
+        "pt": "As autoridades finlandesas confirmaram a intercepção e derrubada de um objeto aéreo não identificado suspeito de ser um drone perto de Helsinque.",
+        "fr": "Les autorités finlandaises ont confirmé l'interception et l'abattage d'un objet aérien non identifié soupçonné d'être un drone près d'Helsinki.",
+        "ru": "Финские власти подтвердили перехват и уничтожение неопознанного воздушного объекта, предположительно являющегося дроном, недалеко от Хельсинки.",
+        "zh": "芬兰当局证实，在赫尔辛基附近拦截并击落了一个疑似无人机的不明飞行物。",
+        "ar": "أكدت السلطات الفنلندية اعتراض وإسقاط جسم طائر مجهول الهوية يُشتبه في كونه طائرة بدون طيار بالقرب من هلسنكي."
+      },
+      "links": [
+        {
+          "source": "Google News SA",
+          "title": "فنلندا تعلن إسقاط جسم طائر مجهول يُشتبه بأنه مسيّرة - قناة ومنصة المشهد",
+          "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNUjlDOS1JQjJsZWN5bVNJdjVHTEpuOUl2TlQxengtSWZ3ZGRKcmxHSkJKbHc3SmZWcE9qbkUwcTRZNm1rTVlVcE9HNG1CNnBqVnRRa2RkSGJfWVdTMXZvUXdmREFhX0tDSER1U0pMczFLNTdJN0hJZEY0RVBPaXhSRzhkU2RXUWllRFBjU2VQdGpfbFhKbEpYSnpWN1RLZThBVGJVV3BPY2M4NVR5OFZuTzBXRElJVU5QTExBUWwyRmtHSE4wV2VrR0l5STZrd1Y3SVhETUhTaHBtc2pSbVlmdjEtNTY0WVRjNkNUcGlUS0lYb1A5b0RDTzlENW83OURzRGpodUdKLTcwckJPVm5WSDBVS0xqaVo2elN1VkpRQ29nNGpXTXNRdUVsTi1RSEU1U3hRSmlnNU1IT0RWeG9hSHFlQnRvdWZxMVMwMTZrSExfTDRaMnkzUVZRNWRCc1hzc3dmZGNtYUZkRXFpT1VjVTVJel94Wnk5VFZ6bS1nSDFRSUZBdzFPZ2hCTkV0ZUY2TVJhZFMxenRHS3Y5Q2ZZWmFWNksySF9hRC1tenM0SFI2X1d0dXRhWV9OT3gxUVZJM253T1U5SGQ1TU1aWkpz0gHUA0FVX3lxTFBRNmtGT0FRU0VNVlBqell0MUllemIza0hBbmQ4aGFMMTA4R3I3T1diRnliMURvaHk3bkllQVEwbG92QWQ2eERRYjZIcFhqdTRnRVgwVW9UYUphZ05ldmNqNXAtSVFNNWo1YWpBUzBqMmFuMEdjdHlDalk1RU5MdFpRQjlxMTdHNjZtaFk4dDJ0X3JwM3MzOE9oZ2tWRjZSYlJsb29KaVJRcFRBdThaZ3RHTFpGaDZrVTNmNTktRjdsZmZ0VUpPWURfR3ZlV1hnT0JmU2g3QTI1b1dQRF9nTnl3V3dmR3d6NnBEZFM3VVV2cVBaUDlLcVBSbzlWN19RR3hOYU1WRnRHMFAwMHRlYnZBc3N4RjdVVVhmZ09GYUZnMlpmMWF1QmFseTZXMVZBaFV5Wkpac0l6VUVwN0ZXU2RLUXNpN2VUVXJwM2NCZjFVd2FjakExYi1lWV9vXzRId195SWdIWmw2Rk9OWjFaeHVmc2ZuTXc5QS1MVFV6VVBuNzJNR0JpYnZnTjNrLXQ3Wkxic3k0TWdzUjc5eGdIc1lTLW9fVEhqRWo2OGtWaS1NNThyX1J1TEY4SDViazFZb3RUWl9Zb2lwd1NvZDdLSVBqVk9Vdg?oc=5"
+        },
+        {
+          "source": "Google News DE",
+          "title": "Herkunft unklar: Finnische Luftwaffe schießt unbekanntes Flugobjekt ab",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY2VhNEtaOWpIYTFZTWNwYVVkaTliaTVsZUthSDVLOThHRE84WHMyOTFsRkdkTHE3SEN3QTN1VGdRTkN5VGlrTjE4amZIOGpqZHk1ckkxZ2lCbDRJaE1uSnJxUnNUQm5lSTdXUEtHSUhweTRCSC1sc1ZTYWNfWktpZHQxZmp3M1REX3VYQUJuRUxVTTNuQzJoMFNDSEI2WWcwa3lWNXFhazFxbTdrckdEYTBDRTVJdjBqQV90Rkp1UnRIZ2dxeTliNEJkX2w?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: drone"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-EB15F403",
       "date": "2026-12-23T14:44:04.000Z",
       "firstSeen": "2026-12-23T14:44:04.000Z",
@@ -1243,57 +1299,6 @@
         "weather": "CLEAR"
       },
       "isWitness": true,
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-05AC801E",
-      "date": "2026-12-23T12:20:52.000Z",
-      "firstSeen": "2026-12-23T12:20:52.000Z",
-      "lastSeen": "2026-12-23T12:20:52.000Z",
-      "sightingDate": "2026-12-23",
-      "lat": 60.1699,
-      "lng": 24.9384,
-      "region": "EU",
-      "domain": "air",
-      "state": 0,
-      "sources": 1,
-      "channels": "GOOGLE NEWS SA",
-      "location": "Helsinki, Finland",
-      "sector": "africa_mena",
-      "title": {
-        "en": "Finland reports downing of unidentified aerial object",
-        "it": "La Finlandia segnala l'abbattimento di un oggetto aereo non identificato",
-        "es": "Finlandia informa sobre el derribo de un objeto aéreo no identificado",
-        "pt": "Finlândia relata a derrubada de objeto aéreo não identificado",
-        "fr": "La Finlande signale l'abattage d'un objet aérien non identifié",
-        "ru": "Финляндия сообщила о сбитии неопознанного воздушного объекта",
-        "zh": "芬兰报告击落一个不明飞行物",
-        "ar": "فنلندا تعلن عن إسقاط جسم طائر مجهول الهوية"
-      },
-      "summary": {
-        "en": "Finnish authorities confirmed the interception and downing of an unidentified aerial object suspected to be a drone near Helsinki.",
-        "it": "Le autorità finlandesi hanno confermato l'intercettazione e l'abbattimento di un oggetto aereo non identificato sospettato di essere un drone vicino a Helsinki.",
-        "es": "Las autoridades finlandesas confirmaron la interceptación y el derribo de un objeto aéreo no identificado sospechoso de ser un dron cerca de Helsinki.",
-        "pt": "As autoridades finlandesas confirmaram a intercepção e derrubada de um objeto aéreo não identificado suspeito de ser um drone perto de Helsinque.",
-        "fr": "Les autorités finlandaises ont confirmé l'interception et l'abattage d'un objet aérien non identifié soupçonné d'être un drone près d'Helsinki.",
-        "ru": "Финские власти подтвердили перехват и уничтожение неопознанного воздушного объекта, предположительно являющегося дроном, недалеко от Хельсинки.",
-        "zh": "芬兰当局证实，在赫尔辛基附近拦截并击落了一个疑似无人机的不明飞行物。",
-        "ar": "أكدت السلطات الفنلندية اعتراض وإسقاط جسم طائر مجهول الهوية يُشتبه في كونه طائرة بدون طيار بالقرب من هلسنكي."
-      },
-      "links": [
-        {
-          "source": "Google News SA",
-          "title": "فنلندا تعلن إسقاط جسم طائر مجهول يُشتبه بأنه مسيّرة - قناة ومنصة المشهد",
-          "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNUjlDOS1JQjJsZWN5bVNJdjVHTEpuOUl2TlQxengtSWZ3ZGRKcmxHSkJKbHc3SmZWcE9qbkUwcTRZNm1rTVlVcE9HNG1CNnBqVnRRa2RkSGJfWVdTMXZvUXdmREFhX0tDSER1U0pMczFLNTdJN0hJZEY0RVBPaXhSRzhkU2RXUWllRFBjU2VQdGpfbFhKbEpYSnpWN1RLZThBVGJVV3BPY2M4NVR5OFZuTzBXRElJVU5QTExBUWwyRmtHSE4wV2VrR0l5STZrd1Y3SVhETUhTaHBtc2pSbVlmdjEtNTY0WVRjNkNUcGlUS0lYb1A5b0RDTzlENW83OURzRGpodUdKLTcwckJPVm5WSDBVS0xqaVo2elN1VkpRQ29nNGpXTXNRdUVsTi1RSEU1U3hRSmlnNU1IT0RWeG9hSHFlQnRvdWZxMVMwMTZrSExfTDRaMnkzUVZRNWRCc1hzc3dmZGNtYUZkRXFpT1VjVTVJel94Wnk5VFZ6bS1nSDFRSUZBdzFPZ2hCTkV0ZUY2TVJhZFMxenRHS3Y5Q2ZZWmFWNksySF9hRC1tenM0SFI2X1d0dXRhWV9OT3gxUVZJM253T1U5SGQ1TU1aWkpz0gHUA0FVX3lxTFBRNmtGT0FRU0VNVlBqell0MUllemIza0hBbmQ4aGFMMTA4R3I3T1diRnliMURvaHk3bkllQVEwbG92QWQ2eERRYjZIcFhqdTRnRVgwVW9UYUphZ05ldmNqNXAtSVFNNWo1YWpBUzBqMmFuMEdjdHlDalk1RU5MdFpRQjlxMTdHNjZtaFk4dDJ0X3JwM3MzOE9oZ2tWRjZSYlJsb29KaVJRcFRBdThaZ3RHTFpGaDZrVTNmNTktRjdsZmZ0VUpPWURfR3ZlV1hnT0JmU2g3QTI1b1dQRF9nTnl3V3dmR3d6NnBEZFM3VVV2cVBaUDlLcVBSbzlWN19RR3hOYU1WRnRHMFAwMHRlYnZBc3N4RjdVVVhmZ09GYUZnMlpmMWF1QmFseTZXMVZBaFV5Wkpac0l6VUVwN0ZXU2RLUXNpN2VUVXJwM2NCZjFVd2FjakExYi1lWV9vXzRId195SWdIWmw2Rk9OWjFaeHVmc2ZuTXc5QS1MVFV6VVBuNzJNR0JpYnZnTjNrLXQ3Wkxic3k0TWdzUjc5eGdIc1lTLW9fVEhqRWo2OGtWaS1NNThyX1J1TEY4SDViazFZb3RUWl9Zb2lwd1NvZDdLSVBqVk9Vdg?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "AI: drone"
-      },
-      "notes": [],
       "aiVerified": true
     },
     {
