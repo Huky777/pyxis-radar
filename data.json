@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T18:26:59.117Z",
+  "updatedAt": "2026-12-23T18:37:39.907Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 174
+      "count": 173
     },
     "reddit": {
       "ok": true,
@@ -19,17 +19,17 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 29
+      "count": 27
     },
     "mastodon": {
       "ok": true,
-      "count": 36
+      "count": 38
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-23T17:38:13.044Z",
-      "rawCount": 136,
+      "updatedAt": "2026-12-23T18:37:39.888Z",
+      "rawCount": 135,
       "queued": 10,
       "kept": 2
     },
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "c7f9b8e4674b": 1798051040112,
+    "b4f484a53eef": 1798051040112,
+    "49ecab5b5a88": 1798051040112,
+    "599780685b09": 1798051040112,
+    "37733a2b1c55": 1798051040112,
+    "ab887e02a295": 1798051040112,
+    "2b9a76b09a93": 1798051040112,
+    "8249b4de7ea5": 1798051040112,
     "6578367cfd95": 1798050417294,
     "9ba9ebff46b3": 1798049541720,
     "f782b1465020": 1798049541720,
@@ -850,17 +858,60 @@
     "58e9fb01c3af": 1797718886093,
     "fc5f6df87613": 1797718886093,
     "c2731cc2d085": 1797718886093,
-    "21b88da0950e": 1797718886093,
-    "972a1743cb08": 1797718886093,
-    "6f8e994ce607": 1797718886093,
-    "9eff1290e9b3": 1797718886093,
-    "4bebdf42bc15": 1797715332611,
-    "daa7323227d4": 1797715332611,
-    "2e8d3c1bd4f3": 1797715332611,
-    "46ca9835d076": 1797715332611,
-    "f7905038ee0d": 1797715332611
+    "21b88da0950e": 1797718886093
   },
   "events": [
+    {
+      "id": "PYX-90117D2C",
+      "date": "2026-12-23T17:58:20.002Z",
+      "firstSeen": "2026-12-23T17:58:20.002Z",
+      "lastSeen": "2026-12-23T17:58:20.002Z",
+      "sightingDate": "2026-12-23",
+      "lat": 62.5833,
+      "lng": 29.75,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Havukkamäki, Finland",
+      "sector": "americas",
+      "title": {
+        "en": "Finnish Defense Forces Intercept Unidentified Object Over Havukkamäki",
+        "it": "Le forze di difesa finlandesi intercettano un oggetto non identificato sopra Havukkamäki",
+        "es": "Las fuerzas de defensa finlandesas interceptan un objeto no identificado sobre Havukkamäki",
+        "pt": "Forças de defesa finlandesas interceptam objeto não identificado sobre Havukkamäki",
+        "fr": "Les forces de défense finlandaises interceptent un objet non identifié au-dessus de Havukkamäki",
+        "ru": "Силы обороны Финляндии перехватили неопознанный объект над Хавуккамяки",
+        "zh": "芬兰国防军在哈武卡迈基上空拦截不明物体",
+        "ar": "قوات الدفاع الفنلندية تعترض جسماً مجهول الهوية فوق هافوكاماكي"
+      },
+      "summary": {
+        "en": "Finnish authorities shot down an unidentified object near Havukkamäki on December 23 after a 30-minute tracking operation.",
+        "it": "Le autorità finlandesi hanno abbattuto un oggetto non identificato vicino a Havukkamäki il 23 dicembre dopo un'operazione di tracciamento di 30 minuti.",
+        "es": "Las autoridades finlandesas derribaron un objeto no identificado cerca de Havukkamäki el 23 de diciembre tras una operación de seguimiento de 30 minutos.",
+        "pt": "As autoridades finlandesas abateram um objeto não identificado perto de Havukkamäki em 23 de dezembro após uma operação de rastreamento de 30 minutos.",
+        "fr": "Les autorités finlandaises ont abattu un objet non identifié près de Havukkamäki le 23 décembre après une opération de suivi de 30 minutes.",
+        "ru": "Финские власти сбили неопознанный объект недалеко от Хавуккамяки 23 декабря после 30-минутного отслеживания.",
+        "zh": "12月23日，芬兰当局在追踪30分钟后，于哈武卡迈基附近击落了一个不明物体。",
+        "ar": "أسقطت السلطات الفنلندية جسماً مجهول الهوية بالقرب من هافوكاماكي في 23 ديسمبر بعد عملية تتبع استمرت 30 دقيقة."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Finland shot down an unidentified flying object on December 23 after tracking it for over 30 minutes near H...",
+          "url": "https://bsky.app/profile/did:plc:52daja3jg62kyfsvu26lnwlh/post/3n5e5f3bstn2w"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: drone"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-41654ACF",
       "date": "2026-12-23T17:07:08.469Z",
