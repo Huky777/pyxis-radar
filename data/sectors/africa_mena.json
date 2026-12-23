@@ -1,24 +1,24 @@
 {
   "sector": "africa_mena",
-  "updatedAt": "2026-12-23T20:21:47.222Z",
-  "rawCount": 33,
-  "queued": 0,
+  "updatedAt": "2026-12-23T21:20:44.099Z",
+  "rawCount": 34,
+  "queued": 1,
   "kept": 0,
   "aiVerifier": {
-    "enabled": false,
-    "model": "idle",
-    "idle": true
+    "enabled": true,
+    "model": "gemini-3.1-flash-lite",
+    "idle": false
   },
   "sources": {
     "gdelt": {
       "queried": true,
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     "gnews": {
       "queried": true,
       "ok": true,
-      "count": 33
+      "count": 34
     },
     "reddit": {
       "queried": false,
