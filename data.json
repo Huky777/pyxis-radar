@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:55:29.095Z",
+  "updatedAt": "2026-12-23T04:12:32.255Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 168
+      "count": 170
     },
     "reddit": {
       "ok": false,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-23T03:08:12.879Z",
-      "rawCount": 32,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-23T04:12:32.231Z",
+      "rawCount": 34,
+      "queued": 2,
+      "kept": 1
     },
     "apac": {
       "updatedAt": "2026-12-23T03:18:44.914Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "d1ba172f4e5e": 1797999149438,
     "f8d125b802c0": 1797997268316,
     "d02b1f9ac3a1": 1797997268316,
     "05a8d5d6ec7c": 1797997268316,
@@ -857,101 +858,14 @@
     "a3bdd44b01a3": 1797669001672,
     "2fc0e2d00c61": 1797669001672,
     "c01156ef3c0c": 1797669001672,
-    "d6020600fd7f": 1797667945051,
-    "b331d3b705be": 1797666054999
+    "d6020600fd7f": 1797667945051
   },
   "events": [
     {
-      "id": "PYX-7963C8EE",
-      "date": "2026-12-23T00:19:54.126Z",
-      "firstSeen": "2026-12-21T18:01:26.353Z",
-      "lastSeen": "2026-12-23T00:19:54.126Z",
-      "sightingDate": "2026-12-12",
-      "lat": 42.4072,
-      "lng": -71.3824,
-      "region": "NA",
-      "domain": "air",
-      "state": 2,
-      "sources": 8,
-      "channels": "BLUESKY PUBLIC, MASTODON (mastodon.social), GOOGLE NEWS ID",
-      "location": "Massachusetts, USA",
-      "sector": "americas",
-      "title": {
-        "en": "Multiple witnesses report black triangular object over Massachusetts",
-        "it": "Testimoni multipli segnalano un oggetto triangolare nero sopra il Massachusetts",
-        "es": "Múltiples testigos reportan un objeto triangular negro sobre Massachusetts",
-        "pt": "Múltiplas testemunhas relatam objeto triangular preto sobre Massachusetts",
-        "fr": "De multiples témoins signalent un objet triangulaire noir au-dessus du Massachusetts",
-        "ru": "Многочисленные свидетели сообщают о черном треугольном объекте над Массачусетсом",
-        "zh": "多名目击者报告马萨诸塞州上空出现黑色三角形物体",
-        "ar": "شهود متعددون يبلغون عن جسم مثلث أسود فوق ماساتشوستس"
-      },
-      "summary": {
-        "en": "Witnesses observed a black triangular object over eastern Massachusetts on December 12. The object appeared translucent and vanished within seconds.",
-        "it": "I testimoni hanno osservato un oggetto triangolare nero sopra il Massachusetts orientale il 12 dicembre. L'oggetto appariva traslucido ed è svanito in pochi secondi.",
-        "es": "Testigos observaron un objeto triangular negro sobre el este de Massachusetts el 12 de diciembre. El objeto parecía translúcido y desapareció en segundos.",
-        "pt": "Testemunhas observaram um objeto triangular preto sobre o leste de Massachusetts em 12 de dezembro. O objeto parecia translúcido e desapareceu em segundos.",
-        "fr": "Des témoins ont observé un objet triangulaire noir au-dessus de l'est du Massachusetts le 12 décembre. L'objet semblait translucide et a disparu en quelques secondes.",
-        "ru": "12 декабря свидетели наблюдали черный треугольный объект над восточной частью Массачусетса. Объект выглядел полупрозрачным и исчез за считанные секунды.",
-        "zh": "12月12日，目击者在马萨诸塞州东部上空观察到一个黑色三角形物体。该物体呈半透明状，并在几秒钟内消失。",
-        "ar": "شاهد شهود عيان جسماً مثلثاً أسود فوق شرق ماساتشوستس في 12 ديسمبر. بدا الجسم شفافاً واختفى في غضون ثوانٍ."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "A black triangular UFO over eastern Massachusetts was reported by multiple witnesses on December 12, vanish...",
-          "url": "https://bsky.app/profile/did:plc:zlxwgkchnvfhh6vxz6tphwby/post/3n574mrqcpd2l"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Two Photos of the Same Massachusetts Object Don’t Match One photo shows a glowing triangle; the other appea...",
-          "url": "https://bsky.app/profile/did:plc:s7bgbxltarbauk6igm46ogek/post/3n57nv2uknv2x"
-        },
-        {
-          "source": "Google News ID",
-          "title": "Penampakan UFO Segitiga Hitam Raksasa di Massachusetts AS",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcjBTMlI3aXYtVXRKcDQ3UTk4UWNCNG9ZeEJINkZFTGIyMDYyUVh1TVdtTHlHbDU1M0w2QXExU2NZZlItNkJjaUJURnVOUkk5Wjg5SnJleUFRX3lXYUR6TVJJSDVXMlF3ZnhMMW9KMHBvQWhwSWVGLTNqMGxyYTY2SjJQVFV0RUswbndReDVCWHZDelB1RnVzVVpSTnRYd01CczhRSmdqbGs?oc=5"
-        },
-        {
-          "source": "Bluesky (UFO or UAP)",
-          "title": "A large triangular UFO has been spotted over Massachusetts and reported by five separate witnesses to NUFOR...",
-          "url": "https://bsky.app/profile/did:plc:beclsti4thck2kx6xykfudjv/post/3n5a276ebqk24"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "New File Drop: a black triangle over Winchester and Arlington, Massachusetts, 12 Dec. ON THE RECORD: five N...",
-          "url": "https://bsky.app/profile/did:plc:6akqxirjabl5ze6uncoru3ce/post/3n5baf6rxdk2n"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Residents report a silent, semi-transparent black triangle over Massachusetts, while an intelligence source...",
-          "url": "https://bsky.app/profile/did:plc:wimxhyj6jm3v7rs72wouqpf3/post/3n5buejjmei27"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Twelve people reported a triangular object over two Massachusetts towns on December 12. Galileo Project tel...",
-          "url": "https://bsky.app/profile/did:plc:wokwic37hign4dx6goca4u6n/post/3n5bzc5iqqe22"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Residents of Massachusetts report seeing huge, translucent UFO. \"Witnesses estimated that the triangle was ...",
-          "url": "https://bsky.app/profile/did:plc:22g3mf3sm5z4lp7zfk6ncv32/post/3n5ccagxepk2d"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
       "id": "PYX-B94F654A",
-      "date": "2026-12-22T23:11:37.000Z",
+      "date": "2026-12-23T03:01:04.000Z",
       "firstSeen": "2026-12-17T08:12:27.000Z",
-      "lastSeen": "2026-12-22T23:11:37.000Z",
+      "lastSeen": "2026-12-23T03:01:04.000Z",
       "lat": 41.7868,
       "lng": -87.7522,
       "region": "NA",
@@ -1041,6 +955,92 @@
           "source": "Google News BR",
           "title": "Pilotos relatam passagem por OVNI a 3.200 pés durante aproximação para pouso em Chicago",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SeHM2RDVCVlJXeVFiRTBRbFJrQW5xX2g0V3M4Ry1fZzZFTTQ0MTNCcW45VGxHalRvS29DUlhzTkh5YU1NanFZbVRGVnl1N1VvbUxzU3BqSFNHbUZtclA0RTFwQ3FtQlI3UjhMcDh3?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-7963C8EE",
+      "date": "2026-12-23T00:19:54.126Z",
+      "firstSeen": "2026-12-21T18:01:26.353Z",
+      "lastSeen": "2026-12-23T00:19:54.126Z",
+      "sightingDate": "2026-12-12",
+      "lat": 42.4072,
+      "lng": -71.3824,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 8,
+      "channels": "BLUESKY PUBLIC, MASTODON (mastodon.social), GOOGLE NEWS ID",
+      "location": "Massachusetts, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Multiple witnesses report black triangular object over Massachusetts",
+        "it": "Testimoni multipli segnalano un oggetto triangolare nero sopra il Massachusetts",
+        "es": "Múltiples testigos reportan un objeto triangular negro sobre Massachusetts",
+        "pt": "Múltiplas testemunhas relatam objeto triangular preto sobre Massachusetts",
+        "fr": "De multiples témoins signalent un objet triangulaire noir au-dessus du Massachusetts",
+        "ru": "Многочисленные свидетели сообщают о черном треугольном объекте над Массачусетсом",
+        "zh": "多名目击者报告马萨诸塞州上空出现黑色三角形物体",
+        "ar": "شهود متعددون يبلغون عن جسم مثلث أسود فوق ماساتشوستس"
+      },
+      "summary": {
+        "en": "Witnesses observed a black triangular object over eastern Massachusetts on December 12. The object appeared translucent and vanished within seconds.",
+        "it": "I testimoni hanno osservato un oggetto triangolare nero sopra il Massachusetts orientale il 12 dicembre. L'oggetto appariva traslucido ed è svanito in pochi secondi.",
+        "es": "Testigos observaron un objeto triangular negro sobre el este de Massachusetts el 12 de diciembre. El objeto parecía translúcido y desapareció en segundos.",
+        "pt": "Testemunhas observaram um objeto triangular preto sobre o leste de Massachusetts em 12 de dezembro. O objeto parecia translúcido e desapareceu em segundos.",
+        "fr": "Des témoins ont observé un objet triangulaire noir au-dessus de l'est du Massachusetts le 12 décembre. L'objet semblait translucide et a disparu en quelques secondes.",
+        "ru": "12 декабря свидетели наблюдали черный треугольный объект над восточной частью Массачусетса. Объект выглядел полупрозрачным и исчез за считанные секунды.",
+        "zh": "12月12日，目击者在马萨诸塞州东部上空观察到一个黑色三角形物体。该物体呈半透明状，并在几秒钟内消失。",
+        "ar": "شاهد شهود عيان جسماً مثلثاً أسود فوق شرق ماساتشوستس في 12 ديسمبر. بدا الجسم شفافاً واختفى في غضون ثوانٍ."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "A black triangular UFO over eastern Massachusetts was reported by multiple witnesses on December 12, vanish...",
+          "url": "https://bsky.app/profile/did:plc:zlxwgkchnvfhh6vxz6tphwby/post/3n574mrqcpd2l"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Two Photos of the Same Massachusetts Object Don’t Match One photo shows a glowing triangle; the other appea...",
+          "url": "https://bsky.app/profile/did:plc:s7bgbxltarbauk6igm46ogek/post/3n57nv2uknv2x"
+        },
+        {
+          "source": "Google News ID",
+          "title": "Penampakan UFO Segitiga Hitam Raksasa di Massachusetts AS",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcjBTMlI3aXYtVXRKcDQ3UTk4UWNCNG9ZeEJINkZFTGIyMDYyUVh1TVdtTHlHbDU1M0w2QXExU2NZZlItNkJjaUJURnVOUkk5Wjg5SnJleUFRX3lXYUR6TVJJSDVXMlF3ZnhMMW9KMHBvQWhwSWVGLTNqMGxyYTY2SjJQVFV0RUswbndReDVCWHZDelB1RnVzVVpSTnRYd01CczhRSmdqbGs?oc=5"
+        },
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "A large triangular UFO has been spotted over Massachusetts and reported by five separate witnesses to NUFOR...",
+          "url": "https://bsky.app/profile/did:plc:beclsti4thck2kx6xykfudjv/post/3n5a276ebqk24"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New File Drop: a black triangle over Winchester and Arlington, Massachusetts, 12 Dec. ON THE RECORD: five N...",
+          "url": "https://bsky.app/profile/did:plc:6akqxirjabl5ze6uncoru3ce/post/3n5baf6rxdk2n"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Residents report a silent, semi-transparent black triangle over Massachusetts, while an intelligence source...",
+          "url": "https://bsky.app/profile/did:plc:wimxhyj6jm3v7rs72wouqpf3/post/3n5buejjmei27"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Twelve people reported a triangular object over two Massachusetts towns on December 12. Galileo Project tel...",
+          "url": "https://bsky.app/profile/did:plc:wokwic37hign4dx6goca4u6n/post/3n5bzc5iqqe22"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Residents of Massachusetts report seeing huge, translucent UFO. \"Witnesses estimated that the triangle was ...",
+          "url": "https://bsky.app/profile/did:plc:22g3mf3sm5z4lp7zfk6ncv32/post/3n5ccagxepk2d"
         }
       ],
       "checks": {
