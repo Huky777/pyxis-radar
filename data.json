@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T17:38:13.066Z",
+  "updatedAt": "2026-12-23T17:51:31.682Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -23,7 +23,7 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 37
+      "count": 36
     }
   },
   "sectors": {
@@ -34,9 +34,9 @@
       "kept": 2
     },
     "europe": {
-      "updatedAt": "2026-12-23T16:55:21.250Z",
-      "rawCount": 41,
-      "queued": 3,
+      "updatedAt": "2026-12-23T17:51:31.664Z",
+      "rawCount": 40,
+      "queued": 1,
       "kept": 1
     },
     "eurasia": {
