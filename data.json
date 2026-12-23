@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T19:32:53.601Z",
+  "updatedAt": "2026-12-23T19:40:34.191Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -15,7 +15,7 @@
     },
     "reddit": {
       "ok": true,
-      "count": 57
+      "count": 56
     },
     "bluesky": {
       "ok": true,
@@ -28,8 +28,8 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-23T18:37:39.888Z",
-      "rawCount": 135,
+      "updatedAt": "2026-12-23T19:40:34.176Z",
+      "rawCount": 134,
       "queued": 10,
       "kept": 2
     },
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "2ee65a765eb1": 1798054830747,
+    "12bfdf79b248": 1798054830747,
+    "5e272146c40f": 1798054830747,
+    "34607adea9d3": 1798054830747,
+    "b133928af336": 1798054830747,
+    "774a6f8a7a9d": 1798054830747,
+    "d9fd671adf27": 1798054830747,
+    "4357627bd83a": 1798054830747,
     "825fe25d9074": 1798054371101,
     "c7f9b8e4674b": 1798051040112,
     "b4f484a53eef": 1798051040112,
@@ -850,17 +858,60 @@
     "bb0be5a45944": 1797722360163,
     "25fd58d1c7c2": 1797722360163,
     "beb15b61f763": 1797722360163,
-    "aaede09f7ccc": 1797722360163,
-    "b52c92d0d188": 1797721077456,
-    "6fa7b2ed9c9c": 1797720572074,
-    "416c488c3a84": 1797720572074,
-    "8b8838f4a500": 1797719904781,
-    "44a9fc5d6ed7": 1797718886093,
-    "58e9fb01c3af": 1797718886093,
-    "fc5f6df87613": 1797718886093,
-    "c2731cc2d085": 1797718886093
+    "aaede09f7ccc": 1797722360163
   },
   "events": [
+    {
+      "id": "PYX-8776FD77",
+      "date": "2026-12-23T19:01:50.000Z",
+      "firstSeen": "2026-12-23T19:01:50.000Z",
+      "lastSeen": "2026-12-23T19:01:50.000Z",
+      "sightingDate": "2026-12-23",
+      "lat": 63.2468,
+      "lng": 25.9211,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS BR",
+      "location": "Central Finland, Finland",
+      "sector": "americas",
+      "title": {
+        "en": "Finnish Fighter Jets Intercept Object Over Central Finland",
+        "it": "Caccia finlandesi intercettano un oggetto sopra la Finlandia centrale",
+        "es": "Cazas finlandeses interceptan un objeto sobre Finlandia central",
+        "pt": "Caças finlandeses interceptam objeto sobre a Finlândia central",
+        "fr": "Des avions de chasse finlandais interceptent un objet au-dessus de la Finlande centrale",
+        "ru": "Финские истребители перехватили объект над центральной Финляндией",
+        "zh": "芬兰战斗机在芬兰中部上空拦截不明物体",
+        "ar": "مقاتلات فنلندية تعترض جسماً فوق وسط فنلندا"
+      },
+      "summary": {
+        "en": "Finnish military forces intercepted and downed an unidentified object that entered Finnish airspace from Russia.",
+        "it": "Le forze militari finlandesi hanno intercettato e abbattuto un oggetto non identificato entrato nello spazio aereo finlandese dalla Russia.",
+        "es": "Las fuerzas militares finlandesas interceptaron y derribaron un objeto no identificado que ingresó al espacio aéreo finlandés desde Rusia.",
+        "pt": "As forças militares finlandesas interceptaram e derrubaram um objeto não identificado que entrou no espaço aéreo finlandês vindo da Rússia.",
+        "fr": "Les forces militaires finlandaises ont intercepté et abattu un objet non identifié entré dans l'espace aérien finlandais depuis la Russie.",
+        "ru": "Вооруженные силы Финляндии перехватили и сбили неопознанный объект, вошедший в воздушное пространство Финляндии со стороны России.",
+        "zh": "芬兰军队拦截并击落了一个从俄罗斯进入芬兰领空的不明物体。",
+        "ar": "اعترضت القوات العسكرية الفنلندية وأسقطت جسماً مجهول الهوية دخل المجال الجوي الفنلندي من روسيا."
+      },
+      "links": [
+        {
+          "source": "Google News BR",
+          "title": "AGORA: Caças da Finlândia abatem objeto não identificado perto da fronteira com a Rússia",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlB1aXFPT0xYejI5bVJvR1dNbml3aUw5b2hMc3RzbzJyUjV2TzdlaVpfbGE0T1RZVTBmaGxfMkRDdUVXN3hGTnZwcXM3b3dacjVrTHVyaGo0WkFEMi1oa3Q5ZEVieVpDbUNUSlZnc3lHMUQtLUtEY1NxTzBqSkF4d3paa3JYYnk0LXhGWWFxTldPZ05EejFyY1czNE1mRDVDSWtqM1FMUDFLUWJiY285djdoZmlnaE5jNTNyYlZtY3J3NDRFUXkw?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-90117D2C",
       "date": "2026-12-23T17:58:20.002Z",
