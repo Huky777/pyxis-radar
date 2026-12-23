@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T22:29:50.537Z",
+  "updatedAt": "2026-12-23T22:46:11.984Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -34,10 +34,10 @@
       "kept": 2
     },
     "europe": {
-      "updatedAt": "2026-12-23T21:44:38.688Z",
+      "updatedAt": "2026-12-23T22:46:11.967Z",
       "rawCount": 41,
       "queued": 1,
-      "kept": 0
+      "kept": 1
     },
     "eurasia": {
       "updatedAt": "2026-12-23T21:57:23.728Z",
@@ -979,8 +979,8 @@
       "region": "EU",
       "domain": "air",
       "state": 0,
-      "sources": 4,
-      "channels": "GOOGLE NEWS SA, GOOGLE NEWS DE, GDELT 2.0",
+      "sources": 5,
+      "channels": "GOOGLE NEWS SA, GOOGLE NEWS DE, GDELT 2.0, GOOGLE NEWS PL",
       "location": "Helsinki, Finland",
       "sector": "africa_mena",
       "title": {
@@ -1023,6 +1023,11 @@
           "source": "GDELT 2.0",
           "title": "Finnish fighter jets intercept suspected drone in Finnish airspace",
           "url": "https://sana.sy/en/international/2371122/"
+        },
+        {
+          "source": "Google News PL",
+          "title": "Niezidentyfikowany obiekt. Fińskie myśliwce zestrzeliły cel",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTEVJQ3QtSi1CNkwyb2xXRy01SDMwMnRnbFpZYVZjVnIxXy1BUmNOa0hCVUl4Q1BDNldFQzc0eHRYWEQzUEQtMzhWN21HZm1LLUNzbUE3a1d4WE9uQm1uSlg5Z2toR0J3d0xoZWZCLXRjSkdmU0dXLU1DSVlFR25TTmFEaWpNeDFWSXFQQk9ENXlrZXBsZm5zcHZROWo5QkNNeklUNmp6VTA1MExkOUpHaG0ydDMzUERKVWtTcGhSZTRZQS14YTZFZnZlZw?oc=5"
         }
       ],
       "checks": {

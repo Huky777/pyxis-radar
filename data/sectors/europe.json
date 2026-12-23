@@ -1,9 +1,9 @@
 {
   "sector": "europe",
-  "updatedAt": "2026-12-23T21:44:38.688Z",
+  "updatedAt": "2026-12-23T22:46:11.967Z",
   "rawCount": 41,
   "queued": 1,
-  "kept": 0,
+  "kept": 1,
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite",
