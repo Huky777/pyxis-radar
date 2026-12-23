@@ -1,13 +1,13 @@
 {
   "sector": "apac",
-  "updatedAt": "2026-12-23T20:10:33.220Z",
+  "updatedAt": "2026-12-23T21:12:36.713Z",
   "rawCount": 50,
-  "queued": 0,
+  "queued": 2,
   "kept": 0,
   "aiVerifier": {
-    "enabled": false,
-    "model": "idle",
-    "idle": true
+    "enabled": true,
+    "model": "gemini-3.1-flash-lite",
+    "idle": false
   },
   "sources": {
     "gdelt": {
