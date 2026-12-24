@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T16:53:48.873Z",
+  "updatedAt": "2026-12-24T17:06:07.121Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-24T16:06:19.494Z",
+      "updatedAt": "2026-12-24T17:06:07.100Z",
       "rawCount": 36,
-      "queued": 0,
-      "kept": 0
+      "queued": 1,
+      "kept": 1
     },
     "apac": {
       "updatedAt": "2026-12-24T16:19:41.895Z",
@@ -916,6 +916,57 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "🚨The Finnish Air Force shot down an unidentified flying object over central Finland after it crossed the b...",
           "url": "https://bsky.app/profile/did:plc:sjiqjo33a3br4iyed7ph5oym/post/3n5gesrpgyh2u"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-1E80E271",
+      "date": "2026-12-24T14:51:23.000Z",
+      "firstSeen": "2026-12-24T14:51:23.000Z",
+      "lastSeen": "2026-12-24T14:51:23.000Z",
+      "sightingDate": "2026-12-24",
+      "lat": 58.0103,
+      "lng": 56.2342,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS RU",
+      "location": "Perm, Russia",
+      "sector": "eurasia",
+      "title": {
+        "en": "Glowing sphere observed over Perm",
+        "it": "Sfera luminosa osservata sopra Perm",
+        "es": "Esfera brillante observada sobre Perm",
+        "pt": "Esfera brilhante observada sobre Perm",
+        "fr": "Sphère lumineuse observée au-dessus de Perm",
+        "ru": "Светящийся шар замечен над Пермью",
+        "zh": "在彼尔姆上空观察到的发光球体",
+        "ar": "كرة متوهجة تمت ملاحظتها فوق بيرم"
+      },
+      "summary": {
+        "en": "Residents of Perm reported seeing an unusual glowing sphere in the sky today. The object's origin remains unidentified.",
+        "it": "I residenti di Perm hanno riferito di aver visto oggi un'insolita sfera luminosa nel cielo. L'origine dell'oggetto rimane non identificata.",
+        "es": "Los residentes de Perm informaron haber visto hoy una inusual esfera brillante en el cielo. El origen del objeto sigue sin identificarse.",
+        "pt": "Residentes de Perm relataram ter visto hoje uma esfera brilhante incomum no céu. A origem do objeto permanece não identificada.",
+        "fr": "Les résidents de Perm ont signalé avoir vu aujourd'hui une sphère lumineuse inhabituelle dans le ciel. L'origine de l'objet reste non identifiée.",
+        "ru": "Жители Перми сообщили о наблюдении необычного светящегося шара в небе сегодня. Происхождение объекта остается неустановленным.",
+        "zh": "彼尔姆居民报告称今天在天空中看到了一个不寻常的发光球体。该物体的来源仍未确定。",
+        "ar": "أفاد سكان بيرم برؤية كرة متوهجة غير عادية في السماء اليوم. لا يزال أصل الجسم غير محدد."
+      },
+      "links": [
+        {
+          "source": "Google News RU",
+          "title": "Жители Перми заметили в небе над городом необычный светящийся шар",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUjIwUzM3V0hYaVBoXzRRcFFCazNTRjNpeDM2WlJIbEVGbDhxZkVFSEZJYWlGTTZTejVzMVF2R1VFOFZFM3luWHM5dkRoa2FNQ0k0OGNCYzJFQW9CbzlwNG81QnFYWmlNS19oRXlWdU01UzB1YmhVNk82OWNfampKbGpTcGNUQkxtS0J2S29NSGNNYXVMY2h2aVRzcV9lZTl6NlE?oc=5"
         }
       ],
       "checks": {
