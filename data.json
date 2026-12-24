@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T09:34:57.388Z",
+  "updatedAt": "2026-12-24T09:42:34.901Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,15 +7,15 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 18
+      "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 167
+      "count": 168
     },
     "reddit": {
-      "ok": true,
-      "count": 19
+      "ok": false,
+      "count": 0
     },
     "bluesky": {
       "ok": true,
@@ -23,15 +23,15 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 37
+      "count": 36
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-24T08:50:02.460Z",
-      "rawCount": 119,
-      "queued": 9,
-      "kept": 0
+      "updatedAt": "2026-12-24T09:42:34.881Z",
+      "rawCount": 82,
+      "queued": 2,
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-24T08:15:28.753Z",
@@ -862,6 +862,67 @@
   },
   "events": [
     {
+      "id": "PYX-90117D2C",
+      "date": "2026-12-24T08:58:26.000Z",
+      "firstSeen": "2026-12-23T17:58:20.002Z",
+      "lastSeen": "2026-12-24T08:58:26.000Z",
+      "sightingDate": "2026-12-23",
+      "lat": 62.5833,
+      "lng": 29.75,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 3,
+      "channels": "BLUESKY PUBLIC, GDELT 2.0, GOOGLE NEWS MX",
+      "location": "Havukkamäki, Finland",
+      "sector": "americas",
+      "title": {
+        "en": "Finnish Defense Forces Intercept Unidentified Object Over Havukkamäki",
+        "it": "Le forze di difesa finlandesi intercettano un oggetto non identificato sopra Havukkamäki",
+        "es": "Las fuerzas de defensa finlandesas interceptan un objeto no identificado sobre Havukkamäki",
+        "pt": "Forças de defesa finlandesas interceptam objeto não identificado sobre Havukkamäki",
+        "fr": "Les forces de défense finlandaises interceptent un objet non identifié au-dessus de Havukkamäki",
+        "ru": "Силы обороны Финляндии перехватили неопознанный объект над Хавуккамяки",
+        "zh": "芬兰国防军在哈武卡迈基上空拦截不明物体",
+        "ar": "قوات الدفاع الفنلندية تعترض جسماً مجهول الهوية فوق هافوكاماكي"
+      },
+      "summary": {
+        "en": "Finnish authorities shot down an unidentified object near Havukkamäki on December 23 after a 30-minute tracking operation.",
+        "it": "Le autorità finlandesi hanno abbattuto un oggetto non identificato vicino a Havukkamäki il 23 dicembre dopo un'operazione di tracciamento di 30 minuti.",
+        "es": "Las autoridades finlandesas derribaron un objeto no identificado cerca de Havukkamäki el 23 de diciembre tras una operación de seguimiento de 30 minutos.",
+        "pt": "As autoridades finlandesas abateram um objeto não identificado perto de Havukkamäki em 23 de dezembro após uma operação de rastreamento de 30 minutos.",
+        "fr": "Les autorités finlandaises ont abattu un objet non identifié près de Havukkamäki le 23 décembre après une opération de suivi de 30 minutes.",
+        "ru": "Финские власти сбили неопознанный объект недалеко от Хавуккамяки 23 декабря после 30-минутного отслеживания.",
+        "zh": "12月23日，芬兰当局在追踪30分钟后，于哈武卡迈基附近击落了一个不明物体。",
+        "ar": "أسقطت السلطات الفنلندية جسماً مجهول الهوية بالقرب من هافوكاماكي في 23 ديسمبر بعد عملية تتبع استمرت 30 دقيقة."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Finland shot down an unidentified flying object on December 23 after tracking it for over 30 minutes near H...",
+          "url": "https://bsky.app/profile/did:plc:52daja3jg62kyfsvu26lnwlh/post/3n5e5f3bstn2w"
+        },
+        {
+          "source": "GDELT 2.0",
+          "title": "Finland Shoots Down Unidentified Aerial Object Entering From Russia",
+          "url": "https://www.kyivpost.com/post/93789"
+        },
+        {
+          "source": "Google News MX",
+          "title": "Finlandia derriba con un F/A-18 Hornet un objeto no identificado que entró por su frontera oriental",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcWhnRUhWcFBjYk1FeEVVVDhHTVVDS3pNYnM1U0d1dUN2U3dEd3dGTmZmTGd5WTdFdk00OHp1elA1THlSYW5pUUQzNzJqaGRlNWRfOC1pWUpKMlY5blJMVF93Mjh3b0tHUlNrU1pqQWZFb3hMLUstUERqMmg2Vks3RTN4Nno2MHI4MUgxZ2EzWXRJNjVPeHpMQTdBQS1lTUU?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: drone"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-05AC801E",
       "date": "2026-12-24T07:18:00.000Z",
       "firstSeen": "2026-12-23T12:20:52.000Z",
@@ -1421,62 +1482,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-90117D2C",
-      "date": "2026-12-23T19:31:48.000Z",
-      "firstSeen": "2026-12-23T17:58:20.002Z",
-      "lastSeen": "2026-12-23T19:31:48.000Z",
-      "sightingDate": "2026-12-23",
-      "lat": 62.5833,
-      "lng": 29.75,
-      "region": "EU",
-      "domain": "air",
-      "state": 0,
-      "sources": 2,
-      "channels": "BLUESKY PUBLIC, GDELT 2.0",
-      "location": "Havukkamäki, Finland",
-      "sector": "americas",
-      "title": {
-        "en": "Finnish Defense Forces Intercept Unidentified Object Over Havukkamäki",
-        "it": "Le forze di difesa finlandesi intercettano un oggetto non identificato sopra Havukkamäki",
-        "es": "Las fuerzas de defensa finlandesas interceptan un objeto no identificado sobre Havukkamäki",
-        "pt": "Forças de defesa finlandesas interceptam objeto não identificado sobre Havukkamäki",
-        "fr": "Les forces de défense finlandaises interceptent un objet non identifié au-dessus de Havukkamäki",
-        "ru": "Силы обороны Финляндии перехватили неопознанный объект над Хавуккамяки",
-        "zh": "芬兰国防军在哈武卡迈基上空拦截不明物体",
-        "ar": "قوات الدفاع الفنلندية تعترض جسماً مجهول الهوية فوق هافوكاماكي"
-      },
-      "summary": {
-        "en": "Finnish authorities shot down an unidentified object near Havukkamäki on December 23 after a 30-minute tracking operation.",
-        "it": "Le autorità finlandesi hanno abbattuto un oggetto non identificato vicino a Havukkamäki il 23 dicembre dopo un'operazione di tracciamento di 30 minuti.",
-        "es": "Las autoridades finlandesas derribaron un objeto no identificado cerca de Havukkamäki el 23 de diciembre tras una operación de seguimiento de 30 minutos.",
-        "pt": "As autoridades finlandesas abateram um objeto não identificado perto de Havukkamäki em 23 de dezembro após uma operação de rastreamento de 30 minutos.",
-        "fr": "Les autorités finlandaises ont abattu un objet non identifié près de Havukkamäki le 23 décembre après une opération de suivi de 30 minutes.",
-        "ru": "Финские власти сбили неопознанный объект недалеко от Хавуккамяки 23 декабря после 30-минутного отслеживания.",
-        "zh": "12月23日，芬兰当局在追踪30分钟后，于哈武卡迈基附近击落了一个不明物体。",
-        "ar": "أسقطت السلطات الفنلندية جسماً مجهول الهوية بالقرب من هافوكاماكي في 23 ديسمبر بعد عملية تتبع استمرت 30 دقيقة."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Finland shot down an unidentified flying object on December 23 after tracking it for over 30 minutes near H...",
-          "url": "https://bsky.app/profile/did:plc:52daja3jg62kyfsvu26lnwlh/post/3n5e5f3bstn2w"
-        },
-        {
-          "source": "GDELT 2.0",
-          "title": "Finland Shoots Down Unidentified Aerial Object Entering From Russia",
-          "url": "https://www.kyivpost.com/post/93789"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "AI: drone"
       },
       "notes": [],
       "aiVerified": true
@@ -2599,6 +2604,60 @@
           "source": "Google News RU",
           "title": "НЛО? Что за гигантский огненный шар увидели россияне в ночном небе сегодня?",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0NJRTFCMkVDS2xFbzZlekNUaDNKdF9fVzBkaFF5LUI3ZXRobDlGX3FmQ2NWZk1zTmZKVHFHN0RqQ0Qxc2dINnJ3RXdNUWpqMnBPWmx5Y2pET215bUx0SzVWd0ltc3J6OHl5bGpLckdQQUN6QjlQTF9NNklRQmNGR050OHlmTjMzRU9ZaDMwVEdlVm5qQ2FJRU9SWEpUUFBjQkMzSE1hVWl0aWNsOXhrcThWN0I?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-FF39D10A",
+      "date": "2026-12-21T13:03:10.000Z",
+      "firstSeen": "2026-12-17T06:14:06.000Z",
+      "lastSeen": "2026-12-21T13:03:10.000Z",
+      "lat": 33.4484,
+      "lng": -112.074,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "REDDIT r/HighStrangeness, REDDIT r/Skydentify, GOOGLE NEWS CA",
+      "location": "Phoenix, USA",
+      "title": {
+        "en": "Green light sighting reported over Phoenix",
+        "it": "Avvistamento di luce verde segnalato sopra Phoenix",
+        "es": "Avistamiento de luz verde reportado sobre Phoenix",
+        "pt": "Avistamento de luz verde relatado sobre Phoenix",
+        "fr": "Observation d'une lumière verte signalée au-dessus de Phoenix",
+        "ru": "Над Финиксом замечен зеленый свет",
+        "zh": "凤凰城上空出现绿色光点",
+        "ar": "تم الإبلاغ عن رصد ضوء أخضر فوق فينيكس"
+      },
+      "summary": {
+        "en": "An eyewitness reported a silent green light moving at high speed over north Phoenix.",
+        "it": "Un testimone ha segnalato una luce verde silenziosa che si muoveva ad alta velocità sopra Phoenix nord.",
+        "es": "Un testigo reportó una luz verde silenciosa moviéndose a alta velocidad sobre el norte de Phoenix.",
+        "pt": "Uma testemunha relatou uma luz verde silenciosa movendo-se em alta velocidade sobre o norte de Phoenix.",
+        "fr": "Un témoin a signalé une lumière verte silencieuse se déplaçant à grande vitesse au-dessus du nord de Phoenix.",
+        "ru": "Очевидец сообщил о бесшумном зеленом свете, движущемся на высокой скорости над северным Финиксом.",
+        "zh": "一名目击者报告称，凤凰城北部上空出现了一个高速移动的无声绿色光点。",
+        "ar": "أبلغ شاهد عيان عن رصد ضوء أخضر صامت يتحرك بسرعة عالية فوق شمال فينيكس."
+      },
+      "links": [
+        {
+          "source": "Reddit r/HighStrangeness",
+          "title": "Weird light over Phoenix tonight",
+          "url": "https://www.reddit.com/r/HighStrangeness/comments/1ymvnzi/weird_light_over_phoenix_tonight/"
+        },
+        {
+          "source": "Google News CA",
+          "title": "Scottsdale Arizona UFO Sighting 12/20/2026 #ufo #fyp #aliens #arizona #breakingnews",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdmVPTjhlS2docU9OWkJkYjVQcmRCY2xoeXpSeWFIVUd6U1BVbGZpY095elg2RWFJZGk0YXUySHZ2MWJpRVk3V0dYZmF1SkZrWHNnMXBuVEJWY3FYdGtTRXpqcUdrejhJZ3lNSXBSdjNURzFLSUQ1Y1FDMEd1ZTVmWXhjbFlnM1hvaWRLeldoMDVwOXZoM1Q5UzUwYVlPcS0xZHBPLUVTOEVyejJEaV9QLWx4VGZuZE5LNmdyLTJiMVpRWHhMbGd3NGFRSGNtQUk1dFRNQlVfTQ?oc=5"
         }
       ],
       "checks": {
@@ -4907,55 +4966,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "AI: misidentified object"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-FF39D10A",
-      "date": "2026-12-17T06:14:06.000Z",
-      "firstSeen": "2026-12-17T06:14:06.000Z",
-      "lastSeen": "2026-12-17T06:14:06.000Z",
-      "lat": 33.4484,
-      "lng": -112.074,
-      "region": "NA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "REDDIT r/HighStrangeness, REDDIT r/Skydentify",
-      "location": "Phoenix, USA",
-      "title": {
-        "en": "Green light sighting reported over Phoenix",
-        "it": "Avvistamento di luce verde segnalato sopra Phoenix",
-        "es": "Avistamiento de luz verde reportado sobre Phoenix",
-        "pt": "Avistamento de luz verde relatado sobre Phoenix",
-        "fr": "Observation d'une lumière verte signalée au-dessus de Phoenix",
-        "ru": "Над Финиксом замечен зеленый свет",
-        "zh": "凤凰城上空出现绿色光点",
-        "ar": "تم الإبلاغ عن رصد ضوء أخضر فوق فينيكس"
-      },
-      "summary": {
-        "en": "An eyewitness reported a silent green light moving at high speed over north Phoenix.",
-        "it": "Un testimone ha segnalato una luce verde silenziosa che si muoveva ad alta velocità sopra Phoenix nord.",
-        "es": "Un testigo reportó una luz verde silenciosa moviéndose a alta velocidad sobre el norte de Phoenix.",
-        "pt": "Uma testemunha relatou uma luz verde silenciosa movendo-se em alta velocidade sobre o norte de Phoenix.",
-        "fr": "Un témoin a signalé une lumière verte silencieuse se déplaçant à grande vitesse au-dessus du nord de Phoenix.",
-        "ru": "Очевидец сообщил о бесшумном зеленом свете, движущемся на высокой скорости над северным Финиксом.",
-        "zh": "一名目击者报告称，凤凰城北部上空出现了一个高速移动的无声绿色光点。",
-        "ar": "أبلغ شاهد عيان عن رصد ضوء أخضر صامت يتحرك بسرعة عالية فوق شمال فينيكس."
-      },
-      "links": [
-        {
-          "source": "Reddit r/HighStrangeness",
-          "title": "Weird light over Phoenix tonight",
-          "url": "https://www.reddit.com/r/HighStrangeness/comments/1ymvnzi/weird_light_over_phoenix_tonight/"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
       },
       "notes": [],
       "aiVerified": true
