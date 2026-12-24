@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T07:33:56.044Z",
+  "updatedAt": "2026-12-24T07:43:47.648Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 177
+      "count": 176
     },
     "reddit": {
       "ok": true,
@@ -46,10 +46,10 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-24T06:20:46.408Z",
-      "rawCount": 49,
+      "updatedAt": "2026-12-24T07:43:47.631Z",
+      "rawCount": 48,
       "queued": 1,
-      "kept": 0
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-24T06:34:27.358Z",
@@ -2827,6 +2827,57 @@
           "source": "Google News KR",
           "title": "[이슈&논란] 中 구이저우 상공 정체불명 단발 스텔스기…LDMF 실기냐 '중국판 F-35B'냐",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CaU5sMWdxUEJtajQ5TDJ0U08wa2VBRUI5YjBOa2ttU2ptUE1XNWMtb0dHOUpaZGc1QW9pVVhxdmp3anp0TXVON3BMOEUtQXhSUlNLWHNqRWo0UzQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-EE7475FE",
+      "date": "2026-12-21T08:00:00.000Z",
+      "firstSeen": "2026-12-21T08:00:00.000Z",
+      "lastSeen": "2026-12-21T08:00:00.000Z",
+      "sightingDate": "2026-12-21",
+      "lat": 35.4333,
+      "lng": 133.3333,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS JP",
+      "location": "Yonago, Japan",
+      "sector": "apac",
+      "title": {
+        "en": "Mysterious blue pillar observed in the evening sky over Yonago",
+        "it": "Misterioso pilastro blu osservato nel cielo serale sopra Yonago",
+        "es": "Misterioso pilar azul observado en el cielo nocturno sobre Yonago",
+        "pt": "Misterioso pilar azul observado no céu noturno sobre Yonago",
+        "fr": "Mystérieux pilier bleu observé dans le ciel du soir au-dessus de Yonago",
+        "ru": "Загадочный синий столб замечен в вечернем небе над Йонаго",
+        "zh": "米子市夜空出现神秘蓝色光柱",
+        "ar": "عمود أزرق غامض يظهر في سماء المساء فوق يوناجو"
+      },
+      "summary": {
+        "en": "Witnesses in Yonago reported a strange blue pillar of light in the evening sky on December 21. The phenomenon remains unidentified.",
+        "it": "Testimoni a Yonago hanno segnalato uno strano pilastro di luce blu nel cielo serale il 21 dicembre. Il fenomeno rimane non identificato.",
+        "es": "Testigos en Yonago informaron sobre un extraño pilar de luz azul en el cielo nocturno el 21 de diciembre. El fenómeno permanece sin identificar.",
+        "pt": "Testemunhas em Yonago relataram um estranho pilar de luz azul no céu noturno em 21 de dezembro. O fenômeno permanece não identificado.",
+        "fr": "Des témoins à Yonago ont signalé un étrange pilier de lumière bleue dans le ciel du soir le 21 décembre. Le phénomène reste non identifié.",
+        "ru": "Очевидцы в Йонаго сообщили о странном синем столбе света в вечернем небе 21 декабря. Природа явления остается невыясненной.",
+        "zh": "12月21日，米子市目击者报告称夜空中出现了一道奇怪的蓝色光柱。该现象目前尚未得到解释。",
+        "ar": "أبلغ شهود عيان في يوناجو عن عمود ضوئي أزرق غريب في سماء المساء يوم 21 ديسمبر. لا تزال الظاهرة غير محددة."
+      },
+      "links": [
+        {
+          "source": "Google News JP",
+          "title": "夕暮れ時の空に現れた「謎の青い柱」目撃情報相次ぐ…「青い渦巻」「青い光？虹？」「地震雲かな？」「新しい宇宙兵器？」「UFOからの飛来？」 正体は？ | BSSニュース | BSS山陰放送",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE92VXBmRGhjd2pFVjZpdVdRcTdQX1ZVLUZyZlgwcks5SERzZnlINi1hMXBJcG96bXJwVURCcmItMy10QWhrVlVTUGVOWlhiUkpkUGQzSEF6RVNUODBfbF9ESi1sNA?oc=5"
         }
       ],
       "checks": {
