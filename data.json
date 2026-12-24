@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T17:25:51.148Z",
+  "updatedAt": "2026-12-24T17:33:01.161Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,27 +11,27 @@
     },
     "gnews": {
       "ok": true,
-      "count": 178
+      "count": 163
     },
     "reddit": {
-      "ok": true,
-      "count": 6
+      "ok": false,
+      "count": 0
     },
     "bluesky": {
       "ok": true,
-      "count": 32
+      "count": 30
     },
     "mastodon": {
       "ok": true,
-      "count": 38
+      "count": 39
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-24T16:39:21.334Z",
-      "rawCount": 87,
-      "queued": 6,
-      "kept": 1
+      "updatedAt": "2026-12-24T17:33:01.148Z",
+      "rawCount": 65,
+      "queued": 2,
+      "kept": 0
     },
     "europe": {
       "updatedAt": "2026-12-24T16:53:48.860Z",
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "ca7d1d8cfaeb": 1798133535223,
+    "dcc778b1f866": 1798133535223,
     "a46fe51d2670": 1798131183756,
     "d4c22b0901e0": 1798130310908,
     "fdc0c609b28d": 1798130310908,
@@ -856,9 +858,7 @@
     "fb6d0e6636f5": 1797798888392,
     "53c1429b5ee2": 1797798888392,
     "1ae159728474": 1797798888392,
-    "ecbc68bb792c": 1797798888392,
-    "b79bba14444f": 1797798888392,
-    "51aed5186910": 1797798888392
+    "ecbc68bb792c": 1797798888392
   },
   "events": [
     {
