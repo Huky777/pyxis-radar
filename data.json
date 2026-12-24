@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T03:34:00.657Z",
+  "updatedAt": "2026-12-24T03:42:00.123Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -15,7 +15,7 @@
     },
     "reddit": {
       "ok": true,
-      "count": 32
+      "count": 12
     },
     "bluesky": {
       "ok": true,
@@ -23,15 +23,15 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 39
+      "count": 38
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-24T02:43:02.163Z",
-      "rawCount": 106,
-      "queued": 5,
-      "kept": 0
+      "updatedAt": "2026-12-24T03:42:00.105Z",
+      "rawCount": 85,
+      "queued": 7,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-24T02:55:48.633Z",
@@ -59,6 +59,12 @@
     }
   },
   "rejectedCache": {
+    "b158b23f88d0": 1798083712826,
+    "f6fad101974e": 1798083712826,
+    "46d2b9581c31": 1798083712826,
+    "ccbab9835b8d": 1798083712826,
+    "aa54c940523a": 1798083712826,
+    "36c5c6db2a37": 1798083712826,
     "a7428134e7f6": 1798083236930,
     "3c5e1ee481c3": 1798083236930,
     "a0cee527a63b": 1798082524243,
@@ -852,78 +858,21 @@
     "5b18ba09f27a": 1797762318556,
     "48bd916c157b": 1797762318556,
     "95f5f229d5db": 1797762318556,
-    "ebdd1b3764df": 1797761759917,
-    "a384c94d3728": 1797758824716,
-    "7455f78caae7": 1797758824716,
-    "5ffca365cb09": 1797758824716,
-    "e9409a0734d7": 1797758824716,
-    "66ed813f5466": 1797757795489,
-    "0bed72152f5b": 1797757795489
+    "ebdd1b3764df": 1797761759917
   },
   "events": [
     {
-      "id": "PYX-A3848828",
-      "date": "2026-12-24T02:00:35.000Z",
-      "firstSeen": "2026-12-24T02:00:35.000Z",
-      "lastSeen": "2026-12-24T02:00:35.000Z",
-      "sightingDate": "2026-12-23",
-      "lat": 25.5,
-      "lng": 51.5,
-      "region": "APAC",
-      "domain": "sea",
-      "state": 1,
-      "sources": 1,
-      "channels": "GOOGLE NEWS ES",
-      "location": "Gulf of Qatar, Qatar",
-      "sector": "europe",
-      "title": {
-        "en": "Nakilat vessel Al Shamal reports collision with unidentified object",
-        "it": "La nave Nakilat Al Shamal segnala una collisione con un oggetto non identificato",
-        "es": "El buque Al Shamal de Nakilat reporta colisión con objeto no identificado",
-        "pt": "Navio Al Shamal da Nakilat relata colisão com objeto não identificado",
-        "fr": "Le navire Al Shamal de Nakilat signale une collision avec un objet non identifié",
-        "ru": "Судно Al Shamal компании Nakilat столкнулось с неопознанным объектом",
-        "zh": "Nakilat旗下Al Shamal号货轮报告与不明物体发生碰撞",
-        "ar": "سفينة تابعة لشركة ناقلات تبلغ عن اصطدام بجسم مجهول الهوية"
-      },
-      "summary": {
-        "en": "The LNG carrier Al Shamal sustained damage after striking an unidentified object in the Gulf of Qatar. Authorities are currently assessing the nature of the impact.",
-        "it": "La nave GNL Al Shamal ha subito danni dopo aver colpito un oggetto non identificato nel Golfo del Qatar. Le autorità stanno valutando la natura dell'impatto.",
-        "es": "El buque metanero Al Shamal sufrió daños tras impactar contra un objeto no identificado en el Golfo de Qatar. Las autoridades evalúan la naturaleza del impacto.",
-        "pt": "O navio GNL Al Shamal sofreu danos após atingir um objeto não identificado no Golfo do Catar. As autoridades estão avaliando a natureza do impacto.",
-        "fr": "Le méthanier Al Shamal a subi des dommages après avoir heurté un objet non identifié dans le golfe du Qatar. Les autorités évaluent actuellement la nature de l'impact.",
-        "ru": "Газовоз Al Shamal получил повреждения после столкновения с неопознанным объектом в Персидском заливе у Катара. Власти оценивают характер инцидента.",
-        "zh": "液化天然气运输船Al Shamal号在卡塔尔湾撞击不明物体后受损。当局目前正在评估撞击的性质。",
-        "ar": "تعرضت ناقلة الغاز الطبيعي المسال \"الشمال\" لأضرار بعد اصطدامها بجسم مجهول في خليج قطر. وتقوم السلطات حالياً بتقييم طبيعة الحادث."
-      },
-      "links": [
-        {
-          "source": "Google News ES",
-          "title": "Nakilat evalúa magnitud de averías del Al Shamal tras impacto de \"objeto no identificado\"",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU1N1VVpYMW9kdEhnUzY3ckh1d3Q2NTBzSmpCQmZvd2R4WnBCSGloRWFsSW5LUjlnOFVkUjBhdDFmRWFfbEtHU0YyaklubGxZd0ZHWEZqNG1iTm56c3FBNTFVc3d0dnUxS0VfSUtybHNLdTAxXzIxSl91cjE4bHhydnFsSlNaRVpWOEJkeTJKUG1fZ3B6MWxuYmpFdGtESE5uREJnVElSV0ltU18xbzZGczRYdEpWZw?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "SECTOR WATCH",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
       "id": "PYX-7963C8EE",
-      "date": "2026-12-24T00:43:17.779Z",
+      "date": "2026-12-24T02:31:22.229Z",
       "firstSeen": "2026-12-21T18:01:26.353Z",
-      "lastSeen": "2026-12-24T00:43:17.779Z",
+      "lastSeen": "2026-12-24T02:31:22.229Z",
       "sightingDate": "2026-12-12",
       "lat": 42.4072,
       "lng": -71.3824,
       "region": "NA",
       "domain": "air",
       "state": 0,
-      "sources": 10,
+      "sources": 11,
       "channels": "BLUESKY PUBLIC, MASTODON (mastodon.social), GOOGLE NEWS ID",
       "location": "Massachusetts, USA",
       "sector": "americas",
@@ -997,6 +946,11 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "CLAIMED, by the Daily Mail: a 17:50 photo from Winchester, Massachusetts (12 Dec 2026) \"seemed to suggest t...",
           "url": "https://bsky.app/profile/did:plc:6akqxirjabl5ze6uncoru3ce/post/3n5etz727ls25"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "🛸 Silent Black Triangle Reported Over Winchester and Arlington, Massachusetts 📍 Winchester, Massachusetts...",
+          "url": "https://bsky.app/profile/did:plc:ryghxvusbiklqo2sqokg2sno/post/3n5f22hdnrp23"
         }
       ],
       "checks": {
@@ -1004,6 +958,57 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "AI: long exposure photography"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-A3848828",
+      "date": "2026-12-24T02:00:35.000Z",
+      "firstSeen": "2026-12-24T02:00:35.000Z",
+      "lastSeen": "2026-12-24T02:00:35.000Z",
+      "sightingDate": "2026-12-23",
+      "lat": 25.5,
+      "lng": 51.5,
+      "region": "APAC",
+      "domain": "sea",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS ES",
+      "location": "Gulf of Qatar, Qatar",
+      "sector": "europe",
+      "title": {
+        "en": "Nakilat vessel Al Shamal reports collision with unidentified object",
+        "it": "La nave Nakilat Al Shamal segnala una collisione con un oggetto non identificato",
+        "es": "El buque Al Shamal de Nakilat reporta colisión con objeto no identificado",
+        "pt": "Navio Al Shamal da Nakilat relata colisão com objeto não identificado",
+        "fr": "Le navire Al Shamal de Nakilat signale une collision avec un objet non identifié",
+        "ru": "Судно Al Shamal компании Nakilat столкнулось с неопознанным объектом",
+        "zh": "Nakilat旗下Al Shamal号货轮报告与不明物体发生碰撞",
+        "ar": "سفينة تابعة لشركة ناقلات تبلغ عن اصطدام بجسم مجهول الهوية"
+      },
+      "summary": {
+        "en": "The LNG carrier Al Shamal sustained damage after striking an unidentified object in the Gulf of Qatar. Authorities are currently assessing the nature of the impact.",
+        "it": "La nave GNL Al Shamal ha subito danni dopo aver colpito un oggetto non identificato nel Golfo del Qatar. Le autorità stanno valutando la natura dell'impatto.",
+        "es": "El buque metanero Al Shamal sufrió daños tras impactar contra un objeto no identificado en el Golfo de Qatar. Las autoridades evalúan la naturaleza del impacto.",
+        "pt": "O navio GNL Al Shamal sofreu danos após atingir um objeto não identificado no Golfo do Catar. As autoridades estão avaliando a natureza do impacto.",
+        "fr": "Le méthanier Al Shamal a subi des dommages après avoir heurté un objet non identifié dans le golfe du Qatar. Les autorités évaluent actuellement la nature de l'impact.",
+        "ru": "Газовоз Al Shamal получил повреждения после столкновения с неопознанным объектом в Персидском заливе у Катара. Власти оценивают характер инцидента.",
+        "zh": "液化天然气运输船Al Shamal号在卡塔尔湾撞击不明物体后受损。当局目前正在评估撞击的性质。",
+        "ar": "تعرضت ناقلة الغاز الطبيعي المسال \"الشمال\" لأضرار بعد اصطدامها بجسم مجهول في خليج قطر. وتقوم السلطات حالياً بتقييم طبيعة الحادث."
+      },
+      "links": [
+        {
+          "source": "Google News ES",
+          "title": "Nakilat evalúa magnitud de averías del Al Shamal tras impacto de \"objeto no identificado\"",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU1N1VVpYMW9kdEhnUzY3ckh1d3Q2NTBzSmpCQmZvd2R4WnBCSGloRWFsSW5LUjlnOFVkUjBhdDFmRWFfbEtHU0YyaklubGxZd0ZHWEZqNG1iTm56c3FBNTFVc3d0dnUxS0VfSUtybHNLdTAxXzIxSl91cjE4bHhydnFsSlNaRVpWOEJkeTJKUG1fZ3B6MWxuYmpFdGtESE5uREJnVElSV0ltU18xbzZGczRYdEpWZw?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "SECTOR WATCH",
+        "sat": "NONE",
+        "weather": "CLEAR"
       },
       "notes": [],
       "aiVerified": true
