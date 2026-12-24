@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T11:30:04.394Z",
+  "updatedAt": "2026-12-24T11:37:01.357Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 19
+      "count": 20
     },
     "gnews": {
       "ok": true,
-      "count": 177
+      "count": 176
     },
     "reddit": {
       "ok": false,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-24T10:43:48.670Z",
+      "updatedAt": "2026-12-24T11:37:01.342Z",
       "rawCount": 101,
-      "queued": 5,
-      "kept": 1
+      "queued": 3,
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-24T10:56:49.260Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "25838c44ebcb": 1798112216070,
     "bf286060800d": 1798110707644,
     "73b8f1d4dfb5": 1798109806993,
     "016386a7531f": 1798109022544,
@@ -857,10 +858,65 @@
     "779a103367de": 1797785162219,
     "818a8f6dcc4e": 1797785162219,
     "c924008913f5": 1797785162219,
-    "dacee27fd9c5": 1797784655600,
-    "cdd6c39fa8ff": 1797782702833
+    "dacee27fd9c5": 1797784655600
   },
   "events": [
+    {
+      "id": "PYX-601E0AE9",
+      "date": "2026-12-24T11:32:08.000Z",
+      "firstSeen": "2026-12-24T11:32:08.000Z",
+      "lastSeen": "2026-12-24T11:32:08.000Z",
+      "sightingDate": "2026-12-23",
+      "lat": 64,
+      "lng": 30,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 2,
+      "channels": "GDELT 2.0, BLUESKY PUBLIC",
+      "location": "Eastern Border, Finland",
+      "sector": "americas",
+      "title": {
+        "en": "Finnish Air Force intercepts unidentified object near eastern border",
+        "it": "L'aeronautica finlandese intercetta un oggetto non identificato vicino al confine orientale",
+        "es": "La Fuerza Aérea finlandesa intercepta un objeto no identificado cerca de la frontera oriental",
+        "pt": "Força Aérea finlandesa intercepta objeto não identificado perto da fronteira oriental",
+        "fr": "L'armée de l'air finlandaise intercepte un objet non identifié près de la frontière orientale",
+        "ru": "ВВС Финляндии перехватили неопознанный объект у восточной границы",
+        "zh": "芬兰空军在东部边境拦截不明飞行物",
+        "ar": "القوات الجوية الفنلندية تعترض جسماً مجهولاً بالقرب من الحدود الشرقية"
+      },
+      "summary": {
+        "en": "On December 23, 2026, the Finnish Air Force shot down an unidentified flying object that crossed the country's eastern border. Authorities identified the object as a suspected drone.",
+        "it": "Il 23 dicembre 2026, l'aeronautica finlandese ha abbattuto un oggetto volante non identificato che ha attraversato il confine orientale del paese. Le autorità hanno identificato l'oggetto come un sospetto drone.",
+        "es": "El 23 de diciembre de 2026, la Fuerza Aérea finlandesa derribó un objeto volador no identificado que cruzó la frontera oriental del país. Las autoridades identificaron el objeto como un presunto dron.",
+        "pt": "Em 23 de dezembro de 2026, a Força Aérea finlandesa abateu um objeto voador não identificado que cruzou a fronteira oriental do país. As autoridades identificaram o objeto como um suposto drone.",
+        "fr": "Le 23 décembre 2026, l'armée de l'air finlandaise a abattu un objet volant non identifié ayant traversé la frontière orientale du pays. Les autorités ont identifié l'objet comme étant un drone suspect.",
+        "ru": "23 декабря 2026 года ВВС Финляндии сбили неопознанный летающий объект, пересекший восточную границу страны. Власти идентифицировали объект как предполагаемый беспилотник.",
+        "zh": "2026年12月23日，芬兰空军击落了一个越过该国东部边境的不明飞行物。当局将该物体确认为疑似无人机。",
+        "ar": "في 23 ديسمبر 2026، أسقطت القوات الجوية الفنلندية جسماً طائراً مجهولاً عبر الحدود الشرقية للبلاد. وقد حددت السلطات الجسم على أنه طائرة بدون طيار مشتبه بها."
+      },
+      "links": [
+        {
+          "source": "GDELT 2.0",
+          "title": "Finland discovers wreckage of suspected Ukrainian drone",
+          "url": "https://en.apa.az/europe/finland-discovers-wreckage-of-suspected-ukrainian-drone-544162"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "🔴 Finland shoots down unidentified flying object; authorities believe it's a Ukrainian drone Helsingin San...",
+          "url": "https://bsky.app/profile/did:plc:2pjx5oh6d2bm6srwdxtl7bg2/post/3n5fub6a27e22"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: Ukrainian drone"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-05AC801E",
       "date": "2026-12-24T09:55:00.000Z",
