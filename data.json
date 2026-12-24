@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:23:41.022Z",
+  "updatedAt": "2026-12-24T20:29:14.434Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 2
+      "count": 20
     },
     "gnews": {
       "ok": true,
-      "count": 174
+      "count": 175
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 27
+      "count": 32
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-24T19:37:31.921Z",
-      "rawCount": 76,
-      "queued": 8,
-      "kept": 0
+      "updatedAt": "2026-12-24T20:29:14.421Z",
+      "rawCount": 100,
+      "queued": 10,
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-24T19:49:19.857Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "3ec2cfdddeeb": 1798144144802,
+    "fa8a8122c0d6": 1798144144802,
+    "8d114198d0f7": 1798144144802,
+    "fcfaa26f9abf": 1798144144802,
+    "5b6e49204904": 1798144144802,
+    "23f40b391751": 1798144144802,
+    "e7285c2b8cc8": 1798144144802,
+    "ba663e24bd0f": 1798144144802,
     "48d3b02980e1": 1798143818127,
     "72af20f8a46e": 1798143818127,
     "ab1570981a53": 1798141043206,
@@ -850,17 +858,171 @@
     "a01377cd4170": 1797808437552,
     "0d5c240ba1c2": 1797807088658,
     "5246565d7c7e": 1797806044763,
-    "63c6abcc2c22": 1797806044763,
-    "e972a00563bf": 1797806044763,
-    "76dd6d818c2a": 1797806044763,
-    "745d6eb1c2a7": 1797806044763,
-    "ed50aa99d9e8": 1797806044763,
-    "e10a74649701": 1797806044763,
-    "b380b547895b": 1797806044763,
-    "fe57e13c38ef": 1797805443516,
-    "b00fdffe9d20": 1797803534050
+    "63c6abcc2c22": 1797806044763
   },
   "events": [
+    {
+      "id": "PYX-D321EDD9",
+      "date": "2026-12-24T20:02:04.853Z",
+      "firstSeen": "2026-12-23T20:30:55.820Z",
+      "lastSeen": "2026-12-24T20:02:04.853Z",
+      "sightingDate": "2026-12-23",
+      "lat": 35.1833,
+      "lng": -106.4458,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Sandia Mountains, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Military Helicopter Near-Miss with Black Cylinder UAP",
+        "it": "Quasi collisione tra elicottero militare e UAP cilindrico nero",
+        "es": "Casi colisión de helicóptero militar con UAP cilíndrico negro",
+        "pt": "Quase colisão de helicóptero militar com UAP cilíndrico preto",
+        "fr": "Quasi-collision entre un hélicoptère militaire et un UAP cylindrique noir",
+        "ru": "Опасное сближение военного вертолета с черным цилиндрическим НЛО",
+        "zh": "军用直升机与黑色圆柱形不明飞行物险些相撞",
+        "ar": "مروحية عسكرية تتجنب اصطداماً وشيكاً مع جسم طائر مجهول أسطواني أسود"
+      },
+      "summary": {
+        "en": "A report indicates a military helicopter nearly collided with a black, cylindrical unidentified aerial phenomenon near the Sandia Mountains. The incident is currently under review.",
+        "it": "Un rapporto indica che un elicottero militare ha quasi colliso con un fenomeno aereo non identificato cilindrico e nero vicino alle montagne Sandia. L'incidente è attualmente sotto esame.",
+        "es": "Un informe indica que un helicóptero militar casi colisiona con un fenómeno aéreo no identificado cilíndrico y negro cerca de las montañas Sandia. El incidente está bajo revisión.",
+        "pt": "Um relatório indica que um helicóptero militar quase colidiu com um fenômeno aéreo não identificado cilíndrico e preto perto das montanhas Sandia. O incidente está sob revisão.",
+        "fr": "Un rapport indique qu'un hélicoptère militaire a failli entrer en collision avec un phénomène aérien non identifié cylindrique et noir près des montagnes Sandia. L'incident est en cours d'examen.",
+        "ru": "В отчете говорится, что военный вертолет едва избежал столкновения с черным цилиндрическим неопознанным воздушным явлением недалеко от гор Сандия. Инцидент расследуется.",
+        "zh": "报告显示，一架军用直升机在桑迪亚山脉附近与一个黑色圆柱形不明空中现象险些相撞。该事件目前正在审查中。",
+        "ar": "يشير تقرير إلى أن مروحية عسكرية كادت تصطدم بظاهرة جوية مجهولة أسطوانية سوداء بالقرب من جبال سانديا. الحادث قيد المراجعة حالياً."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Helicóptero militar quase colidiu com UAP em forma de cilindro preto, diz relatório https://vigilia.com.br/...",
+          "url": "https://bsky.app/profile/did:plc:73cqijqer7d7jq3aggk3egxd/post/3n5efvwsonp2e"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Newly released Army intelligence files describe a helicopter narrowly missing a stationary, cold black cyli...",
+          "url": "https://bsky.app/profile/did:plc:wimxhyj6jm3v7rs72wouqpf3/post/3n5gurbc6j62j"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-7963C8EE",
+      "date": "2026-12-24T20:01:10.473Z",
+      "firstSeen": "2026-12-21T18:01:26.353Z",
+      "lastSeen": "2026-12-24T20:01:10.473Z",
+      "sightingDate": "2026-12-12",
+      "lat": 42.4072,
+      "lng": -71.3824,
+      "region": "NA",
+      "domain": "air",
+      "state": 0,
+      "sources": 12,
+      "channels": "BLUESKY PUBLIC, MASTODON (mastodon.social), GOOGLE NEWS ID",
+      "location": "Massachusetts, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Multiple witnesses report black triangular object over Massachusetts",
+        "it": "Testimoni multipli segnalano un oggetto triangolare nero sopra il Massachusetts",
+        "es": "Múltiples testigos reportan un objeto triangular negro sobre Massachusetts",
+        "pt": "Múltiplas testemunhas relatam objeto triangular preto sobre Massachusetts",
+        "fr": "De multiples témoins signalent un objet triangulaire noir au-dessus du Massachusetts",
+        "ru": "Многочисленные свидетели сообщают о черном треугольном объекте над Массачусетсом",
+        "zh": "多名目击者报告马萨诸塞州上空出现黑色三角形物体",
+        "ar": "شهود متعددون يبلغون عن جسم مثلث أسود فوق ماساتشوستس"
+      },
+      "summary": {
+        "en": "Witnesses observed a black triangular object over eastern Massachusetts on December 12. The object appeared translucent and vanished within seconds.",
+        "it": "I testimoni hanno osservato un oggetto triangolare nero sopra il Massachusetts orientale il 12 dicembre. L'oggetto appariva traslucido ed è svanito in pochi secondi.",
+        "es": "Testigos observaron un objeto triangular negro sobre el este de Massachusetts el 12 de diciembre. El objeto parecía translúcido y desapareció en segundos.",
+        "pt": "Testemunhas observaram um objeto triangular preto sobre o leste de Massachusetts em 12 de dezembro. O objeto parecia translúcido e desapareceu em segundos.",
+        "fr": "Des témoins ont observé un objet triangulaire noir au-dessus de l'est du Massachusetts le 12 décembre. L'objet semblait translucide et a disparu en quelques secondes.",
+        "ru": "12 декабря свидетели наблюдали черный треугольный объект над восточной частью Массачусетса. Объект выглядел полупрозрачным и исчез за считанные секунды.",
+        "zh": "12月12日，目击者在马萨诸塞州东部上空观察到一个黑色三角形物体。该物体呈半透明状，并在几秒钟内消失。",
+        "ar": "شاهد شهود عيان جسماً مثلثاً أسود فوق شرق ماساتشوستس في 12 ديسمبر. بدا الجسم شفافاً واختفى في غضون ثوانٍ."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "A black triangular UFO over eastern Massachusetts was reported by multiple witnesses on December 12, vanish...",
+          "url": "https://bsky.app/profile/did:plc:zlxwgkchnvfhh6vxz6tphwby/post/3n574mrqcpd2l"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Two Photos of the Same Massachusetts Object Don’t Match One photo shows a glowing triangle; the other appea...",
+          "url": "https://bsky.app/profile/did:plc:s7bgbxltarbauk6igm46ogek/post/3n57nv2uknv2x"
+        },
+        {
+          "source": "Google News ID",
+          "title": "Penampakan UFO Segitiga Hitam Raksasa di Massachusetts AS",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcjBTMlI3aXYtVXRKcDQ3UTk4UWNCNG9ZeEJINkZFTGIyMDYyUVh1TVdtTHlHbDU1M0w2QXExU2NZZlItNkJjaUJURnVOUkk5Wjg5SnJleUFRX3lXYUR6TVJJSDVXMlF3ZnhMMW9KMHBvQWhwSWVGLTNqMGxyYTY2SjJQVFV0RUswbndReDVCWHZDelB1RnVzVVpSTnRYd01CczhRSmdqbGs?oc=5"
+        },
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "A large triangular UFO has been spotted over Massachusetts and reported by five separate witnesses to NUFOR...",
+          "url": "https://bsky.app/profile/did:plc:beclsti4thck2kx6xykfudjv/post/3n5a276ebqk24"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New File Drop: a black triangle over Winchester and Arlington, Massachusetts, 12 Dec. ON THE RECORD: five N...",
+          "url": "https://bsky.app/profile/did:plc:6akqxirjabl5ze6uncoru3ce/post/3n5baf6rxdk2n"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Residents report a silent, semi-transparent black triangle over Massachusetts, while an intelligence source...",
+          "url": "https://bsky.app/profile/did:plc:wimxhyj6jm3v7rs72wouqpf3/post/3n5buejjmei27"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Twelve people reported a triangular object over two Massachusetts towns on December 12. Galileo Project tel...",
+          "url": "https://bsky.app/profile/did:plc:wokwic37hign4dx6goca4u6n/post/3n5bzc5iqqe22"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Residents of Massachusetts report seeing huge, translucent UFO. \"Witnesses estimated that the triangle was ...",
+          "url": "https://bsky.app/profile/did:plc:22g3mf3sm5z4lp7zfk6ncv32/post/3n5ccagxepk2d"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "📡 UAP REPORT Five eyewitness reports describe an unusual black triangle over Massachusetts. A nearby drone...",
+          "url": "https://bsky.app/profile/did:plc:zxpcowijvsrhuqxbdnt5k5wc/post/3n5dxh7jagt24"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "CLAIMED, by the Daily Mail: a 17:50 photo from Winchester, Massachusetts (12 Dec 2026) \"seemed to suggest t...",
+          "url": "https://bsky.app/profile/did:plc:6akqxirjabl5ze6uncoru3ce/post/3n5etz727ls25"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "🛸 Silent Black Triangle Reported Over Winchester and Arlington, Massachusetts 📍 Winchester, Massachusetts...",
+          "url": "https://bsky.app/profile/did:plc:ryghxvusbiklqo2sqokg2sno/post/3n5f22hdnrp23"
+        },
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "Another article, this time from the International Business Times, about the “black triangular UFO” in Massa...",
+          "url": "https://bsky.app/profile/did:plc:beclsti4thck2kx6xykfudjv/post/3n5f3txbdck2p"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: long exposure photography"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-8776FD77",
       "date": "2026-12-24T15:16:35.566Z",
@@ -1452,112 +1614,6 @@
       "aiVerified": true
     },
     {
-      "id": "PYX-7963C8EE",
-      "date": "2026-12-24T03:03:31.786Z",
-      "firstSeen": "2026-12-21T18:01:26.353Z",
-      "lastSeen": "2026-12-24T03:03:31.786Z",
-      "sightingDate": "2026-12-12",
-      "lat": 42.4072,
-      "lng": -71.3824,
-      "region": "NA",
-      "domain": "air",
-      "state": 0,
-      "sources": 12,
-      "channels": "BLUESKY PUBLIC, MASTODON (mastodon.social), GOOGLE NEWS ID",
-      "location": "Massachusetts, USA",
-      "sector": "americas",
-      "title": {
-        "en": "Multiple witnesses report black triangular object over Massachusetts",
-        "it": "Testimoni multipli segnalano un oggetto triangolare nero sopra il Massachusetts",
-        "es": "Múltiples testigos reportan un objeto triangular negro sobre Massachusetts",
-        "pt": "Múltiplas testemunhas relatam objeto triangular preto sobre Massachusetts",
-        "fr": "De multiples témoins signalent un objet triangulaire noir au-dessus du Massachusetts",
-        "ru": "Многочисленные свидетели сообщают о черном треугольном объекте над Массачусетсом",
-        "zh": "多名目击者报告马萨诸塞州上空出现黑色三角形物体",
-        "ar": "شهود متعددون يبلغون عن جسم مثلث أسود فوق ماساتشوستس"
-      },
-      "summary": {
-        "en": "Witnesses observed a black triangular object over eastern Massachusetts on December 12. The object appeared translucent and vanished within seconds.",
-        "it": "I testimoni hanno osservato un oggetto triangolare nero sopra il Massachusetts orientale il 12 dicembre. L'oggetto appariva traslucido ed è svanito in pochi secondi.",
-        "es": "Testigos observaron un objeto triangular negro sobre el este de Massachusetts el 12 de diciembre. El objeto parecía translúcido y desapareció en segundos.",
-        "pt": "Testemunhas observaram um objeto triangular preto sobre o leste de Massachusetts em 12 de dezembro. O objeto parecia translúcido e desapareceu em segundos.",
-        "fr": "Des témoins ont observé un objet triangulaire noir au-dessus de l'est du Massachusetts le 12 décembre. L'objet semblait translucide et a disparu en quelques secondes.",
-        "ru": "12 декабря свидетели наблюдали черный треугольный объект над восточной частью Массачусетса. Объект выглядел полупрозрачным и исчез за считанные секунды.",
-        "zh": "12月12日，目击者在马萨诸塞州东部上空观察到一个黑色三角形物体。该物体呈半透明状，并在几秒钟内消失。",
-        "ar": "شاهد شهود عيان جسماً مثلثاً أسود فوق شرق ماساتشوستس في 12 ديسمبر. بدا الجسم شفافاً واختفى في غضون ثوانٍ."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "A black triangular UFO over eastern Massachusetts was reported by multiple witnesses on December 12, vanish...",
-          "url": "https://bsky.app/profile/did:plc:zlxwgkchnvfhh6vxz6tphwby/post/3n574mrqcpd2l"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Two Photos of the Same Massachusetts Object Don’t Match One photo shows a glowing triangle; the other appea...",
-          "url": "https://bsky.app/profile/did:plc:s7bgbxltarbauk6igm46ogek/post/3n57nv2uknv2x"
-        },
-        {
-          "source": "Google News ID",
-          "title": "Penampakan UFO Segitiga Hitam Raksasa di Massachusetts AS",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcjBTMlI3aXYtVXRKcDQ3UTk4UWNCNG9ZeEJINkZFTGIyMDYyUVh1TVdtTHlHbDU1M0w2QXExU2NZZlItNkJjaUJURnVOUkk5Wjg5SnJleUFRX3lXYUR6TVJJSDVXMlF3ZnhMMW9KMHBvQWhwSWVGLTNqMGxyYTY2SjJQVFV0RUswbndReDVCWHZDelB1RnVzVVpSTnRYd01CczhRSmdqbGs?oc=5"
-        },
-        {
-          "source": "Bluesky (UFO or UAP)",
-          "title": "A large triangular UFO has been spotted over Massachusetts and reported by five separate witnesses to NUFOR...",
-          "url": "https://bsky.app/profile/did:plc:beclsti4thck2kx6xykfudjv/post/3n5a276ebqk24"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "New File Drop: a black triangle over Winchester and Arlington, Massachusetts, 12 Dec. ON THE RECORD: five N...",
-          "url": "https://bsky.app/profile/did:plc:6akqxirjabl5ze6uncoru3ce/post/3n5baf6rxdk2n"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Residents report a silent, semi-transparent black triangle over Massachusetts, while an intelligence source...",
-          "url": "https://bsky.app/profile/did:plc:wimxhyj6jm3v7rs72wouqpf3/post/3n5buejjmei27"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Twelve people reported a triangular object over two Massachusetts towns on December 12. Galileo Project tel...",
-          "url": "https://bsky.app/profile/did:plc:wokwic37hign4dx6goca4u6n/post/3n5bzc5iqqe22"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Residents of Massachusetts report seeing huge, translucent UFO. \"Witnesses estimated that the triangle was ...",
-          "url": "https://bsky.app/profile/did:plc:22g3mf3sm5z4lp7zfk6ncv32/post/3n5ccagxepk2d"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "📡 UAP REPORT Five eyewitness reports describe an unusual black triangle over Massachusetts. A nearby drone...",
-          "url": "https://bsky.app/profile/did:plc:zxpcowijvsrhuqxbdnt5k5wc/post/3n5dxh7jagt24"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "CLAIMED, by the Daily Mail: a 17:50 photo from Winchester, Massachusetts (12 Dec 2026) \"seemed to suggest t...",
-          "url": "https://bsky.app/profile/did:plc:6akqxirjabl5ze6uncoru3ce/post/3n5etz727ls25"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "🛸 Silent Black Triangle Reported Over Winchester and Arlington, Massachusetts 📍 Winchester, Massachusetts...",
-          "url": "https://bsky.app/profile/did:plc:ryghxvusbiklqo2sqokg2sno/post/3n5f22hdnrp23"
-        },
-        {
-          "source": "Bluesky (UFO or UAP)",
-          "title": "Another article, this time from the International Business Times, about the “black triangular UFO” in Massa...",
-          "url": "https://bsky.app/profile/did:plc:beclsti4thck2kx6xykfudjv/post/3n5f3txbdck2p"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "AI: long exposure photography"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
       "id": "PYX-A3848828",
       "date": "2026-12-24T02:00:35.000Z",
       "firstSeen": "2026-12-24T02:00:35.000Z",
@@ -1602,57 +1658,6 @@
       "checks": {
         "adsb": "PENDING",
         "ais": "SECTOR WATCH",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-D321EDD9",
-      "date": "2026-12-23T20:30:55.820Z",
-      "firstSeen": "2026-12-23T20:30:55.820Z",
-      "lastSeen": "2026-12-23T20:30:55.820Z",
-      "sightingDate": "2026-12-23",
-      "lat": 35.1833,
-      "lng": -106.4458,
-      "region": "NA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Sandia Mountains, USA",
-      "sector": "americas",
-      "title": {
-        "en": "Military Helicopter Near-Miss with Black Cylinder UAP",
-        "it": "Quasi collisione tra elicottero militare e UAP cilindrico nero",
-        "es": "Casi colisión de helicóptero militar con UAP cilíndrico negro",
-        "pt": "Quase colisão de helicóptero militar com UAP cilíndrico preto",
-        "fr": "Quasi-collision entre un hélicoptère militaire et un UAP cylindrique noir",
-        "ru": "Опасное сближение военного вертолета с черным цилиндрическим НЛО",
-        "zh": "军用直升机与黑色圆柱形不明飞行物险些相撞",
-        "ar": "مروحية عسكرية تتجنب اصطداماً وشيكاً مع جسم طائر مجهول أسطواني أسود"
-      },
-      "summary": {
-        "en": "A report indicates a military helicopter nearly collided with a black, cylindrical unidentified aerial phenomenon near the Sandia Mountains. The incident is currently under review.",
-        "it": "Un rapporto indica che un elicottero militare ha quasi colliso con un fenomeno aereo non identificato cilindrico e nero vicino alle montagne Sandia. L'incidente è attualmente sotto esame.",
-        "es": "Un informe indica que un helicóptero militar casi colisiona con un fenómeno aéreo no identificado cilíndrico y negro cerca de las montañas Sandia. El incidente está bajo revisión.",
-        "pt": "Um relatório indica que um helicóptero militar quase colidiu com um fenômeno aéreo não identificado cilíndrico e preto perto das montanhas Sandia. O incidente está sob revisão.",
-        "fr": "Un rapport indique qu'un hélicoptère militaire a failli entrer en collision avec un phénomène aérien non identifié cylindrique et noir près des montagnes Sandia. L'incident est en cours d'examen.",
-        "ru": "В отчете говорится, что военный вертолет едва избежал столкновения с черным цилиндрическим неопознанным воздушным явлением недалеко от гор Сандия. Инцидент расследуется.",
-        "zh": "报告显示，一架军用直升机在桑迪亚山脉附近与一个黑色圆柱形不明空中现象险些相撞。该事件目前正在审查中。",
-        "ar": "يشير تقرير إلى أن مروحية عسكرية كادت تصطدم بظاهرة جوية مجهولة أسطوانية سوداء بالقرب من جبال سانديا. الحادث قيد المراجعة حالياً."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Helicóptero militar quase colidiu com UAP em forma de cilindro preto, diz relatório https://vigilia.com.br/...",
-          "url": "https://bsky.app/profile/did:plc:73cqijqer7d7jq3aggk3egxd/post/3n5efvwsonp2e"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
       },
