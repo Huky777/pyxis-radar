@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T05:35:08.682Z",
+  "updatedAt": "2026-12-24T05:42:14.509Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,31 +7,31 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 18
+      "count": 1
     },
     "gnews": {
       "ok": true,
       "count": 177
     },
     "reddit": {
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 31
     },
     "bluesky": {
       "ok": true,
-      "count": 23
+      "count": 22
     },
     "mastodon": {
       "ok": true,
-      "count": 38
+      "count": 37
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-24T04:43:49.894Z",
-      "rawCount": 90,
-      "queued": 8,
-      "kept": 1
+      "updatedAt": "2026-12-24T05:42:14.491Z",
+      "rawCount": 102,
+      "queued": 6,
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-24T04:58:46.075Z",
@@ -59,6 +59,10 @@
     }
   },
   "rejectedCache": {
+    "4bd2742c9835": 1798090928900,
+    "e9e7b6d51430": 1798090928900,
+    "5b18ba09f27a": 1798090928900,
+    "666343100593": 1798090928900,
     "3137aadd65ba": 1798090507061,
     "a3870179d11a": 1798089883563,
     "60a4926c5551": 1798087427817,
@@ -854,13 +858,116 @@
     "3171ef752116": 1797770009135,
     "ac1e38df4219": 1797770009135,
     "aae1b6ff0bc6": 1797770009135,
-    "22bb20455865": 1797770009135,
-    "470d18444d2f": 1797770009135,
-    "0eb3b2bc1ae4": 1797767948859,
-    "a57b3d1ba802": 1797767948859,
-    "46708ee62fd5": 1797765762004
+    "22bb20455865": 1797770009135
   },
   "events": [
+    {
+      "id": "PYX-1C31625C",
+      "date": "2026-12-24T04:30:25.704Z",
+      "firstSeen": "2026-12-24T04:30:25.704Z",
+      "lastSeen": "2026-12-24T04:30:25.704Z",
+      "sightingDate": "2026-12-24",
+      "lat": 42.5705,
+      "lng": -114.4605,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Twin Falls, Idaho, USA",
+      "sector": "americas",
+      "title": {
+        "en": "UFO sighting reported in Southern Idaho",
+        "it": "Avvistamento UFO segnalato nel sud dell'Idaho",
+        "es": "Avistamiento de ovni reportado en el sur de Idaho",
+        "pt": "Avistamento de OVNI relatado no sul de Idaho",
+        "fr": "Observation d'OVNI signalée dans le sud de l'Idaho",
+        "ru": "Сообщение о наблюдении НЛО на юге Айдахо",
+        "zh": "爱达荷州南部报告不明飞行物目击事件",
+        "ar": "الإبلاغ عن رصد جسم طائر مجهول في جنوب أيداهو"
+      },
+      "summary": {
+        "en": "A witness in Southern Idaho reported a life-changing UFO sighting on December 24, 2026.",
+        "it": "Un testimone nel sud dell'Idaho ha riferito di un avvistamento UFO che gli ha cambiato la vita il 24 dicembre 2026.",
+        "es": "Un testigo en el sur de Idaho informó un avistamiento de ovni que le cambió la vida el 24 de diciembre de 2026.",
+        "pt": "Uma testemunha no sul de Idaho relatou um avistamento de OVNI que mudou sua vida em 24 de dezembro de 2026.",
+        "fr": "Un témoin dans le sud de l'Idaho a signalé une observation d'OVNI qui a changé sa vie le 24 décembre 2026.",
+        "ru": "Свидетель на юге Айдахо сообщил о наблюдении НЛО, изменившем его жизнь, 24 декабря 2026 года.",
+        "zh": "爱达荷州南部的一名目击者报告称，2026 年 12 月 24 日发生了一起改变其人生的不明飞行物目击事件。",
+        "ar": "أبلغ شاهد في جنوب أيداهو عن رصد جسم طائر مجهول غير حياته في 24 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "newsradio1310.com: “South Idaho UFO Witness Describes Sighting As 'Life Changing'” Unsolved mysteries · Wor...",
+          "url": "https://bsky.app/profile/did:plc:5p3ttzozlaqipqhjbb6z6zko/post/3n5faq3me5c2b"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-8776FD77",
+      "date": "2026-12-24T04:29:18.252Z",
+      "firstSeen": "2026-12-23T19:01:50.000Z",
+      "lastSeen": "2026-12-24T04:29:18.252Z",
+      "sightingDate": "2026-12-23",
+      "lat": 63.2468,
+      "lng": 25.9211,
+      "region": "EU",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "GOOGLE NEWS BR, BLUESKY PUBLIC",
+      "location": "Central Finland, Finland",
+      "sector": "americas",
+      "title": {
+        "en": "Finnish Fighter Jets Intercept Object Over Central Finland",
+        "it": "Caccia finlandesi intercettano un oggetto sopra la Finlandia centrale",
+        "es": "Cazas finlandeses interceptan un objeto sobre Finlandia central",
+        "pt": "Caças finlandeses interceptam objeto sobre a Finlândia central",
+        "fr": "Des avions de chasse finlandais interceptent un objet au-dessus de la Finlande centrale",
+        "ru": "Финские истребители перехватили объект над центральной Финляндией",
+        "zh": "芬兰战斗机在芬兰中部上空拦截不明物体",
+        "ar": "مقاتلات فنلندية تعترض جسماً فوق وسط فنلندا"
+      },
+      "summary": {
+        "en": "Finnish military forces intercepted and downed an unidentified object that entered Finnish airspace from Russia.",
+        "it": "Le forze militari finlandesi hanno intercettato e abbattuto un oggetto non identificato entrato nello spazio aereo finlandese dalla Russia.",
+        "es": "Las fuerzas militares finlandesas interceptaron y derribaron un objeto no identificado que ingresó al espacio aéreo finlandés desde Rusia.",
+        "pt": "As forças militares finlandesas interceptaram e derrubaram um objeto não identificado que entrou no espaço aéreo finlandês vindo da Rússia.",
+        "fr": "Les forces militaires finlandaises ont intercepté et abattu un objet non identifié entré dans l'espace aérien finlandais depuis la Russie.",
+        "ru": "Вооруженные силы Финляндии перехватили и сбили неопознанный объект, вошедший в воздушное пространство Финляндии со стороны России.",
+        "zh": "芬兰军队拦截并击落了一个从俄罗斯进入芬兰领空的不明物体。",
+        "ar": "اعترضت القوات العسكرية الفنلندية وأسقطت جسماً مجهول الهوية دخل المجال الجوي الفنلندي من روسيا."
+      },
+      "links": [
+        {
+          "source": "Google News BR",
+          "title": "AGORA: Caças da Finlândia abatem objeto não identificado perto da fronteira com a Rússia",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlB1aXFPT0xYejI5bVJvR1dNbml3aUw5b2hMc3RzbzJyUjV2TzdlaVpfbGE0T1RZVTBmaGxfMkRDdUVXN3hGTnZwcXM3b3dacjVrTHVyaGo0WkFEMi1oa3Q5ZEVieVpDbUNUSlZnc3lHMUQtLUtEY1NxTzBqSkF4d3paa3JYYnk0LXhGWWFxTldPZ05EejFyY1czNE1mRDVDSWtqM1FMUDFLUWJiY285djdoZmlnaE5jNTNyYlZtY3J3NDRFUXkw?oc=5"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Finland authorities shot down an unidentified flying object amid an airspace investigation. Australian poli...",
+          "url": "https://bsky.app/profile/did:plc:erqcnbfqfpaf3fuuszspmhnk/post/3n5fancwhob2r"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-7963C8EE",
       "date": "2026-12-24T03:03:31.786Z",
@@ -1197,57 +1304,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "AI: drone"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-8776FD77",
-      "date": "2026-12-23T19:01:50.000Z",
-      "firstSeen": "2026-12-23T19:01:50.000Z",
-      "lastSeen": "2026-12-23T19:01:50.000Z",
-      "sightingDate": "2026-12-23",
-      "lat": 63.2468,
-      "lng": 25.9211,
-      "region": "EU",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "GOOGLE NEWS BR",
-      "location": "Central Finland, Finland",
-      "sector": "americas",
-      "title": {
-        "en": "Finnish Fighter Jets Intercept Object Over Central Finland",
-        "it": "Caccia finlandesi intercettano un oggetto sopra la Finlandia centrale",
-        "es": "Cazas finlandeses interceptan un objeto sobre Finlandia central",
-        "pt": "Caças finlandeses interceptam objeto sobre a Finlândia central",
-        "fr": "Des avions de chasse finlandais interceptent un objet au-dessus de la Finlande centrale",
-        "ru": "Финские истребители перехватили объект над центральной Финляндией",
-        "zh": "芬兰战斗机在芬兰中部上空拦截不明物体",
-        "ar": "مقاتلات فنلندية تعترض جسماً فوق وسط فنلندا"
-      },
-      "summary": {
-        "en": "Finnish military forces intercepted and downed an unidentified object that entered Finnish airspace from Russia.",
-        "it": "Le forze militari finlandesi hanno intercettato e abbattuto un oggetto non identificato entrato nello spazio aereo finlandese dalla Russia.",
-        "es": "Las fuerzas militares finlandesas interceptaron y derribaron un objeto no identificado que ingresó al espacio aéreo finlandés desde Rusia.",
-        "pt": "As forças militares finlandesas interceptaram e derrubaram um objeto não identificado que entrou no espaço aéreo finlandês vindo da Rússia.",
-        "fr": "Les forces militaires finlandaises ont intercepté et abattu un objet non identifié entré dans l'espace aérien finlandais depuis la Russie.",
-        "ru": "Вооруженные силы Финляндии перехватили и сбили неопознанный объект, вошедший в воздушное пространство Финляндии со стороны России.",
-        "zh": "芬兰军队拦截并击落了一个从俄罗斯进入芬兰领空的不明物体。",
-        "ar": "اعترضت القوات العسكرية الفنلندية وأسقطت جسماً مجهول الهوية دخل المجال الجوي الفنلندي من روسيا."
-      },
-      "links": [
-        {
-          "source": "Google News BR",
-          "title": "AGORA: Caças da Finlândia abatem objeto não identificado perto da fronteira com a Rússia",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlB1aXFPT0xYejI5bVJvR1dNbml3aUw5b2hMc3RzbzJyUjV2TzdlaVpfbGE0T1RZVTBmaGxfMkRDdUVXN3hGTnZwcXM3b3dacjVrTHVyaGo0WkFEMi1oa3Q5ZEVieVpDbUNUSlZnc3lHMUQtLUtEY1NxTzBqSkF4d3paa3JYYnk0LXhGWWFxTldPZ05EejFyY1czNE1mRDVDSWtqM1FMUDFLUWJiY285djdoZmlnaE5jNTNyYlZtY3J3NDRFUXkw?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
       },
       "notes": [],
       "aiVerified": true
