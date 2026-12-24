@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:24:00.907Z",
+  "updatedAt": "2026-12-24T23:30:57.064Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 19
+      "count": 2
     },
     "gnews": {
       "ok": true,
-      "count": 167
+      "count": 158
     },
     "reddit": {
       "ok": false,
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 29
+      "count": 23
     },
     "mastodon": {
       "ok": true,
-      "count": 39
+      "count": 38
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-24T22:29:36.163Z",
-      "rawCount": 95,
-      "queued": 1,
-      "kept": 0
+      "updatedAt": "2026-12-24T23:30:57.049Z",
+      "rawCount": 62,
+      "queued": 10,
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-24T22:48:55.754Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "975e9696ac2b": 1798155052720,
+    "6a94154fd026": 1798155052720,
+    "4ace000a642a": 1798155052720,
+    "7e604d6c879b": 1798155052720,
+    "d4c774029577": 1798155052720,
+    "fec702331be3": 1798155052720,
+    "ecd0fea43078": 1798155052720,
+    "0157af8a9db1": 1798155052720,
     "0eb3b2bc1ae4": 1798154062684,
     "2758a194753b": 1798153213442,
     "37254f9a6b9d": 1798151374138,
@@ -850,17 +858,111 @@
     "8216b643cf6e": 1797819012605,
     "a6d116be42a0": 1797819012605,
     "af10ca795742": 1797819012605,
-    "3636a27c2ebb": 1797819012605,
-    "66e76b689a38": 1797819012605,
-    "e3760370f686": 1797813877526,
-    "6e3dcfe911c5": 1797813877526,
-    "e7680e70dc22": 1797813877526,
-    "17964c70e3cb": 1797813877526,
-    "dc1b4803c18d": 1797813877526,
-    "db116cc29bbc": 1797813877526,
-    "bb1685d9fd40": 1797811834075
+    "3636a27c2ebb": 1797819012605
   },
   "events": [
+    {
+      "id": "PYX-D8A8C628",
+      "date": "2026-12-24T21:46:00.477Z",
+      "firstSeen": "2026-12-24T21:46:00.477Z",
+      "lastSeen": "2026-12-24T21:46:00.477Z",
+      "sightingDate": "2026-12-23",
+      "lat": 61,
+      "lng": 28,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Finnish-Russian Border, Finland",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified object shot down at Finnish-Russian border",
+        "it": "Oggetto non identificato abbattuto al confine tra Finlandia e Russia",
+        "es": "Objeto no identificado derribado en la frontera entre Finlandia y Rusia",
+        "pt": "Objeto não identificado abatido na fronteira entre a Finlândia e a Rússia",
+        "fr": "Objet non identifié abattu à la frontière finno-russe",
+        "ru": "Неопознанный объект сбит на финско-российской границе",
+        "zh": "芬兰与俄罗斯边境击落不明飞行物",
+        "ar": "إسقاط جسم مجهول الهوية على الحدود الفنلندية الروسية"
+      },
+      "summary": {
+        "en": "Finnish authorities reportedly intercepted and shot down an unidentified aerial object crossing from the Russian border on December 23, 2026.",
+        "it": "Le autorità finlandesi avrebbero intercettato e abbattuto un oggetto aereo non identificato proveniente dal confine russo il 23 dicembre 2026.",
+        "es": "Las autoridades finlandesas supuestamente interceptaron y derribaron un objeto aéreo no identificado que cruzaba desde la frontera rusa el 23 de diciembre de 2026.",
+        "pt": "As autoridades finlandesas supostamente interceptaram e abateram um objeto aéreo não identificado cruzando a fronteira russa em 23 de dezembro de 2026.",
+        "fr": "Les autorités finlandaises auraient intercepté et abattu un objet aérien non identifié traversant la frontière russe le 23 décembre 2026.",
+        "ru": "По сообщениям, 23 декабря 2026 года финские власти перехватили и сбили неопознанный воздушный объект, пересекавший российскую границу.",
+        "zh": "据报道，芬兰当局于2026年12月23日拦截并击落了一个从俄罗斯边境越境的不明飞行物。",
+        "ar": "أفادت تقارير بأن السلطات الفنلندية اعترضت وأسقطت جسماً جوياً مجهول الهوية كان يعبر من الحدود الروسية في 23 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Finland reports of accidentally shooting down a strange UFO object crossing from Russian Border last night....",
+          "url": "https://bsky.app/profile/did:plc:2ffkp7r5ciraavul4j7rczbk/post/3n5h2l3yec22c"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-2B1AD66B",
+      "date": "2026-12-24T21:41:11.732Z",
+      "firstSeen": "2026-12-24T21:41:11.732Z",
+      "lastSeen": "2026-12-24T21:41:11.732Z",
+      "sightingDate": "2026-12-19",
+      "lat": 38.8895,
+      "lng": -77.0353,
+      "region": "NA",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Virginia/Maryland/New Jersey, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Fireballs observed over Virginia, Maryland, and New Jersey",
+        "it": "Palle di fuoco avvistate su Virginia, Maryland e New Jersey",
+        "es": "Bolas de fuego observadas sobre Virginia, Maryland y Nueva Jersey",
+        "pt": "Bolas de fogo observadas sobre Virgínia, Maryland e Nova Jersey",
+        "fr": "Boules de feu observées au-dessus de la Virginie, du Maryland et du New Jersey",
+        "ru": "Огненные шары, замеченные над Вирджинией, Мэрилендом и Нью-Джерси",
+        "zh": "在弗吉尼亚州、马里兰州和新泽西州上空观测到的火球",
+        "ar": "كرات نارية شوهدت فوق فيرجينيا وميريلاند ونيوجيرسي"
+      },
+      "summary": {
+        "en": "Multiple reports confirm slow-moving fireballs were observed across the US East Coast on December 19, 2026.",
+        "it": "Molteplici rapporti confermano che palle di fuoco a movimento lento sono state osservate lungo la costa orientale degli Stati Uniti il 19 dicembre 2026.",
+        "es": "Múltiples informes confirman que se observaron bolas de fuego de movimiento lento en la costa este de los EE. UU. el 19 de diciembre de 2026.",
+        "pt": "Múltiplos relatórios confirmam que bolas de fogo de movimento lento foram observadas ao longo da costa leste dos EUA em 19 de dezembro de 2026.",
+        "fr": "De multiples rapports confirment que des boules de feu à déplacement lent ont été observées le long de la côte est des États-Unis le 19 décembre 2026.",
+        "ru": "Многочисленные сообщения подтверждают, что 19 декабря 2026 года вдоль восточного побережья США наблюдались медленно движущиеся огненные шары.",
+        "zh": "多份报告证实，2026年12月19日，美国东海岸观测到了缓慢移动的火球。",
+        "ar": "تؤكد تقارير متعددة أنه تمت مشاهدة كرات نارية بطيئة الحركة على طول الساحل الشرقي للولايات المتحدة في 19 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New File Drop: the slow fireballs over Virginia, Maryland and New Jersey, about 9:38 p.m. Eastern, 19 Dec. ...",
+          "url": "https://bsky.app/profile/did:plc:6akqxirjabl5ze6uncoru3ce/post/3n5h2cimht22b"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: meteor"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-05AC801E",
       "date": "2026-12-24T20:48:00.000Z",
