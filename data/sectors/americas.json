@@ -1,8 +1,8 @@
 {
   "sector": "americas",
-  "updatedAt": "2026-12-24T03:42:00.105Z",
-  "rawCount": 85,
-  "queued": 7,
+  "updatedAt": "2026-12-24T04:43:49.894Z",
+  "rawCount": 90,
+  "queued": 8,
   "kept": 1,
   "aiVerifier": {
     "enabled": true,
@@ -12,8 +12,8 @@
   "sources": {
     "gdelt": {
       "queried": true,
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 17
     },
     "gnews": {
       "queried": true,
@@ -22,8 +22,8 @@
     },
     "reddit": {
       "queried": true,
-      "ok": true,
-      "count": 12
+      "ok": false,
+      "count": 0
     },
     "bluesky": {
       "queried": true,

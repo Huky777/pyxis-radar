@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T04:37:08.272Z",
+  "updatedAt": "2026-12-24T04:43:49.918Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,15 +7,15 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 1
+      "count": 18
     },
     "gnews": {
       "ok": true,
       "count": 176
     },
     "reddit": {
-      "ok": true,
-      "count": 12
+      "ok": false,
+      "count": 0
     },
     "bluesky": {
       "ok": true,
@@ -28,9 +28,9 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-24T03:42:00.105Z",
-      "rawCount": 85,
-      "queued": 7,
+      "updatedAt": "2026-12-24T04:43:49.894Z",
+      "rawCount": 90,
+      "queued": 8,
       "kept": 1
     },
     "europe": {
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "60a4926c5551": 1798087427817,
+    "1373f129abb2": 1798087427817,
+    "870f447a7242": 1798087427817,
+    "aa835312de82": 1798087427817,
+    "140c393c96e7": 1798087427817,
+    "8f0b20639783": 1798087427817,
+    "ad7d9660e1b1": 1798087427817,
     "ebdd1b3764df": 1798087026475,
     "9fa9cfcbc3f9": 1798085601293,
     "b158b23f88d0": 1798083712826,
@@ -851,28 +858,21 @@
     "a57b3d1ba802": 1797767948859,
     "46708ee62fd5": 1797765762004,
     "6e8c498fc69c": 1797765762004,
-    "f2114113b6c7": 1797765762004,
-    "4bd2742c9835": 1797765762004,
-    "b9ea2cada1d5": 1797765762004,
-    "ec17feb60c18": 1797765762004,
-    "dff21116dc05": 1797765762004,
-    "2006cf997766": 1797762318556,
-    "5b18ba09f27a": 1797762318556,
-    "48bd916c157b": 1797762318556
+    "f2114113b6c7": 1797765762004
   },
   "events": [
     {
       "id": "PYX-7963C8EE",
-      "date": "2026-12-24T02:31:22.229Z",
+      "date": "2026-12-24T03:03:31.786Z",
       "firstSeen": "2026-12-21T18:01:26.353Z",
-      "lastSeen": "2026-12-24T02:31:22.229Z",
+      "lastSeen": "2026-12-24T03:03:31.786Z",
       "sightingDate": "2026-12-12",
       "lat": 42.4072,
       "lng": -71.3824,
       "region": "NA",
       "domain": "air",
       "state": 0,
-      "sources": 11,
+      "sources": 12,
       "channels": "BLUESKY PUBLIC, MASTODON (mastodon.social), GOOGLE NEWS ID",
       "location": "Massachusetts, USA",
       "sector": "americas",
@@ -951,6 +951,11 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "🛸 Silent Black Triangle Reported Over Winchester and Arlington, Massachusetts 📍 Winchester, Massachusetts...",
           "url": "https://bsky.app/profile/did:plc:ryghxvusbiklqo2sqokg2sno/post/3n5f22hdnrp23"
+        },
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "Another article, this time from the International Business Times, about the “black triangular UFO” in Massa...",
+          "url": "https://bsky.app/profile/did:plc:beclsti4thck2kx6xykfudjv/post/3n5f3txbdck2p"
         }
       ],
       "checks": {
