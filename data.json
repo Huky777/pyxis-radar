@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T13:44:09.873Z",
+  "updatedAt": "2026-12-24T13:51:21.827Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,19 +7,19 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 20
+      "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 177
+      "count": 178
     },
     "reddit": {
-      "ok": true,
-      "count": 12
+      "ok": false,
+      "count": 0
     },
     "bluesky": {
       "ok": true,
-      "count": 33
+      "count": 31
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-24T12:42:57.172Z",
-      "rawCount": 113,
-      "queued": 3,
-      "kept": 0
+      "updatedAt": "2026-12-24T13:51:21.816Z",
+      "rawCount": 80,
+      "queued": 10,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-24T13:00:30.513Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "cf67a1eefa75": 1798120279336,
+    "85a7bd6e4d2f": 1798120279336,
+    "fc07da59c283": 1798120279336,
+    "27fb65f60718": 1798120279336,
+    "da8d9c3feeff": 1798120279336,
+    "02e824d56f44": 1798120279336,
+    "62cd7c972b43": 1798120279336,
+    "53761cc6a134": 1798120279336,
+    "bd1d6133d1c4": 1798120279336,
     "dacee27fd9c5": 1798119225275,
     "c2f5032cb599": 1798117226102,
     "e0c28084df35": 1798116166514,
@@ -849,18 +858,60 @@
     "f6e284157f07": 1797791936565,
     "6bf029659c3f": 1797791936565,
     "d8138a3b0770": 1797788694086,
-    "f2906a42b5d9": 1797788694086,
-    "4445b5656cac": 1797788694086,
-    "05d18cfd3eed": 1797788694086,
-    "dab908eed2f8": 1797788694086,
-    "041fa6f0d58c": 1797788694086,
-    "90684c42f27b": 1797788694086,
-    "aa37ebe747da": 1797788694086,
-    "a9b3fede6814": 1797785162219,
-    "be0cdae13ad6": 1797785162219,
-    "ac2f4ed3c922": 1797785162219
+    "f2906a42b5d9": 1797788694086
   },
   "events": [
+    {
+      "id": "PYX-04822619",
+      "date": "2026-12-24T12:56:00.182Z",
+      "firstSeen": "2026-12-24T12:56:00.182Z",
+      "lastSeen": "2026-12-24T12:56:00.182Z",
+      "sightingDate": "2026-12-24",
+      "lat": -51.25,
+      "lng": -72.9167,
+      "region": "SA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Torres del Paine, Chile",
+      "sector": "americas",
+      "title": {
+        "en": "Hourglass-shaped light observed over Torres del Paine",
+        "it": "Luce a forma di clessidra osservata sopra Torres del Paine",
+        "es": "Luz en forma de reloj de arena observada sobre Torres del Paine",
+        "pt": "Luz em forma de ampulheta observada sobre Torres del Paine",
+        "fr": "Lumière en forme de sablier observée au-dessus de Torres del Paine",
+        "ru": "Свет в форме песочных часов замечен над Торрес-дель-Пайне",
+        "zh": "在百内国家公园上空观察到沙漏状光体",
+        "ar": "تم رصد ضوء على شكل ساعة رملية فوق توريس ديل بايني"
+      },
+      "summary": {
+        "en": "A silent, hourglass-shaped light was captured by a time-lapse camera over Torres del Paine. Observers noted it did not match typical satellite or rocket patterns.",
+        "it": "Una luce silenziosa a forma di clessidra è stata ripresa da una fotocamera time-lapse sopra Torres del Paine. Gli osservatori hanno notato che non corrispondeva ai tipici schemi di satelliti o razzi.",
+        "es": "Una luz silenciosa en forma de reloj de arena fue captada por una cámara de lapso de tiempo sobre Torres del Paine. Los observadores notaron que no coincidía con los patrones típicos de satélites o cohetes.",
+        "pt": "Uma luz silenciosa em forma de ampulheta foi capturada por uma câmera de lapso de tempo sobre Torres del Paine. Os observadores notaram que não correspondia aos padrões típicos de satélites ou foguetes.",
+        "fr": "Une lumière silencieuse en forme de sablier a été capturée par une caméra time-lapse au-dessus de Torres del Paine. Les observateurs ont noté qu'elle ne correspondait pas aux modèles typiques de satellites ou de fusées.",
+        "ru": "Бесшумный свет в форме песочных часов был зафиксирован камерой таймлапс над Торрес-дель-Пайне. Наблюдатели отметили, что он не соответствует типичным траекториям спутников или ракет.",
+        "zh": "在百内国家公园上空，延时摄影机捕捉到一个无声的沙漏状光体。观察者指出其飞行模式与典型的卫星或火箭不同。",
+        "ar": "تم التقاط ضوء صامت على شكل ساعة رملية بواسطة كاميرا تصوير زمني فوق توريس ديل بايني. لاحظ المراقبون أنه لا يتطابق مع أنماط الأقمار الصناعية أو الصواريخ المعتادة."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "A bright, silent hourglass-shaped light crossed the sky over Torres del Paine, captured by a star time-laps...",
+          "url": "https://bsky.app/profile/did:plc:wimxhyj6jm3v7rs72wouqpf3/post/3n5g4xew6m227"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-601E0AE9",
       "date": "2026-12-24T11:32:08.000Z",
