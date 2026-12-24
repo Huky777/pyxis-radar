@@ -1,7 +1,7 @@
 {
   "sector": "eurasia",
-  "updatedAt": "2026-12-24T19:11:05.191Z",
-  "rawCount": 34,
+  "updatedAt": "2026-12-24T19:58:27.929Z",
+  "rawCount": 38,
   "queued": 0,
   "kept": 0,
   "aiVerifier": {
@@ -12,13 +12,13 @@
   "sources": {
     "gdelt": {
       "queried": true,
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 2
     },
     "gnews": {
       "queried": true,
       "ok": true,
-      "count": 34
+      "count": 36
     },
     "reddit": {
       "queried": false,
