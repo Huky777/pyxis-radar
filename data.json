@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:34:27.384Z",
+  "updatedAt": "2026-12-24T06:48:15.159Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -15,11 +15,11 @@
     },
     "reddit": {
       "ok": true,
-      "count": 31
+      "count": 19
     },
     "bluesky": {
       "ok": true,
-      "count": 22
+      "count": 28
     },
     "mastodon": {
       "ok": true,
@@ -28,9 +28,9 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-24T05:42:14.491Z",
-      "rawCount": 102,
-      "queued": 6,
+      "updatedAt": "2026-12-24T06:48:15.142Z",
+      "rawCount": 96,
+      "queued": 9,
       "kept": 2
     },
     "europe": {
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "1334c2138f3e": 1798094886528,
+    "15b98d45be20": 1798094886528,
+    "e8bfbac1549b": 1798094886528,
+    "4dd62ac22fba": 1798094886528,
+    "1d9cf5e656f4": 1798094886528,
+    "701f8956a3b9": 1798094886528,
+    "8765f96c4690": 1798094886528,
     "a57b3d1ba802": 1798093243871,
     "4bd2742c9835": 1798090928900,
     "e9e7b6d51430": 1798090928900,
@@ -851,16 +858,111 @@
     "9f40dae849e0": 1797774267092,
     "b8a914f4e7fc": 1797774267092,
     "04d982dd9f8e": 1797774267092,
-    "11ccb56d3820": 1797774267092,
-    "99702ad385dd": 1797773652749,
-    "0d6e45c0436f": 1797772965310,
-    "035121f54bb1": 1797772416133,
-    "78696c1ebf3a": 1797770009135,
-    "3171ef752116": 1797770009135,
-    "ac1e38df4219": 1797770009135,
-    "aae1b6ff0bc6": 1797770009135
+    "11ccb56d3820": 1797774267092
   },
   "events": [
+    {
+      "id": "PYX-D073F44C",
+      "date": "2026-12-24T06:26:03.629Z",
+      "firstSeen": "2026-12-24T06:26:03.629Z",
+      "lastSeen": "2026-12-24T06:26:03.629Z",
+      "sightingDate": "2026-12-24",
+      "lat": -24.8929,
+      "lng": -51.5596,
+      "region": "SA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Parana, Brazil",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified flash observed in Parana",
+        "it": "Lampo non identificato osservato a Parana",
+        "es": "Destello no identificado observado en Paraná",
+        "pt": "Flash não identificado observado no Paraná",
+        "fr": "Flash non identifié observé à Paraná",
+        "ru": "Неопознанная вспышка, замеченная в Паране",
+        "zh": "在巴拉那州观察到的不明闪光",
+        "ar": "وميض مجهول الهوية رُصد في بارانا"
+      },
+      "summary": {
+        "en": "Witnesses reported a mysterious flash in the sky over Parana, Brazil.",
+        "it": "I testimoni hanno segnalato un misterioso lampo nel cielo sopra Parana, Brasile.",
+        "es": "Testigos informaron de un misterioso destello en el cielo sobre Paraná, Brasil.",
+        "pt": "Testemunhas relataram um flash misterioso no céu sobre o Paraná, Brasil.",
+        "fr": "Des témoins ont signalé un flash mystérieux dans le ciel au-dessus de Paraná, au Brésil.",
+        "ru": "Очевидцы сообщили о таинственной вспышке в небе над Параной, Бразилия.",
+        "zh": "目击者报告称巴西巴拉那州上空出现神秘闪光。",
+        "ar": "أبلغ شهود عيان عن وميض غامض في السماء فوق بارانا، البرازيل."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Mysterious flash in Paraná, Brazil What do you guys make of this? Any potential natural explanation? #ufo #uap",
+          "url": "https://bsky.app/profile/did:plc:igj34yxlc2tjhgbb67hpxper/post/3n5fh6466hk2f"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-C5EAF120",
+      "date": "2026-12-24T06:20:09.976Z",
+      "firstSeen": "2026-12-24T06:20:09.976Z",
+      "lastSeen": "2026-12-24T06:20:09.976Z",
+      "sightingDate": "2026-12-24",
+      "lat": 61.9241,
+      "lng": 25.7482,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Finland",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified object shot down in Finland",
+        "it": "Oggetto non identificato abbattuto in Finlandia",
+        "es": "Objeto no identificado derribado en Finlandia",
+        "pt": "Objeto não identificado abatido na Finlândia",
+        "fr": "Objet non identifié abattu en Finlande",
+        "ru": "Неопознанный объект сбит в Финляндии",
+        "zh": "芬兰击落不明飞行物",
+        "ar": "إسقاط جسم مجهول الهوية في فنلندا"
+      },
+      "summary": {
+        "en": "Finnish authorities intercepted and shot down an unidentified flying object violating national airspace.",
+        "it": "Le autorità finlandesi hanno intercettato e abbattuto un oggetto volante non identificato che violava lo spazio aereo nazionale.",
+        "es": "Las autoridades finlandesas interceptaron y derribaron un objeto volador no identificado que violaba el espacio aéreo nacional.",
+        "pt": "As autoridades finlandesas interceptaram e abateram um objeto voador não identificado que violava o espaço aéreo nacional.",
+        "fr": "Les autorités finlandaises ont intercepté et abattu un objet volant non identifié violant l'espace aérien national.",
+        "ru": "Финские власти перехватили и сбили неопознанный летающий объект, нарушивший национальное воздушное пространство.",
+        "zh": "芬兰当局拦截并击落了一个侵犯国家领空的不明飞行物。",
+        "ar": "اعترضت السلطات الفنلندية وأسقطت جسماً طائراً مجهول الهوية انتهك المجال الجوي الوطني."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "🔴 Finland shoots down flying object over suspected airspace violation Finnish authorities shot down an uni...",
+          "url": "https://bsky.app/profile/did:plc:2pjx5oh6d2bm6srwdxtl7bg2/post/3n5fgtkm6pa22"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-645A5A48",
       "date": "2026-12-24T05:26:58.000Z",
