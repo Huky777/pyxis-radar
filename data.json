@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:29:20.108Z",
+  "updatedAt": "2026-12-25T19:38:07.651Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 148
+      "count": 150
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 26
+      "count": 21
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-25T18:33:58.479Z",
-      "rawCount": 70,
-      "queued": 5,
-      "kept": 0
+      "updatedAt": "2026-12-25T19:38:07.633Z",
+      "rawCount": 67,
+      "queued": 8,
+      "kept": 3
     },
     "europe": {
       "updatedAt": "2026-12-25T18:51:47.756Z",
@@ -59,6 +59,11 @@
     }
   },
   "rejectedCache": {
+    "3c080bc38428": 1798227439459,
+    "8d3f7fea1acc": 1798227439459,
+    "2326caadbfd9": 1798227439459,
+    "c3bf31eef26d": 1798227439459,
+    "6716f196ac47": 1798227439459,
     "8af03035eb94": 1798226958018,
     "a7b2540da21f": 1798226338622,
     "e00076d50973": 1798226338622,
@@ -853,14 +858,162 @@
     "fe486da97197": 1797881825828,
     "a299ec29458d": 1797881825828,
     "9bff9e535913": 1797880337172,
-    "218605bfe60e": 1797878077388,
-    "ae2996b85ee4": 1797878077388,
-    "47c7ae415d29": 1797878077388,
-    "6d9d95fef5b4": 1797878077388,
-    "2218dfcf9cb1": 1797878077388,
-    "b14a00eece3a": 1797878077388
+    "218605bfe60e": 1797878077388
   },
   "events": [
+    {
+      "id": "PYX-639E76A3",
+      "date": "2026-12-25T19:00:55.000Z",
+      "firstSeen": "2026-12-25T19:00:55.000Z",
+      "lastSeen": "2026-12-25T19:00:55.000Z",
+      "sightingDate": "2026-12-17",
+      "lat": 22.996,
+      "lng": 72.515,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Vejalpur, India",
+      "sector": "americas",
+      "title": {
+        "en": "Formation of spinning-top objects sighted in Vejalpur, Gujarat",
+        "it": "Formazione di oggetti a forma di trottola avvistata a Vejalpur, Gujarat",
+        "es": "Formación de objetos en forma de peonza avistada en Vejalpur, Gujarat",
+        "pt": "Formação de objetos em forma de pião avistada em Vejalpur, Gujarat",
+        "fr": "Formation d'objets en forme de toupie aperçue à Vejalpur, Gujarat",
+        "ru": "Группа объектов в форме волчка, замеченная в Веджалпуре, Гуджарат",
+        "zh": "在古吉拉特邦韦贾尔普尔发现的陀螺状物体编队",
+        "ar": "تشكيل من أجسام على شكل قمة دوارة تمت مشاهدته في فيجالبور، غوجارات"
+      },
+      "summary": {
+        "en": "Four spinning-top-shaped objects were observed hovering in formation with abrupt movements in Vejalpur, India, on December 17, 2026.",
+        "it": "Quattro oggetti a forma di trottola sono stati osservati in formazione con movimenti bruschi a Vejalpur, India, il 17 dicembre 2026.",
+        "es": "Cuatro objetos en forma de peonza fueron observados flotando en formación con movimientos bruscos en Vejalpur, India, el 17 de diciembre de 2026.",
+        "pt": "Quatro objetos em forma de pião foram observados pairando em formação com movimentos bruscos em Vejalpur, Índia, em 17 de dezembro de 2026.",
+        "fr": "Quatre objets en forme de toupie ont été observés en formation avec des mouvements brusques à Vejalpur, en Inde, le 17 décembre 2026.",
+        "ru": "Четыре объекта в форме волчка, зависшие в строю с резкими движениями, наблюдались в Веджалпуре, Индия, 17 декабря 2026 года.",
+        "zh": "2026年12月17日，在印度韦贾尔普尔观察到四个陀螺状物体编队盘旋并伴有突发动作。",
+        "ar": "تمت ملاحظة أربعة أجسام على شكل قمة دوارة تحوم في تشكيل مع حركات مفاجئة في فيجالبور، الهند، في 17 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Four spinning-top-shaped objects hovered in formation with abrupt d… 📍 Vejalpur Taluka, Gujarat, India · \ud83d...",
+          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n5jbsuyfoe22"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-703C1194",
+      "date": "2026-12-25T19:00:52.000Z",
+      "firstSeen": "2026-12-25T19:00:52.000Z",
+      "lastSeen": "2026-12-25T19:00:52.000Z",
+      "sightingDate": "2026-12-24",
+      "lat": 35.6528,
+      "lng": -78.8392,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Holly Springs, United States",
+      "sector": "americas",
+      "title": {
+        "en": "Erratic bright lights observed over Holly Springs, North Carolina",
+        "it": "Luci luminose irregolari osservate sopra Holly Springs, Carolina del Nord",
+        "es": "Luces brillantes erráticas observadas sobre Holly Springs, Carolina del Norte",
+        "pt": "Luzes brilhantes erráticas observadas sobre Holly Springs, Carolina do Norte",
+        "fr": "Lumières vives erratiques observées au-dessus de Holly Springs, Caroline du Nord",
+        "ru": "Беспорядочные яркие огни, замеченные над Холли-Спрингс, Северная Каролина",
+        "zh": "在北卡罗来纳州霍利斯普林斯上空观察到不规则的明亮光线",
+        "ar": "أضواء ساطعة غير منتظمة تمت مشاهدتها فوق هولي سبرينغز، كارولينا الشمالية"
+      },
+      "summary": {
+        "en": "Multiple bright lights were seen hovering and descending erratically over Holly Springs, NC, on December 24, 2026.",
+        "it": "Diverse luci luminose sono state viste fluttuare e scendere in modo irregolare sopra Holly Springs, NC, il 24 dicembre 2026.",
+        "es": "Múltiples luces brillantes fueron vistas flotando y descendiendo erráticamente sobre Holly Springs, NC, el 24 de diciembre de 2026.",
+        "pt": "Múltiplas luzes brilhantes foram vistas pairando e descendo erraticamente sobre Holly Springs, NC, em 24 de dezembro de 2026.",
+        "fr": "Plusieurs lumières vives ont été vues en train de planer et de descendre de manière erratique au-dessus de Holly Springs, en Caroline du Nord, le 24 décembre 2026.",
+        "ru": "Множество ярких огней, зависших и беспорядочно спускающихся, наблюдались над Холли-Спрингс, Северная Каролина, 24 декабря 2026 года.",
+        "zh": "2026年12月24日，在北卡罗来纳州霍利斯普林斯上空观察到多个明亮光点盘旋并呈不规则下降。",
+        "ar": "تمت رؤية أضواء ساطعة متعددة تحوم وتهبط بشكل غير منتظم فوق هولي سبرينغز، كارولينا الشمالية، في 24 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Multiple bright lights hovering then descending erratically over Holly Springs, NC — Dec 2… 📍 Holly Spring...",
+          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n5jbsrnjwy2s"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-3474DDA8",
+      "date": "2026-12-25T18:50:50.000Z",
+      "firstSeen": "2026-12-25T18:50:50.000Z",
+      "lastSeen": "2026-12-25T18:50:50.000Z",
+      "sightingDate": "2026-12-16",
+      "lat": 49.1071,
+      "lng": -122.801,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Surrey, Canada",
+      "sector": "americas",
+      "title": {
+        "en": "Distorted aerial anomaly observed over Surrey, British Columbia",
+        "it": "Anomalia aerea distorta osservata sopra Surrey, Columbia Britannica",
+        "es": "Anomalía aérea distorsionada observada sobre Surrey, Columbia Británica",
+        "pt": "Anomalia aérea distorcida observada sobre Surrey, Colúmbia Britânica",
+        "fr": "Anomalie aérienne déformée observée au-dessus de Surrey, Colombie-Britannique",
+        "ru": "Искаженная воздушная аномалия, замеченная над Сурреем, Британская Колумбия",
+        "zh": "在不列颠哥伦比亚省萨里市上空观察到扭曲的空中异常现象",
+        "ar": "تم رصد ظاهرة جوية مشوهة فوق ساري، كولومبيا البريطانية"
+      },
+      "summary": {
+        "en": "Witnesses reported a distorted patch of air hovering erratically over Surrey, BC, on December 16, 2026.",
+        "it": "Testimoni hanno segnalato una zona d'aria distorta che fluttuava in modo irregolare sopra Surrey, BC, il 16 dicembre 2026.",
+        "es": "Testigos informaron de un parche de aire distorsionado que flotaba erráticamente sobre Surrey, BC, el 16 de diciembre de 2026.",
+        "pt": "Testemunhas relataram uma mancha de ar distorcida pairando erraticamente sobre Surrey, BC, em 16 de dezembro de 2026.",
+        "fr": "Des témoins ont signalé une zone d'air déformée planant de manière erratique au-dessus de Surrey, en Colombie-Britannique, le 16 décembre 2026.",
+        "ru": "Очевидцы сообщили об искаженном участке воздуха, беспорядочно зависшем над Сурреем, Британская Колумбия, 16 декабря 2026 года.",
+        "zh": "目击者报告称，2026年12月16日，不列颠哥伦比亚省萨里市上空出现了一片不规则盘旋的扭曲空气。",
+        "ar": "أبلغ شهود عيان عن رصد بقعة مشوهة من الهواء تحوم بشكل غير منتظم فوق ساري، كولومبيا البريطانية، في 16 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Distorted patch of air hovered erratically over Surrey, BC —… 📍 Surrey, Metro Vancouver Regional District,...",
+          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n5jbathr342y"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-8776FD77",
       "date": "2026-12-25T15:25:44.117Z",
