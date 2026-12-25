@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-25T20:19:53.854Z",
+  "updatedAt": "2026-12-25T20:28:31.033Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 20
     },
     "gnews": {
       "ok": true,
-      "count": 162
+      "count": 161
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 21
+      "count": 20
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-25T19:38:07.633Z",
-      "rawCount": 67,
-      "queued": 8,
-      "kept": 3
+      "updatedAt": "2026-12-25T20:28:31.013Z",
+      "rawCount": 85,
+      "queued": 9,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-25T19:46:26.978Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "be67e5149394": 1798230506483,
+    "905ba5be7217": 1798230506483,
+    "352c6ff48836": 1798230506483,
+    "11a12c027944": 1798230506483,
+    "63d07ef5af66": 1798230506483,
+    "8104be32d149": 1798230506483,
+    "af169842c8d0": 1798230506483,
+    "080cd98d00a9": 1798230506483,
     "795f9c46fbda": 1798229157877,
     "b6bac14c0b89": 1798229157877,
     "ec30317740c6": 1798229157877,
@@ -850,15 +858,7 @@
     "ea0873808a99": 1797885001379,
     "48e456500e02": 1797885001379,
     "5175fb36440e": 1797883826734,
-    "e7eb5322926a": 1797882616292,
-    "908c312b7a64": 1797881825828,
-    "8b80464eeac3": 1797881825828,
-    "dbd4501d6982": 1797881825828,
-    "0d822acb635d": 1797881825828,
-    "462e06b0674e": 1797881825828,
-    "f8655a1ba2de": 1797881825828,
-    "a71d63ee2dc2": 1797881825828,
-    "05cfb7eea03a": 1797881825828
+    "e7eb5322926a": 1797882616292
   },
   "events": [
     {
@@ -1010,6 +1010,107 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-05AC801E",
+      "date": "2026-12-25T15:46:53.000Z",
+      "firstSeen": "2026-12-23T12:20:52.000Z",
+      "lastSeen": "2026-12-25T15:46:53.000Z",
+      "sightingDate": "2026-12-23",
+      "lat": 60.1699,
+      "lng": 24.9384,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 11,
+      "channels": "GOOGLE NEWS SA, GOOGLE NEWS DE, GDELT 2.0, GOOGLE NEWS PL",
+      "location": "Helsinki, Finland",
+      "sector": "africa_mena",
+      "title": {
+        "en": "Finland reports downing of unidentified aerial object",
+        "it": "La Finlandia segnala l'abbattimento di un oggetto aereo non identificato",
+        "es": "Finlandia informa sobre el derribo de un objeto aéreo no identificado",
+        "pt": "Finlândia relata a derrubada de objeto aéreo não identificado",
+        "fr": "La Finlande signale l'abattage d'un objet aérien non identifié",
+        "ru": "Финляндия сообщила о сбитии неопознанного воздушного объекта",
+        "zh": "芬兰报告击落一个不明飞行物",
+        "ar": "فنلندا تعلن عن إسقاط جسم طائر مجهول الهوية"
+      },
+      "summary": {
+        "en": "Finnish authorities confirmed the interception and downing of an unidentified aerial object suspected to be a drone near Helsinki.",
+        "it": "Le autorità finlandesi hanno confermato l'intercettazione e l'abbattimento di un oggetto aereo non identificato sospettato di essere un drone vicino a Helsinki.",
+        "es": "Las autoridades finlandesas confirmaron la interceptación y el derribo de un objeto aéreo no identificado sospechoso de ser un dron cerca de Helsinki.",
+        "pt": "As autoridades finlandesas confirmaram a intercepção e derrubada de um objeto aéreo não identificado suspeito de ser um drone perto de Helsinque.",
+        "fr": "Les autorités finlandaises ont confirmé l'interception et l'abattage d'un objet aérien non identifié soupçonné d'être un drone près d'Helsinki.",
+        "ru": "Финские власти подтвердили перехват и уничтожение неопознанного воздушного объекта, предположительно являющегося дроном, недалеко от Хельсинки.",
+        "zh": "芬兰当局证实，在赫尔辛基附近拦截并击落了一个疑似无人机的不明飞行物。",
+        "ar": "أكدت السلطات الفنلندية اعتراض وإسقاط جسم طائر مجهول الهوية يُشتبه في كونه طائرة بدون طيار بالقرب من هلسنكي."
+      },
+      "links": [
+        {
+          "source": "Google News SA",
+          "title": "فنلندا تعلن إسقاط جسم طائر مجهول يُشتبه بأنه مسيّرة - قناة ومنصة المشهد",
+          "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNUjlDOS1JQjJsZWN5bVNJdjVHTEpuOUl2TlQxengtSWZ3ZGRKcmxHSkJKbHc3SmZWcE9qbkUwcTRZNm1rTVlVcE9HNG1CNnBqVnRRa2RkSGJfWVdTMXZvUXdmREFhX0tDSER1U0pMczFLNTdJN0hJZEY0RVBPaXhSRzhkU2RXUWllRFBjU2VQdGpfbFhKbEpYSnpWN1RLZThBVGJVV3BPY2M4NVR5OFZuTzBXRElJVU5QTExBUWwyRmtHSE4wV2VrR0l5STZrd1Y3SVhETUhTaHBtc2pSbVlmdjEtNTY0WVRjNkNUcGlUS0lYb1A5b0RDTzlENW83OURzRGpodUdKLTcwckJPVm5WSDBVS0xqaVo2elN1VkpRQ29nNGpXTXNRdUVsTi1RSEU1U3hRSmlnNU1IT0RWeG9hSHFlQnRvdWZxMVMwMTZrSExfTDRaMnkzUVZRNWRCc1hzc3dmZGNtYUZkRXFpT1VjVTVJel94Wnk5VFZ6bS1nSDFRSUZBdzFPZ2hCTkV0ZUY2TVJhZFMxenRHS3Y5Q2ZZWmFWNksySF9hRC1tenM0SFI2X1d0dXRhWV9OT3gxUVZJM253T1U5SGQ1TU1aWkpz0gHUA0FVX3lxTFBRNmtGT0FRU0VNVlBqell0MUllemIza0hBbmQ4aGFMMTA4R3I3T1diRnliMURvaHk3bkllQVEwbG92QWQ2eERRYjZIcFhqdTRnRVgwVW9UYUphZ05ldmNqNXAtSVFNNWo1YWpBUzBqMmFuMEdjdHlDalk1RU5MdFpRQjlxMTdHNjZtaFk4dDJ0X3JwM3MzOE9oZ2tWRjZSYlJsb29KaVJRcFRBdThaZ3RHTFpGaDZrVTNmNTktRjdsZmZ0VUpPWURfR3ZlV1hnT0JmU2g3QTI1b1dQRF9nTnl3V3dmR3d6NnBEZFM3VVV2cVBaUDlLcVBSbzlWN19RR3hOYU1WRnRHMFAwMHRlYnZBc3N4RjdVVVhmZ09GYUZnMlpmMWF1QmFseTZXMVZBaFV5Wkpac0l6VUVwN0ZXU2RLUXNpN2VUVXJwM2NCZjFVd2FjakExYi1lWV9vXzRId195SWdIWmw2Rk9OWjFaeHVmc2ZuTXc5QS1MVFV6VVBuNzJNR0JpYnZnTjNrLXQ3Wkxic3k0TWdzUjc5eGdIc1lTLW9fVEhqRWo2OGtWaS1NNThyX1J1TEY4SDViazFZb3RUWl9Zb2lwd1NvZDdLSVBqVk9Vdg?oc=5"
+        },
+        {
+          "source": "Google News DE",
+          "title": "Herkunft unklar: Finnische Luftwaffe schießt unbekanntes Flugobjekt ab",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY2VhNEtaOWpIYTFZTWNwYVVkaTliaTVsZUthSDVLOThHRE84WHMyOTFsRkdkTHE3SEN3QTN1VGdRTkN5VGlrTjE4amZIOGpqZHk1ckkxZ2lCbDRJaE1uSnJxUnNUQm5lSTdXUEtHSUhweTRCSC1sc1ZTYWNfWktpZHQxZmp3M1REX3VYQUJuRUxVTTNuQzJoMFNDSEI2WWcwa3lWNXFhazFxbTdrckdEYTBDRTVJdjBqQV90Rkp1UnRIZ2dxeTliNEJkX2w?oc=5"
+        },
+        {
+          "source": "Google News DE",
+          "title": "Finnische Luftwaffe schiesst unbekanntes Flugobjekt ab",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUXFKNnI1T3VJVlgybkpLVEZ2dHlNcXlsWGNFNmgwWEMtTG9yS09oRHVBa2hOVmFPZVQ0WTUxaDQzZjllbGFYNWpYRHVwMC1lSWFLRlRZSkdiWDd1bnItbXJYLXBBS0s4R3dMQ1FpcVdwY1R6UGtZa09pWWRtZENIZkRoNWpYdWY2OU5WM1BaX19RamVVbU1NSnZYMm9aQkRM?oc=5"
+        },
+        {
+          "source": "GDELT 2.0",
+          "title": "Finnish fighter jets intercept suspected drone in Finnish airspace",
+          "url": "https://sana.sy/en/international/2371122/"
+        },
+        {
+          "source": "Google News PL",
+          "title": "Niezidentyfikowany obiekt. Fińskie myśliwce zestrzeliły cel",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTEVJQ3QtSi1CNkwyb2xXRy01SDMwMnRnbFpZYVZjVnIxXy1BUmNOa0hCVUl4Q1BDNldFQzc0eHRYWEQzUEQtMzhWN21HZm1LLUNzbUE3a1d4WE9uQm1uSlg5Z2toR0J3d0xoZWZCLXRjSkdmU0dXLU1DSVlFR25TTmFEaWpNeDFWSXFQQk9ENXlrZXBsZm5zcHZROWo5QkNNeklUNmp6VTA1MExkOUpHaG0ydDMzUERKVWtTcGhSZTRZQS14YTZFZnZlZw?oc=5"
+        },
+        {
+          "source": "GDELT 2.0",
+          "title": "Index - Külföld - Vadászgép lőtt le egy azonosítatlan légi eszközt Finnország felett",
+          "url": "https://index.hu/kulfold/2026/12/23/dron-repulo-finnorszag-leloves-nato-oroszorszag/"
+        },
+        {
+          "source": "Google News DE",
+          "title": "Das wäre historisch: Finnische Hornet schießt mutmaßliche Drohne ab",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVVQ4TjRNLUtKT0lvSTNzcEtnaEJlam1MQlF2dGV2djVlZFp0VXhmR2hGTDl2Q25hc2RKaVpQZE5IZnliQy1ZQU43MlBUN0Y4TjA1a0dqU19pMXNaNVdyNFdrQkFRY0U2LTJ1Q0F4eVl4aTIxUW9RQlZld3NxQzZwUnMxMmZMMThOQ0hUaFNNZmlYSUtJMkVVNGNYZ1lCMVJwZHlENW1BNzFnMWs5U2h6aHhydHhweUZjdGk4aGZyWlRycEdJNzFmVTlrRDU0M1NlTmV6bzRhQmFJM3c0N2U1RlVR?oc=5"
+        },
+        {
+          "source": "Google News SA",
+          "title": "فنلندا: العثور على حطام جسم طائر مجهول أسقطته القوات الجوية",
+          "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxPOEllT1pRREhMMndLTXU5OWVjRThyV3UwanFybllib0lnWWhRd2M3bGd3M2F4Wk5sNUtkb2x0SnNoM1Y2bUVFWmhqUUVISTFGYy1Ici1IYTJnODljY0otYXh5YXJuZDhTV2dkTUNRenNIVy1mVXJGSjgyeHdHdWJ6NmpEQVVvaVE4ZnZWcHNIMThpN2Y3TFlvdll4bWw0WWhoZUxOckJSSTVWY3A1eUsyWVdMWnNnc2FENTRwd0s5bkZwQWM5aF9DVWRNUWthUkhyMlhfQ0pTX0dSamRXVko4ZWh3RGd6NUladVhqYmZrdGxyWG5kc216UWJSeDlDM1hmdWJXY1lYZ3paODN2RGpZSF91U3lSYzV6aUdqWGpOYTY3NHNOVW9OMmJaSkVXcmI1aDNzbFBRNXNvQmJ3X2lfcFZEUEViVEFuSmM1bm1rdU81OGRBY2lramhrZFk1SEJIN1BXai1raU92NlR3cFdfY1VQSWhkdVRSN1d3REpaSDI0U0Q4YzFBYVh6bE8xc2dlYnk5dEkzY3ktbGhxTWNYUGloZ09OSERNQkJpNVlpNVhFYnJNUzl0RllxdklDdGpmZXNwazJLUWJhNHNvRGZ2T25JejJzM29vZVd2UWNWR3A5b2VwTmFWQXM5QzBSZG5hSHpwTA?oc=5"
+        },
+        {
+          "source": "Google News NZ",
+          "title": "Finland shoots down mystery object — and social media users hope it wasn’t Santa",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTHJOa093MHpiVG1VdS1YX0YzekwyNTFFa1dCZlY3LW1WRFhKNFBtYVZqUDFuejljdVZNNndXaEotVnBLWGRHbnFkcHlkTUU5RFI0Wi02V0FjZ1R0ZmFwQllDOEJEWWF6aEplZzVraXU3QlNNb2UzV1V3bDJHOTNFc2lXWDFUVGpNYVoxVFlJRVJkLUpNdnlRMU9tVWNlWGY0YUR1cEpxM1Z6NXpTUEJGOWozNFJnZXQ3eEdZ?oc=5"
+        },
+        {
+          "source": "Google News CL",
+          "title": "Finlandia derriba un objeto procedente de Rusia: qué se sabe",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd1dWMWlsMkJKRU1LYXg1enhwT2c5UGFjS1k1VkdWRTZlOFduU2xsQTh4bVZ4OS1kc1JvZDRaX2hYeEJ2LXYtVUZmcGhvWjB3WmJKUndHV244X0pBVEdMS1VnZkFHamVFMEJ5cnBtUkRYS3JQeGpsV2lVQmNBLUoxVFNBNTVHcUxkSl9TU1pQQTdSbXN3YjBoUExGSjAtbGExM1gtTGtSS3NYdEVUZ2d0cnpVZjVFVXJzcU5DQw?oc=5"
+        },
+        {
+          "source": "GDELT 2.0",
+          "title": "Object shot down over Finland very likely Russian cruise missile: Finnish president-Xinhua",
+          "url": "https://english.news.cn/20261225/f1495a6176034afeba8adf6f69b2010a/c.html"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: drone"
       },
       "notes": [],
       "aiVerified": true
@@ -1224,102 +1325,6 @@
           "source": "Google News ID",
           "title": "Benarkah Cahaya Kelap-kelip di Langit Jakarta-Depok Berasal dari Lampu Konser BTS? Halaman 1",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ0dTaTZfMUZjNzRFY3BhZHg5UGNsNVYyTE05UnNpS21lT1lKMHRTdTRaRElaV3lESE9QQnZPMWdKOS0zSFNpbW0yZVBEeHJIYmx1ZGNFUU1sMWhHY29NSlVzSThfMkttZVdINHAxekZCVFpDN1BNYWJSVTFjbHBXVWJwTm5BY3BzUkp6dFpWbldqdHVjMUtnX1lzbW1BWUdMb3RsTXlJUS11eEJ5Wm9iOUN3eXVvbnRLOS1SX3lOcjVDTGRydGl5VlJPVGp3QXM?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "AI: drone"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-05AC801E",
-      "date": "2026-12-25T05:26:23.000Z",
-      "firstSeen": "2026-12-23T12:20:52.000Z",
-      "lastSeen": "2026-12-25T05:26:23.000Z",
-      "sightingDate": "2026-12-23",
-      "lat": 60.1699,
-      "lng": 24.9384,
-      "region": "EU",
-      "domain": "air",
-      "state": 0,
-      "sources": 10,
-      "channels": "GOOGLE NEWS SA, GOOGLE NEWS DE, GDELT 2.0, GOOGLE NEWS PL",
-      "location": "Helsinki, Finland",
-      "sector": "africa_mena",
-      "title": {
-        "en": "Finland reports downing of unidentified aerial object",
-        "it": "La Finlandia segnala l'abbattimento di un oggetto aereo non identificato",
-        "es": "Finlandia informa sobre el derribo de un objeto aéreo no identificado",
-        "pt": "Finlândia relata a derrubada de objeto aéreo não identificado",
-        "fr": "La Finlande signale l'abattage d'un objet aérien non identifié",
-        "ru": "Финляндия сообщила о сбитии неопознанного воздушного объекта",
-        "zh": "芬兰报告击落一个不明飞行物",
-        "ar": "فنلندا تعلن عن إسقاط جسم طائر مجهول الهوية"
-      },
-      "summary": {
-        "en": "Finnish authorities confirmed the interception and downing of an unidentified aerial object suspected to be a drone near Helsinki.",
-        "it": "Le autorità finlandesi hanno confermato l'intercettazione e l'abbattimento di un oggetto aereo non identificato sospettato di essere un drone vicino a Helsinki.",
-        "es": "Las autoridades finlandesas confirmaron la interceptación y el derribo de un objeto aéreo no identificado sospechoso de ser un dron cerca de Helsinki.",
-        "pt": "As autoridades finlandesas confirmaram a intercepção e derrubada de um objeto aéreo não identificado suspeito de ser um drone perto de Helsinque.",
-        "fr": "Les autorités finlandaises ont confirmé l'interception et l'abattage d'un objet aérien non identifié soupçonné d'être un drone près d'Helsinki.",
-        "ru": "Финские власти подтвердили перехват и уничтожение неопознанного воздушного объекта, предположительно являющегося дроном, недалеко от Хельсинки.",
-        "zh": "芬兰当局证实，在赫尔辛基附近拦截并击落了一个疑似无人机的不明飞行物。",
-        "ar": "أكدت السلطات الفنلندية اعتراض وإسقاط جسم طائر مجهول الهوية يُشتبه في كونه طائرة بدون طيار بالقرب من هلسنكي."
-      },
-      "links": [
-        {
-          "source": "Google News SA",
-          "title": "فنلندا تعلن إسقاط جسم طائر مجهول يُشتبه بأنه مسيّرة - قناة ومنصة المشهد",
-          "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNUjlDOS1JQjJsZWN5bVNJdjVHTEpuOUl2TlQxengtSWZ3ZGRKcmxHSkJKbHc3SmZWcE9qbkUwcTRZNm1rTVlVcE9HNG1CNnBqVnRRa2RkSGJfWVdTMXZvUXdmREFhX0tDSER1U0pMczFLNTdJN0hJZEY0RVBPaXhSRzhkU2RXUWllRFBjU2VQdGpfbFhKbEpYSnpWN1RLZThBVGJVV3BPY2M4NVR5OFZuTzBXRElJVU5QTExBUWwyRmtHSE4wV2VrR0l5STZrd1Y3SVhETUhTaHBtc2pSbVlmdjEtNTY0WVRjNkNUcGlUS0lYb1A5b0RDTzlENW83OURzRGpodUdKLTcwckJPVm5WSDBVS0xqaVo2elN1VkpRQ29nNGpXTXNRdUVsTi1RSEU1U3hRSmlnNU1IT0RWeG9hSHFlQnRvdWZxMVMwMTZrSExfTDRaMnkzUVZRNWRCc1hzc3dmZGNtYUZkRXFpT1VjVTVJel94Wnk5VFZ6bS1nSDFRSUZBdzFPZ2hCTkV0ZUY2TVJhZFMxenRHS3Y5Q2ZZWmFWNksySF9hRC1tenM0SFI2X1d0dXRhWV9OT3gxUVZJM253T1U5SGQ1TU1aWkpz0gHUA0FVX3lxTFBRNmtGT0FRU0VNVlBqell0MUllemIza0hBbmQ4aGFMMTA4R3I3T1diRnliMURvaHk3bkllQVEwbG92QWQ2eERRYjZIcFhqdTRnRVgwVW9UYUphZ05ldmNqNXAtSVFNNWo1YWpBUzBqMmFuMEdjdHlDalk1RU5MdFpRQjlxMTdHNjZtaFk4dDJ0X3JwM3MzOE9oZ2tWRjZSYlJsb29KaVJRcFRBdThaZ3RHTFpGaDZrVTNmNTktRjdsZmZ0VUpPWURfR3ZlV1hnT0JmU2g3QTI1b1dQRF9nTnl3V3dmR3d6NnBEZFM3VVV2cVBaUDlLcVBSbzlWN19RR3hOYU1WRnRHMFAwMHRlYnZBc3N4RjdVVVhmZ09GYUZnMlpmMWF1QmFseTZXMVZBaFV5Wkpac0l6VUVwN0ZXU2RLUXNpN2VUVXJwM2NCZjFVd2FjakExYi1lWV9vXzRId195SWdIWmw2Rk9OWjFaeHVmc2ZuTXc5QS1MVFV6VVBuNzJNR0JpYnZnTjNrLXQ3Wkxic3k0TWdzUjc5eGdIc1lTLW9fVEhqRWo2OGtWaS1NNThyX1J1TEY4SDViazFZb3RUWl9Zb2lwd1NvZDdLSVBqVk9Vdg?oc=5"
-        },
-        {
-          "source": "Google News DE",
-          "title": "Herkunft unklar: Finnische Luftwaffe schießt unbekanntes Flugobjekt ab",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY2VhNEtaOWpIYTFZTWNwYVVkaTliaTVsZUthSDVLOThHRE84WHMyOTFsRkdkTHE3SEN3QTN1VGdRTkN5VGlrTjE4amZIOGpqZHk1ckkxZ2lCbDRJaE1uSnJxUnNUQm5lSTdXUEtHSUhweTRCSC1sc1ZTYWNfWktpZHQxZmp3M1REX3VYQUJuRUxVTTNuQzJoMFNDSEI2WWcwa3lWNXFhazFxbTdrckdEYTBDRTVJdjBqQV90Rkp1UnRIZ2dxeTliNEJkX2w?oc=5"
-        },
-        {
-          "source": "Google News DE",
-          "title": "Finnische Luftwaffe schiesst unbekanntes Flugobjekt ab",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUXFKNnI1T3VJVlgybkpLVEZ2dHlNcXlsWGNFNmgwWEMtTG9yS09oRHVBa2hOVmFPZVQ0WTUxaDQzZjllbGFYNWpYRHVwMC1lSWFLRlRZSkdiWDd1bnItbXJYLXBBS0s4R3dMQ1FpcVdwY1R6UGtZa09pWWRtZENIZkRoNWpYdWY2OU5WM1BaX19RamVVbU1NSnZYMm9aQkRM?oc=5"
-        },
-        {
-          "source": "GDELT 2.0",
-          "title": "Finnish fighter jets intercept suspected drone in Finnish airspace",
-          "url": "https://sana.sy/en/international/2371122/"
-        },
-        {
-          "source": "Google News PL",
-          "title": "Niezidentyfikowany obiekt. Fińskie myśliwce zestrzeliły cel",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTEVJQ3QtSi1CNkwyb2xXRy01SDMwMnRnbFpZYVZjVnIxXy1BUmNOa0hCVUl4Q1BDNldFQzc0eHRYWEQzUEQtMzhWN21HZm1LLUNzbUE3a1d4WE9uQm1uSlg5Z2toR0J3d0xoZWZCLXRjSkdmU0dXLU1DSVlFR25TTmFEaWpNeDFWSXFQQk9ENXlrZXBsZm5zcHZROWo5QkNNeklUNmp6VTA1MExkOUpHaG0ydDMzUERKVWtTcGhSZTRZQS14YTZFZnZlZw?oc=5"
-        },
-        {
-          "source": "GDELT 2.0",
-          "title": "Index - Külföld - Vadászgép lőtt le egy azonosítatlan légi eszközt Finnország felett",
-          "url": "https://index.hu/kulfold/2026/12/23/dron-repulo-finnorszag-leloves-nato-oroszorszag/"
-        },
-        {
-          "source": "Google News DE",
-          "title": "Das wäre historisch: Finnische Hornet schießt mutmaßliche Drohne ab",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVVQ4TjRNLUtKT0lvSTNzcEtnaEJlam1MQlF2dGV2djVlZFp0VXhmR2hGTDl2Q25hc2RKaVpQZE5IZnliQy1ZQU43MlBUN0Y4TjA1a0dqU19pMXNaNVdyNFdrQkFRY0U2LTJ1Q0F4eVl4aTIxUW9RQlZld3NxQzZwUnMxMmZMMThOQ0hUaFNNZmlYSUtJMkVVNGNYZ1lCMVJwZHlENW1BNzFnMWs5U2h6aHhydHhweUZjdGk4aGZyWlRycEdJNzFmVTlrRDU0M1NlTmV6bzRhQmFJM3c0N2U1RlVR?oc=5"
-        },
-        {
-          "source": "Google News SA",
-          "title": "فنلندا: العثور على حطام جسم طائر مجهول أسقطته القوات الجوية",
-          "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxPOEllT1pRREhMMndLTXU5OWVjRThyV3UwanFybllib0lnWWhRd2M3bGd3M2F4Wk5sNUtkb2x0SnNoM1Y2bUVFWmhqUUVISTFGYy1Ici1IYTJnODljY0otYXh5YXJuZDhTV2dkTUNRenNIVy1mVXJGSjgyeHdHdWJ6NmpEQVVvaVE4ZnZWcHNIMThpN2Y3TFlvdll4bWw0WWhoZUxOckJSSTVWY3A1eUsyWVdMWnNnc2FENTRwd0s5bkZwQWM5aF9DVWRNUWthUkhyMlhfQ0pTX0dSamRXVko4ZWh3RGd6NUladVhqYmZrdGxyWG5kc216UWJSeDlDM1hmdWJXY1lYZ3paODN2RGpZSF91U3lSYzV6aUdqWGpOYTY3NHNOVW9OMmJaSkVXcmI1aDNzbFBRNXNvQmJ3X2lfcFZEUEViVEFuSmM1bm1rdU81OGRBY2lramhrZFk1SEJIN1BXai1raU92NlR3cFdfY1VQSWhkdVRSN1d3REpaSDI0U0Q4YzFBYVh6bE8xc2dlYnk5dEkzY3ktbGhxTWNYUGloZ09OSERNQkJpNVlpNVhFYnJNUzl0RllxdklDdGpmZXNwazJLUWJhNHNvRGZ2T25JejJzM29vZVd2UWNWR3A5b2VwTmFWQXM5QzBSZG5hSHpwTA?oc=5"
-        },
-        {
-          "source": "Google News NZ",
-          "title": "Finland shoots down mystery object — and social media users hope it wasn’t Santa",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTHJOa093MHpiVG1VdS1YX0YzekwyNTFFa1dCZlY3LW1WRFhKNFBtYVZqUDFuejljdVZNNndXaEotVnBLWGRHbnFkcHlkTUU5RFI0Wi02V0FjZ1R0ZmFwQllDOEJEWWF6aEplZzVraXU3QlNNb2UzV1V3bDJHOTNFc2lXWDFUVGpNYVoxVFlJRVJkLUpNdnlRMU9tVWNlWGY0YUR1cEpxM1Z6NXpTUEJGOWozNFJnZXQ3eEdZ?oc=5"
-        },
-        {
-          "source": "Google News CL",
-          "title": "Finlandia derriba un objeto procedente de Rusia: qué se sabe",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQd1dWMWlsMkJKRU1LYXg1enhwT2c5UGFjS1k1VkdWRTZlOFduU2xsQTh4bVZ4OS1kc1JvZDRaX2hYeEJ2LXYtVUZmcGhvWjB3WmJKUndHV244X0pBVEdMS1VnZkFHamVFMEJ5cnBtUkRYS3JQeGpsV2lVQmNBLUoxVFNBNTVHcUxkSl9TU1pQQTdSbXN3YjBoUExGSjAtbGExM1gtTGtSS3NYdEVUZ2d0cnpVZjVFVXJzcU5DQw?oc=5"
         }
       ],
       "checks": {
