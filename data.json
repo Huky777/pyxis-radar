@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:26:03.151Z",
+  "updatedAt": "2026-12-25T16:34:50.022Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 142
+      "count": 143
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 34
+      "count": 9
     },
     "mastodon": {
       "ok": true,
@@ -28,9 +28,9 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-25T15:34:31.817Z",
-      "rawCount": 79,
-      "queued": 6,
+      "updatedAt": "2026-12-25T16:34:50.010Z",
+      "rawCount": 55,
+      "queued": 10,
       "kept": 1
     },
     "europe": {
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "6e3fa3722619": 1798216478142,
+    "93cf3de319e6": 1798216478142,
+    "16a0d8ab1897": 1798216478142,
+    "6a27b0589c84": 1798216478142,
+    "7743f30a58c9": 1798216478142,
+    "6cb881699e93": 1798216478142,
+    "30aa2974b652": 1798216478142,
+    "a21ace130601": 1798216478142,
+    "f7ebf9d0c0a9": 1798216478142,
     "719730f86e86": 1798215960553,
     "b04977a836d9": 1798213688453,
     "e6e4e8bef30c": 1798212854673,
@@ -849,18 +858,80 @@
     "11cc93aa0d87": 1797871047426,
     "4eaf33ec88ca": 1797871047426,
     "6d2acaaf3905": 1797871047426,
-    "e6490ab8bb68": 1797867635726,
-    "7cf4465aa56d": 1797867635726,
-    "5d9979e0c990": 1797867635726,
-    "f1ea39cfb2b7": 1797867635726,
-    "add6fccb5213": 1797867635726,
-    "eeaad1eb2c0b": 1797867635726,
-    "3bad0e40037d": 1797867635726,
-    "bf21e870cfdf": 1797867635726,
-    "8b9750b518d8": 1797867635726,
-    "67612181aa0e": 1797866324381
+    "e6490ab8bb68": 1797867635726
   },
   "events": [
+    {
+      "id": "PYX-8776FD77",
+      "date": "2026-12-25T15:25:44.117Z",
+      "firstSeen": "2026-12-23T19:01:50.000Z",
+      "lastSeen": "2026-12-25T15:25:44.117Z",
+      "sightingDate": "2026-12-23",
+      "lat": 63.2468,
+      "lng": 25.9211,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 5,
+      "channels": "GOOGLE NEWS BR, BLUESKY PUBLIC, GDELT 2.0",
+      "location": "Central Finland, Finland",
+      "sector": "americas",
+      "title": {
+        "en": "Finnish Fighter Jets Intercept Object Over Central Finland",
+        "it": "Caccia finlandesi intercettano un oggetto sopra la Finlandia centrale",
+        "es": "Cazas finlandeses interceptan un objeto sobre Finlandia central",
+        "pt": "Caças finlandeses interceptam objeto sobre a Finlândia central",
+        "fr": "Des avions de chasse finlandais interceptent un objet au-dessus de la Finlande centrale",
+        "ru": "Финские истребители перехватили объект над центральной Финляндией",
+        "zh": "芬兰战斗机在芬兰中部上空拦截不明物体",
+        "ar": "مقاتلات فنلندية تعترض جسماً فوق وسط فنلندا"
+      },
+      "summary": {
+        "en": "Finnish military forces intercepted and downed an unidentified object that entered Finnish airspace from Russia.",
+        "it": "Le forze militari finlandesi hanno intercettato e abbattuto un oggetto non identificato entrato nello spazio aereo finlandese dalla Russia.",
+        "es": "Las fuerzas militares finlandesas interceptaron y derribaron un objeto no identificado que ingresó al espacio aéreo finlandés desde Rusia.",
+        "pt": "As forças militares finlandesas interceptaram e derrubaram um objeto não identificado que entrou no espaço aéreo finlandês vindo da Rússia.",
+        "fr": "Les forces militaires finlandaises ont intercepté et abattu un objet non identifié entré dans l'espace aérien finlandais depuis la Russie.",
+        "ru": "Вооруженные силы Финляндии перехватили и сбили неопознанный объект, вошедший в воздушное пространство Финляндии со стороны России.",
+        "zh": "芬兰军队拦截并击落了一个从俄罗斯进入芬兰领空的不明物体。",
+        "ar": "اعترضت القوات العسكرية الفنلندية وأسقطت جسماً مجهول الهوية دخل المجال الجوي الفنلندي من روسيا."
+      },
+      "links": [
+        {
+          "source": "Google News BR",
+          "title": "AGORA: Caças da Finlândia abatem objeto não identificado perto da fronteira com a Rússia",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlB1aXFPT0xYejI5bVJvR1dNbml3aUw5b2hMc3RzbzJyUjV2TzdlaVpfbGE0T1RZVTBmaGxfMkRDdUVXN3hGTnZwcXM3b3dacjVrTHVyaGo0WkFEMi1oa3Q5ZEVieVpDbUNUSlZnc3lHMUQtLUtEY1NxTzBqSkF4d3paa3JYYnk0LXhGWWFxTldPZ05EejFyY1czNE1mRDVDSWtqM1FMUDFLUWJiY285djdoZmlnaE5jNTNyYlZtY3J3NDRFUXkw?oc=5"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Finland authorities shot down an unidentified flying object amid an airspace investigation. Australian poli...",
+          "url": "https://bsky.app/profile/did:plc:erqcnbfqfpaf3fuuszspmhnk/post/3n5fancwhob2r"
+        },
+        {
+          "source": "GDELT 2.0",
+          "title": "Finnish Air Force Shoots Down Mystery Object From Russia in First Air-to-Air Shootdown Since World War II",
+          "url": "https://www.ibtimes.com.au/finland-fighter-jet-shoots-down-unidentified-object-1881763"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "🚨The Finnish Air Force shot down an unidentified flying object over central Finland after it crossed the b...",
+          "url": "https://bsky.app/profile/did:plc:sjiqjo33a3br4iyed7ph5oym/post/3n5gesrpgyh2u"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Love to look at the news on Christmas Day and wonder if world war 3 has started (The UFO the Finnish air fo...",
+          "url": "https://bsky.app/profile/did:plc:7e6o6zuet3mfzqrhka2foyo4/post/3n5ivs22wt22n"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: Russian cruise missile"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "BSKY-3n4klor2aud26",
       "date": "2026-12-25T14:05:03.751Z",
@@ -1487,72 +1558,6 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "Newly released Army intelligence files describe a helicopter narrowly missing a stationary, cold black cyli...",
           "url": "https://bsky.app/profile/did:plc:wimxhyj6jm3v7rs72wouqpf3/post/3n5gurbc6j62j"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-8776FD77",
-      "date": "2026-12-24T15:16:35.566Z",
-      "firstSeen": "2026-12-23T19:01:50.000Z",
-      "lastSeen": "2026-12-24T15:16:35.566Z",
-      "sightingDate": "2026-12-23",
-      "lat": 63.2468,
-      "lng": 25.9211,
-      "region": "EU",
-      "domain": "air",
-      "state": 2,
-      "sources": 4,
-      "channels": "GOOGLE NEWS BR, BLUESKY PUBLIC, GDELT 2.0",
-      "location": "Central Finland, Finland",
-      "sector": "americas",
-      "title": {
-        "en": "Finnish Fighter Jets Intercept Object Over Central Finland",
-        "it": "Caccia finlandesi intercettano un oggetto sopra la Finlandia centrale",
-        "es": "Cazas finlandeses interceptan un objeto sobre Finlandia central",
-        "pt": "Caças finlandeses interceptam objeto sobre a Finlândia central",
-        "fr": "Des avions de chasse finlandais interceptent un objet au-dessus de la Finlande centrale",
-        "ru": "Финские истребители перехватили объект над центральной Финляндией",
-        "zh": "芬兰战斗机在芬兰中部上空拦截不明物体",
-        "ar": "مقاتلات فنلندية تعترض جسماً فوق وسط فنلندا"
-      },
-      "summary": {
-        "en": "Finnish military forces intercepted and downed an unidentified object that entered Finnish airspace from Russia.",
-        "it": "Le forze militari finlandesi hanno intercettato e abbattuto un oggetto non identificato entrato nello spazio aereo finlandese dalla Russia.",
-        "es": "Las fuerzas militares finlandesas interceptaron y derribaron un objeto no identificado que ingresó al espacio aéreo finlandés desde Rusia.",
-        "pt": "As forças militares finlandesas interceptaram e derrubaram um objeto não identificado que entrou no espaço aéreo finlandês vindo da Rússia.",
-        "fr": "Les forces militaires finlandaises ont intercepté et abattu un objet non identifié entré dans l'espace aérien finlandais depuis la Russie.",
-        "ru": "Вооруженные силы Финляндии перехватили и сбили неопознанный объект, вошедший в воздушное пространство Финляндии со стороны России.",
-        "zh": "芬兰军队拦截并击落了一个从俄罗斯进入芬兰领空的不明物体。",
-        "ar": "اعترضت القوات العسكرية الفنلندية وأسقطت جسماً مجهول الهوية دخل المجال الجوي الفنلندي من روسيا."
-      },
-      "links": [
-        {
-          "source": "Google News BR",
-          "title": "AGORA: Caças da Finlândia abatem objeto não identificado perto da fronteira com a Rússia",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlB1aXFPT0xYejI5bVJvR1dNbml3aUw5b2hMc3RzbzJyUjV2TzdlaVpfbGE0T1RZVTBmaGxfMkRDdUVXN3hGTnZwcXM3b3dacjVrTHVyaGo0WkFEMi1oa3Q5ZEVieVpDbUNUSlZnc3lHMUQtLUtEY1NxTzBqSkF4d3paa3JYYnk0LXhGWWFxTldPZ05EejFyY1czNE1mRDVDSWtqM1FMUDFLUWJiY285djdoZmlnaE5jNTNyYlZtY3J3NDRFUXkw?oc=5"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Finland authorities shot down an unidentified flying object amid an airspace investigation. Australian poli...",
-          "url": "https://bsky.app/profile/did:plc:erqcnbfqfpaf3fuuszspmhnk/post/3n5fancwhob2r"
-        },
-        {
-          "source": "GDELT 2.0",
-          "title": "Finnish Air Force Shoots Down Mystery Object From Russia in First Air-to-Air Shootdown Since World War II",
-          "url": "https://www.ibtimes.com.au/finland-fighter-jet-shoots-down-unidentified-object-1881763"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "🚨The Finnish Air Force shot down an unidentified flying object over central Finland after it crossed the b...",
-          "url": "https://bsky.app/profile/did:plc:sjiqjo33a3br4iyed7ph5oym/post/3n5gesrpgyh2u"
         }
       ],
       "checks": {
