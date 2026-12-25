@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T14:08:15.595Z",
+  "updatedAt": "2026-12-25T14:18:53.705Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 144
+      "count": 151
     },
     "reddit": {
       "ok": false,
@@ -46,10 +46,10 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-25T13:28:11.916Z",
-      "rawCount": 29,
+      "updatedAt": "2026-12-25T14:18:53.695Z",
+      "rawCount": 36,
       "queued": 1,
-      "kept": 0
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-25T13:39:53.519Z",
@@ -863,16 +863,16 @@
   "events": [
     {
       "id": "PYX-2048E213",
-      "date": "2026-12-25T11:24:00.000Z",
+      "date": "2026-12-25T11:27:47.000Z",
       "firstSeen": "2026-12-25T00:25:00.000Z",
-      "lastSeen": "2026-12-25T11:24:00.000Z",
+      "lastSeen": "2026-12-25T11:27:47.000Z",
       "sightingDate": "2026-12-25",
       "lat": -6.2088,
       "lng": 106.8456,
       "region": "APAC",
       "domain": "air",
       "state": 0,
-      "sources": 3,
+      "sources": 4,
       "channels": "GOOGLE NEWS ID",
       "location": "Jakarta, Indonesia",
       "sector": "apac",
@@ -911,6 +911,11 @@
           "source": "Google News ID",
           "title": "Benarkah Cahaya Kelap-kelip di Langit Jakarta-Depok Berasal dari Lampu Konser BTS?",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMWt2SkZTejVYZ1d4cUxHb216cEQxaURRR195by10NE9BRElsNm9JUW1XSV9TX1pjRnUwUVllcFFaa1E5Wl9ISWN5RWQzNHVVaHRVQXdkSHY0bk0yU1pKeGdVVm5sZ2tndG81eHVhWFF5R1RyYzRFZ0I5Sl9tR0k4bFFMckJFUkdrSzVRMWNXbV81RldYZXRNcDNiRHBWZEdvbVZhVDFoWFBDV0VhYjhCeFc0MGFQMzZwb1ZERTRuZFJnNkwx?oc=5"
+        },
+        {
+          "source": "Google News ID",
+          "title": "Benarkah Cahaya Kelap-kelip di Langit Jakarta-Depok Berasal dari Lampu Konser BTS? Halaman 1",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZ0dTaTZfMUZjNzRFY3BhZHg5UGNsNVYyTE05UnNpS21lT1lKMHRTdTRaRElaV3lESE9QQnZPMWdKOS0zSFNpbW0yZVBEeHJIYmx1ZGNFUU1sMWhHY29NSlVzSThfMkttZVdINHAxekZCVFpDN1BNYWJSVTFjbHBXVWJwTm5BY3BzUkp6dFpWbldqdHVjMUtnX1lzbW1BWUdMb3RsTXlJUS11eEJ5Wm9iOUN3eXVvbnRLOS1SX3lOcjVDTGRydGl5VlJPVGp3QXM?oc=5"
         }
       ],
       "checks": {
