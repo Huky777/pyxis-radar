@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:29:02.428Z",
+  "updatedAt": "2026-12-25T01:41:00.643Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 159
+      "count": 160
     },
     "reddit": {
       "ok": false,
@@ -46,10 +46,10 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-25T00:04:23.840Z",
-      "rawCount": 44,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-25T01:41:00.628Z",
+      "rawCount": 45,
+      "queued": 1,
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-25T00:20:26.131Z",
@@ -861,6 +861,57 @@
     "499ccadbe95b": 1797822681291
   },
   "events": [
+    {
+      "id": "PYX-2048E213",
+      "date": "2026-12-25T00:25:00.000Z",
+      "firstSeen": "2026-12-25T00:25:00.000Z",
+      "lastSeen": "2026-12-25T00:25:00.000Z",
+      "sightingDate": "2026-12-25",
+      "lat": -6.2088,
+      "lng": 106.8456,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS ID",
+      "location": "Jakarta, Indonesia",
+      "sector": "apac",
+      "title": {
+        "en": "Mysterious Flashing Light Observed Over Jakarta Sky",
+        "it": "Misteriosa luce lampeggiante osservata sopra il cielo di Giacarta",
+        "es": "Misteriosa luz parpadeante observada sobre el cielo de Yakarta",
+        "pt": "Luz misteriosa piscando observada sobre o céu de Jacarta",
+        "fr": "Mystérieuse lumière clignotante observée au-dessus du ciel de Jakarta",
+        "ru": "Загадочный мигающий свет замечен в небе над Джакартой",
+        "zh": "雅加达上空出现神秘闪烁光点",
+        "ar": "ضوء وامض غامض شوهد فوق سماء جاكرتا"
+      },
+      "summary": {
+        "en": "Residents in Jakarta reported seeing an unidentified flashing light in the night sky. Authorities have not yet provided an explanation for the phenomenon.",
+        "it": "I residenti di Giacarta hanno riferito di aver visto una luce lampeggiante non identificata nel cielo notturno. Le autorità non hanno ancora fornito una spiegazione per il fenomeno.",
+        "es": "Los residentes de Yakarta informaron haber visto una luz parpadeante no identificada en el cielo nocturno. Las autoridades aún no han dado una explicación sobre el fenómeno.",
+        "pt": "Moradores de Jacarta relataram ter visto uma luz piscante não identificada no céu noturno. As autoridades ainda não forneceram uma explicação para o fenômeno.",
+        "fr": "Des résidents de Jakarta ont signalé avoir vu une lumière clignotante non identifiée dans le ciel nocturne. Les autorités n'ont pas encore fourni d'explication pour ce phénomène.",
+        "ru": "Жители Джакарты сообщили о наблюдении неопознанного мигающего света в ночном небе. Власти пока не предоставили объяснений этому явлению.",
+        "zh": "雅加达居民报告称在夜空中看到不明闪烁光点。当局尚未对该现象做出解释。",
+        "ar": "أبلغ سكان جاكرتا عن رؤية ضوء وامض مجهول الهوية في سماء الليل. ولم تقدم السلطات بعد تفسيرا لهذه الظاهرة."
+      },
+      "links": [
+        {
+          "source": "Google News ID",
+          "title": "Cahaya Misterius Berkedip di Langit Jakarta, Warga Sempat Mengira UFO",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvZGExcUdiT3V4dVBKaWQyR21XMS00WWNhRFo1Xy1nSWRaX2VNRUlzWC1yX2wzWGZpMFVrYjItalFkeTJyYWZlWDJ3LWlVblBuYWVWcXN4NXE2YkJ2Y2JCcl9aUFlsNzRRWmktaUM3RWg1Y0lxY0FyVUhBcw?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-645A5A48",
       "date": "2026-12-24T23:29:34.000Z",
