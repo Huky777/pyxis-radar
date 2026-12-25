@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T20:56:30.305Z",
+  "updatedAt": "2026-12-25T21:08:36.491Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 159
+      "count": 160
     },
     "reddit": {
       "ok": false,
@@ -46,10 +46,10 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-25T20:06:03.335Z",
-      "rawCount": 41,
-      "queued": 4,
-      "kept": 1
+      "updatedAt": "2026-12-25T21:08:36.476Z",
+      "rawCount": 42,
+      "queued": 3,
+      "kept": 2
     },
     "africa_mena": {
       "updatedAt": "2026-12-25T20:19:53.831Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "775075901610": 1798232912103,
     "a13f6fe8e034": 1798231414633,
     "be67e5149394": 1798230506483,
     "905ba5be7217": 1798230506483,
@@ -857,10 +858,60 @@
     "670ddfe173ff": 1797885001379,
     "c9307773e646": 1797885001379,
     "ea0873808a99": 1797885001379,
-    "48e456500e02": 1797885001379,
-    "5175fb36440e": 1797883826734
+    "48e456500e02": 1797885001379
   },
   "events": [
+    {
+      "id": "PYX-149090AB",
+      "date": "2026-12-25T20:17:12.000Z",
+      "firstSeen": "2026-12-25T20:17:12.000Z",
+      "lastSeen": "2026-12-25T20:17:12.000Z",
+      "sightingDate": "2026-12-25",
+      "lat": 36.5,
+      "lng": 125.5,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS KR",
+      "location": "Yellow Sea, South Korea",
+      "sector": "apac",
+      "title": {
+        "en": "Hexagonal star-shaped object detected over the Yellow Sea",
+        "it": "Oggetto a forma di stella esagonale rilevato sul Mar Giallo",
+        "es": "Objeto con forma de estrella hexagonal detectado sobre el Mar Amarillo",
+        "pt": "Objeto em forma de estrela hexagonal detectado sobre o Mar Amarelo",
+        "fr": "Objet en forme d'étoile hexagonale détecté au-dessus de la mer Jaune",
+        "ru": "Над Желтым морем обнаружен объект в форме шестиугольной звезды",
+        "zh": "黄海上空发现六角星形物体",
+        "ar": "تم رصد جسم على شكل نجمة سداسية فوق البحر الأصفر"
+      },
+      "summary": {
+        "en": "US military infrared sensors reportedly tracked an unidentified hexagonal star-shaped object over the Yellow Sea today.",
+        "it": "I sensori a infrarossi dell'esercito americano avrebbero tracciato oggi un oggetto non identificato a forma di stella esagonale sul Mar Giallo.",
+        "es": "Los sensores infrarrojos del ejército estadounidense supuestamente rastrearon hoy un objeto no identificado con forma de estrella hexagonal sobre el Mar Amarillo.",
+        "pt": "Sensores infravermelhos do exército dos EUA supostamente rastrearam hoje um objeto não identificado em forma de estrela hexagonal sobre o Mar Amarelo.",
+        "fr": "Les capteurs infrarouges de l'armée américaine auraient suivi aujourd'hui un objet non identifié en forme d'étoile hexagonale au-dessus de la mer Jaune.",
+        "ru": "Инфракрасные датчики американских военных, как сообщается, отследили сегодня над Желтым морем неопознанный объект в форме шестиугольной звезды.",
+        "zh": "据报道，美国军方红外传感器今天在黄海上空追踪到一个不明六角星形物体。",
+        "ar": "أفادت تقارير أن أجهزة الاستشعار بالأشعة تحت الحمراء التابعة للجيش الأمريكي تتبعت اليوم جسماً مجهولاً على شكل نجمة سداسية فوق البحر الأصفر."
+      },
+      "links": [
+        {
+          "source": "Google News KR",
+          "title": "한반도 서해상에 '육각 별 모양' UFO…적외선 센서 보던 미군 '깜짝'",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FeUVkZ0h1S2RXbXdZSkZrQmwxczhZNkRzNjJlcExydE1nUEM5dTZYOU00S0tsNzhTVjlCREZ6MWVlMnBFOXM2QUV5UlpyeW5PQmRVek1sOEVzQ2FmT2g1bFhFTFBuUFc2?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-639E76A3",
       "date": "2026-12-25T19:00:55.000Z",
