@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T21:19:40.917Z",
+  "updatedAt": "2026-12-25T21:27:11.426Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,15 +11,15 @@
     },
     "gnews": {
       "ok": true,
-      "count": 159
+      "count": 160
     },
     "reddit": {
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 19
     },
     "bluesky": {
       "ok": true,
-      "count": 20
+      "count": 23
     },
     "mastodon": {
       "ok": true,
@@ -28,9 +28,9 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-25T20:28:31.013Z",
-      "rawCount": 85,
-      "queued": 9,
+      "updatedAt": "2026-12-25T21:27:11.409Z",
+      "rawCount": 108,
+      "queued": 10,
       "kept": 1
     },
     "europe": {
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "d7cc2b8bd328": 1798234029143,
+    "ad48280e2917": 1798234029143,
+    "6680bef2d610": 1798234029143,
+    "93e7fd71a6ec": 1798234029143,
+    "0830dc30e876": 1798234029143,
+    "4859ddd8c100": 1798234029143,
+    "df794ab81d8f": 1798234029143,
+    "eeff17d6b459": 1798234029143,
+    "159929da45e3": 1798234029143,
     "775075901610": 1798232912103,
     "a13f6fe8e034": 1798231414633,
     "be67e5149394": 1798230506483,
@@ -849,16 +858,7 @@
     "02793a831a45": 1797887708608,
     "92c3010db20b": 1797887708608,
     "beeb37d5474d": 1797886058741,
-    "7a268178748d": 1797885001379,
-    "bbe7d2ba4fd7": 1797885001379,
-    "a68428ddf9ce": 1797885001379,
-    "a92e6a9a17da": 1797885001379,
-    "7b4b2d51f308": 1797885001379,
-    "c69f25912e5b": 1797885001379,
-    "670ddfe173ff": 1797885001379,
-    "c9307773e646": 1797885001379,
-    "ea0873808a99": 1797885001379,
-    "48e456500e02": 1797885001379
+    "7a268178748d": 1797885001379
   },
   "events": [
     {
@@ -908,6 +908,57 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-D40195E6",
+      "date": "2026-12-25T19:12:00.000Z",
+      "firstSeen": "2026-12-25T19:12:00.000Z",
+      "lastSeen": "2026-12-25T19:12:00.000Z",
+      "sightingDate": "2026-12-23",
+      "lat": 63,
+      "lng": 23,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS MX",
+      "location": "Ostrobotnia, Finland",
+      "sector": "americas",
+      "title": {
+        "en": "Finnish Air Force intercepts and destroys Russian missile over Ostrobotnia",
+        "it": "L'aeronautica finlandese intercetta e distrugge un missile russo sopra l'Ostrobotnia",
+        "es": "La Fuerza Aérea finlandesa intercepta y destruye un misil ruso sobre Ostrobotnia",
+        "pt": "Força Aérea finlandesa intercepta e destrói míssil russo sobre Ostrobotnia",
+        "fr": "L'armée de l'air finlandaise intercepte et détruit un missile russe au-dessus de l'Ostrobotnie",
+        "ru": "ВВС Финляндии перехватили и уничтожили российскую ракету над Остроботнией",
+        "zh": "芬兰空军在奥斯特罗博滕上空拦截并摧毁了一枚俄罗斯导弹",
+        "ar": "القوات الجوية الفنلندية تعترض وتدمر صاروخاً روسياً فوق أوستروبوثنيا"
+      },
+      "summary": {
+        "en": "Finnish F/A-18 Hornets shot down an unidentified object over Ostrobotnia on December 23, 2026, later identified as a Russian cruise missile.",
+        "it": "Gli F/A-18 Hornet finlandesi hanno abbattuto un oggetto non identificato sopra l'Ostrobotnia il 23 dicembre 2026, poi identificato come un missile da crociera russo.",
+        "es": "Los F/A-18 Hornet finlandeses derribaron un objeto no identificado sobre Ostrobotnia el 23 de diciembre de 2026, identificado posteriormente como un misil de crucero ruso.",
+        "pt": "Os F/A-18 Hornets finlandeses abateram um objeto não identificado sobre Ostrobotnia em 23 de dezembro de 2026, mais tarde identificado como um míssil de cruzeiro russo.",
+        "fr": "Les F/A-18 Hornet finlandais ont abattu un objet non identifié au-dessus de l'Ostrobotnie le 23 décembre 2026, identifié plus tard comme un missile de croisière russe.",
+        "ru": "Финские истребители F/A-18 Hornet сбили неопознанный объект над Остроботнией 23 декабря 2026 года, который позже был идентифицирован как российская крылатая ракета.",
+        "zh": "2026年12月23日，芬兰F/A-18大黄蜂战斗机在奥斯特罗博滕上空击落了一个不明飞行物，后被确认为俄罗斯巡航导弹。",
+        "ar": "أسقطت طائرات إف/أي-18 هورنت الفنلندية جسماً مجهول الهوية فوق أوستروبوثنيا في 23 ديسمبر 2026، وتبين لاحقاً أنه صاروخ كروز روسي."
+      },
+      "links": [
+        {
+          "source": "Google News MX",
+          "title": "Finlandia identifica como probable misil ruso el objeto derribado en su espacio aéreo El Gobierno de Finlandia informó que el objeto que ingresó desde Rusia a su espacio aéreo el pasado miércoles y fue derribado en la región de Ostrobotnia era, muy prob",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORjVzRUxjbVktZmloMzJpTHk5cGFkZ2FJcE1mUGlQVzNzNXRZRVJkYk1qSkdfc3k5U3BxZ0VpTk9HRzUyRXJXSmlEWWxuVWFGelpNTExRV2VzbVVpc1ppcEF5QktuWnRTOGZYdm02ek9BNDVuYkVtTHNlTnZoRUloVklUMjVxNzhFSjd6VG42S3FzandEd3RlM3lNSWJjbFBaR2xJWkFTQ0h6aG9ydzVVUnhPY016NnJ3aURKM0ZyX3JEMW93?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: Russian cruise missile"
       },
       "notes": [],
       "aiVerified": true
