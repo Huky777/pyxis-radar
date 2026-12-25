@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25T20:06:03.346Z",
+  "updatedAt": "2026-12-25T20:19:53.854Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": true,
+      "ok": false,
       "count": 0
     },
     "gnews": {
@@ -52,9 +52,9 @@
       "kept": 1
     },
     "africa_mena": {
-      "updatedAt": "2026-12-25T19:29:20.094Z",
+      "updatedAt": "2026-12-25T20:19:53.831Z",
       "rawCount": 32,
-      "queued": 1,
+      "queued": 0,
       "kept": 0
     }
   },
