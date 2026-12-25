@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:38:09.420Z",
+  "updatedAt": "2026-12-25T06:51:12.821Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 18
+      "count": 0
     },
     "gnews": {
       "ok": true,
@@ -19,18 +19,18 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 11
+      "count": 18
     },
     "mastodon": {
       "ok": true,
-      "count": 37
+      "count": 36
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-25T05:44:57.365Z",
-      "rawCount": 78,
-      "queued": 2,
+      "updatedAt": "2026-12-25T06:51:12.800Z",
+      "rawCount": 66,
+      "queued": 8,
       "kept": 1
     },
     "europe": {
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "6396d85873c6": 1798181470388,
+    "d92b36c83486": 1798181470388,
+    "bcb2cb9fa1e5": 1798181470388,
+    "063df49d6a86": 1798181470388,
+    "4872ca7817fb": 1798181470388,
+    "8d31482ddc42": 1798181470388,
+    "455cb5ff03a3": 1798181470388,
     "e8073e9e5cde": 1798177493770,
     "9dc9e60fdd79": 1798176457944,
     "b474717fcfc0": 1798176457944,
@@ -851,14 +858,7 @@
     "bad74db9b5bc": 1797846476677,
     "366e3bb0b569": 1797846476677,
     "03c0b3b60be5": 1797845070292,
-    "577485364ef1": 1797843879642,
-    "a8c4bb6bf191": 1797841550763,
-    "650010cc9831": 1797841550763,
-    "f454f203d919": 1797841550763,
-    "d8d157fdcb35": 1797841550763,
-    "a351be59b67c": 1797841550763,
-    "06b67cc76aad": 1797840350495,
-    "823c92a2345d": 1797839703884
+    "577485364ef1": 1797843879642
   },
   "events": [
     {
@@ -953,6 +953,62 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "AI: drone"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-FB450A1B",
+      "date": "2026-12-25T04:43:36.540Z",
+      "firstSeen": "2026-12-20T04:23:11.401Z",
+      "lastSeen": "2026-12-25T04:43:36.540Z",
+      "sightingDate": "2026-12-17",
+      "lat": -15.7801,
+      "lng": -47.9292,
+      "region": "SA",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Brazil",
+      "sector": "americas",
+      "title": {
+        "en": "UFO sighting reported in Brazil",
+        "it": "Avvistamento UFO segnalato in Brasile",
+        "es": "Avistamiento de OVNI reportado en Brasil",
+        "pt": "Avistamento de OVNI relatado no Brasil",
+        "fr": "Observation d'OVNI signalée au Brésil",
+        "ru": "Сообщение о наблюдении НЛО в Бразилии",
+        "zh": "巴西报告不明飞行物目击事件",
+        "ar": "تم الإبلاغ عن مشاهدة جسم طائر مجهول في البرازيل"
+      },
+      "summary": {
+        "en": "A report of an unidentified aerial phenomenon was documented in Brazil on December 17, 2026.",
+        "it": "Un rapporto di un fenomeno aereo non identificato è stato documentato in Brasile il 17 dicembre 2026.",
+        "es": "Un informe de un fenómeno aéreo no identificado fue documentado en Brasil el 17 de diciembre de 2026.",
+        "pt": "Um relatório de um fenômeno aéreo não identificado foi documentado no Brasil em 17 de dezembro de 2026.",
+        "fr": "Un rapport sur un phénomène aérien non identifié a été documenté au Brésil le 17 décembre 2026.",
+        "ru": "Сообщение о неопознанном воздушном явлении было задокументировано в Бразилии 17 декабря 2026 года.",
+        "zh": "2026年12月17日，巴西记录了一起不明空中现象的报告。",
+        "ar": "تم توثيق تقرير عن ظاهرة جوية مجهولة الهوية في البرازيل في 17 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "OVNI en Brasil. 🇧🇷 17.12.2026. #ufo #uap",
+          "url": "https://bsky.app/profile/did:plc:ppd773d4wnof6p7moqfnaj5g/post/3n536gpmuuk2a"
+        },
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "OVNI en Fibaram, Brasil. 🇧🇷 19.12.2026. #ufo #uap",
+          "url": "https://bsky.app/profile/did:plc:ppd773d4wnof6p7moqfnaj5g/post/3n5hrvtcup22q"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
       },
       "notes": [],
       "aiVerified": true
@@ -3660,57 +3716,6 @@
           "source": "Google News KZ",
           "title": "НЛО или воздушный змей? Необычный объект с «щупальцами» заметили над морем в Актау",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPakdkRVduUFRteHRSTHdGSUJLeTJfZnVkVWhxZEpUT3NVbnlZOE4yUmRuMnRKUERBbnJ4dTlwREluSDNuX1VOVDR4aGk5SWdJU0xiTlRlR00ycHpMYlNYcWNxSVlmVkI4dExzTEtBdzZ1TG84OXdsV3NHQ0F4Z3hrMXlPYWNhc01EYzJsMDhkWlI1THM3ajctcU9YNnhHcWdiQnZlOTY5czRadTFTZWV6ajVEOEVhVVN3Wl9RMDQwOUtBOHVfNWhpalAyV1I5Vk0?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-FB450A1B",
-      "date": "2026-12-20T04:23:11.401Z",
-      "firstSeen": "2026-12-20T04:23:11.401Z",
-      "lastSeen": "2026-12-20T04:23:11.401Z",
-      "sightingDate": "2026-12-17",
-      "lat": -15.7801,
-      "lng": -47.9292,
-      "region": "SA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Brazil",
-      "sector": "americas",
-      "title": {
-        "en": "UFO sighting reported in Brazil",
-        "it": "Avvistamento UFO segnalato in Brasile",
-        "es": "Avistamiento de OVNI reportado en Brasil",
-        "pt": "Avistamento de OVNI relatado no Brasil",
-        "fr": "Observation d'OVNI signalée au Brésil",
-        "ru": "Сообщение о наблюдении НЛО в Бразилии",
-        "zh": "巴西报告不明飞行物目击事件",
-        "ar": "تم الإبلاغ عن مشاهدة جسم طائر مجهول في البرازيل"
-      },
-      "summary": {
-        "en": "A report of an unidentified aerial phenomenon was documented in Brazil on December 17, 2026.",
-        "it": "Un rapporto di un fenomeno aereo non identificato è stato documentato in Brasile il 17 dicembre 2026.",
-        "es": "Un informe de un fenómeno aéreo no identificado fue documentado en Brasil el 17 de diciembre de 2026.",
-        "pt": "Um relatório de um fenômeno aéreo não identificado foi documentado no Brasil em 17 de dezembro de 2026.",
-        "fr": "Un rapport sur un phénomène aérien non identifié a été documenté au Brésil le 17 décembre 2026.",
-        "ru": "Сообщение о неопознанном воздушном явлении было задокументировано в Бразилии 17 декабря 2026 года.",
-        "zh": "2026年12月17日，巴西记录了一起不明空中现象的报告。",
-        "ar": "تم توثيق تقرير عن ظاهرة جوية مجهولة الهوية في البرازيل في 17 ديسمبر 2026."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO or UAP)",
-          "title": "OVNI en Brasil. 🇧🇷 17.12.2026. #ufo #uap",
-          "url": "https://bsky.app/profile/did:plc:ppd773d4wnof6p7moqfnaj5g/post/3n536gpmuuk2a"
         }
       ],
       "checks": {
