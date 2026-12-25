@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T17:24:52.502Z",
+  "updatedAt": "2026-12-25T17:30:01.092Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,18 +19,18 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 9
+      "count": 25
     },
     "mastodon": {
       "ok": true,
-      "count": 34
+      "count": 32
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-25T16:34:50.010Z",
-      "rawCount": 55,
-      "queued": 10,
+      "updatedAt": "2026-12-25T17:30:01.075Z",
+      "rawCount": 69,
+      "queued": 8,
       "kept": 1
     },
     "europe": {
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "e6490ab8bb68": 1798219792653,
+    "a8b3aaf10852": 1798219792653,
+    "26c0870fe5f9": 1798219792653,
+    "317aec0e3534": 1798219792653,
+    "22fb4a9d38fa": 1798219792653,
+    "171d99784c16": 1798219792653,
+    "03c0e4241c14": 1798219792653,
     "1a84acb00e3d": 1798218735451,
     "93f9459e523f": 1798218735451,
     "53ea96bf5aeb": 1798218735451,
@@ -851,14 +858,7 @@
     "866623627346": 1797874290614,
     "5b7033c91d8e": 1797874290614,
     "f3dba7f377c3": 1797874290614,
-    "0fef9b2408d3": 1797874290614,
-    "cc9a4be9603d": 1797871047426,
-    "f5f7453226eb": 1797871047426,
-    "8b4fb1413dbc": 1797871047426,
-    "63ad89f1b3bd": 1797871047426,
-    "3373763b8948": 1797871047426,
-    "e11ec8790a2a": 1797871047426,
-    "11cc93aa0d87": 1797871047426
+    "0fef9b2408d3": 1797874290614
   },
   "events": [
     {
@@ -3103,8 +3103,8 @@
       "region": "NA",
       "domain": "air",
       "state": 2,
-      "sources": 2,
-      "channels": "REDDIT r/HighStrangeness, REDDIT r/Skydentify, GOOGLE NEWS CA",
+      "sources": 3,
+      "channels": "REDDIT r/HighStrangeness, REDDIT r/Skydentify, GOOGLE NEWS CA, GOOGLE NEWS US",
       "location": "Phoenix, USA",
       "title": {
         "en": "Green light sighting reported over Phoenix",
@@ -3136,6 +3136,11 @@
           "source": "Google News CA",
           "title": "Scottsdale Arizona UFO Sighting 12/20/2026 #ufo #fyp #aliens #arizona #breakingnews",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdmVPTjhlS2docU9OWkJkYjVQcmRCY2xoeXpSeWFIVUd6U1BVbGZpY095elg2RWFJZGk0YXUySHZ2MWJpRVk3V0dYZmF1SkZrWHNnMXBuVEJWY3FYdGtTRXpqcUdrejhJZ3lNSXBSdjNURzFLSUQ1Y1FDMEd1ZTVmWXhjbFlnM1hvaWRLeldoMDVwOXZoM1Q5UzUwYVlPcS0xZHBPLUVTOEVyejJEaV9QLWx4VGZuZE5LNmdyLTJiMVpRWHhMbGd3NGFRSGNtQUk1dFRNQlVfTQ?oc=5"
+        },
+        {
+          "source": "Google News US",
+          "title": "Gilbert Arizona UFO Sighting Friday 12/18/2026 #ufo #ufoキャッチャー - #aliens #arizona #breakingnews",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNjJiN1AyY0NNMllOR28tWl91SERwQTdPaWhMTmJzbXh5NFRxd01xTUlRYUVPaWtNTFRFQURpWEh4ZlQzWHYyNk1OZnQtVEJiLVljenlzeHgtQUZrSzN0UXRNaW82WHlBS1JEQXFoVlpiMHNaSVo4eWNDTThRT0lLUUhrMWJsZ3pVQjc3NEFWNzY3NjZSaTRCT1dmNlp0bFVwVVN5NkhhcGc2MlJRQ3pPSVV4X0tXSkNTYWNwbW5qbXJSdnE0WU9fS2pzTG1ITENQb0IzdFVuRHdyZ0U?oc=5"
         }
       ],
       "checks": {
