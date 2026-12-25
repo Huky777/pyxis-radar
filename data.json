@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25T14:39:59.345Z",
+  "updatedAt": "2026-12-25T14:51:17.630Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     "gnews": {
@@ -34,10 +34,10 @@
       "kept": 0
     },
     "europe": {
-      "updatedAt": "2026-12-25T13:57:21.839Z",
+      "updatedAt": "2026-12-25T14:51:17.610Z",
       "rawCount": 41,
-      "queued": 0,
-      "kept": 0
+      "queued": 1,
+      "kept": 1
     },
     "eurasia": {
       "updatedAt": "2026-12-25T14:08:15.577Z",
@@ -3021,6 +3021,57 @@
           "source": "Google News RU",
           "title": "НЛО? Что за гигантский огненный шар увидели россияне в ночном небе сегодня?",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0NJRTFCMkVDS2xFbzZlekNUaDNKdF9fVzBkaFF5LUI3ZXRobDlGX3FmQ2NWZk1zTmZKVHFHN0RqQ0Qxc2dINnJ3RXdNUWpqMnBPWmx5Y2pET215bUx0SzVWd0ltc3J6OHl5bGpLckdQQUN6QjlQTF9NNklRQmNGR050OHlmTjMzRU9ZaDMwVEdlVm5qQ2FJRU9SWEpUUFBjQkMzSE1hVWl0aWNsOXhrcThWN0I?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-0EB54B77",
+      "date": "2026-12-21T13:06:36.000Z",
+      "firstSeen": "2026-12-21T13:06:36.000Z",
+      "lastSeen": "2026-12-21T13:06:36.000Z",
+      "sightingDate": "2026-12-21",
+      "lat": -20.2133,
+      "lng": -70.1503,
+      "region": "SA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS ES",
+      "location": "Iquique, Chile",
+      "sector": "europe",
+      "title": {
+        "en": "Unidentified aerial object observed over Iquique, Chile",
+        "it": "Oggetto aereo non identificato osservato sopra Iquique, Cile",
+        "es": "Objeto aéreo no identificado observado sobre Iquique, Chile",
+        "pt": "Objeto aéreo não identificado observado sobre Iquique, Chile",
+        "fr": "Objet aérien non identifié observé au-dessus d'Iquique, Chili",
+        "ru": "Неопознанный воздушный объект замечен над Икике, Чили",
+        "zh": "智利伊基克上空观测到不明飞行物体",
+        "ar": "جسم جوي مجهول الهوية شوهد فوق إيكيكي، تشيلي"
+      },
+      "summary": {
+        "en": "Witnesses in Iquique, Chile, reported an unidentified aerial object on December 21, 2026. The sighting caused significant public interest across northern Chilean cities.",
+        "it": "Testimoni a Iquique, in Cile, hanno segnalato un oggetto aereo non identificato il 21 dicembre 2026. L'avvistamento ha suscitato notevole interesse pubblico nelle città del nord del Cile.",
+        "es": "Testigos en Iquique, Chile, reportaron un objeto aéreo no identificado el 21 de diciembre de 2026. El avistamiento causó un gran interés público en las ciudades del norte de Chile.",
+        "pt": "Testemunhas em Iquique, Chile, relataram um objeto aéreo não identificado em 21 de dezembro de 2026. O avistamento causou grande interesse público nas cidades do norte do Chile.",
+        "fr": "Des témoins à Iquique, au Chili, ont signalé un objet aérien non identifié le 21 décembre 2026. L'observation a suscité un intérêt public important dans les villes du nord du Chili.",
+        "ru": "Очевидцы в Икике, Чили, сообщили о неопознанном воздушном объекте 21 декабря 2026 года. Наблюдение вызвало значительный общественный интерес в городах на севере Чили.",
+        "zh": "2026年12月21日，智利伊基克的目击者报告了一个不明飞行物体。此次目击事件在智利北部城市引起了广泛的公众关注。",
+        "ar": "أبلغ شهود عيان في إيكيكي، تشيلي، عن جسم جوي مجهول الهوية في 21 ديسمبر 2026. وقد أثار هذا الرصد اهتماماً عاماً كبيراً في مدن شمال تشيلي."
+      },
+      "links": [
+        {
+          "source": "Google News ES",
+          "title": "Videos | ¿Era un OVNI? La \"nave\" que sorprendió a Iquique y varias ciudades del norte de Chile",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUVZLYWwxOEVqc1I5MV9WUjVaXzZoeVVlREp0aVVkdjVJX2dmejlOcVhzU0dNcFplcUF0SXM4MU53ZUZZWkdsc3hrVjVxMXRjY3lNa1VFZGdCVGJhMGtOUUVxTWlXUDlYSE5XSFdIV3BjODN3Rnl3ZWMyazFQN0c2X3VLLWEwVVVuVEVUM3MwVjYxTVdwc0dOMWlKS1dsN0ZoSzVHRnhfTk5pUFNzSEdLMmViTFVSSFNmeGJ0cTJULXdMUldK?oc=5"
         }
       ],
       "checks": {
