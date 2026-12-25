@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-25T19:19:03.158Z",
+  "updatedAt": "2026-12-25T19:29:20.108Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     "gnews": {
@@ -52,13 +52,14 @@
       "kept": 1
     },
     "africa_mena": {
-      "updatedAt": "2026-12-25T18:21:35.669Z",
+      "updatedAt": "2026-12-25T19:29:20.094Z",
       "rawCount": 32,
-      "queued": 0,
+      "queued": 1,
       "kept": 0
     }
   },
   "rejectedCache": {
+    "8af03035eb94": 1798226958018,
     "a7b2540da21f": 1798226338622,
     "e00076d50973": 1798226338622,
     "870f70fd44d2": 1798223633324,
@@ -857,8 +858,7 @@
     "47c7ae415d29": 1797878077388,
     "6d9d95fef5b4": 1797878077388,
     "2218dfcf9cb1": 1797878077388,
-    "b14a00eece3a": 1797878077388,
-    "814cf8f4ac4b": 1797878077388
+    "b14a00eece3a": 1797878077388
   },
   "events": [
     {
