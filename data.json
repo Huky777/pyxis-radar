@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:18:08.336Z",
+  "updatedAt": "2026-12-25T23:26:17.587Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 11
+      "count": 24
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-25T22:30:50.758Z",
-      "rawCount": 78,
-      "queued": 1,
-      "kept": 0
+      "updatedAt": "2026-12-25T23:26:17.567Z",
+      "rawCount": 91,
+      "queued": 10,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-25T22:43:53.897Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "bae6b8f219ae": 1798241173859,
+    "88c5996138f2": 1798241173859,
+    "5c13bada833d": 1798241173859,
+    "f75253423a40": 1798241173859,
+    "afb538f522c6": 1798241173859,
+    "7eeff351c8da": 1798241173859,
+    "e24f7f7d7e95": 1798241173859,
+    "84b70d207145": 1798241173859,
+    "e1a2b41c56d8": 1798241173859,
     "4c50b62c09b7": 1798239893646,
     "beeb37d5474d": 1798238631838,
     "7a268178748d": 1798237805449,
@@ -849,18 +858,60 @@
     "c16dc265b6f2": 1797892224507,
     "e8da6ebf21fc": 1797892224507,
     "0d0f4453f3a4": 1797892224507,
-    "d3e19269da03": 1797892224507,
-    "d59a9e65b613": 1797891847948,
-    "0df58dfc4b90": 1797890259546,
-    "5dc8bd7f7982": 1797889595110,
-    "76d269f679dc": 1797888591954,
-    "182772b920c7": 1797888591954,
-    "6f8591be1497": 1797888591954,
-    "7f64fd64005e": 1797888591954,
-    "1497f722e68d": 1797888591954,
-    "33e8044845b1": 1797888591954
+    "d3e19269da03": 1797892224507
   },
   "events": [
+    {
+      "id": "PYX-E6BA6652",
+      "date": "2026-12-25T21:04:39.280Z",
+      "firstSeen": "2026-12-25T21:04:39.280Z",
+      "lastSeen": "2026-12-25T21:04:39.280Z",
+      "sightingDate": "2026-12-25",
+      "lat": 36.5,
+      "lng": 124.5,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Yellow Sea, South Korea",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified Aerial Phenomenon Reported Over the Yellow Sea",
+        "it": "Fenomeno aereo non identificato segnalato sul Mar Giallo",
+        "es": "Fenómeno aéreo no identificado reportado sobre el Mar Amarillo",
+        "pt": "Fenômeno aéreo não identificado relatado sobre o Mar Amarelo",
+        "fr": "Phénomène aérien non identifié signalé au-dessus de la mer Jaune",
+        "ru": "Неопознанное воздушное явление зафиксировано над Желтым морем",
+        "zh": "黄海上空报告不明空中现象",
+        "ar": "تم الإبلاغ عن ظاهرة جوية غير محددة فوق البحر الأصفر"
+      },
+      "summary": {
+        "en": "An unidentified aerial phenomenon was observed over the Yellow Sea. The event has been documented on official defense monitoring channels.",
+        "it": "Un fenomeno aereo non identificato è stato osservato sul Mar Giallo. L'evento è stato documentato sui canali di monitoraggio della difesa.",
+        "es": "Se observó un fenómeno aéreo no identificado sobre el Mar Amarillo. El evento ha sido documentado en canales oficiales de monitoreo de defensa.",
+        "pt": "Um fenômeno aéreo não identificado foi observado sobre o Mar Amarelo. O evento foi documentado em canais oficiais de monitoramento de defesa.",
+        "fr": "Un phénomène aérien non identifié a été observé au-dessus de la mer Jaune. L'événement a été documenté sur les canaux officiels de surveillance de la défense.",
+        "ru": "Над Желтым морем было замечено неопознанное воздушное явление. Событие задокументировано на официальных каналах мониторинга обороны.",
+        "zh": "黄海上空观测到不明空中现象。该事件已在官方国防监测渠道上记录。",
+        "ar": "تم رصد ظاهرة جوية غير محددة فوق البحر الأصفر. تم توثيق الحدث في قنوات مراقبة الدفاع الرسمية."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "한반도 서해상 '미확인 이상현상', 美국방부 UFO 사이트에 공개",
+          "url": "https://bsky.app/profile/did:plc:g23eq6mc3wh6nk5kmxbobm6i/post/3n5jiq3uctk2q"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-149090AB",
       "date": "2026-12-25T20:17:12.000Z",
