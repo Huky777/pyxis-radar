@@ -1,13 +1,13 @@
 {
   "sector": "europe",
-  "updatedAt": "2026-12-26T02:52:19.410Z",
+  "updatedAt": "2026-12-26T03:50:52.415Z",
   "rawCount": 44,
-  "queued": 0,
+  "queued": 2,
   "kept": 0,
   "aiVerifier": {
-    "enabled": false,
-    "model": "idle",
-    "idle": true
+    "enabled": true,
+    "model": "gemini-3.1-flash-lite",
+    "idle": false
   },
   "sources": {
     "gdelt": {
