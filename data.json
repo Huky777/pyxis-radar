@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:24:30.595Z",
+  "updatedAt": "2026-12-26T22:39:40.302Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -34,10 +34,10 @@
       "kept": 1
     },
     "europe": {
-      "updatedAt": "2026-12-26T21:39:33.250Z",
+      "updatedAt": "2026-12-26T22:39:40.285Z",
       "rawCount": 43,
-      "queued": 3,
-      "kept": 0
+      "queued": 1,
+      "kept": 1
     },
     "eurasia": {
       "updatedAt": "2026-12-26T21:53:33.612Z",
@@ -908,6 +908,57 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-91D2191A",
+      "date": "2026-12-26T21:38:55.000Z",
+      "firstSeen": "2026-12-26T21:38:55.000Z",
+      "lastSeen": "2026-12-26T21:38:55.000Z",
+      "sightingDate": "2026-12-26",
+      "lat": 51.2465,
+      "lng": 22.5684,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS PL",
+      "location": "Lublin Voivodeship, Poland",
+      "sector": "europe",
+      "title": {
+        "en": "Drone crash reported in Lublin Voivodeship",
+        "it": "Drone precipitato nel voivodato di Lublino",
+        "es": "Dron se estrella en el voivodato de Lublin",
+        "pt": "Drone cai no voivodato de Lublin",
+        "fr": "Un drone s'écrase dans la voïvodie de Lublin",
+        "ru": "Сообщается о крушении дрона в Люблинском воеводстве",
+        "zh": "卢布林省发生无人机坠毁事件",
+        "ar": "الإبلاغ عن تحطم طائرة بدون طيار في محافظة لوبلين"
+      },
+      "summary": {
+        "en": "Two videos circulating online appear to show the moment a drone crashed in the Lublin region of Poland on December 26, 2026.",
+        "it": "Due video che circolano online mostrano il momento in cui un drone si è schiantato nella regione di Lublino, in Polonia, il 26 dicembre 2026.",
+        "es": "Dos videos que circulan en línea muestran el momento en que un dron se estrelló en la región de Lublin, Polonia, el 26 de diciembre de 2026.",
+        "pt": "Dois vídeos que circulam online mostram o momento em que um drone caiu na região de Lublin, na Polônia, em 26 de dezembro de 2026.",
+        "fr": "Deux vidéos circulant en ligne montrent le moment où un drone s'est écrasé dans la région de Lublin, en Pologne, le 26 décembre 2026.",
+        "ru": "Два видеоролика, распространяемые в сети, демонстрируют момент падения дрона в Люблинском воеводстве Польши 26 декабря 2026 года.",
+        "zh": "网上流传的两段视频显示了2026年12月26日一架无人机在波兰卢布林地区坠毁的瞬间。",
+        "ar": "تُظهر مقاطع فيديو متداولة عبر الإنترنت لحظة تحطم طائرة بدون طيار في منطقة لوبلين ببولندا في 26 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Google News PL",
+          "title": "Dwa nagrania krążą po sieci. Mają pokazywać moment upadku drona na Lubelszczyźnie",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd3g4dVllTF9UNXBGNDEwc2FUODNHT0hjY2xwQkRSU1Vhc0pCRVg0NEJXWnFXX3FIenhQa1Q3MTJ6ZEY1ZXdWUzVNeDUySExybzlMQ3dSOFY3Yi1vb2lnei1WTDVtMlZzc0RiRkZZVGtiZV9waFpDb0NDNWlBbjFpLTJkZklqVlZBRzN5WDBDZFkxaHJESUFBZnBiVjNlQ3lWMGZCMkhuU01rakNGNndSWUxZQTk0NVNZb2c?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: drone crash"
       },
       "notes": [],
       "aiVerified": true
