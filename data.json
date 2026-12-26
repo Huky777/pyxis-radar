@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:10:27.072Z",
+  "updatedAt": "2026-12-26T08:17:16.115Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 171
+      "count": 172
     },
     "reddit": {
       "ok": false,
@@ -46,10 +46,10 @@
       "kept": 1
     },
     "apac": {
-      "updatedAt": "2026-12-26T07:34:06.249Z",
-      "rawCount": 46,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-26T08:17:16.103Z",
+      "rawCount": 47,
+      "queued": 3,
+      "kept": 2
     },
     "africa_mena": {
       "updatedAt": "2026-12-26T07:40:00.152Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "b34b72326c1e": 1798273025307,
     "03ea25e63c3a": 1798271898853,
     "c58107104ae9": 1798271898853,
     "c3395546c3b7": 1798271146235,
@@ -857,8 +858,7 @@
     "4ce36d19be01": 1797932476198,
     "839727b176dd": 1797932476198,
     "914178c1d50d": 1797932476198,
-    "dfabd452d818": 1797932476198,
-    "fe3e3ff742e4": 1797932476198
+    "dfabd452d818": 1797932476198
   },
   "events": [
     {
@@ -913,6 +913,62 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-E6BA6652",
+      "date": "2026-12-26T07:36:48.000Z",
+      "firstSeen": "2026-12-25T21:04:39.280Z",
+      "lastSeen": "2026-12-26T07:36:48.000Z",
+      "sightingDate": "2026-12-25",
+      "lat": 36.5,
+      "lng": 124.5,
+      "region": "APAC",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "BLUESKY PUBLIC, GOOGLE NEWS KR",
+      "location": "Yellow Sea, South Korea",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified Aerial Phenomenon Reported Over the Yellow Sea",
+        "it": "Fenomeno aereo non identificato segnalato sul Mar Giallo",
+        "es": "Fenómeno aéreo no identificado reportado sobre el Mar Amarillo",
+        "pt": "Fenômeno aéreo não identificado relatado sobre o Mar Amarelo",
+        "fr": "Phénomène aérien non identifié signalé au-dessus de la mer Jaune",
+        "ru": "Неопознанное воздушное явление зафиксировано над Желтым морем",
+        "zh": "黄海上空报告不明空中现象",
+        "ar": "تم الإبلاغ عن ظاهرة جوية غير محددة فوق البحر الأصفر"
+      },
+      "summary": {
+        "en": "An unidentified aerial phenomenon was observed over the Yellow Sea. The event has been documented on official defense monitoring channels.",
+        "it": "Un fenomeno aereo non identificato è stato osservato sul Mar Giallo. L'evento è stato documentato sui canali di monitoraggio della difesa.",
+        "es": "Se observó un fenómeno aéreo no identificado sobre el Mar Amarillo. El evento ha sido documentado en canales oficiales de monitoreo de defensa.",
+        "pt": "Um fenômeno aéreo não identificado foi observado sobre o Mar Amarelo. O evento foi documentado em canais oficiais de monitoramento de defesa.",
+        "fr": "Un phénomène aérien non identifié a été observé au-dessus de la mer Jaune. L'événement a été documenté sur les canaux officiels de surveillance de la défense.",
+        "ru": "Над Желтым морем было замечено неопознанное воздушное явление. Событие задокументировано на официальных каналах мониторинга обороны.",
+        "zh": "黄海上空观测到不明空中现象。该事件已在官方国防监测渠道上记录。",
+        "ar": "تم رصد ظاهرة جوية غير محددة فوق البحر الأصفر. تم توثيق الحدث في قنوات مراقبة الدفاع الرسمية."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "한반도 서해상 '미확인 이상현상', 美국방부 UFO 사이트에 공개",
+          "url": "https://bsky.app/profile/did:plc:g23eq6mc3wh6nk5kmxbobm6i/post/3n5jiq3uctk2q"
+        },
+        {
+          "source": "Google News KR",
+          "title": "서해에 뜬 '별 모양' UFO…미 국방부 \"설명 못할 미스터리\"",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMnNJOHpqTk80Rmx1bHNwTjlDQ0o2UUhYTjRyM0FieTZNN1hlNzZxUDVUUXFQaGU5eEdvSkFiZkFnMUZ2ZkpIV2QyMGx6UEZDVW9OeG9tYUJjWlZXazktSm1xNWJmRGl3UUtCMWR5RWhmMTR5bS16ekZGRXhyeUkxcHdDaUM5Zw?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-9B47FF07",
       "date": "2026-12-26T02:32:44.000Z",
       "firstSeen": "2026-12-26T02:32:44.000Z",
@@ -952,57 +1008,6 @@
           "source": "Bluesky (UFO or UAP)",
           "title": "New on Unexplained Feed: Three Disc UFOs Shine Lights Into Water Over Guanabara Bay, Brazil, Phones All Die...",
           "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5k32rejih2k"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-E6BA6652",
-      "date": "2026-12-25T21:04:39.280Z",
-      "firstSeen": "2026-12-25T21:04:39.280Z",
-      "lastSeen": "2026-12-25T21:04:39.280Z",
-      "sightingDate": "2026-12-25",
-      "lat": 36.5,
-      "lng": 124.5,
-      "region": "APAC",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Yellow Sea, South Korea",
-      "sector": "americas",
-      "title": {
-        "en": "Unidentified Aerial Phenomenon Reported Over the Yellow Sea",
-        "it": "Fenomeno aereo non identificato segnalato sul Mar Giallo",
-        "es": "Fenómeno aéreo no identificado reportado sobre el Mar Amarillo",
-        "pt": "Fenômeno aéreo não identificado relatado sobre o Mar Amarelo",
-        "fr": "Phénomène aérien non identifié signalé au-dessus de la mer Jaune",
-        "ru": "Неопознанное воздушное явление зафиксировано над Желтым морем",
-        "zh": "黄海上空报告不明空中现象",
-        "ar": "تم الإبلاغ عن ظاهرة جوية غير محددة فوق البحر الأصفر"
-      },
-      "summary": {
-        "en": "An unidentified aerial phenomenon was observed over the Yellow Sea. The event has been documented on official defense monitoring channels.",
-        "it": "Un fenomeno aereo non identificato è stato osservato sul Mar Giallo. L'evento è stato documentato sui canali di monitoraggio della difesa.",
-        "es": "Se observó un fenómeno aéreo no identificado sobre el Mar Amarillo. El evento ha sido documentado en canales oficiales de monitoreo de defensa.",
-        "pt": "Um fenômeno aéreo não identificado foi observado sobre o Mar Amarelo. O evento foi documentado em canais oficiais de monitoramento de defesa.",
-        "fr": "Un phénomène aérien non identifié a été observé au-dessus de la mer Jaune. L'événement a été documenté sur les canaux officiels de surveillance de la défense.",
-        "ru": "Над Желтым морем было замечено неопознанное воздушное явление. Событие задокументировано на официальных каналах мониторинга обороны.",
-        "zh": "黄海上空观测到不明空中现象。该事件已在官方国防监测渠道上记录。",
-        "ar": "تم رصد ظاهرة جوية غير محددة فوق البحر الأصفر. تم توثيق الحدث في قنوات مراقبة الدفاع الرسمية."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO or UAP)",
-          "title": "한반도 서해상 '미확인 이상현상', 美국방부 UFO 사이트에 공개",
-          "url": "https://bsky.app/profile/did:plc:g23eq6mc3wh6nk5kmxbobm6i/post/3n5jiq3uctk2q"
         }
       ],
       "checks": {
