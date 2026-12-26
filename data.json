@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:58:51.884Z",
+  "updatedAt": "2026-12-26T08:10:27.072Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 2
+      "count": 0
     },
     "gnews": {
       "ok": true,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-26T07:25:03.987Z",
-      "rawCount": 35,
-      "queued": 2,
-      "kept": 0
+      "updatedAt": "2026-12-26T08:10:27.054Z",
+      "rawCount": 33,
+      "queued": 1,
+      "kept": 1
     },
     "apac": {
       "updatedAt": "2026-12-26T07:34:06.249Z",
@@ -861,6 +861,57 @@
     "fe3e3ff742e4": 1797932476198
   },
   "events": [
+    {
+      "id": "PYX-47364B74",
+      "date": "2026-12-26T07:38:09.000Z",
+      "firstSeen": "2026-12-26T07:38:09.000Z",
+      "lastSeen": "2026-12-26T07:38:09.000Z",
+      "sightingDate": "2026-12-26",
+      "lat": 35,
+      "lng": 124,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS IN",
+      "location": "Yellow Sea, International Waters",
+      "sector": "eurasia",
+      "title": {
+        "en": "Star-Shaped Object Observed Over Yellow Sea",
+        "it": "Oggetto a forma di stella avvistato sul Mar Giallo",
+        "es": "Objeto en forma de estrella avistado sobre el Mar Amarillo",
+        "pt": "Objeto em forma de estrela avistado sobre o Mar Amarelo",
+        "fr": "Objet en forme d'étoile observé au-dessus de la mer Jaune",
+        "ru": "Звездообразный объект замечен над Желтым морем",
+        "zh": "黄海上空发现星形物体",
+        "ar": "جسم على شكل نجمة شوهد فوق البحر الأصفر"
+      },
+      "summary": {
+        "en": "Witnesses reported a star-shaped aerial object over the Yellow Sea today. Authorities have currently classified the sighting as unexplained.",
+        "it": "Testimoni hanno segnalato oggi un oggetto aereo a forma di stella sul Mar Giallo. Le autorità hanno classificato l'avvistamento come inspiegabile.",
+        "es": "Testigos informaron hoy sobre un objeto aéreo en forma de estrella sobre el Mar Amarillo. Las autoridades han clasificado el avistamiento como inexplicable.",
+        "pt": "Testemunhas relataram hoje um objeto aéreo em forma de estrela sobre o Mar Amarelo. As autoridades classificaram o avistamento como inexplicável.",
+        "fr": "Des témoins ont signalé aujourd'hui un objet aérien en forme d'étoile au-dessus de la mer Jaune. Les autorités ont classé l'observation comme inexpliquée.",
+        "ru": "Сегодня над Желтым морем очевидцы заметили звездообразный воздушный объект. Власти классифицировали это наблюдение как необъяснимое.",
+        "zh": "目击者今天报告称在黄海上空发现一个星形空中物体。当局目前将此次目击事件归类为无法解释。",
+        "ar": "أبلغ شهود عيان اليوم عن جسم جوي على شكل نجمة فوق البحر الأصفر. وقد صنفت السلطات هذا الرصد حالياً على أنه غير مفسر."
+      },
+      "links": [
+        {
+          "source": "Google News IN",
+          "title": "Star-Shaped UFO Spotted Over Yellow Sea; Pentagon Calls It 'Unexplained Mystery'",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSzNfcmVBT2RZTkR6ZmtrcXQ2c213aWh4Q2JWUHl1ek9xZnVRT0p3eGYta0RZM3BVMWxVWEdwOFFCMVJhcUxVSlNmdnFLSU5WNnNIYktwTTJybTFCbndtSTlmMTlPRG1SNXdQUnhEa2ZRcnRrajFjck1lQ21xdjRSUFNaU21uS2hQLVUzb19OYl9ZeWZFZzU1bUxoNjg1S0JMQzNjZDlMblhPQQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-9B47FF07",
       "date": "2026-12-26T02:32:44.000Z",
