@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:21:22.279Z",
+  "updatedAt": "2026-12-26T06:37:10.397Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,15 +11,15 @@
     },
     "gnews": {
       "ok": true,
-      "count": 165
+      "count": 167
     },
     "reddit": {
       "ok": true,
-      "count": 23
+      "count": 8
     },
     "bluesky": {
       "ok": true,
-      "count": 34
+      "count": 21
     },
     "mastodon": {
       "ok": true,
@@ -28,8 +28,8 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-26T05:32:47.898Z",
-      "rawCount": 102,
+      "updatedAt": "2026-12-26T06:37:10.384Z",
+      "rawCount": 76,
       "queued": 10,
       "kept": 1
     },
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "53c1429b5ee2": 1798267003781,
+    "7c3a1c4236ed": 1798267003781,
+    "afa818dd73e3": 1798267003781,
+    "51aed5186910": 1798267003781,
+    "327faa1face7": 1798267003781,
+    "f7ecb40bb838": 1798267003781,
+    "b52f3695718b": 1798267003781,
+    "82f927cd354b": 1798267003781,
+    "258a6761e5ee": 1798267003781,
     "462b6ca068a4": 1798266037305,
     "faaf4553f5fd": 1798265444185,
     "c6578e0c90f0": 1798265444185,
@@ -849,16 +858,7 @@
     "81a2978c8013": 1797929182128,
     "ae45aac49bb6": 1797929182128,
     "4799aef6759f": 1797929182128,
-    "eaedde5c93d9": 1797929182128,
-    "2d04c3deb16d": 1797929182128,
-    "35067819aa0c": 1797926200843,
-    "0377a783bda0": 1797926200843,
-    "379b4efc245c": 1797926200843,
-    "1bd2de9a6369": 1797926200843,
-    "36cde11f6a61": 1797925409682,
-    "cedf51283f5f": 1797924862661,
-    "c58107104ae9": 1797923304070,
-    "ed34c5699b03": 1797923304070
+    "eaedde5c93d9": 1797929182128
   },
   "events": [
     {
@@ -6039,6 +6039,62 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-2C1A13C4",
+      "date": "2026-12-17T02:39:19.000Z",
+      "firstSeen": "2026-12-13T05:20:35.000Z",
+      "lastSeen": "2026-12-17T02:39:19.000Z",
+      "sightingDate": "2026-12-13",
+      "lat": 37.0902,
+      "lng": -95.7129,
+      "region": "NA",
+      "domain": "transmedium",
+      "state": 2,
+      "sources": 2,
+      "channels": "REDDIT r/Skydentify, REDDIT r/UFOB",
+      "location": "Unknown Coastal Location, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Luminous object enters ocean near coast",
+        "it": "Oggetto luminoso entra nell'oceano vicino alla costa",
+        "es": "Objeto luminoso entra en el océano cerca de la costa",
+        "pt": "Objeto luminoso entra no oceano perto da costa",
+        "fr": "Un objet lumineux pénètre dans l'océan près de la côte",
+        "ru": "Светящийся объект вошел в океан у побережья",
+        "zh": "发光物体在海岸附近进入海洋",
+        "ar": "جسم مضيء يدخل المحيط بالقرب من الساحل"
+      },
+      "summary": {
+        "en": "A witness fishing at night reported a ball of light gliding overhead before rapidly descending into the ocean.",
+        "it": "Un testimone che pescava di notte ha riferito di una palla di luce che scivolava sopra la testa prima di scendere rapidamente nell'oceano.",
+        "es": "Un testigo que pescaba de noche informó haber visto una bola de luz deslizándose sobre su cabeza antes de descender rápidamente al océano.",
+        "pt": "Uma testemunha que pescava à noite relatou uma bola de luz deslizando sobre sua cabeça antes de descer rapidamente para o oceano.",
+        "fr": "Un témoin pêchant de nuit a signalé une boule de lumière glissant au-dessus de sa tête avant de descendre rapidement dans l'océan.",
+        "ru": "Рыбак, находившийся ночью на рыбалке, сообщил о шаре света, пролетевшем над головой, а затем быстро погрузившемся в океан.",
+        "zh": "一名夜间垂钓的目击者报告称，一个光球从头顶滑过，随后迅速坠入海洋。",
+        "ar": "أبلغ شاهد كان يصطاد ليلاً عن كرة ضوء تنزلق فوق رأسه قبل أن تهبط بسرعة في المحيط."
+      },
+      "links": [
+        {
+          "source": "Reddit r/Skydentify",
+          "title": "Ball of light at the Beach night time",
+          "url": "https://www.reddit.com/r/Skydentify/comments/1yjn4w8/ball_of_light_at_the_beach_night_time/"
+        },
+        {
+          "source": "Reddit r/UFOB",
+          "title": "Delta Air Lines Pilots Report Possible UFOs Above Flight DL500 Moving 'Way Faster Than Any Airplane'",
+          "url": "https://www.reddit.com/r/UFOB/comments/1ymrrb9/delta_air_lines_pilots_report_possible_ufos_above/"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "SECTOR WATCH",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-CBEDE698",
       "date": "2026-12-17T02:34:18.691Z",
       "firstSeen": "2026-12-17T02:34:18.691Z",
@@ -7631,57 +7687,6 @@
         "weather": "AI: SpaceX rocket dumping frozen fue"
       },
       "isWitness": true,
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-2C1A13C4",
-      "date": "2026-12-13T05:20:35.000Z",
-      "firstSeen": "2026-12-13T05:20:35.000Z",
-      "lastSeen": "2026-12-13T05:20:35.000Z",
-      "sightingDate": "2026-12-13",
-      "lat": 37.0902,
-      "lng": -95.7129,
-      "region": "NA",
-      "domain": "transmedium",
-      "state": 1,
-      "sources": 1,
-      "channels": "REDDIT r/Skydentify",
-      "location": "Unknown Coastal Location, USA",
-      "sector": "americas",
-      "title": {
-        "en": "Luminous object enters ocean near coast",
-        "it": "Oggetto luminoso entra nell'oceano vicino alla costa",
-        "es": "Objeto luminoso entra en el océano cerca de la costa",
-        "pt": "Objeto luminoso entra no oceano perto da costa",
-        "fr": "Un objet lumineux pénètre dans l'océan près de la côte",
-        "ru": "Светящийся объект вошел в океан у побережья",
-        "zh": "发光物体在海岸附近进入海洋",
-        "ar": "جسم مضيء يدخل المحيط بالقرب من الساحل"
-      },
-      "summary": {
-        "en": "A witness fishing at night reported a ball of light gliding overhead before rapidly descending into the ocean.",
-        "it": "Un testimone che pescava di notte ha riferito di una palla di luce che scivolava sopra la testa prima di scendere rapidamente nell'oceano.",
-        "es": "Un testigo que pescaba de noche informó haber visto una bola de luz deslizándose sobre su cabeza antes de descender rápidamente al océano.",
-        "pt": "Uma testemunha que pescava à noite relatou uma bola de luz deslizando sobre sua cabeça antes de descer rapidamente para o oceano.",
-        "fr": "Un témoin pêchant de nuit a signalé une boule de lumière glissant au-dessus de sa tête avant de descendre rapidement dans l'océan.",
-        "ru": "Рыбак, находившийся ночью на рыбалке, сообщил о шаре света, пролетевшем над головой, а затем быстро погрузившемся в океан.",
-        "zh": "一名夜间垂钓的目击者报告称，一个光球从头顶滑过，随后迅速坠入海洋。",
-        "ar": "أبلغ شاهد كان يصطاد ليلاً عن كرة ضوء تنزلق فوق رأسه قبل أن تهبط بسرعة في المحيط."
-      },
-      "links": [
-        {
-          "source": "Reddit r/Skydentify",
-          "title": "Ball of light at the Beach night time",
-          "url": "https://www.reddit.com/r/Skydentify/comments/1yjn4w8/ball_of_light_at_the_beach_night_time/"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "SECTOR WATCH",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
       "aiVerified": true
     },
     {
