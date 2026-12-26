@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:59:03.153Z",
+  "updatedAt": "2026-12-26T07:25:04.008Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 2
     },
     "gnews": {
       "ok": true,
@@ -40,9 +40,9 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-26T05:58:34.654Z",
-      "rawCount": 33,
-      "queued": 0,
+      "updatedAt": "2026-12-26T07:25:03.987Z",
+      "rawCount": 35,
+      "queued": 2,
       "kept": 0
     },
     "apac": {
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "7d191218aae6": 1798269900513,
+    "cedf51283f5f": 1798269900513,
     "53c1429b5ee2": 1798267003781,
     "7c3a1c4236ed": 1798267003781,
     "afa818dd73e3": 1798267003781,
@@ -856,9 +858,7 @@
     "b34b72326c1e": 1797931157185,
     "3c12f7af7e16": 1797930540023,
     "81a2978c8013": 1797929182128,
-    "ae45aac49bb6": 1797929182128,
-    "4799aef6759f": 1797929182128,
-    "eaedde5c93d9": 1797929182128
+    "ae45aac49bb6": 1797929182128
   },
   "events": [
     {
