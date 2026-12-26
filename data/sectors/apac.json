@@ -1,8 +1,8 @@
 {
   "sector": "apac",
-  "updatedAt": "2026-12-26T05:14:45.750Z",
-  "rawCount": 47,
-  "queued": 5,
+  "updatedAt": "2026-12-26T06:10:49.593Z",
+  "rawCount": 45,
+  "queued": 3,
   "kept": 1,
   "aiVerifier": {
     "enabled": true,
@@ -33,7 +33,7 @@
     "mastodon": {
       "queried": true,
       "ok": true,
-      "count": 5
+      "count": 3
     }
   }
 }
