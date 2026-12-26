@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T14:16:50.503Z",
+  "updatedAt": "2026-12-26T14:25:01.380Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 143
+      "count": 172
     },
     "reddit": {
       "ok": false,
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 31
+      "count": 33
     },
     "mastodon": {
       "ok": true,
-      "count": 34
+      "count": 33
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-26T13:37:53.296Z",
-      "rawCount": 71,
-      "queued": 5,
-      "kept": 0
+      "updatedAt": "2026-12-26T14:25:01.361Z",
+      "rawCount": 101,
+      "queued": 10,
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-26T13:48:32.095Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "52babe65d397": 1798295097383,
+    "5872d7b26371": 1798295097383,
+    "0fe04c174cfa": 1798295097383,
+    "fb554faf484c": 1798295097383,
+    "1edd2c60fda1": 1798295097383,
+    "4e4795a29851": 1798295097383,
+    "5cfe93cc0012": 1798295097383,
+    "0e444c9aaefb": 1798295097383,
     "c436a493f9bb": 1798293462547,
     "54837f63bc52": 1798292908830,
     "e746b88e1539": 1798292908830,
@@ -850,17 +858,111 @@
     "2331fc636d83": 1797957638342,
     "7e7960e8c0cd": 1797957638342,
     "c91751257cf7": 1797957638342,
-    "0fad167a022f": 1797957638342,
-    "327f93c29429": 1797957638342,
-    "f404011d976d": 1797957638342,
-    "1576a4adf6c1": 1797957638342,
-    "d25758a14552": 1797957087641,
-    "185c47cc8f53": 1797957087641,
-    "9248bff90237": 1797956529302,
-    "c01f5d2595b3": 1797955668245,
-    "3a705dfdd683": 1797953922120
+    "0fad167a022f": 1797957638342
   },
   "events": [
+    {
+      "id": "PYX-A3835ECF",
+      "date": "2026-12-26T12:45:02.407Z",
+      "firstSeen": "2026-12-26T12:45:02.407Z",
+      "lastSeen": "2026-12-26T12:45:02.407Z",
+      "sightingDate": "2026-12-26",
+      "lat": 47.6062,
+      "lng": -122.3321,
+      "region": "NA",
+      "domain": "sea",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Puget Sound, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Divers report humming underwater object in Puget Sound",
+        "it": "Sommozzatori segnalano oggetto sottomarino ronzante nel Puget Sound",
+        "es": "Buzos reportan objeto submarino zumbante en Puget Sound",
+        "pt": "Mergulhadores relatam objeto subaquático zumbindo em Puget Sound",
+        "fr": "Des plongeurs signalent un objet sous-marin bourdonnant dans le Puget Sound",
+        "ru": "Дайверы сообщили о гудящем подводном объекте в Пьюджет-Саунд",
+        "zh": "潜水员报告普吉特湾出现嗡嗡作响的水下物体",
+        "ar": "غواصون يبلغون عن جسم طنان تحت الماء في بوجيت ساوند"
+      },
+      "summary": {
+        "en": "Divers in Puget Sound observed a thirty-foot object emitting a humming sound before it disappeared. The event occurred on December 26, 2026.",
+        "it": "Dei sommozzatori nel Puget Sound hanno osservato un oggetto di nove metri che emetteva un ronzio prima di scomparire. L'evento è avvenuto il 26 dicembre 2026.",
+        "es": "Buzos en Puget Sound observaron un objeto de nueve metros que emitía un zumbido antes de desaparecer. El evento ocurrió el 26 de diciembre de 2026.",
+        "pt": "Mergulhadores em Puget Sound observaram um objeto de nove metros emitindo um zumbido antes de desaparecer. O evento ocorreu em 26 de dezembro de 2026.",
+        "fr": "Des plongeurs dans le Puget Sound ont observé un objet de neuf mètres émettant un bourdonnement avant de disparaître. L'événement a eu lieu le 26 décembre 2026.",
+        "ru": "Дайверы в Пьюджет-Саунд наблюдали девятиметровый объект, издающий гудящий звук, прежде чем он исчез. Событие произошло 26 декабря 2026 года.",
+        "zh": "普吉特湾的潜水员观察到一个发出嗡嗡声的九米长物体，随后该物体消失。事件发生在2026年12月26日。",
+        "ar": "لاحظ غواصون في بوجيت ساوند جسماً يبلغ طوله تسعة أمتار يصدر صوتاً طناناً قبل أن يختفي. وقع الحدث في 26 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "How Was This Underwater UFO Still Humming When a Diver Stood on It? An account detailing an unidentified un...",
+          "url": "https://bsky.app/profile/did:plc:xl4t6log7dir5jjaooeyk2xp/post/3n5l5bmjhz526"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "SECTOR WATCH",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-F51C5345",
+      "date": "2026-12-26T12:41:16.282Z",
+      "firstSeen": "2026-12-26T12:41:16.282Z",
+      "lastSeen": "2026-12-26T12:41:16.282Z",
+      "sightingDate": "2026-12-26",
+      "lat": 46.3333,
+      "lng": 8.4833,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Bosco Gurin, Switzerland",
+      "sector": "americas",
+      "title": {
+        "en": "UFO sighting reported in Bosco Gurin ski resort",
+        "it": "Avvistamento UFO segnalato nella stazione sciistica di Bosco Gurin",
+        "es": "Avistamiento de OVNI reportado en la estación de esquí de Bosco Gurin",
+        "pt": "Avistamento de OVNI relatado na estação de esqui de Bosco Gurin",
+        "fr": "Observation d'OVNI signalée dans la station de ski de Bosco Gurin",
+        "ru": "Сообщение об НЛО на горнолыжном курорте Боско-Гурин",
+        "zh": "博斯科古林滑雪场报告不明飞行物目击事件",
+        "ar": "الإبلاغ عن مشاهدة جسم طائر مجهول في منتجع بوسكو غورين للتزلج"
+      },
+      "summary": {
+        "en": "Reports indicate an unidentified aerial phenomenon was observed over the Bosco Gurin ski area on December 26, 2026.",
+        "it": "I rapporti indicano che un fenomeno aereo non identificato è stato osservato sopra l'area sciistica di Bosco Gurin il 26 dicembre 2026.",
+        "es": "Los informes indican que un fenómeno aéreo no identificado fue observado sobre el área de esquí de Bosco Gurin el 26 de diciembre de 2026.",
+        "pt": "Relatórios indicam que um fenômeno aéreo não identificado foi observado sobre a área de esqui de Bosco Gurin em 26 de dezembro de 2026.",
+        "fr": "Des rapports indiquent qu'un phénomène aérien non identifié a été observé au-dessus de la zone de ski de Bosco Gurin le 26 décembre 2026.",
+        "ru": "Сообщения указывают на то, что 26 декабря 2026 года над горнолыжной зоной Боско-Гурин наблюдалось неопознанное воздушное явление.",
+        "zh": "报告显示，2026年12月26日，博斯科古林滑雪区上空观测到了不明空中现象。",
+        "ar": "تشير التقارير إلى أنه تمت ملاحظة ظاهرة جوية غير محددة فوق منطقة التزلج في بوسكو غورين في 26 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "+++BREAKINGNEWS-+++BREAK UFO im weltberühmten Skigebiet von Bosco Gurin: Packende Investigativ-Reportage de...",
+          "url": "https://bsky.app/profile/did:plc:p5bhraeyrta4wk5gxqsfo7xm/post/3n5l52utb7c2r"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-5BC40B81",
       "date": "2026-12-26T08:22:02.057Z",
