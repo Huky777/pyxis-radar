@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:13:01.567Z",
+  "updatedAt": "2026-12-26T20:23:46.007Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 20
+      "count": 32
     },
     "mastodon": {
       "ok": true,
-      "count": 31
+      "count": 30
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-26T19:28:27.758Z",
-      "rawCount": 88,
-      "queued": 1,
-      "kept": 0
+      "updatedAt": "2026-12-26T20:23:45.991Z",
+      "rawCount": 99,
+      "queued": 10,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-26T19:41:07.122Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "5597c29abfd7": 1798316623672,
+    "40079a3e19d2": 1798316623672,
+    "3bd714370711": 1798316623672,
+    "c699828076a0": 1798316623672,
+    "4e7e145bdb37": 1798316623672,
+    "48138dff2568": 1798316623672,
+    "0e5aa2ca7801": 1798316623672,
+    "7f074bef0ff4": 1798316623672,
+    "72d04495c040": 1798316623672,
     "0df6d1bfd250": 1798313305827,
     "4f5973414ee3": 1798311862878,
     "9648fd366fb4": 1798309676151,
@@ -849,16 +858,7 @@
     "20a28f39e9a5": 1797978581881,
     "0630863fe3ac": 1797978581881,
     "16f6944279ca": 1797977430701,
-    "28fd3d61c50a": 1797975838590,
-    "f2254629cea5": 1797974792668,
-    "d9379389071e": 1797974792668,
-    "842697e041bf": 1797974792668,
-    "25430ce7b860": 1797974792668,
-    "1168da3748b3": 1797974792668,
-    "cd30f341e9d5": 1797974792668,
-    "5c3d4d266d86": 1797974792668,
-    "1305f09f8368": 1797974792668,
-    "a7a5181fc7d7": 1797974792668
+    "28fd3d61c50a": 1797975838590
   },
   "events": [
     {
@@ -1682,7 +1682,7 @@
       "region": "EU",
       "domain": "air",
       "state": 0,
-      "sources": 11,
+      "sources": 12,
       "channels": "GOOGLE NEWS SA, GOOGLE NEWS DE, GDELT 2.0, GOOGLE NEWS PL",
       "location": "Helsinki, Finland",
       "sector": "africa_mena",
@@ -1761,6 +1761,11 @@
           "source": "GDELT 2.0",
           "title": "Object shot down over Finland very likely Russian cruise missile: Finnish president-Xinhua",
           "url": "https://english.news.cn/20261225/f1495a6176034afeba8adf6f69b2010a/c.html"
+        },
+        {
+          "source": "Google News BR",
+          "title": "Finlândia abate objeto voador russo que violou o seu espaço aéreo",
+          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNdU5EUGIwenNma3AxYVJlUUFHSmZYb1FJcjR0UExpdE5OMnF2c24yT3lzRE02NG9nQ2g3S0FwUUxxVE9nY2tLeUhXbERJMTI1WEFXVW9Gb05ZWkg3UWl4Rm1kSWRSSzJPTlFfQ3FGUm5wYXlYRWtMejFJTUZ5VWx2OFd6aExNLV9YTXhGSlBiZVpQVlk2bFJ5WE1DcW5oX2RzbXR2NEZDNkRfWjNQY05nYTU1dllmY0UtNVVqQnAzU2QwN2Z1NGlaSjBYQUdoUWdUeHk4RHE3TVFVTjZ5aERCODhHaFlmTjZsTWxtWGpNSU5kcGptVDlmM3luNmpRWnNVWlh2Yk9raEZ2SUFjYnQ0RFpMbzdWa0Yza25iYWZxR0pZd24xcGoySFFpM0FuREJwb3F6dWdRamtNSkVRRkVDMHRnQW9jLXRuRjdZSzdjNlNvdlZPNUJMWU5tQnRMT0tIaWZ3c0hzdlREQmlHb2xNeW9TTERfYWd3MnppOXk1RXFIRElsclhia0lYeVNpZjFEQkdQdml6RmppOU0?oc=5"
         }
       ],
       "checks": {
