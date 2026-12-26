@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-26T12:35:03.293Z",
+  "updatedAt": "2026-12-26T12:52:36.820Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.5-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": true,
+      "ok": false,
       "count": 0
     },
     "gnews": {
@@ -34,7 +34,7 @@
       "kept": 0
     },
     "europe": {
-      "updatedAt": "2026-12-26T11:38:59.893Z",
+      "updatedAt": "2026-12-26T12:52:36.801Z",
       "rawCount": 44,
       "queued": 0,
       "kept": 0
@@ -8508,69 +8508,6 @@
         "weather": "AI: Laser light show"
       },
       "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "GNEWS-gp6b-19",
-      "date": "2026-12-11T12:39:37.000Z",
-      "firstSeen": "2026-12-11T12:39:37.000Z",
-      "lastSeen": "2026-12-11T12:39:37.000Z",
-      "lat": 39.399,
-      "lng": -8.224,
-      "region": "EU",
-      "domain": "air",
-      "state": 0,
-      "sources": 4,
-      "channels": "Google News IT, GOOGLE NEWS PL, GOOGLE NEWS EG",
-      "location": "Portugal",
-      "title": {
-        "it": "Scia luminosa avvistata nei cieli del Portogallo",
-        "en": "Bright trail sighted in the skies of Portugal",
-        "es": "Estela brillante avistada en los cielos de Portugal",
-        "pt": "Rastro brilhante avistado nos céus de Portugal",
-        "fr": "Traînée lumineuse aperçue dans le ciel du Portugal",
-        "ru": "Яркий след замечен в небе над Португалией",
-        "zh": "葡萄牙上空出现明亮轨迹",
-        "ar": "رصد أثر مضيء في سماء البرتغال"
-      },
-      "summary": {
-        "it": "Un oggetto luminoso che si è disintegrato è stato identificato dalle autorità come un evento meteorico.",
-        "en": "A bright object that disintegrated was identified by authorities as a meteoric event.",
-        "es": "Un objeto brillante que se desintegró fue identificado por las autoridades como un evento meteórico.",
-        "pt": "Um objeto brilhante que se desintegrou foi identificado pelas autoridades como um evento meteórico.",
-        "fr": "Un objet brillant qui s'est désintégré a été identifié par les autorités comme un événement météorique.",
-        "ru": "Яркий объект, который распался в небе, был идентифицирован властями как метеор.",
-        "zh": "当局确认在天空中解体的明亮物体为流星现象。",
-        "ar": "تم تحديد الجسم المضيء الذي تفكك في السماء من قبل السلطات على أنه حدث نيزكي."
-      },
-      "links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQZzVia2c4Yko0Y0RfbXgzQ3B1QXczRTNUNWR1c250UjVBU0NHUFJfNnd3SkhKMHZ1YkZxdDBYQmpEd1FweUJMS3liN3RpR3AycWE3ZHBkVzR0TjdNN0pPeFhVTDA0TWpxOGcyTzNldS1JdElXa00zZ2RRY0Rxd01jUHMtSkRXekZOR3pqQ29JU202V1pqeDBCR0ZHaVJLREFxUGg1djZ3UTNMTEhHQU13VnVCYXVSOThuamZ5cGRlZVpPeWhPMlo3cEhoWXVnYkpkeDlJd1JaZ2hodkxlbVJvVDIzazhWMFRnOFVObmRhNWxnUTZNeVJwT3hEUmdZMHdCY2w5UlBuUkhWV2ZRazdnLU5wOHBjM0lSdVhjN2JnOVNuUWZVSmdzVFl1NUROZlJrN2ZlVldaYzNoNURwd0s4X1pZZ2JrWWVGdnVLbkZIYkd2QTY4MkJyYjJXa2Rjb1R5?oc=5",
-          "title": "\"Sono Ufo?\": una misteriosa scia di fuoco attraversa il cielo del Portogallo con",
-          "source": "Google News IT"
-        },
-        {
-          "source": "Google News PL",
-          "title": "Deszcz iskier nad Portugalią. Wojsko wyjaśnia, skąd te dziwne światła na niebie",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0F3YlBhdlprd24yRmNFY0hWYUlEenVOcE1weVd4a3hiMWZPTTczWFBTMDJOY0NhaHMxQm13dloxa2hBdXNpbmZPVm1DQjVxVWdHajhzcWkwTHNVZ2JGaHFhbUx2YkVkTHQzb3psbElyXzMzaVlwbzcydzViSHdBcWFieGF2ZTdlZkctX0VmT0JyRTJqX2NocHF3empQUG1jYXd2V0U4TUc0Z2JDYklCYUp3RzgyWUNqckE?oc=5"
-        },
-        {
-          "source": "Google News PL",
-          "title": "Tajemnicze światło na niebie w Europie! Wojsko zabrało głos",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSm5Vb1l4bnNybFhNUGtxTU1tY1lpY3JXeUNTUGxXWnUwRVYySWgtN25TRlhBcFhDZE5KR21kS0FMbVU2eFV3UG1EX25Bdkx6X2x0OGMyYnloblFGQ2FSNzY0SlFJN3pxcjI4VFVSMG5UMTIwQVE2anRnYTZVaEttYmxGbHZoMDgwWnBzVWRjaEFwT3BpbDZuSGk2Qk9qZERkbGc4UEZKN0xycWZqR3o0QWM2UnFRNGc?oc=5"
-        },
-        {
-          "source": "Google News EG",
-          "title": "صاروخ صيني يتفكك في الغلاف الجوي ويرصد في سماء البرتغال وغاليسيا",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNVNXSXhYUUlOWW52SHpYZklSY0hzdk5jLUxBSUc0UmZpZWJJZW9RRlRRMDl4TWJBN3Q3RlFHRkhFS3hXaWNab0pjaFdPU1J6WlA4dGFkQUpEd0dPb0RwX0F5V3dqa2daQTRkdjJaRG5EN24yZ1NjanlpMnhkdVMtOVV3LTlmVGpDZjB0cERSRXBxdTlDNzNpUlptM3hZR0VrVlE?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "AI: meteor"
-      },
       "aiVerified": true
     },
     {
