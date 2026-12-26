@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:27:33.716Z",
+  "updatedAt": "2026-12-26T08:34:19.185Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -14,12 +14,12 @@
       "count": 173
     },
     "reddit": {
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 8
     },
     "bluesky": {
       "ok": true,
-      "count": 10
+      "count": 31
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-26T07:45:48.350Z",
-      "rawCount": 59,
-      "queued": 1,
-      "kept": 0
+      "updatedAt": "2026-12-26T08:34:19.160Z",
+      "rawCount": 88,
+      "queued": 10,
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-26T07:58:51.864Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "a888208a8194": 1798274055463,
+    "5e03ec757bc7": 1798274055463,
+    "2068f5d28e3e": 1798274055463,
+    "6633cc2c0912": 1798274055463,
+    "a8f779799921": 1798274055463,
+    "cbf316cdceb5": 1798274055463,
+    "17c19a665e29": 1798274055463,
+    "9eee2dce3fec": 1798274055463,
     "e078b40e3d91": 1798273650267,
     "e1f7b3f59848": 1798273650267,
     "b34b72326c1e": 1798273025307,
@@ -850,17 +858,116 @@
     "2d8dbddfff23": 1797935947186,
     "306b80cc8d55": 1797935947186,
     "0c552393f388": 1797935947186,
-    "b5439cc5d1c5": 1797935947186,
-    "43cebf0eb1ee": 1797935947186,
-    "74f071ac30ae": 1797935947186,
-    "98b79edbba8d": 1797935457087,
-    "dced210817c2": 1797933296460,
-    "d6b4d524b0f1": 1797932476198,
-    "2f197ccafe58": 1797932476198,
-    "4ce36d19be01": 1797932476198,
-    "839727b176dd": 1797932476198
+    "b5439cc5d1c5": 1797935947186
   },
   "events": [
+    {
+      "id": "PYX-670D939D",
+      "date": "2026-12-26T08:10:19.000Z",
+      "firstSeen": "2026-12-26T08:10:19.000Z",
+      "lastSeen": "2026-12-26T08:10:19.000Z",
+      "sightingDate": "2026-12-22",
+      "lat": 34.8334,
+      "lng": -82.5833,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Easley, United States",
+      "sector": "americas",
+      "title": {
+        "en": "Silver Cigar-Shaped Object With Wings Seen in Easley",
+        "it": "Oggetto argentato a forma di sigaro con ali avvistato a Easley",
+        "es": "Objeto plateado en forma de cigarro con alas visto en Easley",
+        "pt": "Objeto prateado em forma de charuto com asas visto em Easley",
+        "fr": "Objet argenté en forme de cigare avec des ailes aperçu à Easley",
+        "ru": "Серебристый сигарообразный объект с крыльями замечен в Исли",
+        "zh": "在伊斯利发现的带翅膀的银色雪茄状物体",
+        "ar": "جسم فضي على شكل سيجار بأجنحة تمت مشاهدته في إيسلي"
+      },
+      "summary": {
+        "en": "An unidentified silver, cigar-shaped object featuring wings was observed flying over Easley, South Carolina, on December 22, 2026.",
+        "it": "Un oggetto argentato non identificato a forma di sigaro dotato di ali è stato osservato volare sopra Easley, Carolina del Sud, il 22 dicembre 2026.",
+        "es": "Un objeto plateado no identificado en forma de cigarro con alas fue observado volando sobre Easley, Carolina del Sur, el 22 de diciembre de 2026.",
+        "pt": "Um objeto prateado não identificado em forma de charuto com asas foi observado voando sobre Easley, Carolina do Sul, em 22 de dezembro de 2026.",
+        "fr": "Un objet argenté non identifié en forme de cigare doté d'ailes a été observé volant au-dessus d'Easley, en Caroline du Sud, le 22 décembre 2026.",
+        "ru": "Неопознанный серебристый сигарообразный объект с крыльями был замечен в полете над Исли, Южная Каролина, 22 декабря 2026 года.",
+        "zh": "2026年12月22日，在南卡罗来纳州伊斯利上空观察到一个不明的银色带翅膀雪茄状物体。",
+        "ar": "تمت مشاهدة جسم فضي مجهول الهوية على شكل سيجار بأجنحة وهو يطير فوق إيسلي، كارولينا الجنوبية، في 22 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Silver plane-shaped cigar objec… 📍 Easley, Pickens, South Carolina, United States · 📅 2026-12-22 · Plane-...",
+          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n5knwgf7sa2j"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-7B7D6331",
+      "date": "2026-12-26T07:40:51.000Z",
+      "firstSeen": "2026-12-20T23:08:25.589Z",
+      "lastSeen": "2026-12-26T07:40:51.000Z",
+      "sightingDate": "2026-12-20",
+      "lat": 33.6803,
+      "lng": -117.1736,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Menifee, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Magnetic detection alerts in Menifee",
+        "it": "Avvisi di rilevamento magnetico a Menifee",
+        "es": "Alertas de detección magnética en Menifee",
+        "pt": "Alertas de detecção magnética em Menifee",
+        "fr": "Alertes de détection magnétique à Menifee",
+        "ru": "Оповещения о магнитном обнаружении в Менифи",
+        "zh": "梅尼菲的磁探测警报",
+        "ar": "تنبيهات الكشف المغناطيسي في مينيفي"
+      },
+      "summary": {
+        "en": "Multiple magnetic detection alerts were reported in the Menifee, California area on December 20, 2026.",
+        "it": "Diverse allerte di rilevamento magnetico sono state segnalate nell'area di Menifee, California, il 20 dicembre 2026.",
+        "es": "Se reportaron múltiples alertas de detección magnética en el área de Menifee, California, el 20 de diciembre de 2026.",
+        "pt": "Múltiplos alertas de detecção magnética foram relatados na área de Menifee, Califórnia, em 20 de dezembro de 2026.",
+        "fr": "Plusieurs alertes de détection magnétique ont été signalées dans la région de Menifee, en Californie, le 20 décembre 2026.",
+        "ru": "20 декабря 2026 года в районе Менифи, штат Калифорния, было зафиксировано несколько оповещений о магнитном обнаружении.",
+        "zh": "2026年12月20日，加利福尼亚州梅尼菲地区报告了多次磁探测警报。",
+        "ar": "تم الإبلاغ عن تنبيهات متعددة للكشف المغناطيسي في منطقة مينيفي، كاليفورنيا، في 20 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New UFO-Sense magnetic detection (ufo-track.com/ufo-sense) #UFOsky, #Menifee #California - today! 6 alerts ...",
+          "url": "https://bsky.app/profile/did:plc:a73aah4xbkmcreikyiqvrscz/post/3n555cs63d22l"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Silent sphere hovered over ocean off Carlsbad State Beach, CA — Dec 1… 📍 Carlsbad State Beach, Carlsbad, S...",
+          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n5kmbqbifj2k"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-47364B74",
       "date": "2026-12-26T07:38:09.000Z",
@@ -3945,57 +4052,6 @@
           "source": "Bluesky (UFO or UAP)",
           "title": "HBCCUFO CANADIAN REPORT: I saw a globe \"star\" about the brightness of Jupiter and similar in size fly over ...",
           "url": "https://bsky.app/profile/did:plc:qn3vews2hilvecltbt7gh5yq/post/3n55iswkf7m2p"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-7B7D6331",
-      "date": "2026-12-20T23:08:25.589Z",
-      "firstSeen": "2026-12-20T23:08:25.589Z",
-      "lastSeen": "2026-12-20T23:08:25.589Z",
-      "sightingDate": "2026-12-20",
-      "lat": 33.6803,
-      "lng": -117.1736,
-      "region": "NA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Menifee, USA",
-      "sector": "americas",
-      "title": {
-        "en": "Magnetic detection alerts in Menifee",
-        "it": "Avvisi di rilevamento magnetico a Menifee",
-        "es": "Alertas de detección magnética en Menifee",
-        "pt": "Alertas de detecção magnética em Menifee",
-        "fr": "Alertes de détection magnétique à Menifee",
-        "ru": "Оповещения о магнитном обнаружении в Менифи",
-        "zh": "梅尼菲的磁探测警报",
-        "ar": "تنبيهات الكشف المغناطيسي في مينيفي"
-      },
-      "summary": {
-        "en": "Multiple magnetic detection alerts were reported in the Menifee, California area on December 20, 2026.",
-        "it": "Diverse allerte di rilevamento magnetico sono state segnalate nell'area di Menifee, California, il 20 dicembre 2026.",
-        "es": "Se reportaron múltiples alertas de detección magnética en el área de Menifee, California, el 20 de diciembre de 2026.",
-        "pt": "Múltiplos alertas de detecção magnética foram relatados na área de Menifee, Califórnia, em 20 de dezembro de 2026.",
-        "fr": "Plusieurs alertes de détection magnétique ont été signalées dans la région de Menifee, en Californie, le 20 décembre 2026.",
-        "ru": "20 декабря 2026 года в районе Менифи, штат Калифорния, было зафиксировано несколько оповещений о магнитном обнаружении.",
-        "zh": "2026年12月20日，加利福尼亚州梅尼菲地区报告了多次磁探测警报。",
-        "ar": "تم الإبلاغ عن تنبيهات متعددة للكشف المغناطيسي في منطقة مينيفي، كاليفورنيا، في 20 ديسمبر 2026."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "New UFO-Sense magnetic detection (ufo-track.com/ufo-sense) #UFOsky, #Menifee #California - today! 6 alerts ...",
-          "url": "https://bsky.app/profile/did:plc:a73aah4xbkmcreikyiqvrscz/post/3n555cs63d22l"
         }
       ],
       "checks": {
