@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:29:05.245Z",
+  "updatedAt": "2026-12-26T04:38:18.322Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 167
+      "count": 166
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 23
+      "count": 25
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-26T03:35:46.655Z",
-      "rawCount": 72,
-      "queued": 6,
-      "kept": 0
+      "updatedAt": "2026-12-26T04:38:18.300Z",
+      "rawCount": 73,
+      "queued": 10,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-26T03:50:52.415Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "a6943341b816": 1798259894008,
+    "916e4562f01e": 1798259894008,
+    "65e52f3c13a3": 1798259894008,
+    "03f60740e1c9": 1798259894008,
+    "0d42763de480": 1798259894008,
+    "339d89acca3c": 1798259894008,
+    "83701bd5cd7f": 1798259894008,
+    "2e110a665bfe": 1798259894008,
+    "02a2a9afc56c": 1798259894008,
     "4c740b0eea93": 1798258727533,
     "7bd8f7c20170": 1798258727533,
     "67263f3b3189": 1798258727533,
@@ -849,18 +858,60 @@
     "b1acb9d31807": 1797912630393,
     "25ddb63276eb": 1797911711575,
     "237f62dfcbf3": 1797910879205,
-    "a6a6d3d3bf7f": 1797910879205,
-    "5b13e5d45908": 1797910879205,
-    "92b469775fd1": 1797909624353,
-    "dbbc9930218e": 1797909624353,
-    "7f68cc0dbe23": 1797909624353,
-    "827792057a4a": 1797907382686,
-    "ff104da20a54": 1797907382686,
-    "181f637d7310": 1797907382686,
-    "04d451f5e2ba": 1797907382686,
-    "da44198480d5": 1797907382686
+    "a6a6d3d3bf7f": 1797910879205
   },
   "events": [
+    {
+      "id": "PYX-9B47FF07",
+      "date": "2026-12-26T02:32:44.000Z",
+      "firstSeen": "2026-12-26T02:32:44.000Z",
+      "lastSeen": "2026-12-26T02:32:44.000Z",
+      "sightingDate": "2026-12-12",
+      "lat": -22.8167,
+      "lng": -43.1667,
+      "region": "SA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Guanabara Bay, Brazil",
+      "sector": "americas",
+      "title": {
+        "en": "Disc-shaped objects observed over Guanabara Bay",
+        "it": "Oggetti a forma di disco osservati sopra la baia di Guanabara",
+        "es": "Objetos en forma de disco observados sobre la Bahía de Guanabara",
+        "pt": "Objetos em forma de disco observados sobre a Baía de Guanabara",
+        "fr": "Objets en forme de disque observés au-dessus de la baie de Guanabara",
+        "ru": "Дискообразные объекты, замеченные над заливом Гуанабара",
+        "zh": "在瓜纳巴拉湾上空观察到圆盘状物体",
+        "ar": "أجسام على شكل أقراص رُصدت فوق خليج غوانابارا"
+      },
+      "summary": {
+        "en": "Witnesses reported three disc-shaped objects shining lights into the water over Guanabara Bay, Brazil, on December 12, 2026.",
+        "it": "I testimoni hanno riferito di tre oggetti a forma di disco che illuminavano l'acqua sopra la baia di Guanabara, in Brasile, il 12 dicembre 2026.",
+        "es": "Testigos reportaron tres objetos en forma de disco iluminando el agua sobre la Bahía de Guanabara, Brasil, el 12 de diciembre de 2026.",
+        "pt": "Testemunhas relataram três objetos em forma de disco iluminando a água sobre a Baía de Guanabara, Brasil, em 12 de dezembro de 2026.",
+        "fr": "Des témoins ont rapporté trois objets en forme de disque éclairant l'eau au-dessus de la baie de Guanabara, au Brésil, le 12 décembre 2026.",
+        "ru": "Свидетели сообщили о трех дискообразных объектах, освещавших воду над заливом Гуанабара, Бразилия, 12 декабря 2026 года.",
+        "zh": "目击者报告称，2026年12月12日，三个圆盘状物体在巴西瓜纳巴拉湾上空向水中照射光线。",
+        "ar": "أبلغ شهود عن ثلاثة أجسام على شكل أقراص تسلط أضواء على المياه فوق خليج غوانابارا، البرازيل، في 12 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "New on Unexplained Feed: Three Disc UFOs Shine Lights Into Water Over Guanabara Bay, Brazil, Phones All Die...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5k32rejih2k"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-E6BA6652",
       "date": "2026-12-25T21:04:39.280Z",
