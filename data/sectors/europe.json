@@ -1,8 +1,8 @@
 {
   "sector": "europe",
-  "updatedAt": "2026-12-26T04:51:30.889Z",
-  "rawCount": 44,
-  "queued": 1,
+  "updatedAt": "2026-12-26T05:47:15.960Z",
+  "rawCount": 43,
+  "queued": 2,
   "kept": 0,
   "aiVerifier": {
     "enabled": true,
@@ -33,7 +33,7 @@
     "mastodon": {
       "queried": true,
       "ok": true,
-      "count": 12
+      "count": 11
     }
   }
 }
