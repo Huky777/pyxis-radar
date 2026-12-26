@@ -1,9 +1,9 @@
 {
   "sector": "americas",
-  "updatedAt": "2026-12-25T23:26:17.567Z",
-  "rawCount": 91,
+  "updatedAt": "2026-12-26T00:37:32.812Z",
+  "rawCount": 74,
   "queued": 10,
-  "kept": 1,
+  "kept": 0,
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite",
@@ -12,8 +12,8 @@
   "sources": {
     "gdelt": {
       "queried": true,
-      "ok": true,
-      "count": 20
+      "ok": false,
+      "count": 0
     },
     "gnews": {
       "queried": true,
@@ -28,7 +28,7 @@
     "bluesky": {
       "queried": true,
       "ok": true,
-      "count": 24
+      "count": 27
     },
     "mastodon": {
       "queried": true,
