@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:15:16.524Z",
+  "updatedAt": "2026-12-26T21:24:44.289Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 32
+      "count": 31
     },
     "mastodon": {
       "ok": true,
@@ -28,8 +28,8 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-26T20:23:45.991Z",
-      "rawCount": 99,
+      "updatedAt": "2026-12-26T21:24:44.272Z",
+      "rawCount": 98,
       "queued": 10,
       "kept": 1
     },
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "234d809117a0": 1798320275701,
+    "b5b7cc129e21": 1798320275701,
+    "4a717e29f597": 1798320275701,
+    "9e9c09b096c2": 1798320275701,
+    "1b902fa18f02": 1798320275701,
+    "e967a560d5bb": 1798320275701,
+    "749519ccd250": 1798320275701,
+    "eabda48c6f51": 1798320275701,
+    "23ff927f9d94": 1798320275701,
     "97abd69b357e": 1798319714345,
     "5b9f24951981": 1798318945655,
     "09d8b5149c15": 1798318482077,
@@ -849,18 +858,60 @@
     "f53d363231e8": 1797982020493,
     "a2c6383a5e1a": 1797982020493,
     "bde0a5a7eddb": 1797982020493,
-    "4e3b26227f7a": 1797982020493,
-    "b0f3cdb1a42b": 1797981560287,
-    "5a8635a54ea8": 1797980069484,
-    "ab41c97da1ba": 1797978581881,
-    "2b2065a686f3": 1797978581881,
-    "97486da27505": 1797978581881,
-    "98614e7e08f2": 1797978581881,
-    "ad3c74fb79ae": 1797978581881,
-    "7c75e0940ed9": 1797978581881,
-    "20a28f39e9a5": 1797978581881
+    "4e3b26227f7a": 1797982020493
   },
   "events": [
+    {
+      "id": "PYX-76D2B4E8",
+      "date": "2026-12-26T20:52:54.000Z",
+      "firstSeen": "2026-12-26T20:52:54.000Z",
+      "lastSeen": "2026-12-26T20:52:54.000Z",
+      "sightingDate": "2026-12-26",
+      "lat": -82.8628,
+      "lng": 135,
+      "region": "ANTARCTIC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Antarctica",
+      "sector": "americas",
+      "title": {
+        "en": "Large Dome-Shaped Object Reported in Antarctica",
+        "it": "Segnalato un grande oggetto a forma di cupola in Antartide",
+        "es": "Reportan un gran objeto en forma de cúpula en la Antártida",
+        "pt": "Relatado um grande objeto em forma de cúpula na Antártida",
+        "fr": "Un grand objet en forme de dôme signalé en Antarctique",
+        "ru": "В Антарктиде замечен крупный объект куполообразной формы",
+        "zh": "南极洲报告出现大型圆顶状物体",
+        "ar": "الإبلاغ عن جسم كبير على شكل قبة في القارة القطبية الجنوبية"
+      },
+      "summary": {
+        "en": "Eyewitness reports describe a 900-meter dome-shaped object protruding from the ice in Antarctica on December 26, 2026.",
+        "it": "Testimoni oculari descrivono un oggetto a forma di cupola di 900 metri che sporge dal ghiaccio in Antartide il 26 dicembre 2026.",
+        "es": "Testigos oculares describen un objeto en forma de cúpula de 900 metros que sobresale del hielo en la Antártida el 26 de diciembre de 2026.",
+        "pt": "Testemunhas oculares descrevem um objeto em forma de cúpula de 900 metros saindo do gelo na Antártida em 26 de dezembro de 2026.",
+        "fr": "Des témoins oculaires décrivent un objet en forme de dôme de 900 mètres dépassant de la glace en Antarctique le 26 décembre 2026.",
+        "ru": "Очевидцы сообщают о 900-метровом куполообразном объекте, выступающем из льда в Антарктиде 26 декабря 2026 года.",
+        "zh": "目击者报告称，2026年12月26日，南极洲冰层中突出了一个900米长的圆顶状物体。",
+        "ar": "تصف تقارير شهود العيان جسماً على شكل قبة يبلغ طوله 900 متر يبرز من الجليد في القارة القطبية الجنوبية في 26 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: 900 Meter Dome UFO Sticking Out Of The Ice In Antarctica, Dec 26, 2026, UAP Sighti...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5lyjz2ixd26"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-3474DDA8",
       "date": "2026-12-26T15:00:17.157Z",
