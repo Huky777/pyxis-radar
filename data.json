@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T22:15:59.037Z",
+  "updatedAt": "2026-12-26T22:24:30.595Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 164
+      "count": 163
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 31
+      "count": 27
     },
     "mastodon": {
       "ok": true,
@@ -28,9 +28,9 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-26T21:24:44.272Z",
-      "rawCount": 98,
-      "queued": 10,
+      "updatedAt": "2026-12-26T22:24:30.583Z",
+      "rawCount": 93,
+      "queued": 4,
       "kept": 1
     },
     "europe": {
@@ -59,6 +59,9 @@
     }
   },
   "rejectedCache": {
+    "2c566f98ddf7": 1798323865114,
+    "b30e1b70ffa5": 1798323865114,
+    "9ae34d035d98": 1798323865114,
     "0424a4bb9183": 1798322010416,
     "5a8635a54ea8": 1798322010416,
     "84868a80e61f": 1798321169551,
@@ -855,12 +858,60 @@
     "ce8fffbe516b": 1797986281315,
     "ec000d3d41ca": 1797986281315,
     "97bf2c1a8607": 1797983603057,
-    "31fd153ea569": 1797983603057,
-    "a3d821ccc87f": 1797982946099,
-    "8da66f186e42": 1797982946099,
-    "a3554dcb2891": 1797982020493
+    "31fd153ea569": 1797983603057
   },
   "events": [
+    {
+      "id": "PYX-DF039544",
+      "date": "2026-12-26T21:39:01.895Z",
+      "firstSeen": "2026-12-26T21:39:01.895Z",
+      "lastSeen": "2026-12-26T21:39:01.895Z",
+      "sightingDate": "2026-12-18",
+      "lat": 0.0461,
+      "lng": 37.6565,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Meru, Kenya",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified Aerial Lights Reported Over Meru, Kenya",
+        "it": "Luci aeree non identificate segnalate sopra Meru, Kenya",
+        "es": "Luces aéreas no identificadas reportadas sobre Meru, Kenia",
+        "pt": "Luzes aéreas não identificadas relatadas sobre Meru, Quênia",
+        "fr": "Lumières aériennes non identifiées signalées au-dessus de Meru, Kenya",
+        "ru": "Неопознанные воздушные огни замечены над Меру, Кения",
+        "zh": "肯尼亚梅鲁上空出现不明空中光点",
+        "ar": "أضواء جوية مجهولة الهوية تم الإبلاغ عنها فوق ميرو، كينيا"
+      },
+      "summary": {
+        "en": "Witnesses in Meru, Kenya, reported observing unidentified lights in the sky on December 18, 2026. The event occurred around 8:44 p.m. local time.",
+        "it": "Testimoni a Meru, in Kenya, hanno riferito di aver osservato luci non identificate nel cielo il 18 dicembre 2026. L'evento si è verificato intorno alle 20:44 ora locale.",
+        "es": "Testigos en Meru, Kenia, informaron haber observado luces no identificadas en el cielo el 18 de diciembre de 2026. El evento ocurrió alrededor de las 8:44 p.m. hora local.",
+        "pt": "Testemunhas em Meru, no Quênia, relataram ter observado luzes não identificadas no céu em 18 de dezembro de 2026. O evento ocorreu por volta das 20h44, horário local.",
+        "fr": "Des témoins à Meru, au Kenya, ont signalé avoir observé des lumières non identifiées dans le ciel le 18 décembre 2026. L'événement s'est produit vers 20h44 heure locale.",
+        "ru": "Очевидцы в Меру, Кения, сообщили о наблюдении неопознанных огней в небе 18 декабря 2026 года. Событие произошло около 20:44 по местному времени.",
+        "zh": "2026年12月18日，肯尼亚梅鲁的目击者报告称在天空中观察到不明光点。该事件发生在当地时间晚上8点44分左右。",
+        "ar": "أبلغ شهود عيان في ميرو، كينيا، عن رصد أضواء مجهولة الهوية في السماء في 18 ديسمبر 2026. وقع الحدث حوالي الساعة 8:44 مساءً بالتوقيت المحلي."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New File Drop: the lights over Kenya, 18 Dec. ON THE RECORD: two articles, Kenyans.co.ke (19 Dec) and K24 D...",
+          "url": "https://bsky.app/profile/did:plc:6akqxirjabl5ze6uncoru3ce/post/3n5m34hpnus2q"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-76D2B4E8",
       "date": "2026-12-26T20:52:54.000Z",
