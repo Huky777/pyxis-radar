@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:39:33.155Z",
+  "updatedAt": "2026-12-26T15:53:09.234Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 20
+      "count": 23
     },
     "gnews": {
       "ok": true,
-      "count": 169
+      "count": 171
     },
     "reddit": {
       "ok": false,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-26T14:54:08.774Z",
-      "rawCount": 33,
+      "updatedAt": "2026-12-26T15:53:09.213Z",
+      "rawCount": 38,
       "queued": 3,
-      "kept": 2
+      "kept": 1
     },
     "apac": {
       "updatedAt": "2026-12-26T15:01:36.615Z",
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "34607142d567": 1798300383528,
+    "569a1f6ad061": 1798300383528,
     "79b6bcb4730a": 1798299570686,
     "7fdfc3b0ddd4": 1798298634306,
     "3a76fdd6f530": 1798298634306,
@@ -856,9 +858,7 @@
     "aaac9cbd481b": 1797964574433,
     "905903e7585e": 1797964574433,
     "06955e1c1576": 1797964574433,
-    "5db554c6ffc1": 1797963841372,
-    "d00bd14417a8": 1797962391518,
-    "4faecc3b78a8": 1797961784973
+    "5db554c6ffc1": 1797963841372
   },
   "events": [
     {
@@ -2472,8 +2472,8 @@
       "region": "EU",
       "domain": "air",
       "state": 0,
-      "sources": 3,
-      "channels": "BLUESKY PUBLIC, GDELT 2.0, GOOGLE NEWS MX",
+      "sources": 4,
+      "channels": "BLUESKY PUBLIC, GDELT 2.0, GOOGLE NEWS MX, GOOGLE NEWS ZH/CN",
       "location": "Havukkamäki, Finland",
       "sector": "americas",
       "title": {
@@ -2511,6 +2511,11 @@
           "source": "Google News MX",
           "title": "Finlandia derriba con un F/A-18 Hornet un objeto no identificado que entró por su frontera oriental",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcWhnRUhWcFBjYk1FeEVVVDhHTVVDS3pNYnM1U0d1dUN2U3dEd3dGTmZmTGd5WTdFdk00OHp1elA1THlSYW5pUUQzNzJqaGRlNWRfOC1pWUpKMlY5blJMVF93Mjh3b0tHUlNrU1pqQWZFb3hMLUstUERqMmg2Vks3RTN4Nno2MHI4MUgxZ2EzWXRJNjVPeHpMQTdBQS1lTUU?oc=5"
+        },
+        {
+          "source": "Google News ZH/CN",
+          "title": "芬兰称在东部边境领空击落一个不明飞行物",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB3dHR1QkVNWmFYb0pLZGVxemJmRTBnOHRyS3ZvNWxnUmpYaS1lODlKT2ZzeGFoWktvRFZkWXIxdFZkNzV6OGhkVFBaZjk?oc=5"
         }
       ],
       "checks": {
