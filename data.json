@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:57:44.604Z",
+  "updatedAt": "2026-12-26T14:06:26.071Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 145
+      "count": 144
     },
     "reddit": {
       "ok": false,
@@ -46,8 +46,8 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-26T13:22:31.066Z",
-      "rawCount": 47,
+      "updatedAt": "2026-12-26T14:06:26.053Z",
+      "rawCount": 46,
       "queued": 0,
       "kept": 0
     },
@@ -8458,56 +8458,6 @@
         "weather": "CLEAR"
       },
       "isWitness": true,
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-E95B6604",
-      "date": "2026-12-11T14:00:53.000Z",
-      "firstSeen": "2026-12-11T14:00:53.000Z",
-      "lastSeen": "2026-12-11T14:00:53.000Z",
-      "lat": 48.8115,
-      "lng": 2.2333,
-      "region": "EU",
-      "domain": "air",
-      "state": 0,
-      "sources": 1,
-      "channels": "GOOGLE NEWS MA",
-      "location": "Meudon, France",
-      "sector": "africa_mena",
-      "title": {
-        "en": "Green laser beam spotted between Meudon and Paris",
-        "it": "Raggio laser verde avvistato tra Meudon e Parigi",
-        "es": "Rayo láser verde avistado entre Meudon y París",
-        "pt": "Feixe de laser verde avistado entre Meudon e Paris",
-        "fr": "Faisceau laser vert aperçu entre Meudon et Paris",
-        "ru": "Зеленый лазерный луч замечен между Медоном и Парижем",
-        "zh": "默东与巴黎之间出现绿色激光束",
-        "ar": "رصد شعاع ليزر أخضر بين مودون وباريس"
-      },
-      "summary": {
-        "en": "A green laser beam was observed traversing the sky between Meudon and Paris. Authorities confirmed it was part of a planned light show.",
-        "it": "Un raggio laser verde è stato osservato attraversare il cielo tra Meudon e Parigi. Le autorità hanno confermato che faceva parte di uno spettacolo di luci programmato.",
-        "es": "Se observó un rayo láser verde cruzando el cielo entre Meudon y París. Las autoridades confirmaron que era parte de un espectáculo de luces planificado.",
-        "pt": "Um feixe de laser verde foi observado cruzando o céu entre Meudon e Paris. As autoridades confirmaram que fazia parte de um show de luzes planejado.",
-        "fr": "Un faisceau laser vert a été observé traversant le ciel entre Meudon et Paris. Les autorités ont confirmé qu'il s'agissait d'un spectacle de lumière prévu.",
-        "ru": "Зеленый лазерный луч был замечен в небе между Медоном и Парижем. Власти подтвердили, что это часть запланированного светового шоу.",
-        "zh": "在默东和巴黎之间的天空中观察到一道绿色激光束。当局证实这是计划中的灯光秀的一部分。",
-        "ar": "تم رصد شعاع ليزر أخضر يعبر السماء بين مودون وباريس. وأكدت السلطات أنه كان جزءاً من عرض ضوئي مخطط له."
-      },
-      "links": [
-        {
-          "source": "Google News MA",
-          "title": "C’est quoi ce laser vert tiré entre Meudon et Paris qui va traverser le ciel ce dimanche ?",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTGNkS3Y4djUyTkhoeFBTWENWamZDdy1PZndyMTBSUnNJWUE3bEZoVlNVZ2FSMkF0N2R4bW5jc2NrdkVSc3VYekRtWF9TUlZRY2hFenlYQWJFTEVrY2w4cVJxZ0gtOUIweTkxajRPNFZqaDFCWU5pMDM4R0lLN2VZZVluQ2xfa21SbXdOTW05b1BlUi1XZW5oajNPQXl1N1dkdjAtMXQyYkYxeDNMZUR2U3cyN3EwTzhGUFAyTVJSU2x3aUlIbDU1bnNBOXNDeEU?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "AI: Laser light show"
-      },
-      "notes": [],
       "aiVerified": true
     },
     {
