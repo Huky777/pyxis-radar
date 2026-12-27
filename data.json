@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:24:25.673Z",
+  "updatedAt": "2026-12-27T07:33:18.318Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -46,9 +46,9 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-27T06:11:53.867Z",
+      "updatedAt": "2026-12-27T07:33:18.291Z",
       "rawCount": 48,
-      "queued": 0,
+      "queued": 1,
       "kept": 0
     },
     "africa_mena": {
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "366764cf08ac": 1798356796547,
     "14522430e2c8": 1798354690614,
     "a323180a7a4b": 1798353433469,
     "ea1d8587758e": 1798353433469,
@@ -857,8 +858,7 @@
     "31a26018c79f": 1798018915548,
     "870738c0b8d7": 1798018915548,
     "4e705aa3652f": 1798018403856,
-    "2cda8c551b43": 1798018403856,
-    "741b11e96d17": 1798015653915
+    "2cda8c551b43": 1798018403856
   },
   "events": [
     {
@@ -8855,57 +8855,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "AI: Solar halo"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-1D3609E3",
-      "date": "2026-12-12T07:26:09.000Z",
-      "firstSeen": "2026-12-12T07:26:09.000Z",
-      "lastSeen": "2026-12-12T07:26:09.000Z",
-      "sightingDate": "2026-12-12",
-      "lat": 34.8021,
-      "lng": 38.9968,
-      "region": "APAC",
-      "domain": "air",
-      "state": 0,
-      "sources": 1,
-      "channels": "GOOGLE NEWS SA",
-      "location": "Syria",
-      "sector": "africa_mena",
-      "title": {
-        "en": "Geminids meteor shower visible over Syria",
-        "it": "Sciame meteorico delle Geminidi visibile sopra la Siria",
-        "es": "Lluvia de meteoros Gemínidas visible sobre Siria",
-        "pt": "Chuva de meteoros Geminídeas visível sobre a Síria",
-        "fr": "Pluie de météores des Géminides visible au-dessus de la Syrie",
-        "ru": "Метеорный поток Геминиды виден над Сирией",
-        "zh": "双子座流星雨在叙利亚上空可见",
-        "ar": "زخات شهب التوأميات مرئية فوق سوريا"
-      },
-      "summary": {
-        "en": "The Geminids meteor shower was reported visible in the skies over Syria and the region around December 12, 2026.",
-        "it": "È stato segnalato che lo sciame meteorico delle Geminidi era visibile nei cieli sopra la Siria e la regione intorno al 12 dicembre 2026.",
-        "es": "Se informó que la lluvia de meteoros Gemínidas era visible en los cielos sobre Siria y la región alrededor del 12 de diciembre de 2026.",
-        "pt": "A chuva de meteoros Geminídeas foi relatada como visível nos céus sobre a Síria e a região por volta de 12 de dezembro de 2026.",
-        "fr": "La pluie de météores des Géminides a été signalée comme étant visible dans le ciel au-dessus de la Syrie et de la région vers le 12 décembre 2026.",
-        "ru": "Сообщалось, что метеорный поток Геминиды был виден в небе над Сирией и регионом около 12 декабря 2026 года.",
-        "zh": "据报道，2026年12月12日左右，叙利亚及该地区上空可见双子座流星雨。",
-        "ar": "تم الإبلاغ عن رؤية زخات شهب التوأميات في سماء سوريا والمنطقة حوالي 12 ديسمبر 2026."
-      },
-      "links": [
-        {
-          "source": "Google News SA",
-          "title": "تُرى بالعين المجردة.. سماء سوريا والمنطقة تستعد لزخات شهب \"التوأميات\" | التلفزيون العربي",
-          "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxQSTJtZGZkeUVoenloeDFwTVRqUlQ5anUwY3BTT0E5TGJsT2RuOXNfTlRTVlRzVjRHazNBTWZsaUlWVDZMV0lDeFdZS2IyYUN0STdLcW0yUGlzSmt1SERhWFk0UG9UaFVmQ3FzZno4MlRSSGx0d0s2RDBTeUJLOXpRX1dUcVgybmhxeFVNWXRUU3RvaC1Cb1A2N1dxaVFYbTU1dk1kRzZndFJOa1VKMDFWSHFySDRUSC1FS2ROU0FBcHJDeG84eFdpZ25HT21RcDZ0T3kweTNDODFjNG1WVzdpUURzNXFtZnJweEh6bk5EMWVYWUgtTWo1eXRIYlBGaDNqNWdqQlpYOUxFZkdwbmt6dkYwTU1melVFYnE2bUpsRHlFRVU0aVdMRlg1Y3hEYjAwN0NGM3pPMFlmNFRROXZDcUc2ejBqU2diTzY2NWxEMjRjU0RsRlRMbl9pUWp5a0NvTE9JeUhoYnFUR1BORTlORml6SzVyZG1kZUQxeXlaV0NDczRZUlhucWY4a3hidWtUVUNEdXpVYmttVlRVOW5zNzZuMENUdXFtNXhVSmJqSTFBRERLZ1c2NzdyUTNfNHFWcGY3UFRVRDQtX0N5OEZOTDhRMFdkb1JRYzRfWWR0MlhocmlSNjF6UjExNTNkWUpleFlPT3FzeEJsdzFsNDZmeDRMa09XOUXSAYwEQVVfeXFMTzNrWjduU3JNdXZHa3M1aklTQUQzWjFSSzhvbU40bE5lZ2FLOUdwU2Y0alRYT1V1UFRaODZlc2d5NXBJT0kwamF6MU1YeDhZTlB5MHU4Nml6dENCUFpOZGJCa2RXWVlqWUllMThHeDlqR01CVnctcFU4OG5KcXMwNmpIaThWMGZMR0FqWFVpMC1nV2dXWFh1VndmbG1oODdOc2tZMk1WTmpIRXJ5X3hFR3ktS01WTDVTUUNGZHNtb3dUeU5GYjdqVUVTU2ljTkp5WWxlNWxYM19RRUpXMzFNc0p0aVRvREpUX1M3Nk1FWGZvOXVnRUFXeEZWcS1KamQ0VnM4d2YwcWFQQmZ5NWg3MVRRaDhVMzAyeFl4Y1NUYV9rM2xGTnpoeDBIRWxqbVE4NXRvazZIQ0V3ei00ZUVJOG5UdjFSY1VzWThVek5aX1VFVnpDZTIwVzFjNkN4dE5oaVF1a2FEajlPTnF2SmUtSThyWXZDdGFJUTlEV0Q1TG1uUlhPZ25LeF9fcVVoY3pYOEhRM2FUNkFvUkZUdWpMYmlHY1pCQ05hWEI4VmEyS0p6NlJpMjg1aTVkRjlydmV5SlY4Q0ZDUWRHU1pWOWU1a1M2MEZFWExTcEk5YmhTUWo1WDJCWHZvRGt0c2pIYmlfcGh4LVBIdzQwMFdySXRkZEEyNmgxYVNVNUFQMS0?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "AI: Geminids meteor shower"
       },
       "notes": [],
       "aiVerified": true
