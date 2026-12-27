@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:51:16.513Z",
+  "updatedAt": "2026-12-27T13:59:30.868Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-27T13:14:45.899Z",
+      "updatedAt": "2026-12-27T13:59:30.844Z",
       "rawCount": 35,
-      "queued": 0,
-      "kept": 0
+      "queued": 1,
+      "kept": 1
     },
     "apac": {
       "updatedAt": "2026-12-27T13:25:38.100Z",
@@ -4364,6 +4364,57 @@
           "source": "Google News US",
           "title": "Gilbert Arizona UFO Sighting Friday 12/18/2026 #ufo #ufoキャッチャー - #aliens #arizona #breakingnews",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNjJiN1AyY0NNMllOR28tWl91SERwQTdPaWhMTmJzbXh5NFRxd01xTUlRYUVPaWtNTFRFQURpWEh4ZlQzWHYyNk1OZnQtVEJiLVljenlzeHgtQUZrSzN0UXRNaW82WHlBS1JEQXFoVlpiMHNaSVo4eWNDTThRT0lLUUhrMWJsZ3pVQjc3NEFWNzY3NjZSaTRCT1dmNlp0bFVwVVN5NkhhcGc2MlJRQ3pPSVV4X0tXSkNTYWNwbW5qbXJSdnE0WU9fS2pzTG1ITENQb0IzdFVuRHdyZ0U?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-829C629D",
+      "date": "2026-12-21T12:48:36.000Z",
+      "firstSeen": "2026-12-21T12:48:36.000Z",
+      "lastSeen": "2026-12-21T12:48:36.000Z",
+      "sightingDate": "2026-12-21",
+      "lat": 48.7071,
+      "lng": 44.5169,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS RU",
+      "location": "Volgograd, Russia",
+      "sector": "eurasia",
+      "title": {
+        "en": "Large fireball observed in the sky over Volgograd",
+        "it": "Grande palla di fuoco osservata nel cielo sopra Volgograd",
+        "es": "Gran bola de fuego observada en el cielo sobre Volgogrado",
+        "pt": "Grande bola de fogo observada no céu sobre Volgogrado",
+        "fr": "Grande boule de feu observée dans le ciel au-dessus de Volgograd",
+        "ru": "Над Волгоградом в небе замечен огромный огненный шар",
+        "zh": "伏尔加格勒上空观测到巨大火球",
+        "ar": "رصد كرة نارية ضخمة في السماء فوق فولغوغراد"
+      },
+      "summary": {
+        "en": "Witnesses in Volgograd reported a large, bright fireball traversing the night sky on December 21, 2026. The object's origin remains unidentified.",
+        "it": "Testimoni a Volgograd hanno segnalato una grande e luminosa palla di fuoco che ha attraversato il cielo notturno il 21 dicembre 2026. L'origine dell'oggetto rimane non identificata.",
+        "es": "Testigos en Volgogrado informaron sobre una gran y brillante bola de fuego que atravesó el cielo nocturno el 21 de diciembre de 2026. El origen del objeto sigue sin identificarse.",
+        "pt": "Testemunhas em Volgogrado relataram uma grande e brilhante bola de fogo atravessando o céu noturno em 21 de dezembro de 2026. A origem do objeto permanece não identificada.",
+        "fr": "Des témoins à Volgograd ont signalé une grande boule de feu brillante traversant le ciel nocturne le 21 décembre 2026. L'origine de l'objet reste non identifiée.",
+        "ru": "Очевидцы в Волгограде сообщили о крупном ярком огненном шаре, пролетевшем по ночному небу 21 декабря 2026 года. Происхождение объекта остается неустановленным.",
+        "zh": "2026年12月21日，伏尔加格勒的目击者报告称，一个巨大而明亮的火球划过夜空。该物体的来源尚不明确。",
+        "ar": "أبلغ شهود عيان في فولغوغراد عن كرة نارية كبيرة ومشرقة تعبر سماء الليل في 21 ديسمبر 2026. لا يزال أصل الجسم غير محدد."
+      },
+      "links": [
+        {
+          "source": "Google News RU",
+          "title": "Огромный огненный шар пролетел в небе: кадры - 21 декабря 2026 | V1.ру",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzeFpia2NMQ1MyVE5oNTl3blVTTm55WmpVa2NGWnhrOXVDNXVvNl9wZ0VVNkFwcjhWRlBpZ3pUMGx3VGFvMXF5NG5TN3ZDTndtT281U3lQd0Y?oc=5"
         }
       ],
       "checks": {
