@@ -1,12 +1,12 @@
 {
   "sector": "americas",
-  "updatedAt": "2026-12-27T15:24:58.336Z",
-  "rawCount": 89,
-  "queued": 9,
-  "kept": 1,
+  "updatedAt": "2026-12-27T16:28:33.728Z",
+  "rawCount": 91,
+  "queued": 10,
+  "kept": 0,
   "aiVerifier": {
     "enabled": true,
-    "model": "gemini-3.1-flash-lite",
+    "model": "gemini-3.5-flash-lite",
     "idle": false
   },
   "sources": {
@@ -28,12 +28,12 @@
     "bluesky": {
       "queried": true,
       "ok": true,
-      "count": 25
+      "count": 26
     },
     "mastodon": {
       "queried": true,
       "ok": true,
-      "count": 16
+      "count": 17
     }
   }
 }
