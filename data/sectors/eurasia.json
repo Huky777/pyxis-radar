@@ -1,9 +1,9 @@
 {
   "sector": "eurasia",
-  "updatedAt": "2026-12-27T13:59:30.844Z",
-  "rawCount": 35,
+  "updatedAt": "2026-12-27T14:54:07.341Z",
+  "rawCount": 33,
   "queued": 1,
-  "kept": 1,
+  "kept": 0,
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite",
@@ -12,13 +12,13 @@
   "sources": {
     "gdelt": {
       "queried": true,
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0
     },
     "gnews": {
       "queried": true,
       "ok": true,
-      "count": 34
+      "count": 33
     },
     "reddit": {
       "queried": false,
