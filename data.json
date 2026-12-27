@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T03:31:07.959Z",
+  "updatedAt": "2026-12-27T03:41:38.289Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 176
+      "count": 175
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 21
+      "count": 23
     },
     "mastodon": {
       "ok": true,
@@ -28,9 +28,9 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-27T02:39:54.244Z",
-      "rawCount": 69,
-      "queued": 8,
+      "updatedAt": "2026-12-27T03:41:38.274Z",
+      "rawCount": 70,
+      "queued": 6,
       "kept": 1
     },
     "europe": {
@@ -59,6 +59,11 @@
     }
   },
   "rejectedCache": {
+    "698cdbab6496": 1798342891642,
+    "ae8ed39bc292": 1798342891642,
+    "3388b46a0397": 1798342891642,
+    "3e4fde7f2e1f": 1798342891642,
+    "acc0a3587fd4": 1798342891642,
     "0198c2eef3c8": 1798339187258,
     "f6fdb2291c64": 1798339187258,
     "106fbb9cafbb": 1798339187258,
@@ -853,14 +858,60 @@
     "630471ccaad4": 1798001017852,
     "801b73b207c9": 1798001017852,
     "013692206a29": 1798001017852,
-    "57c1acc2abb4": 1798001017852,
-    "204894936d77": 1798001017852,
-    "d1ba172f4e5e": 1797999149438,
-    "f8d125b802c0": 1797997268316,
-    "d02b1f9ac3a1": 1797997268316,
-    "05a8d5d6ec7c": 1797997268316
+    "57c1acc2abb4": 1798001017852
   },
   "events": [
+    {
+      "id": "PYX-05A7566E",
+      "date": "2026-12-27T02:39:39.000Z",
+      "firstSeen": "2026-12-27T02:39:39.000Z",
+      "lastSeen": "2026-12-27T02:39:39.000Z",
+      "sightingDate": "2026-12-20",
+      "lat": 46.5153,
+      "lng": -87.3156,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Chocolay Township, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Multiple Spherical Objects Observed in Michigan",
+        "it": "Osservati molteplici oggetti sferici in Michigan",
+        "es": "Múltiples objetos esféricos observados en Michigan",
+        "pt": "Múltiplos objetos esféricos observados em Michigan",
+        "fr": "Multiples objets sphériques observés dans le Michigan",
+        "ru": "В Мичигане наблюдались многочисленные сферические объекты",
+        "zh": "在密歇根州观察到多个球形物体",
+        "ar": "رصد أجسام كروية متعددة في ميشيغان"
+      },
+      "summary": {
+        "en": "Witnesses reported five white spherical objects moving over Chocolay Township, Michigan, on December 20, 2026.",
+        "it": "I testimoni hanno segnalato cinque oggetti sferici bianchi in movimento sopra Chocolay Township, Michigan, il 20 dicembre 2026.",
+        "es": "Testigos informaron de cinco objetos esféricos blancos moviéndose sobre Chocolay Township, Michigan, el 20 de diciembre de 2026.",
+        "pt": "Testemunhas relataram cinco objetos esféricos brancos movendo-se sobre Chocolay Township, Michigan, em 20 de dezembro de 2026.",
+        "fr": "Des témoins ont signalé cinq objets sphériques blancs se déplaçant au-dessus de Chocolay Township, dans le Michigan, le 20 décembre 2026.",
+        "ru": "20 декабря 2026 года свидетели сообщили о пяти белых сферических объектах, движущихся над тауншипом Чоколей, штат Мичиган.",
+        "zh": "目击者报告称，2026年12月20日，五个白色球形物体在密歇根州乔科莱镇上空移动。",
+        "ar": "أبلغ شهود عيان عن خمسة أجسام كروية بيضاء تتحرك فوق بلدة تشوكولاي، ميشيغان، في 20 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: Five White Sphere UFOs Appear And Move Over Chocolay Township, Michigan, Dec 20, 2...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5mlw2kyov2n"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-7963C8EE",
       "date": "2026-12-27T00:40:20.028Z",
