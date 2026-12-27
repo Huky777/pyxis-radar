@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T08:10:56.752Z",
+  "updatedAt": "2026-12-27T08:17:19.343Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 181
+      "count": 171
     },
     "reddit": {
       "ok": false,
@@ -46,10 +46,10 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-27T07:33:18.291Z",
-      "rawCount": 48,
-      "queued": 1,
-      "kept": 0
+      "updatedAt": "2026-12-27T08:17:19.323Z",
+      "rawCount": 38,
+      "queued": 2,
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-27T07:39:26.530Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "5175fb36440e": 1798359435935,
     "791b72a34b4b": 1798359052833,
     "fa87097c385c": 1798359052833,
     "2d408257f7a0": 1798357499195,
@@ -857,10 +858,60 @@
     "4f9b8c652519": 1798022426236,
     "95d10103965a": 1798020546470,
     "949a25aec438": 1798019711375,
-    "da8a5c68380c": 1798018915548,
-    "7881cf8fefaa": 1798018915548
+    "da8a5c68380c": 1798018915548
   },
   "events": [
+    {
+      "id": "PYX-BD24DBEC",
+      "date": "2026-12-27T08:03:00.000Z",
+      "firstSeen": "2026-12-27T08:03:00.000Z",
+      "lastSeen": "2026-12-27T08:03:00.000Z",
+      "sightingDate": "2026-12-27",
+      "lat": -7.4826,
+      "lng": 110.2178,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS ID",
+      "location": "Magelang, Indonesia",
+      "sector": "apac",
+      "title": {
+        "en": "Unidentified aerial object reported over Magelang hills",
+        "it": "Oggetto aereo non identificato segnalato sulle colline di Magelang",
+        "es": "Objeto aéreo no identificado reportado sobre las colinas de Magelang",
+        "pt": "Objeto aéreo não identificado relatado sobre as colinas de Magelang",
+        "fr": "Objet aérien non identifié signalé au-dessus des collines de Magelang",
+        "ru": "Неопознанный воздушный объект замечен над холмами Магеланга",
+        "zh": "马格朗山区上空报告出现不明飞行物",
+        "ar": "تم الإبلاغ عن جسم جوي مجهول الهوية فوق تلال ماجيلانج"
+      },
+      "summary": {
+        "en": "Eyewitnesses in Magelang, Indonesia, reported observing an unidentified aerial object over the local hills on December 27, 2026.",
+        "it": "Testimoni oculari a Magelang, in Indonesia, hanno riferito di aver osservato un oggetto aereo non identificato sopra le colline locali il 27 dicembre 2026.",
+        "es": "Testigos presenciales en Magelang, Indonesia, informaron haber observado un objeto aéreo no identificado sobre las colinas locales el 27 de diciembre de 2026.",
+        "pt": "Testemunhas em Magelang, Indonésia, relataram ter observado um objeto aéreo não identificado sobre as colinas locais em 27 de dezembro de 2026.",
+        "fr": "Des témoins oculaires à Magelang, en Indonésie, ont signalé avoir observé un objet aérien non identifié au-dessus des collines locales le 27 décembre 2026.",
+        "ru": "Очевидцы в Магеланге, Индонезия, сообщили о наблюдении неопознанного воздушного объекта над местными холмами 27 декабря 2026 года.",
+        "zh": "2026年12月27日，印度尼西亚马格朗的目击者报告称在当地山区上空观察到一个不明飞行物。",
+        "ar": "أبلغ شهود عيان في ماجيلانج، إندونيسيا، عن رصد جسم جوي مجهول الهوية فوق التلال المحلية في 27 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Google News ID",
+          "title": "Penampakan UFO di Perbukitan Magelang",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdU1MSGtTc0V3bTljajBoNlR4MlJOSGkwN1A4ZlJsU2FKT0hIZzdzdzhMYzdIYWR6N09DNmZMYUVxbkxqeDNQdFUySkxvdlZNZkZtajRTdzVKcVhBQ0lFay1JbXE0dDFtTEIyX0VkV1RRMjhtRm1UQkxmTjBTMFRZY0VIZXlaYzJKbkhYa3hKSEYzWm8?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-C5EAF120",
       "date": "2026-12-27T06:24:08.000Z",
