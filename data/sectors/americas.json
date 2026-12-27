@@ -1,8 +1,8 @@
 {
   "sector": "americas",
-  "updatedAt": "2026-12-27T12:33:39.338Z",
+  "updatedAt": "2026-12-27T13:40:09.710Z",
   "rawCount": 76,
-  "queued": 2,
+  "queued": 4,
   "kept": 0,
   "aiVerifier": {
     "enabled": true,
@@ -18,7 +18,7 @@
     "gnews": {
       "queried": true,
       "ok": true,
-      "count": 32
+      "count": 31
     },
     "reddit": {
       "queried": true,
@@ -28,7 +28,7 @@
     "bluesky": {
       "queried": true,
       "ok": true,
-      "count": 27
+      "count": 28
     },
     "mastodon": {
       "queried": true,
