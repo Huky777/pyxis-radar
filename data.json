@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-27T15:16:10.805Z",
+  "updatedAt": "2026-12-27T15:24:58.358Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 18
     },
     "gnews": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 26
+      "count": 25
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-27T14:26:55.098Z",
-      "rawCount": 72,
-      "queued": 4,
-      "kept": 0
+      "updatedAt": "2026-12-27T15:24:58.336Z",
+      "rawCount": 89,
+      "queued": 9,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-27T14:41:04.919Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "502814c16285": 1798385095813,
+    "af1162d63d82": 1798385095813,
+    "ad1a67a0576c": 1798385095813,
+    "c2f4e6ab11e7": 1798385095813,
+    "7d269b57da5e": 1798385095813,
+    "6143096a3db8": 1798385095813,
+    "b6c78ae891f9": 1798385095813,
+    "aa6ccf19ff52": 1798385095813,
     "fc9436c35e8a": 1798384566737,
     "8261134aca5d": 1798384566737,
     "b6830cfa2398": 1798383245523,
@@ -850,17 +858,60 @@
     "563198e49d1a": 1798044914813,
     "d796a147f9ee": 1798043918320,
     "3b1a4b728f00": 1798043918320,
-    "69e63c615983": 1798043918320,
-    "13e49d80ecd4": 1798043918320,
-    "693781b710d1": 1798043918320,
-    "1919b96f16a4": 1798043918320,
-    "71d2f55cfdd7": 1798043918320,
-    "d02fb603e2bf": 1798042054998,
-    "79c3d83a3804": 1798041270892,
-    "c7aecff66d69": 1798041270892,
-    "d1c1db6939d8": 1798040302279
+    "69e63c615983": 1798043918320
   },
   "events": [
+    {
+      "id": "PYX-42CEB335",
+      "date": "2026-12-27T14:05:03.267Z",
+      "firstSeen": "2026-12-27T14:05:03.267Z",
+      "lastSeen": "2026-12-27T14:05:03.267Z",
+      "sightingDate": "2026-12-26",
+      "lat": 53.0533,
+      "lng": 5.4083,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Makkum, Netherlands",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified aerial phenomenon reported in Makkum",
+        "it": "Fenomeno aereo non identificato segnalato a Makkum",
+        "es": "Fenómeno aéreo no identificado reportado en Makkum",
+        "pt": "Fenômeno aéreo não identificado relatado em Makkum",
+        "fr": "Phénomène aérien non identifié signalé à Makkum",
+        "ru": "Неопознанное воздушное явление замечено в Маккуме",
+        "zh": "马库姆报告不明空中现象",
+        "ar": "تم الإبلاغ عن ظاهرة جوية غير محددة في ماكوم"
+      },
+      "summary": {
+        "en": "A witness reported an unidentified aerial object over Makkum, Friesland, on December 26, 2026. The sighting has been logged in the Dutch registry.",
+        "it": "Un testimone ha segnalato un oggetto aereo non identificato sopra Makkum, Frisia, il 26 dicembre 2026. L'avvistamento è stato registrato nel registro olandese.",
+        "es": "Un testigo reportó un objeto aéreo no identificado sobre Makkum, Frisia, el 26 de diciembre de 2026. El avistamiento ha sido registrado en el registro holandés.",
+        "pt": "Uma testemunha relatou um objeto aéreo não identificado sobre Makkum, Frisia, em 26 de dezembro de 2026. O avistamento foi registrado no registro holandês.",
+        "fr": "Un témoin a signalé un objet aérien non identifié au-dessus de Makkum, en Frise, le 26 décembre 2026. L'observation a été consignée dans le registre néerlandais.",
+        "ru": "Свидетель сообщил о неопознанном воздушном объекте над Маккумом, Фрисландия, 26 декабря 2026 года. Наблюдение было внесено в голландский реестр.",
+        "zh": "一名目击者报告称，2026年12月26日在弗里斯兰省马库姆上空发现不明飞行物。该目击事件已被记录在荷兰登记册中。",
+        "ar": "أبلغ شاهد عن جسم جوي غير محدد فوق ماكوم، فريزلاند، في 26 ديسمبر 2026. تم تسجيل المشاهدة في السجل الهولندي."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "UFO report to the Dutch registry — Makkum, Friesland (26 Dec 2026) Full account: lightf1ow.com/case/23f7642e",
+          "url": "https://bsky.app/profile/did:plc:z4vhqgjx3b3zzuwqgcyicf57/post/3n5ns7msmwe2d"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-BD24DBEC",
       "date": "2026-12-27T08:03:00.000Z",
