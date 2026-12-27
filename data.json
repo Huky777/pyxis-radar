@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:54:25.572Z",
+  "updatedAt": "2026-12-27T23:03:05.199Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -46,10 +46,10 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-27T22:02:50.405Z",
+      "updatedAt": "2026-12-27T23:03:05.179Z",
       "rawCount": 47,
-      "queued": 1,
-      "kept": 1
+      "queued": 2,
+      "kept": 2
     },
     "africa_mena": {
       "updatedAt": "2026-12-27T22:16:57.385Z",
@@ -2051,6 +2051,62 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-149090AB",
+      "date": "2026-12-26T07:36:48.000Z",
+      "firstSeen": "2026-12-25T20:17:12.000Z",
+      "lastSeen": "2026-12-26T07:36:48.000Z",
+      "sightingDate": "2026-12-25",
+      "lat": 36.5,
+      "lng": 125.5,
+      "region": "APAC",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "GOOGLE NEWS KR",
+      "location": "Yellow Sea, South Korea",
+      "sector": "apac",
+      "title": {
+        "en": "Hexagonal star-shaped object detected over the Yellow Sea",
+        "it": "Oggetto a forma di stella esagonale rilevato sul Mar Giallo",
+        "es": "Objeto con forma de estrella hexagonal detectado sobre el Mar Amarillo",
+        "pt": "Objeto em forma de estrela hexagonal detectado sobre o Mar Amarelo",
+        "fr": "Objet en forme d'étoile hexagonale détecté au-dessus de la mer Jaune",
+        "ru": "Над Желтым морем обнаружен объект в форме шестиугольной звезды",
+        "zh": "黄海上空发现六角星形物体",
+        "ar": "تم رصد جسم على شكل نجمة سداسية فوق البحر الأصفر"
+      },
+      "summary": {
+        "en": "US military infrared sensors reportedly tracked an unidentified hexagonal star-shaped object over the Yellow Sea today.",
+        "it": "I sensori a infrarossi dell'esercito americano avrebbero tracciato oggi un oggetto non identificato a forma di stella esagonale sul Mar Giallo.",
+        "es": "Los sensores infrarrojos del ejército estadounidense supuestamente rastrearon hoy un objeto no identificado con forma de estrella hexagonal sobre el Mar Amarillo.",
+        "pt": "Sensores infravermelhos do exército dos EUA supostamente rastrearam hoje um objeto não identificado em forma de estrela hexagonal sobre o Mar Amarelo.",
+        "fr": "Les capteurs infrarouges de l'armée américaine auraient suivi aujourd'hui un objet non identifié en forme d'étoile hexagonale au-dessus de la mer Jaune.",
+        "ru": "Инфракрасные датчики американских военных, как сообщается, отследили сегодня над Желтым морем неопознанный объект в форме шестиугольной звезды.",
+        "zh": "据报道，美国军方红外传感器今天在黄海上空追踪到一个不明六角星形物体。",
+        "ar": "أفادت تقارير أن أجهزة الاستشعار بالأشعة تحت الحمراء التابعة للجيش الأمريكي تتبعت اليوم جسماً مجهولاً على شكل نجمة سداسية فوق البحر الأصفر."
+      },
+      "links": [
+        {
+          "source": "Google News KR",
+          "title": "한반도 서해상에 '육각 별 모양' UFO…적외선 센서 보던 미군 '깜짝'",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FeUVkZ0h1S2RXbXdZSkZrQmwxczhZNkRzNjJlcExydE1nUEM5dTZYOU00S0tsNzhTVjlCREZ6MWVlMnBFOXM2QUV5UlpyeW5PQmRVek1sOEVzQ2FmT2g1bFhFTFBuUFc2?oc=5"
+        },
+        {
+          "source": "Google News KR",
+          "title": "서해에 뜬 '별 모양' UFO…미 국방부 \"설명 못할 미스터리\"",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcHdZdHhLbDUyZGpFcXUwMjJJcUJhX1JXSU5DUncyTVExRjZzaEtOZThsMWVYd3JEY3BZZHdORk51M09UclhFcXk0UnZrNjFqbXNXdDBRcnhBUElsTGFmQ2J2aGNpcVVDd3F3OFhpZnBzZDFBVUNOVUVoWklQejdjbGg1Z08tamFqWXByQUk1Q3NVVnhzNmNsWG9kT19UNlZ0R2JrWnJB?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-8776FD77",
       "date": "2026-12-26T07:31:34.000Z",
       "firstSeen": "2026-12-23T19:01:50.000Z",
@@ -2166,57 +2222,6 @@
           "source": "Bluesky (UFO or UAP)",
           "title": "New on Unexplained Feed: Three Disc UFOs Shine Lights Into Water Over Guanabara Bay, Brazil, Phones All Die...",
           "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5k32rejih2k"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-149090AB",
-      "date": "2026-12-25T20:17:12.000Z",
-      "firstSeen": "2026-12-25T20:17:12.000Z",
-      "lastSeen": "2026-12-25T20:17:12.000Z",
-      "sightingDate": "2026-12-25",
-      "lat": 36.5,
-      "lng": 125.5,
-      "region": "APAC",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "GOOGLE NEWS KR",
-      "location": "Yellow Sea, South Korea",
-      "sector": "apac",
-      "title": {
-        "en": "Hexagonal star-shaped object detected over the Yellow Sea",
-        "it": "Oggetto a forma di stella esagonale rilevato sul Mar Giallo",
-        "es": "Objeto con forma de estrella hexagonal detectado sobre el Mar Amarillo",
-        "pt": "Objeto em forma de estrela hexagonal detectado sobre o Mar Amarelo",
-        "fr": "Objet en forme d'étoile hexagonale détecté au-dessus de la mer Jaune",
-        "ru": "Над Желтым морем обнаружен объект в форме шестиугольной звезды",
-        "zh": "黄海上空发现六角星形物体",
-        "ar": "تم رصد جسم على شكل نجمة سداسية فوق البحر الأصفر"
-      },
-      "summary": {
-        "en": "US military infrared sensors reportedly tracked an unidentified hexagonal star-shaped object over the Yellow Sea today.",
-        "it": "I sensori a infrarossi dell'esercito americano avrebbero tracciato oggi un oggetto non identificato a forma di stella esagonale sul Mar Giallo.",
-        "es": "Los sensores infrarrojos del ejército estadounidense supuestamente rastrearon hoy un objeto no identificado con forma de estrella hexagonal sobre el Mar Amarillo.",
-        "pt": "Sensores infravermelhos do exército dos EUA supostamente rastrearam hoje um objeto não identificado em forma de estrela hexagonal sobre o Mar Amarelo.",
-        "fr": "Les capteurs infrarouges de l'armée américaine auraient suivi aujourd'hui un objet non identifié en forme d'étoile hexagonale au-dessus de la mer Jaune.",
-        "ru": "Инфракрасные датчики американских военных, как сообщается, отследили сегодня над Желтым морем неопознанный объект в форме шестиугольной звезды.",
-        "zh": "据报道，美国军方红外传感器今天在黄海上空追踪到一个不明六角星形物体。",
-        "ar": "أفادت تقارير أن أجهزة الاستشعار بالأشعة تحت الحمراء التابعة للجيش الأمريكي تتبعت اليوم جسماً مجهولاً على شكل نجمة سداسية فوق البحر الأصفر."
-      },
-      "links": [
-        {
-          "source": "Google News KR",
-          "title": "한반도 서해상에 '육각 별 모양' UFO…적외선 센서 보던 미군 '깜짝'",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FeUVkZ0h1S2RXbXdZSkZrQmwxczhZNkRzNjJlcExydE1nUEM5dTZYOU00S0tsNzhTVjlCREZ6MWVlMnBFOXM2QUV5UlpyeW5PQmRVek1sOEVzQ2FmT2g1bFhFTFBuUFc2?oc=5"
         }
       ],
       "checks": {
@@ -8820,64 +8825,6 @@
         "weather": "CLEAR"
       },
       "isWitness": true,
-      "aiVerified": true
-    },
-    {
-      "id": "GNEWS-njt1-24",
-      "date": "2026-12-12T22:59:00.236Z",
-      "firstSeen": "2026-12-11T12:39:37.000Z",
-      "lastSeen": "2026-12-12T22:59:00.236Z",
-      "lat": 38.7223,
-      "lng": -9.1393,
-      "region": "EU",
-      "domain": "air",
-      "state": 0,
-      "sources": 3,
-      "channels": "Google News IT, GOOGLE NEWS PL",
-      "location": "Lisbon, Portugal",
-      "title": {
-        "it": "Scia luminosa attraversa i cieli portoghesi",
-        "en": "Luminous trail streaks across Portuguese skies",
-        "es": "Estela luminosa cruza los cielos portugueses",
-        "pt": "Trilha luminosa atravessa os céus portugueses",
-        "fr": "Traînée lumineuse traverse le ciel portugais",
-        "ru": "Светящийся след пронесся по небу Португалии",
-        "zh": "发光轨迹划过葡萄牙上空",
-        "ar": "أثر مضيء يعبر سماء البرتغال"
-      },
-      "summary": {
-        "it": "Una misteriosa scia di fuoco con frammenti incandescenti è stata osservata sopra i tetti in Portogallo, attirando l'intervento dell'Aeronautica.",
-        "en": "A mysterious fiery trail with glowing fragments was observed above rooftops in Portugal, prompting a response from the Air Force.",
-        "es": "Una misteriosa estela de fuego con fragmentos incandescentes fue observada sobre tejados en Portugal, provocando la intervención de la Fuerza Aérea.",
-        "pt": "Um misterioso rastro de fogo com fragmentos incandescentes foi observado sobre telhados em Portugal, atraindo a intervenção da Força Aérea.",
-        "fr": "Une mystérieuse traînée de feu avec des fragments incandescents a été observée au-dessus des toits au Portugal, provoquant l'intervention de l'armée de l'air.",
-        "ru": "Таинственный огненный след с раскаленными фрагментами наблюдали над крышами в Португалии, что привлекло внимание ВВС.",
-        "zh": "葡萄牙屋顶上方出现了一条带有白炽碎片的神秘火迹，引发空军介入。",
-        "ar": "رُصد أثر ناري غامض به شظايا متوهجة فوق أسطح المنازل في البرتغال، مما استدعى تدخل القوات الجوية."
-      },
-      "links": [
-        {
-          "url": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOcG5OaEZieV9rbHprQnQxNkhQb0FuNjJEZmZaeEFFZl9rcUVWMFJDRWNWMEpxTUEwUXQ4ZF9ERlFMbVZpQ1VCZ1FDOE9jalVGOV9OTnpGLTZNaGw3ZUVWR08yM0tNemthb2F2UFRqVFlYeTV1NHZJWEU1QUwxeng1Qmd5eEowdmpKRVJrU19wZGlkN0ZyUkNkbDg0RVg0bTdsQ3pVU0xycnR4Vkx0ZWxneHhBV1YtZ3RtVHQzUk5JXzFjOFY0ODk3UW1JZFItQ2dDcFl5ME51TC1YRGU2YjR4T3JQQkRSZWNTZ3l1QUJLLWQxNE40ell5QTRFSjZJQ3RGYjBqbHBOek9Eb0QtUWxFdmVuUUdySmpNdG9HeHlMekVHcXppaWhScm13QmMwc1pJeU9peHAxNDc5MHJWTEdoaDRvYmNFYkZDd3ZPS0NYOU5NZU9sYmc4bW1sYk0zbzFvV09r?oc=5",
-          "title": "“Sono Ufo?”: una misteriosa scia di fuoco attraversa il cielo del Portogallo con",
-          "source": "Google News IT"
-        },
-        {
-          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxONUhOSGkxZnhGNG0wRnJRbDlYQWZWVlNPVm9wZnFqMkN1VGJOZXB2M1R6NEdoZGQwWTBBWlRiZjNnbERhX1lSaWR5X3JEcWtFejBucmFQX3B2TXRsTnVvdjBhTkJVQ0drVGYxWDZkd2gwRThsVjZxYTlOQzRJa1hUZjdScWtGR0I4NjRBSjNxLUg0UTFVc0xINUVLSEF1S3picUFIZ3N4eFZxeDRNblRNNFZoLVNnSGxmTDFaa29OT2NJUFpLcDJaTXVLWFEyY2ZXTjlIdnMzMGd6S3o3c3hyYWdCMFZYblYtRjFkOWU3Y2dmem1VZjV2Y1IwZkFXSUlzOWVKVlgweFM2bjhJU2M4emFxbjN0QnNVbW1xSFBWTFhoNnNYbkRob1pwNW01UmpUM1BKclJEZk9UZ2YzRm5rVloxYw?oc=5",
-          "title": "Sono Ufo? | una misteriosa scia di fuoco attraversa il cielo del Portogallo con ",
-          "source": "Google News IT"
-        },
-        {
-          "source": "Google News PL",
-          "title": "Coś rozpadało się na niebie nad Portugalią",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb0NBRUcxNlZST2J3eFp3bFgtMnFoNWhvZVdjNkxaZDgzdmRrOEJNZUVVU2pwX0xBSUpNS2dlWmRxMmtMSG1ad2M4ekY1Z2dkUTh6RWhmZ3VMWEZpNUlNMU91elhpQ1Ixal9VOXBFRVA3Vmc2V0xzSDVxUHVPZmRNbFpCdWQ?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "AI: meteor"
-      },
       "aiVerified": true
     },
     {
