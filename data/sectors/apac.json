@@ -1,13 +1,13 @@
 {
   "sector": "apac",
-  "updatedAt": "2026-12-27T03:20:26.252Z",
-  "rawCount": 47,
-  "queued": 1,
-  "kept": 1,
+  "updatedAt": "2026-12-27T04:23:45.285Z",
+  "rawCount": 48,
+  "queued": 0,
+  "kept": 0,
   "aiVerifier": {
-    "enabled": true,
-    "model": "gemini-3.1-flash-lite",
-    "idle": false
+    "enabled": false,
+    "model": "idle",
+    "idle": true
   },
   "sources": {
     "gdelt": {
@@ -18,7 +18,7 @@
     "gnews": {
       "queried": true,
       "ok": true,
-      "count": 46
+      "count": 47
     },
     "reddit": {
       "queried": false,
