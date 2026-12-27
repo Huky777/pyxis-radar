@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-27T16:28:33.746Z",
+  "updatedAt": "2026-12-27T16:43:00.816Z",
   "aiVerifier": {
     "enabled": true,
-    "model": "gemini-3.5-flash-lite"
+    "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
@@ -34,9 +34,9 @@
       "kept": 0
     },
     "europe": {
-      "updatedAt": "2026-12-27T15:40:00.228Z",
+      "updatedAt": "2026-12-27T16:43:00.794Z",
       "rawCount": 43,
-      "queued": 1,
+      "queued": 2,
       "kept": 1
     },
     "eurasia": {
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "563198e49d1a": 1798389777473,
     "75b35a95c702": 1798388820712,
     "fac642ec95b1": 1798388820712,
     "901138facb53": 1798388820712,
@@ -857,8 +858,7 @@
     "f782b1465020": 1798049541720,
     "3a74529144f4": 1798047483458,
     "51ef4d6e0b89": 1798047483458,
-    "03d8aea3b60c": 1798047483458,
-    "109855c57c58": 1798047483458
+    "03d8aea3b60c": 1798047483458
   },
   "events": [
     {
@@ -2442,7 +2442,7 @@
       "region": "EU",
       "domain": "air",
       "state": 0,
-      "sources": 6,
+      "sources": 7,
       "channels": "GOOGLE NEWS DE, GOOGLE NEWS ZH/TW, GOOGLE NEWS BR, GDELT 2.0",
       "location": "Lapland, Finland",
       "sector": "europe",
@@ -2496,6 +2496,11 @@
           "source": "GDELT 2.0",
           "title": "Finlandia dice que el objeto derribado el miércoles era muy probablemente un misil de crucero ruso Kh - 101",
           "url": "https://www.larazon.es/internacional/finlandia-dice-que-objeto-derribado-miercoles-era-muy-probablemente-misil-ruso_202612256b2e51d9182d56027db87170.html"
+        },
+        {
+          "source": "Google News DE",
+          "title": "Testet Putin die Nato?: Finnland schießt unbekanntes Flugobjekt ab",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTzFESDhFMFlpTEZ6dENLM3BRR3paa3NxUkpKZGg5ZkNIbDlzOUc2dzRoY21pRmVfRUtjcmdxYS0wVHZFQzBJRGl2X3FHdDRRT2pXSnpUQnVvYXlHRlU3THlsWUVidDZNU0VrQS1DY2llMTRlUzhoLTNqaUVHT2FpTUZnbnBueXI1VUppR3JOTXRjaUsxc09SaWV4NjVQVW56VlJMZTVDWHh4b25Za25od3dhMHcwV3J1YWFSc2RfX05RZGM?oc=5"
         }
       ],
       "checks": {

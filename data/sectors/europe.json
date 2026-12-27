@@ -1,8 +1,8 @@
 {
   "sector": "europe",
-  "updatedAt": "2026-12-27T15:40:00.228Z",
+  "updatedAt": "2026-12-27T16:43:00.794Z",
   "rawCount": 43,
-  "queued": 1,
+  "queued": 2,
   "kept": 1,
   "aiVerifier": {
     "enabled": true,
