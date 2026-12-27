@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T10:41:39.991Z",
+  "updatedAt": "2026-12-27T10:53:35.022Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 19
+      "count": 18
     },
     "gnews": {
       "ok": true,
@@ -40,8 +40,8 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-27T09:58:05.199Z",
-      "rawCount": 36,
+      "updatedAt": "2026-12-27T10:53:35.004Z",
+      "rawCount": 35,
       "queued": 0,
       "kept": 0
     },
@@ -8855,57 +8855,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "AI: military drone"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-0BC16A70",
-      "date": "2026-12-12T10:46:00.000Z",
-      "firstSeen": "2026-12-12T10:46:00.000Z",
-      "lastSeen": "2026-12-12T10:46:00.000Z",
-      "sightingDate": "2026-12-12",
-      "lat": -21.1151,
-      "lng": 55.5364,
-      "region": "APAC",
-      "domain": "air",
-      "state": 0,
-      "sources": 1,
-      "channels": "GOOGLE NEWS MA",
-      "location": "Reunion Island, France",
-      "sector": "africa_mena",
-      "title": {
-        "en": "Solar halos observed over Reunion Island",
-        "it": "Alogeni solari osservati sopra l'isola di Reunion",
-        "es": "Halos solares observados sobre la isla de la Reunión",
-        "pt": "Halos solares observados sobre a Ilha da Reunião",
-        "fr": "Halos solaires observés au-dessus de l'île de la Réunion",
-        "ru": "Солнечные гало наблюдались над островом Реюньон",
-        "zh": "留尼汪岛上空观测到日晕",
-        "ar": "رصد هالات شمسية فوق جزيرة ريونيون"
-      },
-      "summary": {
-        "en": "Witnesses observed solar halos in the sky over Reunion Island on Saturday, December 12, 2026.",
-        "it": "I testimoni hanno osservato aloni solari nel cielo sopra l'isola di Reunion sabato 12 dicembre 2026.",
-        "es": "Testigos observaron halos solares en el cielo sobre la isla de la Reunión el sábado 12 de diciembre de 2026.",
-        "pt": "Testemunhas observaram halos solares no céu sobre a Ilha da Reunião no sábado, 12 de dezembro de 2026.",
-        "fr": "Des témoins ont observé des halos solaires dans le ciel au-dessus de l'île de la Réunion le samedi 12 décembre 2026.",
-        "ru": "Свидетели наблюдали солнечные гало в небе над островом Реюньон в субботу, 12 декабря 2026 года.",
-        "zh": "2026年12月12日星期六，目击者在留尼汪岛上空观测到了日晕。",
-        "ar": "رصد شهود عيان هالات شمسية في السماء فوق جزيرة ريونيون يوم السبت 12 ديسمبر 2026."
-      },
-      "links": [
-        {
-          "source": "Google News MA",
-          "title": "Des halos solaires observés dans le ciel de La Réunion ce samedi",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbzB1R00tYm51RUpYeFBVNllzVmF0ZmhTOG5WVVVaN3p1MGtXSWg5SkhxbHRJVlQycXF6T291d1BNdjFnSnFnVVlBODRjaHdOMzEyc0d4d2JPbFR1TGdvNUQtQjcxOGFMVklNVVNPVFdNT0JVSThWMFFORjZma0tvRkNsT3dwcFNQeW1JSXhEdUE0aG9mOUtWel81ZllwZW9JNkpFb3hWVQ?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "AI: Solar halo"
       },
       "notes": [],
       "aiVerified": true
