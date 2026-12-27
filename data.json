@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:15:07.706Z",
+  "updatedAt": "2026-12-27T18:29:30.002Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 23
+      "count": 25
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-27T17:23:32.651Z",
-      "rawCount": 88,
-      "queued": 10,
-      "kept": 0
+      "updatedAt": "2026-12-27T18:29:29.977Z",
+      "rawCount": 90,
+      "queued": 8,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-27T17:38:06.299Z",
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "1b5d8f5a443a": 1798396162447,
+    "4fb00e5a6907": 1798396162447,
+    "4a62cf133b1e": 1798396162447,
+    "f1392e6ec985": 1798396162447,
+    "ee921832590e": 1798396162447,
+    "55d5113c7352": 1798396162447,
+    "873709434054": 1798396162447,
     "6578367cfd95": 1798395305968,
     "805bf45e30c2": 1798394398063,
     "bfee8b9de88d": 1798392203634,
@@ -851,14 +858,7 @@
     "8b8838f4a500": 1798055502380,
     "2ee65a765eb1": 1798054830747,
     "12bfdf79b248": 1798054830747,
-    "5e272146c40f": 1798054830747,
-    "34607adea9d3": 1798054830747,
-    "b133928af336": 1798054830747,
-    "774a6f8a7a9d": 1798054830747,
-    "d9fd671adf27": 1798054830747,
-    "4357627bd83a": 1798054830747,
-    "825fe25d9074": 1798054371101,
-    "c7f9b8e4674b": 1798051040112
+    "5e272146c40f": 1798054830747
   },
   "events": [
     {
@@ -1527,6 +1527,70 @@
           "source": "Google News KZ",
           "title": "Неизвестный светящийся объект заметили нижегородцы над ЖК «Зенит»",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPM01BM2x1X1FraXRFNFRjVnpLQXAxbERFY3E2NVRPVXdtR21SUjBjT01td25ESFhhY2w4alEweXpPV24xaXQ1LXhaM3RsSjA2eXVUckNjYmdSeU9RbFVfRUI3UVlTbDZrUEg0UTdCek5IalVGSkRrcHBDSkJkcm9kTTBDNWFNdEk5QnptNURpUnJCX3dRcjBKZ0R2cms?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-655748EE",
+      "date": "2026-12-26T13:23:31.000Z",
+      "firstSeen": "2026-12-14T20:19:39.000Z",
+      "lastSeen": "2026-12-26T13:23:31.000Z",
+      "lat": 51.5074,
+      "lng": -0.1278,
+      "region": "EU",
+      "domain": "air",
+      "state": 2,
+      "sources": 4,
+      "channels": "REDDIT r/Skydentify, GOOGLE NEWS US, GOOGLE NEWS NZ, GOOGLE NEWS BR",
+      "location": "London, United Kingdom",
+      "title": {
+        "en": "Unidentified Aerial Object Reported Over London",
+        "it": "Oggetto aereo non identificato segnalato sopra Londra",
+        "es": "Objeto aéreo no identificado reportado sobre Londres",
+        "pt": "Objeto aéreo não identificado relatado sobre Londres",
+        "fr": "Objet aérien non identifié signalé au-dessus de Londres",
+        "ru": "Неопознанный воздушный объект замечен над Лондоном",
+        "zh": "伦敦上空报告不明飞行物体",
+        "ar": "تم الإبلاغ عن جسم جوي مجهول الهوية فوق لندن"
+      },
+      "summary": {
+        "en": "A witness reported observing an unidentified object in the sky while traveling on the Westway elevated road in London.",
+        "it": "Un testimone ha riferito di aver osservato un oggetto non identificato nel cielo mentre viaggiava sulla strada sopraelevata Westway a Londra.",
+        "es": "Un testigo informó haber observado un objeto no identificado en el cielo mientras viajaba por la carretera elevada Westway en Londres.",
+        "pt": "Uma testemunha relatou ter observado um objeto não identificado no céu enquanto viajava na estrada elevada Westway em Londres.",
+        "fr": "Un témoin a rapporté avoir observé un objet non identifié dans le ciel alors qu'il circulait sur la route surélevée Westway à Londres.",
+        "ru": "Очевидец сообщил о наблюдении неопознанного объекта в небе во время движения по эстакаде Уэствуэй в Лондоне.",
+        "zh": "一名目击者报告称，在伦敦韦斯特韦高架公路上行驶时，观察到天空中有一个不明物体。",
+        "ar": "أبلغ شاهد عن رصد جسم مجهول الهوية في السماء أثناء سفره على طريق ويستواي المرتفع في لندن."
+      },
+      "links": [
+        {
+          "source": "Reddit r/Skydentify",
+          "title": "I’m in London, on the elevated westway on the left- WHAT IS THIS IN THE SKY",
+          "url": "https://www.reddit.com/r/Skydentify/comments/1ykx28u/im_in_london_on_the_elevated_westway_on_the_left/"
+        },
+        {
+          "source": "Google News US",
+          "title": "Can someone explain this UFO sighting in Sussex #ufosighting #aliensighting #alien",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOanQ0OWw4OFJ5TFAtMGtOMk53MG9ram9xaUlkSGZqNVF2THk3Yy1UejUzSWhjSmxKR2l1YXhuSzNVS1NhUUFlZVU3LWkxRWZVemVnRkgxVEtxUzRWd1ZRd1FlbUppUUNpSHdRalNtaWdCanYtTTdUTjlqMHlvMVdHVzd5WEVyMjRQYmpfcWJUNVV4a1llcVZDN1JqczFxbGRrMmhjUUhoZ3VOSUdkeVplNi1IUEx0WXJMMy02aDFrTTRSOUE2ZjRnenlMSVBjWG9kVmVXU3RJUQ?oc=5"
+        },
+        {
+          "source": "Google News NZ",
+          "title": "'Santa doing a recce' or E.T - Speculation after strange lights spotted over Bexley",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV0x1eEJER3RZd0gyem9oQW9oT1RaYktSbHpJazRnMGs5YUtYMnZSNjNSNkhjSWVTbm51bFpNblM4MENGNGNIclM4eGQtOS1IMElEOEk3N25ka1ZxNUVObHg0Q0RpMVNjTmNLYjJGYmRCenRoM3JoTnRmQ2FVUVhDQnlCaE5kZnhqakcwc0x1aVRfSGFUTWhVWA?oc=5"
+        },
+        {
+          "source": "Google News BR",
+          "title": "OVNI no céu de Londres é comparado a dementador de ‘Harry Potter’",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUXFzaERHSU1vekpNZU5QaVJDbWY0eTh3LWhEemRZMHZzdlBYV1J5Y3dPM2gzV2hpc2ZSMzB0a1dYN2ttSGY5SElMaEtUdW1tbGxocGxSTDZnZzJKVlNFMXpFRmxjWmlRZDUzdk1lUXphRFBMaTdER1Q0a0tEV0xKZTNhSVl6WXVfSWNtZEdnTEpiR1lZYVpzVE8xUkRLYlZSNkJDTm9hY05OQQ?oc=5"
         }
       ],
       "checks": {
@@ -3782,65 +3846,6 @@
           "source": "Bluesky (UFO or UAP)",
           "title": "uno dia más de pelear con uapt en cádiz",
           "url": "https://bsky.app/profile/did:plc:alpscbe4zl47qc4ndmgvlvh6/post/3n5awfcnqj22b"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-655748EE",
-      "date": "2026-12-22T05:00:00.000Z",
-      "firstSeen": "2026-12-14T20:19:39.000Z",
-      "lastSeen": "2026-12-22T05:00:00.000Z",
-      "lat": 51.5074,
-      "lng": -0.1278,
-      "region": "EU",
-      "domain": "air",
-      "state": 2,
-      "sources": 3,
-      "channels": "REDDIT r/Skydentify, GOOGLE NEWS US, GOOGLE NEWS NZ",
-      "location": "London, United Kingdom",
-      "title": {
-        "en": "Unidentified Aerial Object Reported Over London",
-        "it": "Oggetto aereo non identificato segnalato sopra Londra",
-        "es": "Objeto aéreo no identificado reportado sobre Londres",
-        "pt": "Objeto aéreo não identificado relatado sobre Londres",
-        "fr": "Objet aérien non identifié signalé au-dessus de Londres",
-        "ru": "Неопознанный воздушный объект замечен над Лондоном",
-        "zh": "伦敦上空报告不明飞行物体",
-        "ar": "تم الإبلاغ عن جسم جوي مجهول الهوية فوق لندن"
-      },
-      "summary": {
-        "en": "A witness reported observing an unidentified object in the sky while traveling on the Westway elevated road in London.",
-        "it": "Un testimone ha riferito di aver osservato un oggetto non identificato nel cielo mentre viaggiava sulla strada sopraelevata Westway a Londra.",
-        "es": "Un testigo informó haber observado un objeto no identificado en el cielo mientras viajaba por la carretera elevada Westway en Londres.",
-        "pt": "Uma testemunha relatou ter observado um objeto não identificado no céu enquanto viajava na estrada elevada Westway em Londres.",
-        "fr": "Un témoin a rapporté avoir observé un objet non identifié dans le ciel alors qu'il circulait sur la route surélevée Westway à Londres.",
-        "ru": "Очевидец сообщил о наблюдении неопознанного объекта в небе во время движения по эстакаде Уэствуэй в Лондоне.",
-        "zh": "一名目击者报告称，在伦敦韦斯特韦高架公路上行驶时，观察到天空中有一个不明物体。",
-        "ar": "أبلغ شاهد عن رصد جسم مجهول الهوية في السماء أثناء سفره على طريق ويستواي المرتفع في لندن."
-      },
-      "links": [
-        {
-          "source": "Reddit r/Skydentify",
-          "title": "I’m in London, on the elevated westway on the left- WHAT IS THIS IN THE SKY",
-          "url": "https://www.reddit.com/r/Skydentify/comments/1ykx28u/im_in_london_on_the_elevated_westway_on_the_left/"
-        },
-        {
-          "source": "Google News US",
-          "title": "Can someone explain this UFO sighting in Sussex #ufosighting #aliensighting #alien",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOanQ0OWw4OFJ5TFAtMGtOMk53MG9ram9xaUlkSGZqNVF2THk3Yy1UejUzSWhjSmxKR2l1YXhuSzNVS1NhUUFlZVU3LWkxRWZVemVnRkgxVEtxUzRWd1ZRd1FlbUppUUNpSHdRalNtaWdCanYtTTdUTjlqMHlvMVdHVzd5WEVyMjRQYmpfcWJUNVV4a1llcVZDN1JqczFxbGRrMmhjUUhoZ3VOSUdkeVplNi1IUEx0WXJMMy02aDFrTTRSOUE2ZjRnenlMSVBjWG9kVmVXU3RJUQ?oc=5"
-        },
-        {
-          "source": "Google News NZ",
-          "title": "'Santa doing a recce' or E.T - Speculation after strange lights spotted over Bexley",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV0x1eEJER3RZd0gyem9oQW9oT1RaYktSbHpJazRnMGs5YUtYMnZSNjNSNkhjSWVTbm51bFpNblM4MENGNGNIclM4eGQtOS1IMElEOEk3N25ka1ZxNUVObHg0Q0RpMVNjTmNLYjJGYmRCenRoM3JoTnRmQ2FVUVhDQnlCaE5kZnhqakcwc0x1aVRfSGFUTWhVWA?oc=5"
         }
       ],
       "checks": {
