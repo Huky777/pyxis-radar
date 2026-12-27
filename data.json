@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:21:56.714Z",
+  "updatedAt": "2026-12-27T06:37:20.655Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 21
+      "count": 2
     },
     "gnews": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 23
+      "count": 24
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-27T05:36:03.280Z",
-      "rawCount": 90,
-      "queued": 6,
-      "kept": 0
+      "updatedAt": "2026-12-27T06:37:20.642Z",
+      "rawCount": 72,
+      "queued": 7,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-27T05:48:37.274Z",
@@ -59,6 +59,12 @@
     }
   },
   "rejectedCache": {
+    "a323180a7a4b": 1798353433469,
+    "ea1d8587758e": 1798353433469,
+    "4333244744bb": 1798353433469,
+    "6da026bae565": 1798353433469,
+    "f90f23176fc8": 1798353433469,
+    "40f4d0614fd3": 1798353433469,
     "5da14facc229": 1798350515417,
     "45a3688d6c8c": 1798349757274,
     "d55f33a1f2d5": 1798349757274,
@@ -852,15 +858,65 @@
     "4e705aa3652f": 1798018403856,
     "2cda8c551b43": 1798018403856,
     "741b11e96d17": 1798015653915,
-    "bd56f76b379c": 1798015653915,
-    "4a34c4e68d98": 1798015653915,
-    "14522430e2c8": 1798012623543,
-    "c99c431ca753": 1798012623543,
-    "a191035c3b4a": 1798012623543,
-    "4233227d3c9a": 1798012623543,
-    "ed3eba7f028e": 1798012322891
+    "bd56f76b379c": 1798015653915
   },
   "events": [
+    {
+      "id": "PYX-C5EAF120",
+      "date": "2026-12-27T06:24:08.000Z",
+      "firstSeen": "2026-12-24T06:20:09.976Z",
+      "lastSeen": "2026-12-27T06:24:08.000Z",
+      "sightingDate": "2026-12-24",
+      "lat": 61.9241,
+      "lng": 25.7482,
+      "region": "EU",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Finland",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified object shot down in Finland",
+        "it": "Oggetto non identificato abbattuto in Finlandia",
+        "es": "Objeto no identificado derribado en Finlandia",
+        "pt": "Objeto não identificado abatido na Finlândia",
+        "fr": "Objet non identifié abattu en Finlande",
+        "ru": "Неопознанный объект сбит в Финляндии",
+        "zh": "芬兰击落不明飞行物",
+        "ar": "إسقاط جسم مجهول الهوية في فنلندا"
+      },
+      "summary": {
+        "en": "Finnish authorities intercepted and shot down an unidentified flying object violating national airspace.",
+        "it": "Le autorità finlandesi hanno intercettato e abbattuto un oggetto volante non identificato che violava lo spazio aereo nazionale.",
+        "es": "Las autoridades finlandesas interceptaron y derribaron un objeto volador no identificado que violaba el espacio aéreo nacional.",
+        "pt": "As autoridades finlandesas interceptaram e abateram um objeto voador não identificado que violava o espaço aéreo nacional.",
+        "fr": "Les autorités finlandaises ont intercepté et abattu un objet volant non identifié violant l'espace aérien national.",
+        "ru": "Финские власти перехватили и сбили неопознанный летающий объект, нарушивший национальное воздушное пространство.",
+        "zh": "芬兰当局拦截并击落了一个侵犯国家领空的不明飞行物。",
+        "ar": "اعترضت السلطات الفنلندية وأسقطت جسماً طائراً مجهول الهوية انتهك المجال الجوي الوطني."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "🔴 Finland shoots down flying object over suspected airspace violation Finnish authorities shot down an uni...",
+          "url": "https://bsky.app/profile/did:plc:2pjx5oh6d2bm6srwdxtl7bg2/post/3n5fgtkm6pa22"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "23 DEC 2026 Finland (Suomi) Finnish Air Force Commander Timo Herranen says Finland's air force shot down an...",
+          "url": "https://bsky.app/profile/did:plc:enawnf6xaold6cwbd2fxm2gm/post/3n5myhhpyyr2m"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-4E41CB9E",
       "date": "2026-12-27T04:10:47.000Z",
@@ -2893,57 +2949,6 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "Mysterious flash in Paraná, Brazil What do you guys make of this? Any potential natural explanation? #ufo #uap",
           "url": "https://bsky.app/profile/did:plc:igj34yxlc2tjhgbb67hpxper/post/3n5fh6466hk2f"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-C5EAF120",
-      "date": "2026-12-24T06:20:09.976Z",
-      "firstSeen": "2026-12-24T06:20:09.976Z",
-      "lastSeen": "2026-12-24T06:20:09.976Z",
-      "sightingDate": "2026-12-24",
-      "lat": 61.9241,
-      "lng": 25.7482,
-      "region": "EU",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Finland",
-      "sector": "americas",
-      "title": {
-        "en": "Unidentified object shot down in Finland",
-        "it": "Oggetto non identificato abbattuto in Finlandia",
-        "es": "Objeto no identificado derribado en Finlandia",
-        "pt": "Objeto não identificado abatido na Finlândia",
-        "fr": "Objet non identifié abattu en Finlande",
-        "ru": "Неопознанный объект сбит в Финляндии",
-        "zh": "芬兰击落不明飞行物",
-        "ar": "إسقاط جسم مجهول الهوية في فنلندا"
-      },
-      "summary": {
-        "en": "Finnish authorities intercepted and shot down an unidentified flying object violating national airspace.",
-        "it": "Le autorità finlandesi hanno intercettato e abbattuto un oggetto volante non identificato che violava lo spazio aereo nazionale.",
-        "es": "Las autoridades finlandesas interceptaron y derribaron un objeto volador no identificado que violaba el espacio aéreo nacional.",
-        "pt": "As autoridades finlandesas interceptaram e abateram um objeto voador não identificado que violava o espaço aéreo nacional.",
-        "fr": "Les autorités finlandaises ont intercepté et abattu un objet volant non identifié violant l'espace aérien national.",
-        "ru": "Финские власти перехватили и сбили неопознанный летающий объект, нарушивший национальное воздушное пространство.",
-        "zh": "芬兰当局拦截并击落了一个侵犯国家领空的不明飞行物。",
-        "ar": "اعترضت السلطات الفنلندية وأسقطت جسماً طائراً مجهول الهوية انتهك المجال الجوي الوطني."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "🔴 Finland shoots down flying object over suspected airspace violation Finnish authorities shot down an uni...",
-          "url": "https://bsky.app/profile/did:plc:2pjx5oh6d2bm6srwdxtl7bg2/post/3n5fgtkm6pa22"
         }
       ],
       "checks": {
