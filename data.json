@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:13:45.501Z",
+  "updatedAt": "2026-12-28T05:32:20.903Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 20
+      "count": 19
     },
     "gnews": {
       "ok": true,
-      "count": 172
+      "count": 166
     },
     "reddit": {
       "ok": false,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-28T04:25:02.391Z",
-      "rawCount": 34,
+      "updatedAt": "2026-12-28T05:32:20.890Z",
+      "rawCount": 27,
       "queued": 1,
-      "kept": 0
+      "kept": 1
     },
     "apac": {
       "updatedAt": "2026-12-28T04:37:55.155Z",
@@ -3934,6 +3934,62 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-A30D3D75",
+      "date": "2026-12-22T08:21:59.000Z",
+      "firstSeen": "2026-12-21T15:52:10.000Z",
+      "lastSeen": "2026-12-22T08:21:59.000Z",
+      "sightingDate": "2026-12-21",
+      "lat": 60,
+      "lng": 60,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 2,
+      "channels": "GOOGLE NEWS RU, GOOGLE NEWS KZ",
+      "location": "Ural Mountains, Russia",
+      "sector": "eurasia",
+      "title": {
+        "en": "Bright flash observed in the sky over the Ural Mountains",
+        "it": "Luminosa scia osservata nei cieli sopra i Monti Urali",
+        "es": "Destello brillante observado en el cielo sobre los Montes Urales",
+        "pt": "Clarão brilhante observado no céu sobre os Montes Urais",
+        "fr": "Flash lumineux observé dans le ciel au-dessus des monts Oural",
+        "ru": "Яркая вспышка в небе над Уральскими горами",
+        "zh": "乌拉尔山脉上空观测到明亮闪光",
+        "ar": "وميض ساطع لوحظ في السماء فوق جبال الأورال"
+      },
+      "summary": {
+        "en": "Witnesses reported a sudden, unexplained flash of light in the sky over the Ural region. Authorities have not yet confirmed the source of the phenomenon.",
+        "it": "Testimoni hanno segnalato un improvviso e inspiegabile lampo di luce nei cieli sopra la regione degli Urali. Le autorità non hanno ancora confermato la fonte del fenomeno.",
+        "es": "Testigos informaron de un repentino e inexplicable destello de luz en el cielo sobre la región de los Urales. Las autoridades aún no han confirmado la fuente del fenómeno.",
+        "pt": "Testemunhas relataram um clarão repentino e inexplicável no céu sobre a região dos Urais. As autoridades ainda não confirmaram a origem do fenômeno.",
+        "fr": "Des témoins ont signalé un flash lumineux soudain et inexpliqué dans le ciel au-dessus de la région de l'Oural. Les autorités n'ont pas encore confirmé la source du phénomène.",
+        "ru": "Очевидцы сообщили о внезапной необъяснимой вспышке света в небе над Уральским регионом. Власти пока не подтвердили источник явления.",
+        "zh": "目击者报告称乌拉尔地区上空出现突如其来的不明闪光。当局尚未确认该现象的来源。",
+        "ar": "أبلغ شهود عيان عن وميض ضوئي مفاجئ وغير مفسر في السماء فوق منطقة الأورال. ولم تؤكد السلطات بعد مصدر هذه الظاهرة."
+      },
+      "links": [
+        {
+          "source": "Google News RU",
+          "title": "Ученые прокомментировали вспышку в небе над Уралом",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EX2tyN01uYWJIQlM3RFJHcDBDUENtMGhCUDhsSnRpN0kzemFlZ3QzZWtmZXZsN3hBNmh3MmZiREZNemZHNHpRRDF4QTd1RUdDcXBQMHpxcFVsSGM4SjdzRXR3?oc=5"
+        },
+        {
+          "source": "Google News KZ",
+          "title": "Яркий болид озарил небо над Уралом: огненный шар заметили жители трёх регионов",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQako2UGVqMjlneVpkN1JPN0NCZWtwTWFGWHdySE5vRDN6SFZfNUNsS2hDcFpKVTZlWDRqNXVJb0xiREJhTXNNU1dueURycWJfMFo0OTh4MEVreFdSUW1XeGwxazhjc3V0RjJ2V0VaSFRCUFcycVc3WlVwRi1NdnBGVTRvVWVTbUhqbGZWN1pDZHdFU3oxSURnX1BtRmVHT2ozVUZHRF9nS1NZb1cwY2V6YXBFekFyeGZUcGpjdWhQYXlLMXc?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: meteor/bolide"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-32CD3DB6",
       "date": "2026-12-22T05:00:00.000Z",
       "firstSeen": "2026-12-22T05:00:00.000Z",
@@ -4340,57 +4396,6 @@
           "source": "Google News RU",
           "title": "НЛО? Что за гигантский огненный шар увидели россияне в ночном небе сегодня?",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNV0NJRTFCMkVDS2xFbzZlekNUaDNKdF9fVzBkaFF5LUI3ZXRobDlGX3FmQ2NWZk1zTmZKVHFHN0RqQ0Qxc2dINnJ3RXdNUWpqMnBPWmx5Y2pET215bUx0SzVWd0ltc3J6OHl5bGpLckdQQUN6QjlQTF9NNklRQmNGR050OHlmTjMzRU9ZaDMwVEdlVm5qQ2FJRU9SWEpUUFBjQkMzSE1hVWl0aWNsOXhrcThWN0I?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-A30D3D75",
-      "date": "2026-12-21T15:52:10.000Z",
-      "firstSeen": "2026-12-21T15:52:10.000Z",
-      "lastSeen": "2026-12-21T15:52:10.000Z",
-      "sightingDate": "2026-12-21",
-      "lat": 60,
-      "lng": 60,
-      "region": "EU",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "GOOGLE NEWS RU",
-      "location": "Ural Mountains, Russia",
-      "sector": "eurasia",
-      "title": {
-        "en": "Bright flash observed in the sky over the Ural Mountains",
-        "it": "Luminosa scia osservata nei cieli sopra i Monti Urali",
-        "es": "Destello brillante observado en el cielo sobre los Montes Urales",
-        "pt": "Clarão brilhante observado no céu sobre os Montes Urais",
-        "fr": "Flash lumineux observé dans le ciel au-dessus des monts Oural",
-        "ru": "Яркая вспышка в небе над Уральскими горами",
-        "zh": "乌拉尔山脉上空观测到明亮闪光",
-        "ar": "وميض ساطع لوحظ في السماء فوق جبال الأورال"
-      },
-      "summary": {
-        "en": "Witnesses reported a sudden, unexplained flash of light in the sky over the Ural region. Authorities have not yet confirmed the source of the phenomenon.",
-        "it": "Testimoni hanno segnalato un improvviso e inspiegabile lampo di luce nei cieli sopra la regione degli Urali. Le autorità non hanno ancora confermato la fonte del fenomeno.",
-        "es": "Testigos informaron de un repentino e inexplicable destello de luz en el cielo sobre la región de los Urales. Las autoridades aún no han confirmado la fuente del fenómeno.",
-        "pt": "Testemunhas relataram um clarão repentino e inexplicável no céu sobre a região dos Urais. As autoridades ainda não confirmaram a origem do fenômeno.",
-        "fr": "Des témoins ont signalé un flash lumineux soudain et inexpliqué dans le ciel au-dessus de la région de l'Oural. Les autorités n'ont pas encore confirmé la source du phénomène.",
-        "ru": "Очевидцы сообщили о внезапной необъяснимой вспышке света в небе над Уральским регионом. Власти пока не подтвердили источник явления.",
-        "zh": "目击者报告称乌拉尔地区上空出现突如其来的不明闪光。当局尚未确认该现象的来源。",
-        "ar": "أبلغ شهود عيان عن وميض ضوئي مفاجئ وغير مفسر في السماء فوق منطقة الأورال. ولم تؤكد السلطات بعد مصدر هذه الظاهرة."
-      },
-      "links": [
-        {
-          "source": "Google News RU",
-          "title": "Ученые прокомментировали вспышку в небе над Уралом",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EX2tyN01uYWJIQlM3RFJHcDBDUENtMGhCUDhsSnRpN0kzemFlZ3QzZWtmZXZsN3hBNmh3MmZiREZNemZHNHpRRDF4QTd1RUdDcXBQMHpxcFVsSGM4SjdzRXR3?oc=5"
         }
       ],
       "checks": {
