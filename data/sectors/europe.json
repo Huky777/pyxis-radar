@@ -1,8 +1,8 @@
 {
   "sector": "europe",
-  "updatedAt": "2026-12-28T16:57:16.503Z",
-  "rawCount": 32,
-  "queued": 2,
+  "updatedAt": "2026-12-28T17:52:04.696Z",
+  "rawCount": 40,
+  "queued": 1,
   "kept": 0,
   "aiVerifier": {
     "enabled": true,
@@ -12,13 +12,13 @@
   "sources": {
     "gdelt": {
       "queried": true,
-      "ok": true,
+      "ok": false,
       "count": 0
     },
     "gnews": {
       "queried": true,
       "ok": true,
-      "count": 21
+      "count": 29
     },
     "reddit": {
       "queried": false,
