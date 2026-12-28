@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T15:31:35.418Z",
+  "updatedAt": "2026-12-28T15:41:15.896Z",
   "aiVerifier": {
     "enabled": true,
-    "model": "gemini-3.5-flash-lite"
+    "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 172
+      "count": 174
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 30
+      "count": 27
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-28T14:46:05.442Z",
-      "rawCount": 78,
+      "updatedAt": "2026-12-28T15:41:15.878Z",
+      "rawCount": 77,
       "queued": 10,
-      "kept": 1
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-28T14:13:56.222Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "f9178c9496ec": 1798472468282,
+    "83f61964e327": 1798472468282,
+    "d342467faece": 1798472468282,
+    "016867e3885c": 1798472468282,
+    "4e6171300956": 1798472468282,
+    "a67a183df881": 1798472468282,
+    "6c91dc9f3355": 1798472468282,
+    "00eb85a8f83d": 1798472468282,
     "c0681c5ac4bf": 1798471873382,
     "d9d6c53cc4c4": 1798471046376,
     "14dcceac6c9a": 1798469163010,
@@ -850,17 +858,95 @@
     "d4c22b0901e0": 1798130310908,
     "fdc0c609b28d": 1798130310908,
     "6110b6aa295c": 1798130310908,
-    "23489cd0a8fa": 1798130310908,
-    "ad81de1bddea": 1798130310908,
-    "1711a18835f8": 1798129795240,
-    "af36d3b909b7": 1798129795240,
-    "7de66cb1a374": 1798129136511,
-    "19eda473594a": 1798129136511,
-    "027c56f3d92a": 1798126743745,
-    "e766a1112b83": 1798126743745,
-    "3dd8d6918666": 1798126743745
+    "23489cd0a8fa": 1798130310908
   },
   "events": [
+    {
+      "id": "PYX-8776FD77",
+      "date": "2026-12-28T14:42:08.000Z",
+      "firstSeen": "2026-12-23T19:01:50.000Z",
+      "lastSeen": "2026-12-28T14:42:08.000Z",
+      "sightingDate": "2026-12-23",
+      "lat": 63.2468,
+      "lng": 25.9211,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 8,
+      "channels": "GOOGLE NEWS BR, BLUESKY PUBLIC, GDELT 2.0, GOOGLE NEWS MX",
+      "location": "Central Finland, Finland",
+      "sector": "americas",
+      "title": {
+        "en": "Finnish Fighter Jets Intercept Object Over Central Finland",
+        "it": "Caccia finlandesi intercettano un oggetto sopra la Finlandia centrale",
+        "es": "Cazas finlandeses interceptan un objeto sobre Finlandia central",
+        "pt": "Caças finlandeses interceptam objeto sobre a Finlândia central",
+        "fr": "Des avions de chasse finlandais interceptent un objet au-dessus de la Finlande centrale",
+        "ru": "Финские истребители перехватили объект над центральной Финляндией",
+        "zh": "芬兰战斗机在芬兰中部上空拦截不明物体",
+        "ar": "مقاتلات فنلندية تعترض جسماً فوق وسط فنلندا"
+      },
+      "summary": {
+        "en": "Finnish military forces intercepted and downed an unidentified object that entered Finnish airspace from Russia.",
+        "it": "Le forze militari finlandesi hanno intercettato e abbattuto un oggetto non identificato entrato nello spazio aereo finlandese dalla Russia.",
+        "es": "Las fuerzas militares finlandesas interceptaron y derribaron un objeto no identificado que ingresó al espacio aéreo finlandés desde Rusia.",
+        "pt": "As forças militares finlandesas interceptaram e derrubaram um objeto não identificado que entrou no espaço aéreo finlandês vindo da Rússia.",
+        "fr": "Les forces militaires finlandaises ont intercepté et abattu un objet non identifié entré dans l'espace aérien finlandais depuis la Russie.",
+        "ru": "Вооруженные силы Финляндии перехватили и сбили неопознанный объект, вошедший в воздушное пространство Финляндии со стороны России.",
+        "zh": "芬兰军队拦截并击落了一个从俄罗斯进入芬兰领空的不明物体。",
+        "ar": "اعترضت القوات العسكرية الفنلندية وأسقطت جسماً مجهول الهوية دخل المجال الجوي الفنلندي من روسيا."
+      },
+      "links": [
+        {
+          "source": "Google News BR",
+          "title": "AGORA: Caças da Finlândia abatem objeto não identificado perto da fronteira com a Rússia",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlB1aXFPT0xYejI5bVJvR1dNbml3aUw5b2hMc3RzbzJyUjV2TzdlaVpfbGE0T1RZVTBmaGxfMkRDdUVXN3hGTnZwcXM3b3dacjVrTHVyaGo0WkFEMi1oa3Q5ZEVieVpDbUNUSlZnc3lHMUQtLUtEY1NxTzBqSkF4d3paa3JYYnk0LXhGWWFxTldPZ05EejFyY1czNE1mRDVDSWtqM1FMUDFLUWJiY285djdoZmlnaE5jNTNyYlZtY3J3NDRFUXkw?oc=5"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Finland authorities shot down an unidentified flying object amid an airspace investigation. Australian poli...",
+          "url": "https://bsky.app/profile/did:plc:erqcnbfqfpaf3fuuszspmhnk/post/3n5fancwhob2r"
+        },
+        {
+          "source": "GDELT 2.0",
+          "title": "Finnish Air Force Shoots Down Mystery Object From Russia in First Air-to-Air Shootdown Since World War II",
+          "url": "https://www.ibtimes.com.au/finland-fighter-jet-shoots-down-unidentified-object-1881763"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "🚨The Finnish Air Force shot down an unidentified flying object over central Finland after it crossed the b...",
+          "url": "https://bsky.app/profile/did:plc:sjiqjo33a3br4iyed7ph5oym/post/3n5gesrpgyh2u"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Love to look at the news on Christmas Day and wonder if world war 3 has started (The UFO the Finnish air fo...",
+          "url": "https://bsky.app/profile/did:plc:7e6o6zuet3mfzqrhka2foyo4/post/3n5ivs22wt22n"
+        },
+        {
+          "source": "GDELT 2.0",
+          "title": "Object shot down over Finland",
+          "url": "http://www.russiaherald.com/news/279524781/object-shot-down-over-finland-very-likely-russian-cruise-missile-finnish-president"
+        },
+        {
+          "source": "Google News MX",
+          "title": "El artefacto derribado en Finlandia era un misil ruso Kh-101, según una investigación técnica local",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPb0pMY2tRdHc4LTdQY1pBY3dmRTRHRVNOZU9DTUZjbi1oRE5DazNnM0VyQ28xd1otSEFGZ2ZtYjc3QUx2aHJfUzJnZC1NNWhid1QwNE5EWjhUc2docXp1cEtGckV2RmVRRDBPWjF6cjdueS0yTHhWMUVwdC1hOXpzZVRPNHhlNHFWRXVZb1dSSFFsZw?oc=5"
+        },
+        {
+          "source": "Google News MX",
+          "title": "Investiga Finlandia nueva incursión aérea rusa tras derribar un misil con explosivos",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRm42YW9VM19DLTREbW5KczZJODF2ejBWd09SSFNqSkJzUzlGSEFvVWcyU3NzOFRCTXNkaDd2NDkyYTkycTJ3d1JQT0hCYVNfNXo4TlJJRXozWUNMeVBGN1VWcG40VEM4ZVBkVU5od01DZnRXamhnNzY0UnhZREd3MU1lQkJ4X3UtWWJubXpCWFlIX2tKa3JDalJfZldXZW5pZmdiMkZ4dHRCSmVQSF85MnJ3?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: Russian cruise missile"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-6FD47A80",
       "date": "2026-12-28T14:05:03.682Z",
@@ -2469,82 +2555,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-8776FD77",
-      "date": "2026-12-26T07:31:34.000Z",
-      "firstSeen": "2026-12-23T19:01:50.000Z",
-      "lastSeen": "2026-12-26T07:31:34.000Z",
-      "sightingDate": "2026-12-23",
-      "lat": 63.2468,
-      "lng": 25.9211,
-      "region": "EU",
-      "domain": "air",
-      "state": 0,
-      "sources": 6,
-      "channels": "GOOGLE NEWS BR, BLUESKY PUBLIC, GDELT 2.0",
-      "location": "Central Finland, Finland",
-      "sector": "americas",
-      "title": {
-        "en": "Finnish Fighter Jets Intercept Object Over Central Finland",
-        "it": "Caccia finlandesi intercettano un oggetto sopra la Finlandia centrale",
-        "es": "Cazas finlandeses interceptan un objeto sobre Finlandia central",
-        "pt": "Caças finlandeses interceptam objeto sobre a Finlândia central",
-        "fr": "Des avions de chasse finlandais interceptent un objet au-dessus de la Finlande centrale",
-        "ru": "Финские истребители перехватили объект над центральной Финляндией",
-        "zh": "芬兰战斗机在芬兰中部上空拦截不明物体",
-        "ar": "مقاتلات فنلندية تعترض جسماً فوق وسط فنلندا"
-      },
-      "summary": {
-        "en": "Finnish military forces intercepted and downed an unidentified object that entered Finnish airspace from Russia.",
-        "it": "Le forze militari finlandesi hanno intercettato e abbattuto un oggetto non identificato entrato nello spazio aereo finlandese dalla Russia.",
-        "es": "Las fuerzas militares finlandesas interceptaron y derribaron un objeto no identificado que ingresó al espacio aéreo finlandés desde Rusia.",
-        "pt": "As forças militares finlandesas interceptaram e derrubaram um objeto não identificado que entrou no espaço aéreo finlandês vindo da Rússia.",
-        "fr": "Les forces militaires finlandaises ont intercepté et abattu un objet non identifié entré dans l'espace aérien finlandais depuis la Russie.",
-        "ru": "Вооруженные силы Финляндии перехватили и сбили неопознанный объект, вошедший в воздушное пространство Финляндии со стороны России.",
-        "zh": "芬兰军队拦截并击落了一个从俄罗斯进入芬兰领空的不明物体。",
-        "ar": "اعترضت القوات العسكرية الفنلندية وأسقطت جسماً مجهول الهوية دخل المجال الجوي الفنلندي من روسيا."
-      },
-      "links": [
-        {
-          "source": "Google News BR",
-          "title": "AGORA: Caças da Finlândia abatem objeto não identificado perto da fronteira com a Rússia",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlB1aXFPT0xYejI5bVJvR1dNbml3aUw5b2hMc3RzbzJyUjV2TzdlaVpfbGE0T1RZVTBmaGxfMkRDdUVXN3hGTnZwcXM3b3dacjVrTHVyaGo0WkFEMi1oa3Q5ZEVieVpDbUNUSlZnc3lHMUQtLUtEY1NxTzBqSkF4d3paa3JYYnk0LXhGWWFxTldPZ05EejFyY1czNE1mRDVDSWtqM1FMUDFLUWJiY285djdoZmlnaE5jNTNyYlZtY3J3NDRFUXkw?oc=5"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Finland authorities shot down an unidentified flying object amid an airspace investigation. Australian poli...",
-          "url": "https://bsky.app/profile/did:plc:erqcnbfqfpaf3fuuszspmhnk/post/3n5fancwhob2r"
-        },
-        {
-          "source": "GDELT 2.0",
-          "title": "Finnish Air Force Shoots Down Mystery Object From Russia in First Air-to-Air Shootdown Since World War II",
-          "url": "https://www.ibtimes.com.au/finland-fighter-jet-shoots-down-unidentified-object-1881763"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "🚨The Finnish Air Force shot down an unidentified flying object over central Finland after it crossed the b...",
-          "url": "https://bsky.app/profile/did:plc:sjiqjo33a3br4iyed7ph5oym/post/3n5gesrpgyh2u"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Love to look at the news on Christmas Day and wonder if world war 3 has started (The UFO the Finnish air fo...",
-          "url": "https://bsky.app/profile/did:plc:7e6o6zuet3mfzqrhka2foyo4/post/3n5ivs22wt22n"
-        },
-        {
-          "source": "GDELT 2.0",
-          "title": "Object shot down over Finland",
-          "url": "http://www.russiaherald.com/news/279524781/object-shot-down-over-finland-very-likely-russian-cruise-missile-finnish-president"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "AI: Russian cruise missile"
       },
       "notes": [],
       "aiVerified": true
