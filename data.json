@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:11:25.192Z",
+  "updatedAt": "2026-12-28T18:26:09.052Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 174
+      "count": 172
     },
     "reddit": {
       "ok": false,
@@ -52,10 +52,10 @@
       "kept": 1
     },
     "africa_mena": {
-      "updatedAt": "2026-12-28T17:30:12.182Z",
-      "rawCount": 33,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-28T18:26:09.035Z",
+      "rawCount": 31,
+      "queued": 1,
+      "kept": 1
     }
   },
   "rejectedCache": {
@@ -2918,7 +2918,7 @@
       "region": "EU",
       "domain": "air",
       "state": 0,
-      "sources": 7,
+      "sources": 8,
       "channels": "GOOGLE NEWS DE, GOOGLE NEWS ZH/TW, GOOGLE NEWS BR, GDELT 2.0",
       "location": "Lapland, Finland",
       "sector": "europe",
@@ -2977,6 +2977,11 @@
           "source": "Google News DE",
           "title": "Testet Putin die Nato?: Finnland schießt unbekanntes Flugobjekt ab",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTzFESDhFMFlpTEZ6dENLM3BRR3paa3NxUkpKZGg5ZkNIbDlzOUc2dzRoY21pRmVfRUtjcmdxYS0wVHZFQzBJRGl2X3FHdDRRT2pXSnpUQnVvYXlHRlU3THlsWUVidDZNU0VrQS1DY2llMTRlUzhoLTNqaUVHT2FpTUZnbnBueXI1VUppR3JOTXRjaUsxc09SaWV4NjVQVW56VlJMZTVDWHh4b25Za25od3dhMHcwV3J1YWFSc2RfX05RZGM?oc=5"
+        },
+        {
+          "source": "Google News AE",
+          "title": "فنلندا.. العثور على حطام جسم طائر مجهول أسقطته القوات الجوية",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQZVhzcnBORlZxYkRfSVdIb2tkZnlOdUd5QlRZZmIweGdCaHhLUTVuenNkV2E1ZS1JRDhUOS1YQWRKLTNndnNtaHdjTWg5cHVPQk5yampqTTlHNWlJZU4wNWg4a2tpQzlLWENXVG93ZHBQOU1TcmdYUzQ2WmVVZ0NiZTBjMWlOb0l0NjFmOTFuTWdmNllzY2UwYVVMOEZqLTBFQ29Vc201ZTUzQkV2WDRzSTI5QUUyYmFhb3M3dWZYLXhKR2k0TFVBRGg5WWxMNTBKYnhsc1NpNHZMdzVRTHR5MU1tQ1RfMm5laW1NUERIdWowc2RRUXZ0MEZYQnoydWx5VDJIN09aYTljaDhobXIyWGRKcTBsYXhIc3h6QnZIUVN2UXFiYVF4aFRuSjJxalVQU2g2di1HeS0waDhuLWJJd2dycw?oc=5"
         }
       ],
       "checks": {
