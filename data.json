@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:40:50.840Z",
+  "updatedAt": "2026-12-28T07:02:40.501Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 117
+      "count": 107
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 28
+      "count": 29
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-28T05:56:42.211Z",
-      "rawCount": 74,
-      "queued": 7,
-      "kept": 1
+      "updatedAt": "2026-12-28T07:02:40.480Z",
+      "rawCount": 65,
+      "queued": 4,
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-28T05:13:45.482Z",
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "70f3c8e60d4c": 1798441355424,
+    "976560b6e34c": 1798441355424,
     "da902a35a1e3": 1798440047031,
     "4d25f540344e": 1798437354360,
     "ed85195dd70e": 1798437354360,
@@ -856,11 +858,60 @@
     "e8bfbac1549b": 1798094886528,
     "4dd62ac22fba": 1798094886528,
     "1d9cf5e656f4": 1798094886528,
-    "701f8956a3b9": 1798094886528,
-    "8765f96c4690": 1798094886528,
-    "a57b3d1ba802": 1798093243871
+    "701f8956a3b9": 1798094886528
   },
   "events": [
+    {
+      "id": "PYX-B0F31DA6",
+      "date": "2026-12-28T05:10:59.789Z",
+      "firstSeen": "2026-12-28T05:10:59.789Z",
+      "lastSeen": "2026-12-28T05:10:59.789Z",
+      "sightingDate": "2026-12-21",
+      "lat": -27.1236,
+      "lng": -58.5167,
+      "region": "SA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Humaita, Paraguay",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified Aerial Object Recorded in Humaita",
+        "it": "Oggetto aereo non identificato registrato a Humaita",
+        "es": "Objeto aéreo no identificado grabado en Humaita",
+        "pt": "Objeto aéreo não identificado gravado em Humaita",
+        "fr": "Objet aérien non identifié enregistré à Humaita",
+        "ru": "Неопознанный воздушный объект зафиксирован в Умайте",
+        "zh": "在乌迈塔记录到不明飞行物体",
+        "ar": "تسجيل جسم جوي مجهول الهوية في هوميتا"
+      },
+      "summary": {
+        "en": "Multiple witnesses recorded an unidentified aerial object in Humaita, Paraguay, on December 21, 2026.",
+        "it": "Diversi testimoni hanno registrato un oggetto aereo non identificato a Humaita, in Paraguay, il 21 dicembre 2026.",
+        "es": "Múltiples testigos grabaron un objeto aéreo no identificado en Humaita, Paraguay, el 21 de diciembre de 2026.",
+        "pt": "Múltiplas testemunhas gravaram um objeto aéreo não identificado em Humaita, Paraguai, em 21 de dezembro de 2026.",
+        "fr": "Plusieurs témoins ont enregistré un objet aérien non identifié à Humaita, au Paraguay, le 21 décembre 2026.",
+        "ru": "Многочисленные свидетели зафиксировали неопознанный воздушный объект в Умайте, Парагвай, 21 декабря 2026 года.",
+        "zh": "2026年12月21日，多名目击者在巴拉圭乌迈塔记录到一个不明飞行物体。",
+        "ar": "سجل شهود متعددون جسماً جوياً مجهول الهوية في هوميتا، باراغواي، في 21 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "OVNI en Humaitá, Ñeembucú, Paraguay. 🇵🇾 21.12.2026. El OVNI fue grabado por varios testigos. #ufo #uap",
+          "url": "https://bsky.app/profile/did:plc:ppd773d4wnof6p7moqfnaj5g/post/3n5petktduc23"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-639E76A3",
       "date": "2026-12-28T03:07:59.000Z",
