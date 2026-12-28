@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T08:10:21.398Z",
+  "updatedAt": "2026-12-28T08:53:36.265Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 18
     },
     "gnews": {
       "ok": true,
-      "count": 161
+      "count": 162
     },
     "reddit": {
       "ok": false,
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 29
+      "count": 34
     },
     "mastodon": {
       "ok": true,
-      "count": 29
+      "count": 31
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-28T07:02:40.480Z",
-      "rawCount": 65,
-      "queued": 4,
-      "kept": 2
+      "updatedAt": "2026-12-28T08:53:36.201Z",
+      "rawCount": 91,
+      "queued": 10,
+      "kept": 3
     },
     "europe": {
       "updatedAt": "2026-12-28T07:31:12.723Z",
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "10b63db5d22f": 1798448011243,
+    "49fe58f6e9f0": 1798448011243,
+    "b3bdc9a65a72": 1798448011243,
+    "2d0e2b55070e": 1798448011243,
+    "fae1ff5c093c": 1798448011243,
+    "d317bacb05fc": 1798448011243,
+    "1ab86c2142cf": 1798448011243,
     "3137aadd65ba": 1798445419427,
     "476819c28ca3": 1798444706674,
     "8bf6006a35d4": 1798444326822,
@@ -851,16 +858,111 @@
     "ce4929060cfb": 1798102193661,
     "1ef9828c7052": 1798099076650,
     "f92c7c3f3d4e": 1798099076650,
-    "493acd5079f5": 1798099076650,
-    "102857baf0c3": 1798099076650,
-    "86d98626ebdc": 1798099076650,
-    "99702ad385dd": 1798098777907,
-    "6dab374e257f": 1798097632889,
-    "035121f54bb1": 1798097632889,
-    "1334c2138f3e": 1798094886528,
-    "15b98d45be20": 1798094886528
+    "493acd5079f5": 1798099076650
   },
   "events": [
+    {
+      "id": "PYX-C7F56AF6",
+      "date": "2026-12-28T07:33:19.000Z",
+      "firstSeen": "2026-12-28T07:33:19.000Z",
+      "lastSeen": "2026-12-28T07:33:19.000Z",
+      "sightingDate": "2026-12-28",
+      "lat": 49.7425,
+      "lng": 10.168,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "MASTODON (mastodon.social)",
+      "location": "Kitzingen, Germany",
+      "sector": "americas",
+      "title": {
+        "en": "Greenhouse Lights Mistaken for UFO in Kitzingen",
+        "it": "Luci di una serra scambiate per UFO a Kitzingen",
+        "es": "Luces de invernadero confundidas con ovni en Kitzingen",
+        "pt": "Luzes de estufa confundidas com OVNI em Kitzingen",
+        "fr": "Des lumières de serre confondues avec un OVNI à Kitzingen",
+        "ru": "Огни теплицы приняты за НЛО в Китцингене",
+        "zh": "基青根温室灯光被误认为是UFO",
+        "ar": "أضواء دفيئة زراعية يتم الخلط بينها وبين جسم غامض في كيتزينجن"
+      },
+      "summary": {
+        "en": "Bright lights observed in the sky over Kitzingen were identified as reflections from a local greenhouse.",
+        "it": "Le luci luminose osservate nel cielo sopra Kitzingen sono state identificate come riflessi provenienti da una serra locale.",
+        "es": "Las luces brillantes observadas en el cielo sobre Kitzingen fueron identificadas como reflejos de un invernadero local.",
+        "pt": "Luzes brilhantes observadas no céu sobre Kitzingen foram identificadas como reflexos de uma estufa local.",
+        "fr": "Les lumières vives observées dans le ciel au-dessus de Kitzingen ont été identifiées comme des reflets provenant d'une serre locale.",
+        "ru": "Яркие огни, наблюдавшиеся в небе над Китцингеном, были идентифицированы как отражения от местной теплицы.",
+        "zh": "在基青根上空观察到的明亮灯光被确认为来自当地温室的反射。",
+        "ar": "تم تحديد الأضواء الساطعة التي لوحظت في السماء فوق كيتزينجن على أنها انعكاسات من دفيئة زراعية محلية."
+      },
+      "links": [
+        {
+          "source": "Mastodon #ufo",
+          "title": "Kein # Polarlicht , kein # UFO , einfach ein Gewächshaus – trotzdem spektakulär. Der Himmel bei # Kitzingen...",
+          "url": "https://mastodon.online/@Komodore68/117862773515525252"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: Greenhouse lights"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-67385140",
+      "date": "2026-12-28T07:10:04.090Z",
+      "firstSeen": "2026-12-28T07:10:04.090Z",
+      "lastSeen": "2026-12-28T07:10:04.090Z",
+      "sightingDate": "2026-12-27",
+      "lat": 38.5976,
+      "lng": -80.4549,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "West Virginia, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Sequential Lights Observed Over West Virginia",
+        "it": "Luci sequenziali osservate sopra il West Virginia",
+        "es": "Luces secuenciales observadas sobre Virginia Occidental",
+        "pt": "Luzes sequenciais observadas sobre a Virgínia Ocidental",
+        "fr": "Lumières séquentielles observées au-dessus de la Virginie-Occidentale",
+        "ru": "Последовательные огни замечены над Западной Вирджинией",
+        "zh": "在西弗吉尼亚州上空观察到连续灯光",
+        "ar": "رصد أضواء متسلسلة فوق ولاية فرجينيا الغربية"
+      },
+      "summary": {
+        "en": "Witnesses reported a UAP sighting involving sequential lights moving over West Virginia.",
+        "it": "I testimoni hanno riferito di un avvistamento UAP che ha coinvolto luci sequenziali in movimento sopra il West Virginia.",
+        "es": "Testigos informaron de un avistamiento UAP que involucró luces secuenciales moviéndose sobre Virginia Occidental.",
+        "pt": "Testemunhas relataram um avistamento de UAP envolvendo luzes sequenciais movendo-se sobre a Virgínia Ocidental.",
+        "fr": "Des témoins ont signalé une observation d'UAP impliquant des lumières séquentielles se déplaçant au-dessus de la Virginie-Occidentale.",
+        "ru": "Свидетели сообщили о наблюдении НЛО, связанном с последовательными огнями, движущимися над Западной Вирджинией.",
+        "zh": "目击者报告称在西弗吉尼亚州上空观察到涉及连续灯光的不明空中现象。",
+        "ar": "أبلغ شهود عيان عن رصد ظاهرة جوية مجهولة تتضمن أضواء متسلسلة تتحرك فوق ولاية فرجينيا الغربية."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "A Football-Field UFO in a Grounded Sky, a £170,000 Tasmanian Tiger and Canada's MPs Take On UFOs | Believe…...",
+          "url": "https://bsky.app/profile/did:plc:xl4t6log7dir5jjaooeyk2xp/post/3n5plii75s424"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-B0F31DA6",
       "date": "2026-12-28T05:10:59.789Z",
