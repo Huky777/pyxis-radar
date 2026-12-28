@@ -1,9 +1,9 @@
 {
   "sector": "americas",
-  "updatedAt": "2026-12-28T16:42:12.154Z",
+  "updatedAt": "2026-12-28T17:39:14.263Z",
   "rawCount": 74,
-  "queued": 10,
-  "kept": 0,
+  "queued": 7,
+  "kept": 1,
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T17:30:12.196Z",
+  "updatedAt": "2026-12-28T17:39:14.287Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-28T16:42:12.154Z",
+      "updatedAt": "2026-12-28T17:39:14.263Z",
       "rawCount": 74,
-      "queued": 10,
-      "kept": 0
+      "queued": 7,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-28T16:57:16.503Z",
@@ -59,6 +59,12 @@
     }
   },
   "rejectedCache": {
+    "1e56620672c7": 1798479547488,
+    "10cbd7f1c8aa": 1798479547488,
+    "eb68a1eaddd2": 1798479547488,
+    "d491b3cd1597": 1798479547488,
+    "8163ff20cfd4": 1798479547488,
+    "2212f489c27b": 1798479547488,
     "37fabac31db6": 1798478452682,
     "0003a5c3fa87": 1798478452682,
     "2426bc2bb963": 1798477907125,
@@ -852,27 +858,21 @@
     "23f40b391751": 1798144144802,
     "e7285c2b8cc8": 1798144144802,
     "ba663e24bd0f": 1798144144802,
-    "48d3b02980e1": 1798143818127,
-    "72af20f8a46e": 1798143818127,
-    "ab1570981a53": 1798141043206,
-    "9cb85a4931f3": 1798141043206,
-    "e71688b0750d": 1798141043206,
-    "de69793cfbbf": 1798141043206,
-    "a97f175cbe05": 1798141043206
+    "48d3b02980e1": 1798143818127
   },
   "events": [
     {
       "id": "PYX-8776FD77",
-      "date": "2026-12-28T14:42:08.000Z",
+      "date": "2026-12-28T16:28:13.901Z",
       "firstSeen": "2026-12-23T19:01:50.000Z",
-      "lastSeen": "2026-12-28T14:42:08.000Z",
+      "lastSeen": "2026-12-28T16:28:13.901Z",
       "sightingDate": "2026-12-23",
       "lat": 63.2468,
       "lng": 25.9211,
       "region": "EU",
       "domain": "air",
       "state": 0,
-      "sources": 8,
+      "sources": 9,
       "channels": "GOOGLE NEWS BR, BLUESKY PUBLIC, GDELT 2.0, GOOGLE NEWS MX",
       "location": "Central Finland, Finland",
       "sector": "americas",
@@ -936,6 +936,11 @@
           "source": "Google News MX",
           "title": "Investiga Finlandia nueva incursión aérea rusa tras derribar un misil con explosivos",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRm42YW9VM19DLTREbW5KczZJODF2ejBWd09SSFNqSkJzUzlGSEFvVWcyU3NzOFRCTXNkaDd2NDkyYTkycTJ3d1JQT0hCYVNfNXo4TlJJRXozWUNMeVBGN1VWcG40VEM4ZVBkVU5od01DZnRXamhnNzY0UnhZREd3MU1lQkJ4X3UtWWJubXpCWFlIX2tKa3JDalJfZldXZW5pZmdiMkZ4dHRCSmVQSF85MnJ3?oc=5"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Finland shot down an unidentified aerial object on Dec. 23. Investigators have now identified it as a Russi...",
+          "url": "https://bsky.app/profile/did:plc:lwn65jgkw6v6abjml4yjyoo3/post/3n5qkokjm6s2y"
         }
       ],
       "checks": {
