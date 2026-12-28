@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T13:31:20.600Z",
+  "updatedAt": "2026-12-28T13:41:15.501Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": true,
+      "ok": false,
       "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 150
+      "count": 157
     },
     "reddit": {
       "ok": false,
@@ -46,9 +46,9 @@
       "kept": 1
     },
     "apac": {
-      "updatedAt": "2026-12-28T12:17:16.273Z",
-      "rawCount": 39,
-      "queued": 1,
+      "updatedAt": "2026-12-28T13:41:15.485Z",
+      "rawCount": 46,
+      "queued": 3,
       "kept": 1
     },
     "africa_mena": {
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "6c45fe817277": 1798465270335,
+    "5f1ebbc4793c": 1798465270335,
     "57076e11b0ab": 1798464675912,
     "7017edb12393": 1798464675912,
     "3b43b3280cb3": 1798464675912,
@@ -856,9 +858,7 @@
     "7ebd50324c9f": 1798122224878,
     "cf67a1eefa75": 1798120279336,
     "85a7bd6e4d2f": 1798120279336,
-    "fc07da59c283": 1798120279336,
-    "27fb65f60718": 1798120279336,
-    "da8d9c3feeff": 1798120279336
+    "fc07da59c283": 1798120279336
   },
   "events": [
     {
@@ -1370,7 +1370,7 @@
       "lng": 110.2178,
       "region": "APAC",
       "domain": "air",
-      "state": 1,
+      "state": 0,
       "sources": 1,
       "channels": "GOOGLE NEWS ID",
       "location": "Magelang, Indonesia",
@@ -1406,7 +1406,7 @@
         "adsb": "PENDING",
         "ais": "NONE",
         "sat": "NONE",
-        "weather": "CLEAR"
+        "weather": "AI: culinary tourist attraction"
       },
       "notes": [],
       "aiVerified": true
