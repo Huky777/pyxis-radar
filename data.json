@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-28T03:38:13.749Z",
+  "updatedAt": "2026-12-28T03:48:53.748Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 18
     },
     "gnews": {
       "ok": true,
-      "count": 159
+      "count": 158
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 26
+      "count": 31
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-28T02:46:50.659Z",
-      "rawCount": 72,
-      "queued": 7,
-      "kept": 0
+      "updatedAt": "2026-12-28T03:48:53.730Z",
+      "rawCount": 94,
+      "queued": 10,
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-28T02:14:07.965Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "e3760370f686": 1798429722624,
+    "964e486e45af": 1798429722624,
+    "b9ef8f36f317": 1798429722624,
+    "2eba0d1244ab": 1798429722624,
+    "657243536302": 1798429722624,
+    "20184d1313b9": 1798429722624,
+    "8ff5d4e972e0": 1798429722624,
+    "9b83da1dd832": 1798429722624,
     "6fc93008d63c": 1798429091966,
     "bea96c705d73": 1798428072426,
     "bb8e2469c48b": 1798426004897,
@@ -850,17 +858,126 @@
     "ebdd1b3764df": 1798087026475,
     "9fa9cfcbc3f9": 1798085601293,
     "b158b23f88d0": 1798083712826,
-    "f6fad101974e": 1798083712826,
-    "46d2b9581c31": 1798083712826,
-    "ccbab9835b8d": 1798083712826,
-    "aa54c940523a": 1798083712826,
-    "36c5c6db2a37": 1798083712826,
-    "a7428134e7f6": 1798083236930,
-    "3c5e1ee481c3": 1798083236930,
-    "a0cee527a63b": 1798082524243,
-    "d315405fa479": 1798082524243
+    "f6fad101974e": 1798083712826
   },
   "events": [
+    {
+      "id": "PYX-639E76A3",
+      "date": "2026-12-28T03:07:59.000Z",
+      "firstSeen": "2026-12-25T19:00:55.000Z",
+      "lastSeen": "2026-12-28T03:07:59.000Z",
+      "sightingDate": "2026-12-17",
+      "lat": 22.996,
+      "lng": 72.515,
+      "region": "APAC",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Vejalpur, India",
+      "sector": "americas",
+      "title": {
+        "en": "Formation of spinning-top objects sighted in Vejalpur, Gujarat",
+        "it": "Formazione di oggetti a forma di trottola avvistata a Vejalpur, Gujarat",
+        "es": "Formación de objetos en forma de peonza avistada en Vejalpur, Gujarat",
+        "pt": "Formação de objetos em forma de pião avistada em Vejalpur, Gujarat",
+        "fr": "Formation d'objets en forme de toupie aperçue à Vejalpur, Gujarat",
+        "ru": "Группа объектов в форме волчка, замеченная в Веджалпуре, Гуджарат",
+        "zh": "在古吉拉特邦韦贾尔普尔发现的陀螺状物体编队",
+        "ar": "تشكيل من أجسام على شكل قمة دوارة تمت مشاهدته في فيجالبور، غوجارات"
+      },
+      "summary": {
+        "en": "Four spinning-top-shaped objects were observed hovering in formation with abrupt movements in Vejalpur, India, on December 17, 2026.",
+        "it": "Quattro oggetti a forma di trottola sono stati osservati in formazione con movimenti bruschi a Vejalpur, India, il 17 dicembre 2026.",
+        "es": "Cuatro objetos en forma de peonza fueron observados flotando en formación con movimientos bruscos en Vejalpur, India, el 17 de diciembre de 2026.",
+        "pt": "Quatro objetos em forma de pião foram observados pairando em formação com movimentos bruscos em Vejalpur, Índia, em 17 de dezembro de 2026.",
+        "fr": "Quatre objets en forme de toupie ont été observés en formation avec des mouvements brusques à Vejalpur, en Inde, le 17 décembre 2026.",
+        "ru": "Четыре объекта в форме волчка, зависшие в строю с резкими движениями, наблюдались в Веджалпуре, Индия, 17 декабря 2026 года.",
+        "zh": "2026年12月17日，在印度韦贾尔普尔观察到四个陀螺状物体编队盘旋并伴有突发动作。",
+        "ar": "تمت ملاحظة أربعة أجسام على شكل قمة دوارة تحوم في تشكيل مع حركات مفاجئة في فيجالبور، الهند، في 17 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Four spinning-top-shaped objects hovered in formation with abrupt d… 📍 Vejalpur Taluka, Gujarat, India · \ud83d...",
+          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n5jbsuyfoe22"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: Four UFOs Hover In Formation Over Vejalpur, Gujarat, India, Dec 17, 2026, UAP Sigh...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5p5xmh5m32l"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-7B7D6331",
+      "date": "2026-12-28T03:07:57.000Z",
+      "firstSeen": "2026-12-20T23:08:25.589Z",
+      "lastSeen": "2026-12-28T03:07:57.000Z",
+      "sightingDate": "2026-12-20",
+      "lat": 33.6803,
+      "lng": -117.1736,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 3,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Menifee, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Magnetic detection alerts in Menifee",
+        "it": "Avvisi di rilevamento magnetico a Menifee",
+        "es": "Alertas de detección magnética en Menifee",
+        "pt": "Alertas de detecção magnética em Menifee",
+        "fr": "Alertes de détection magnétique à Menifee",
+        "ru": "Оповещения о магнитном обнаружении в Менифи",
+        "zh": "梅尼菲的磁探测警报",
+        "ar": "تنبيهات الكشف المغناطيسي في مينيفي"
+      },
+      "summary": {
+        "en": "Multiple magnetic detection alerts were reported in the Menifee, California area on December 20, 2026.",
+        "it": "Diverse allerte di rilevamento magnetico sono state segnalate nell'area di Menifee, California, il 20 dicembre 2026.",
+        "es": "Se reportaron múltiples alertas de detección magnética en el área de Menifee, California, el 20 de diciembre de 2026.",
+        "pt": "Múltiplos alertas de detecção magnética foram relatados na área de Menifee, Califórnia, em 20 de dezembro de 2026.",
+        "fr": "Plusieurs alertes de détection magnétique ont été signalées dans la région de Menifee, en Californie, le 20 décembre 2026.",
+        "ru": "20 декабря 2026 года в районе Менифи, штат Калифорния, было зафиксировано несколько оповещений о магнитном обнаружении.",
+        "zh": "2026年12月20日，加利福尼亚州梅尼菲地区报告了多次磁探测警报。",
+        "ar": "تم الإبلاغ عن تنبيهات متعددة للكشف المغناطيسي في منطقة مينيفي، كاليفورنيا، في 20 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New UFO-Sense magnetic detection (ufo-track.com/ufo-sense) #UFOsky, #Menifee #California - today! 6 alerts ...",
+          "url": "https://bsky.app/profile/did:plc:a73aah4xbkmcreikyiqvrscz/post/3n555cs63d22l"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Silent sphere hovered over ocean off Carlsbad State Beach, CA — Dec 1… 📍 Carlsbad State Beach, Carlsbad, S...",
+          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n5kmbqbifj2k"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: Silent Sphere UFO Hovers Over Ocean Off Carlsbad State Beach, California, Dec 17, ...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5p5xkufoy2n"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-8C50DD97",
       "date": "2026-12-27T23:42:17.821Z",
@@ -1934,62 +2051,6 @@
       "aiVerified": true
     },
     {
-      "id": "PYX-7B7D6331",
-      "date": "2026-12-26T07:40:51.000Z",
-      "firstSeen": "2026-12-20T23:08:25.589Z",
-      "lastSeen": "2026-12-26T07:40:51.000Z",
-      "sightingDate": "2026-12-20",
-      "lat": 33.6803,
-      "lng": -117.1736,
-      "region": "NA",
-      "domain": "air",
-      "state": 2,
-      "sources": 2,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Menifee, USA",
-      "sector": "americas",
-      "title": {
-        "en": "Magnetic detection alerts in Menifee",
-        "it": "Avvisi di rilevamento magnetico a Menifee",
-        "es": "Alertas de detección magnética en Menifee",
-        "pt": "Alertas de detecção magnética em Menifee",
-        "fr": "Alertes de détection magnétique à Menifee",
-        "ru": "Оповещения о магнитном обнаружении в Менифи",
-        "zh": "梅尼菲的磁探测警报",
-        "ar": "تنبيهات الكشف المغناطيسي في مينيفي"
-      },
-      "summary": {
-        "en": "Multiple magnetic detection alerts were reported in the Menifee, California area on December 20, 2026.",
-        "it": "Diverse allerte di rilevamento magnetico sono state segnalate nell'area di Menifee, California, il 20 dicembre 2026.",
-        "es": "Se reportaron múltiples alertas de detección magnética en el área de Menifee, California, el 20 de diciembre de 2026.",
-        "pt": "Múltiplos alertas de detecção magnética foram relatados na área de Menifee, Califórnia, em 20 de dezembro de 2026.",
-        "fr": "Plusieurs alertes de détection magnétique ont été signalées dans la région de Menifee, en Californie, le 20 décembre 2026.",
-        "ru": "20 декабря 2026 года в районе Менифи, штат Калифорния, было зафиксировано несколько оповещений о магнитном обнаружении.",
-        "zh": "2026年12月20日，加利福尼亚州梅尼菲地区报告了多次磁探测警报。",
-        "ar": "تم الإبلاغ عن تنبيهات متعددة للكشف المغناطيسي في منطقة مينيفي، كاليفورنيا، في 20 ديسمبر 2026."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "New UFO-Sense magnetic detection (ufo-track.com/ufo-sense) #UFOsky, #Menifee #California - today! 6 alerts ...",
-          "url": "https://bsky.app/profile/did:plc:a73aah4xbkmcreikyiqvrscz/post/3n555cs63d22l"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Silent sphere hovered over ocean off Carlsbad State Beach, CA — Dec 1… 📍 Carlsbad State Beach, Carlsbad, S...",
-          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n5kmbqbifj2k"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
       "id": "PYX-47364B74",
       "date": "2026-12-26T07:38:09.000Z",
       "firstSeen": "2026-12-26T07:38:09.000Z",
@@ -2331,57 +2392,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "AI: Russian cruise missile"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-639E76A3",
-      "date": "2026-12-25T19:00:55.000Z",
-      "firstSeen": "2026-12-25T19:00:55.000Z",
-      "lastSeen": "2026-12-25T19:00:55.000Z",
-      "sightingDate": "2026-12-17",
-      "lat": 22.996,
-      "lng": 72.515,
-      "region": "APAC",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Vejalpur, India",
-      "sector": "americas",
-      "title": {
-        "en": "Formation of spinning-top objects sighted in Vejalpur, Gujarat",
-        "it": "Formazione di oggetti a forma di trottola avvistata a Vejalpur, Gujarat",
-        "es": "Formación de objetos en forma de peonza avistada en Vejalpur, Gujarat",
-        "pt": "Formação de objetos em forma de pião avistada em Vejalpur, Gujarat",
-        "fr": "Formation d'objets en forme de toupie aperçue à Vejalpur, Gujarat",
-        "ru": "Группа объектов в форме волчка, замеченная в Веджалпуре, Гуджарат",
-        "zh": "在古吉拉特邦韦贾尔普尔发现的陀螺状物体编队",
-        "ar": "تشكيل من أجسام على شكل قمة دوارة تمت مشاهدته في فيجالبور، غوجارات"
-      },
-      "summary": {
-        "en": "Four spinning-top-shaped objects were observed hovering in formation with abrupt movements in Vejalpur, India, on December 17, 2026.",
-        "it": "Quattro oggetti a forma di trottola sono stati osservati in formazione con movimenti bruschi a Vejalpur, India, il 17 dicembre 2026.",
-        "es": "Cuatro objetos en forma de peonza fueron observados flotando en formación con movimientos bruscos en Vejalpur, India, el 17 de diciembre de 2026.",
-        "pt": "Quatro objetos em forma de pião foram observados pairando em formação com movimentos bruscos em Vejalpur, Índia, em 17 de dezembro de 2026.",
-        "fr": "Quatre objets en forme de toupie ont été observés en formation avec des mouvements brusques à Vejalpur, en Inde, le 17 décembre 2026.",
-        "ru": "Четыре объекта в форме волчка, зависшие в строю с резкими движениями, наблюдались в Веджалпуре, Индия, 17 декабря 2026 года.",
-        "zh": "2026年12月17日，在印度韦贾尔普尔观察到四个陀螺状物体编队盘旋并伴有突发动作。",
-        "ar": "تمت ملاحظة أربعة أجسام على شكل قمة دوارة تحوم في تشكيل مع حركات مفاجئة في فيجالبور، الهند، في 17 ديسمبر 2026."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Four spinning-top-shaped objects hovered in formation with abrupt d… 📍 Vejalpur Taluka, Gujarat, India · \ud83d...",
-          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n5jbsuyfoe22"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
       },
       "notes": [],
       "aiVerified": true
