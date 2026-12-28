@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:38:07.815Z",
+  "updatedAt": "2026-12-28T18:55:09.247Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -34,9 +34,9 @@
       "kept": 0
     },
     "europe": {
-      "updatedAt": "2026-12-28T17:52:04.696Z",
+      "updatedAt": "2026-12-28T18:55:09.221Z",
       "rawCount": 40,
-      "queued": 1,
+      "queued": 0,
       "kept": 0
     },
     "eurasia": {
@@ -8761,57 +8761,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-1CC04DC7",
-      "date": "2026-12-13T18:46:33.000Z",
-      "firstSeen": "2026-12-13T18:46:33.000Z",
-      "lastSeen": "2026-12-13T18:46:33.000Z",
-      "sightingDate": "2026-12-13",
-      "lat": 28.1099,
-      "lng": 30.7503,
-      "region": "EU",
-      "domain": "air",
-      "state": 0,
-      "sources": 1,
-      "channels": "REDDIT r/Skydentify",
-      "location": "Minya, Egypt",
-      "sector": "americas",
-      "title": {
-        "en": "Dark orange moon observed in Minya",
-        "it": "Luna arancione scuro osservata a Minya",
-        "es": "Luna naranja oscuro observada en Minya",
-        "pt": "Lua laranja escuro observada em Minya",
-        "fr": "Lune orange foncé observée à Minya",
-        "ru": "Темно-оранжевая луна, наблюдаемая в Минье",
-        "zh": "在明亚观察到的深橙色月亮",
-        "ar": "قمر برتقالي داكن شوهد في المنيا"
-      },
-      "summary": {
-        "en": "Observers in Minya, Egypt, reported a dark orange moon on December 13, 2026, likely caused by atmospheric conditions.",
-        "it": "Gli osservatori a Minya, in Egitto, hanno segnalato una luna arancione scuro il 13 dicembre 2026, probabilmente causata dalle condizioni atmosferiche.",
-        "es": "Los observadores en Minya, Egipto, informaron de una luna naranja oscuro el 13 de diciembre de 2026, probablemente causada por las condiciones atmosféricas.",
-        "pt": "Observadores em Minya, Egito, relataram uma lua laranja escuro em 13 de dezembro de 2026, provavelmente causada pelas condições atmosféricas.",
-        "fr": "Des observateurs à Minya, en Égypte, ont signalé une lune orange foncé le 13 décembre 2026, probablement causée par les conditions atmosphériques.",
-        "ru": "Наблюдатели в Минье, Египет, сообщили о темно-оранжевой луне 13 декабря 2026 года, что, вероятно, вызвано атмосферными условиями.",
-        "zh": "埃及明亚的观察者报告称，2026年12月13日出现了一轮深橙色的月亮，这很可能是由大气条件引起的。",
-        "ar": "أبلغ مراقبون في المنيا بمصر عن قمر برتقالي داكن في 13 ديسمبر 2026، ومن المحتمل أن يكون ذلك بسبب الظروف الجوية."
-      },
-      "links": [
-        {
-          "source": "Reddit r/Skydentify",
-          "title": "Moon's light is drak orange ?....",
-          "url": "https://www.reddit.com/r/Skydentify/comments/1yk23cz/moons_light_is_drak_orange/"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "AI: Atmospheric scattering/Lunar eclipse"
       },
       "notes": [],
       "aiVerified": true
