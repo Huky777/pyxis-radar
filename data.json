@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T12:32:34.990Z",
+  "updatedAt": "2026-12-28T12:45:34.756Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 145
+      "count": 147
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 32
+      "count": 30
     },
     "mastodon": {
       "ok": true,
@@ -28,9 +28,9 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-28T11:40:53.513Z",
+      "updatedAt": "2026-12-28T12:45:34.736Z",
       "rawCount": 78,
-      "queued": 5,
+      "queued": 7,
       "kept": 0
     },
     "europe": {
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "fef5a370b254": 1798461884781,
+    "85e2ce314c35": 1798461884781,
+    "5827060e68a0": 1798461884781,
+    "53554b17969a": 1798461884781,
+    "0bceb2c07bd9": 1798461884781,
+    "f70e7d3b1768": 1798461884781,
+    "b0a19ced0c7d": 1798461884781,
     "30812d1cf0c1": 1798457998208,
     "bfa00875c9bf": 1798457998208,
     "da210614b6e1": 1798457998208,
@@ -851,14 +858,7 @@
     "da8d9c3feeff": 1798120279336,
     "02e824d56f44": 1798120279336,
     "62cd7c972b43": 1798120279336,
-    "53761cc6a134": 1798120279336,
-    "bd1d6133d1c4": 1798120279336,
-    "dacee27fd9c5": 1798119225275,
-    "c2f5032cb599": 1798117226102,
-    "e0c28084df35": 1798116166514,
-    "e4009bb4ea80": 1798116166514,
-    "8eb7293b88c2": 1798116166514,
-    "62c8a3a0310c": 1798115235213
+    "53761cc6a134": 1798120279336
   },
   "events": [
     {
@@ -8794,60 +8794,6 @@
         "weather": "CLEAR"
       },
       "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "BSKY-3n4kgtdar522v",
-      "date": "2026-12-13T12:38:09.017Z",
-      "firstSeen": "2026-12-13T12:38:09.017Z",
-      "lastSeen": "2026-12-13T12:38:09.017Z",
-      "lat": 19.8968,
-      "lng": -155.5828,
-      "region": "NA",
-      "domain": "air",
-      "state": 0,
-      "sources": 2,
-      "channels": "Bluesky Witness Feed, GOOGLE NEWS MA",
-      "location": "Hawaii Coastline, USA",
-      "title": {
-        "it": "Spirale blu nei cieli delle Hawaii",
-        "en": "Blue Spiral over Hawaii Coast",
-        "es": "Espiral azul sobre la costa de Hawái",
-        "pt": "Espiral azul sobre a costa do Havaí",
-        "fr": "Spirale bleue au-dessus de Hawaï",
-        "ru": "Синяя спираль над побережьем Гавайев",
-        "zh": "夏威夷海岸上空的蓝色螺旋",
-        "ar": "دوامة زرقاء فوق ساحل هاواي"
-      },
-      "summary": {
-        "it": "Una gigantesca spirale luminosa blu è apparsa prima dell'alba al largo della costa delle Hawaii, identificata come carburante di un razzo.",
-        "en": "A giant glowing blue spiral appeared before dawn off the coast of Hawaii, identified as rocket fuel venting.",
-        "es": "Una gigantesca espiral azul brillante apareció antes del amanecer frente a la costa de Hawái, identificada como combustible de cohete.",
-        "pt": "Uma espiral azul brilhante gigante apareceu antes do amanhecer na costa do Havaí, identificada como combustível de foguete.",
-        "fr": "Une spirale bleue lumineuse géante est apparue avant l'aube au large de la côte d'Hawaï, identifiée comme du carburant de fusée.",
-        "ru": "Гигантская светящаяся синяя спираль появилась перед рассветом у побережья Гавайев, идентифицированная как сброс топлива ракеты.",
-        "zh": "夏威夷海岸黎明前出现巨大的发光蓝色螺旋，被证实是火箭燃料排放。",
-        "ar": "ظهرت دوامة زرقاء متوهجة عملاقة قبل الفجر قبالة ساحل هاواي، وتبين أنها وقود صاروخي يتم تصريفه."
-      },
-      "links": [
-        {
-          "url": "https://bsky.app/profile/weirdnewsdaily.bsky.social/post/3n4kgtdar522v",
-          "title": "Bluesky Public Report",
-          "source": "Bluesky"
-        },
-        {
-          "source": "Google News MA",
-          "title": "Une mystérieuse spirale bleue observée dans le ciel de Hawaii",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSEs5MWVNYnhiZE42WHJIYWhGOGI4dzEtb3NwVkZibTlhVXVwUkU4ZmVVV0JCLUI4cGIxazhtT3pzZFBHcGxNdnB4RFdibjlpQXduT001RlI0RDJWOWZTVTc4OGd5ZlA3YXk1MVI3TWFNVzJQOVV5QUN2aXF6bFdFQVlWNEhNNEdpYlduYTc0c3ViRWRJYVE?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "MATCH: SpaceX rocket dumping frozen fuel",
-        "weather": "AI: SpaceX rocket dumping frozen fue"
-      },
-      "isWitness": true,
       "aiVerified": true
     },
     {
