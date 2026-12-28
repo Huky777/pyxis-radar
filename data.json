@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:09:53.266Z",
+  "updatedAt": "2026-12-28T15:17:31.355Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 170
+      "count": 171
     },
     "reddit": {
       "ok": false,
@@ -23,7 +23,7 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 30
+      "count": 31
     }
   },
   "sectors": {
@@ -46,9 +46,9 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-28T13:41:15.485Z",
-      "rawCount": 46,
-      "queued": 3,
+      "updatedAt": "2026-12-28T15:17:31.339Z",
+      "rawCount": 48,
+      "queued": 2,
       "kept": 1
     },
     "africa_mena": {
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "d9d6c53cc4c4": 1798471046376,
     "14dcceac6c9a": 1798469163010,
     "835ac8fc7105": 1798469163010,
     "43e3549c526c": 1798469163010,
@@ -857,8 +858,7 @@
     "027c56f3d92a": 1798126743745,
     "e766a1112b83": 1798126743745,
     "3dd8d6918666": 1798126743745,
-    "075801c4b994": 1798126743745,
-    "df295a67e31d": 1798126743745
+    "075801c4b994": 1798126743745
   },
   "events": [
     {
