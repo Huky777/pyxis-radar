@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T13:02:52.140Z",
+  "updatedAt": "2026-12-28T13:31:20.600Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 146
+      "count": 150
     },
     "reddit": {
       "ok": false,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-28T12:04:08.677Z",
-      "rawCount": 31,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-28T13:31:20.586Z",
+      "rawCount": 35,
+      "queued": 4,
+      "kept": 1
     },
     "apac": {
       "updatedAt": "2026-12-28T12:17:16.273Z",
@@ -59,6 +59,9 @@
     }
   },
   "rejectedCache": {
+    "57076e11b0ab": 1798464675912,
+    "7017edb12393": 1798464675912,
+    "3b43b3280cb3": 1798464675912,
     "fef5a370b254": 1798461884781,
     "85e2ce314c35": 1798461884781,
     "5827060e68a0": 1798461884781,
@@ -855,12 +858,60 @@
     "85a7bd6e4d2f": 1798120279336,
     "fc07da59c283": 1798120279336,
     "27fb65f60718": 1798120279336,
-    "da8d9c3feeff": 1798120279336,
-    "02e824d56f44": 1798120279336,
-    "62cd7c972b43": 1798120279336,
-    "53761cc6a134": 1798120279336
+    "da8d9c3feeff": 1798120279336
   },
   "events": [
+    {
+      "id": "PYX-95936213",
+      "date": "2026-12-28T09:33:13.000Z",
+      "firstSeen": "2026-12-28T09:33:13.000Z",
+      "lastSeen": "2026-12-28T09:33:13.000Z",
+      "sightingDate": "2026-12-28",
+      "lat": 35.6762,
+      "lng": 139.6503,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS HK",
+      "location": "Tokyo, Japan",
+      "sector": "eurasia",
+      "title": {
+        "en": "Unidentified Aerial Object Observed Over Tokyo",
+        "it": "Oggetto aereo non identificato osservato sopra Tokyo",
+        "es": "Objeto aéreo no identificado observado sobre Tokio",
+        "pt": "Objeto aéreo não identificado observado sobre Tóquio",
+        "fr": "Objet aérien non identifié observé au-dessus de Tokyo",
+        "ru": "Неопознанный воздушный объект замечен над Токио",
+        "zh": "东京上空发现不明飞行物",
+        "ar": "جسم جوي مجهول الهوية شوهد فوق طوكيو"
+      },
+      "summary": {
+        "en": "Multiple witnesses reported an unidentified aerial object over Tokyo on December 28, 2026. Footage is currently under analysis.",
+        "it": "Diversi testimoni hanno segnalato un oggetto aereo non identificato sopra Tokyo il 28 dicembre 2026. Il filmato è attualmente in fase di analisi.",
+        "es": "Múltiples testigos informaron sobre un objeto aéreo no identificado sobre Tokio el 28 de diciembre de 2026. Las imágenes están bajo análisis.",
+        "pt": "Múltiplas testemunhas relataram um objeto aéreo não identificado sobre Tóquio em 28 de dezembro de 2026. As imagens estão sob análise.",
+        "fr": "Plusieurs témoins ont signalé un objet aérien non identifié au-dessus de Tokyo le 28 décembre 2026. Les images sont en cours d'analyse.",
+        "ru": "Многочисленные свидетели сообщили о неопознанном воздушном объекте над Токио 28 декабря 2026 года. Кадры в настоящее время анализируются.",
+        "zh": "多名目击者报告称，2026年12月28日在东京上空发现了一个不明飞行物。目前正在对相关影像进行分析。",
+        "ar": "أبلغ شهود متعددون عن جسم جوي مجهول الهوية فوق طوكيو في 28 ديسمبر 2026. اللقطات قيد التحليل حاليًا."
+      },
+      "links": [
+        {
+          "source": "Google News HK",
+          "title": "日本上空驚見「不明飛行物」！多視角畫面曝光 網驚：這絕非AI | 民視新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXd2lEZHB4bU1XVGFYV29INEFQcl9jRnZ5UkVzYlhqOVVmTWU5Y1BRY3ZvOWVsRXhlMnpSdTYwUXJ5akUyWWhxU1lqdDZiOWloRnhYcUlB?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-C7F56AF6",
       "date": "2026-12-28T07:33:19.000Z",
