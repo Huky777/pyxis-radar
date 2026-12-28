@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:59:09.430Z",
+  "updatedAt": "2026-12-28T23:11:44.434Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 177
+      "count": 176
     },
     "reddit": {
       "ok": false,
@@ -46,10 +46,10 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-28T22:11:59.987Z",
-      "rawCount": 50,
+      "updatedAt": "2026-12-28T23:11:44.420Z",
+      "rawCount": 49,
       "queued": 2,
-      "kept": 1
+      "kept": 2
     },
     "africa_mena": {
       "updatedAt": "2026-12-28T22:24:20.195Z",
@@ -1892,9 +1892,9 @@
       "lng": 25.7482,
       "region": "EU",
       "domain": "air",
-      "state": 2,
-      "sources": 2,
-      "channels": "BLUESKY PUBLIC",
+      "state": 0,
+      "sources": 3,
+      "channels": "BLUESKY PUBLIC, GOOGLE NEWS NZ",
       "location": "Finland",
       "sector": "americas",
       "title": {
@@ -1927,13 +1927,18 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "23 DEC 2026 Finland (Suomi) Finnish Air Force Commander Timo Herranen says Finland's air force shot down an...",
           "url": "https://bsky.app/profile/did:plc:enawnf6xaold6cwbd2fxm2gm/post/3n5myhhpyyr2m"
+        },
+        {
+          "source": "Google News NZ",
+          "title": "Mystery object blasted from Finnish sky was Russian Kh-101 cruise missile, Finland’s president says",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QUkJwR2JkMmw2aVFLRVhVbzVIcEQ0UGZBS2wtMlpaMEU0RlVubU9LSm1GSFZGOHJVVVAyV0piLVVFc1hBVks1Mng4R3E?oc=5"
         }
       ],
       "checks": {
         "adsb": "PENDING",
         "ais": "NONE",
         "sat": "NONE",
-        "weather": "CLEAR"
+        "weather": "AI: Russian Kh-101 cruise missile"
       },
       "notes": [],
       "aiVerified": true
