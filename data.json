@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T21:22:52.652Z",
+  "updatedAt": "2026-12-28T21:30:32.461Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 27
+      "count": 25
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-28T20:30:14.434Z",
-      "rawCount": 76,
-      "queued": 6,
-      "kept": 0
+      "updatedAt": "2026-12-28T21:30:32.438Z",
+      "rawCount": 74,
+      "queued": 5,
+      "kept": 3
     },
     "europe": {
       "updatedAt": "2026-12-28T20:46:55.275Z",
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "e3dc86484ec0": 1798493425668,
+    "bbd1d2a749e1": 1798493425668,
     "51f6d645c7a8": 1798492272730,
     "0b2b8e05334d": 1798489809218,
     "01b2da8d621f": 1798489809218,
@@ -856,11 +858,116 @@
     "4ace000a642a": 1798155052720,
     "7e604d6c879b": 1798155052720,
     "d4c774029577": 1798155052720,
-    "fec702331be3": 1798155052720,
-    "ecd0fea43078": 1798155052720,
-    "0157af8a9db1": 1798155052720
+    "fec702331be3": 1798155052720
   },
   "events": [
+    {
+      "id": "PYX-4E41CB9E",
+      "date": "2026-12-28T21:04:25.000Z",
+      "firstSeen": "2026-12-27T04:10:47.000Z",
+      "lastSeen": "2026-12-28T21:04:25.000Z",
+      "sightingDate": "2026-12-17",
+      "lat": 44.7901,
+      "lng": -68.7703,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Brewer, Maine, United States",
+      "sector": "americas",
+      "title": {
+        "en": "Silent lights observed in formation over Brewer, Maine",
+        "it": "Luci silenziose osservate in formazione sopra Brewer, Maine",
+        "es": "Luces silenciosas observadas en formación sobre Brewer, Maine",
+        "pt": "Luzes silenciosas observadas em formação sobre Brewer, Maine",
+        "fr": "Lumières silencieuses observées en formation au-dessus de Brewer, Maine",
+        "ru": "Безмолвные огни в строю над Брюэром, штат Мэн",
+        "zh": "缅因州布鲁尔上空出现静默编队灯光",
+        "ar": "أضواء صامتة تظهر في تشكيل فوق بروير، مين"
+      },
+      "summary": {
+        "en": "Witnesses reported silent lights appearing and disappearing in formation over Brewer, Maine, on December 17, 2026.",
+        "it": "Testimoni hanno segnalato luci silenziose che apparivano e scomparivano in formazione sopra Brewer, Maine, il 17 dicembre 2026.",
+        "es": "Testigos informaron de luces silenciosas que aparecían y desaparecían en formación sobre Brewer, Maine, el 17 de diciembre de 2026.",
+        "pt": "Testemunhas relataram luzes silenciosas aparecendo e desaparecendo em formação sobre Brewer, Maine, em 17 de dezembro de 2026.",
+        "fr": "Des témoins ont signalé des lumières silencieuses apparaissant et disparaissant en formation au-dessus de Brewer, Maine, le 17 décembre 2026.",
+        "ru": "Очевидцы сообщили о безмолвных огнях, появлявшихся и исчезавших в строю над Брюэром, штат Мэн, 17 декабря 2026 года.",
+        "zh": "目击者报告称，2026年12月17日，缅因州布鲁尔上空出现静默编队灯光，并伴随闪烁消失。",
+        "ar": "أبلغ شهود عن أضواء صامتة تظهر وتختفي في تشكيل فوق بروير، مين، في 17 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Silent lights appearing and disappearing in formation over Brewer, Maine — Dec 17, 2026, 7:25 PM 📍 Brewer,...",
+          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n5mqyzowqk2i"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: Silent UFO Lights Appear And Vanish In Formation Over Brewer, Maine, Dec 17, 2026,...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5r24gqjsh2n"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-D29F3C2C",
+      "date": "2026-12-28T21:04:23.000Z",
+      "firstSeen": "2026-12-28T21:04:23.000Z",
+      "lastSeen": "2026-12-28T21:04:23.000Z",
+      "sightingDate": "2026-12-27",
+      "lat": 45.1786,
+      "lng": -85.0139,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Young State Park, Michigan, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Bright lights observed over Lake Charlevoix, Michigan",
+        "it": "Luci luminose osservate sopra il lago Charlevoix, Michigan",
+        "es": "Luces brillantes observadas sobre el lago Charlevoix, Michigan",
+        "pt": "Luzes brilhantes observadas sobre o Lago Charlevoix, Michigan",
+        "fr": "Lumières brillantes observées au-dessus du lac Charlevoix, Michigan",
+        "ru": "Яркие огни замечены над озером Шарлевуа, штат Мичиган",
+        "zh": "密歇根州查尔沃伊湖上空观察到明亮光点",
+        "ar": "أضواء ساطعة لوحظت فوق بحيرة شارليفوي، ميشيغان"
+      },
+      "summary": {
+        "en": "Witnesses reported bright, dancing lights over Lake Charlevoix at Young State Park, Michigan, on December 27, 2026.",
+        "it": "Testimoni hanno riferito di luci luminose e danzanti sopra il lago Charlevoix presso lo Young State Park, nel Michigan, il 27 dicembre 2026.",
+        "es": "Testigos informaron haber visto luces brillantes y danzantes sobre el lago Charlevoix en Young State Park, Michigan, el 27 de diciembre de 2026.",
+        "pt": "Testemunhas relataram luzes brilhantes e dançantes sobre o Lago Charlevoix no Young State Park, Michigan, em 27 de dezembro de 2026.",
+        "fr": "Des témoins ont rapporté des lumières brillantes et dansantes au-dessus du lac Charlevoix au Young State Park, dans le Michigan, le 27 décembre 2026.",
+        "ru": "Очевидцы сообщили о ярких, танцующих огнях над озером Шарлевуа в парке Янг Стейт, штат Мичиган, 27 декабря 2026 года.",
+        "zh": "目击者报告称，2026年12月27日在密歇根州杨州立公园的查尔沃伊湖上空看到明亮且舞动的光点。",
+        "ar": "أفاد شهود عيان برؤية أضواء ساطعة متراقصة فوق بحيرة شارليفوي في حديقة يونغ ستيت، ميشيغان، في 27 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: Bright UFO Lights Dance Over Lake Charlevoix At Young State Park, Michigan, Dec 27...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5r24f74462t"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-4F61C4CA",
       "date": "2026-12-28T19:38:39.567Z",
@@ -1715,57 +1822,6 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "23 DEC 2026 Finland (Suomi) Finnish Air Force Commander Timo Herranen says Finland's air force shot down an...",
           "url": "https://bsky.app/profile/did:plc:enawnf6xaold6cwbd2fxm2gm/post/3n5myhhpyyr2m"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-4E41CB9E",
-      "date": "2026-12-27T04:10:47.000Z",
-      "firstSeen": "2026-12-27T04:10:47.000Z",
-      "lastSeen": "2026-12-27T04:10:47.000Z",
-      "sightingDate": "2026-12-17",
-      "lat": 44.7901,
-      "lng": -68.7703,
-      "region": "NA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Brewer, Maine, United States",
-      "sector": "americas",
-      "title": {
-        "en": "Silent lights observed in formation over Brewer, Maine",
-        "it": "Luci silenziose osservate in formazione sopra Brewer, Maine",
-        "es": "Luces silenciosas observadas en formación sobre Brewer, Maine",
-        "pt": "Luzes silenciosas observadas em formação sobre Brewer, Maine",
-        "fr": "Lumières silencieuses observées en formation au-dessus de Brewer, Maine",
-        "ru": "Безмолвные огни в строю над Брюэром, штат Мэн",
-        "zh": "缅因州布鲁尔上空出现静默编队灯光",
-        "ar": "أضواء صامتة تظهر في تشكيل فوق بروير، مين"
-      },
-      "summary": {
-        "en": "Witnesses reported silent lights appearing and disappearing in formation over Brewer, Maine, on December 17, 2026.",
-        "it": "Testimoni hanno segnalato luci silenziose che apparivano e scomparivano in formazione sopra Brewer, Maine, il 17 dicembre 2026.",
-        "es": "Testigos informaron de luces silenciosas que aparecían y desaparecían en formación sobre Brewer, Maine, el 17 de diciembre de 2026.",
-        "pt": "Testemunhas relataram luzes silenciosas aparecendo e desaparecendo em formação sobre Brewer, Maine, em 17 de dezembro de 2026.",
-        "fr": "Des témoins ont signalé des lumières silencieuses apparaissant et disparaissant en formation au-dessus de Brewer, Maine, le 17 décembre 2026.",
-        "ru": "Очевидцы сообщили о безмолвных огнях, появлявшихся и исчезавших в строю над Брюэром, штат Мэн, 17 декабря 2026 года.",
-        "zh": "目击者报告称，2026年12月17日，缅因州布鲁尔上空出现静默编队灯光，并伴随闪烁消失。",
-        "ar": "أبلغ شهود عن أضواء صامتة تظهر وتختفي في تشكيل فوق بروير، مين، في 17 ديسمبر 2026."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Silent lights appearing and disappearing in formation over Brewer, Maine — Dec 17, 2026, 7:25 PM 📍 Brewer,...",
-          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n5mqyzowqk2i"
         }
       ],
       "checks": {
@@ -3330,6 +3386,57 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "AI: meteor"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-0EA5DC99",
+      "date": "2026-12-24T21:23:16.000Z",
+      "firstSeen": "2026-12-24T21:23:16.000Z",
+      "lastSeen": "2026-12-24T21:23:16.000Z",
+      "sightingDate": "2026-12-24",
+      "lat": 64.9146,
+      "lng": 26.0673,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS BR",
+      "location": "Finland",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified aerial object shot down over Finland",
+        "it": "Oggetto aereo non identificato abbattuto sopra la Finlandia",
+        "es": "Objeto aéreo no identificado derribado sobre Finlandia",
+        "pt": "Objeto aéreo não identificado abatido sobre a Finlândia",
+        "fr": "Objet aérien non identifié abattu au-dessus de la Finlande",
+        "ru": "Неопознанный летающий объект сбит над Финляндией",
+        "zh": "芬兰上空击落不明飞行物",
+        "ar": "إسقاط جسم طائر مجهول الهوية فوق فنلندا"
+      },
+      "summary": {
+        "en": "Finnish authorities intercepted and shot down an unidentified aerial object on December 24, 2026. The nature of the object remains under investigation.",
+        "it": "Le autorità finlandesi hanno intercettato e abbattuto un oggetto aereo non identificato il 24 dicembre 2026. La natura dell'oggetto è ancora sotto indagine.",
+        "es": "Las autoridades finlandesas interceptaron y derribaron un objeto aéreo no identificado el 24 de diciembre de 2026. La naturaleza del objeto sigue bajo investigación.",
+        "pt": "As autoridades finlandesas interceptaram e abateram um objeto aéreo não identificado em 24 de dezembro de 2026. A natureza do objeto permanece sob investigação.",
+        "fr": "Les autorités finlandaises ont intercepté et abattu un objet aérien non identifié le 24 décembre 2026. La nature de l'objet reste sous enquête.",
+        "ru": "Финские власти перехватили и сбили неопознанный летающий объект 24 декабря 2026 года. Природа объекта остается предметом расследования.",
+        "zh": "芬兰当局于2026年12月24日拦截并击落了一个不明飞行物。该物体的性质仍在调查中。",
+        "ar": "اعترضت السلطات الفنلندية وأسقطت جسماً طائراً مجهول الهوية في 24 ديسمبر 2026. ولا تزال طبيعة الجسم قيد التحقيق."
+      },
+      "links": [
+        {
+          "source": "Google News BR",
+          "title": "Papai Noel interceptado? Finlândia abate objeto voador misterioso e gera piadas",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLW5rdnhGNDJJQ1NjQWtpVUd3Z1BreUVxYXI4NUg0dGxMZjMwT3RScHdhQ3c1TDh1bzlCOW1EX1p1cFZVNUVSNlJET3owYVlSU0hSZUJSUHBGdXVCSTZjczNBU3psWnhFWlNqYkhiVjBCdDFhbHNWUDNfZUNmcFpnSno0dWc5M2tqODlXclk3RjB2TEg1OTZDWXY2bUJPenRYLXNERjBscVZja1RORWdKY1ZCX0VpZ1MyVW9UUXJGaVBmT2VvRVhIQXlaOXdvSlJOX1JxVE4tUkdkN0ti?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
       },
       "notes": [],
       "aiVerified": true
