@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:27:16.568Z",
+  "updatedAt": "2026-12-28T06:40:50.840Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 119
+      "count": 117
     },
     "reddit": {
       "ok": false,
@@ -52,13 +52,14 @@
       "kept": 0
     },
     "africa_mena": {
-      "updatedAt": "2026-12-28T04:51:13.943Z",
-      "rawCount": 31,
+      "updatedAt": "2026-12-28T06:40:50.814Z",
+      "rawCount": 29,
       "queued": 2,
-      "kept": 0
+      "kept": 1
     }
   },
   "rejectedCache": {
+    "da902a35a1e3": 1798440047031,
     "4d25f540344e": 1798437354360,
     "ed85195dd70e": 1798437354360,
     "34a503f98fbf": 1798437354360,
@@ -857,8 +858,7 @@
     "1d9cf5e656f4": 1798094886528,
     "701f8956a3b9": 1798094886528,
     "8765f96c4690": 1798094886528,
-    "a57b3d1ba802": 1798093243871,
-    "4bd2742c9835": 1798090928900
+    "a57b3d1ba802": 1798093243871
   },
   "events": [
     {
@@ -1428,7 +1428,7 @@
       "domain": "air",
       "state": 0,
       "sources": 12,
-      "channels": "BLUESKY PUBLIC, MASTODON (mastodon.social), GOOGLE NEWS ID",
+      "channels": "BLUESKY PUBLIC, MASTODON (mastodon.social), GOOGLE NEWS ID, GOOGLE NEWS GH",
       "location": "Massachusetts, USA",
       "sector": "americas",
       "title": {
