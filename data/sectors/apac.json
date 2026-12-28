@@ -1,6 +1,6 @@
 {
   "sector": "apac",
-  "updatedAt": "2026-12-28T18:11:25.181Z",
+  "updatedAt": "2026-12-28T19:24:25.506Z",
   "rawCount": 49,
   "queued": 1,
   "kept": 1,
@@ -12,7 +12,7 @@
   "sources": {
     "gdelt": {
       "queried": true,
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     "gnews": {
