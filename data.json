@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T14:13:56.241Z",
+  "updatedAt": "2026-12-28T14:46:05.459Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 170
+      "count": 172
     },
     "reddit": {
       "ok": false,
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 25
+      "count": 30
     },
     "mastodon": {
       "ok": true,
-      "count": 31
+      "count": 30
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-28T13:55:50.640Z",
-      "rawCount": 72,
-      "queued": 5,
-      "kept": 0
+      "updatedAt": "2026-12-28T14:46:05.442Z",
+      "rawCount": 78,
+      "queued": 10,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-28T14:13:56.222Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "14dcceac6c9a": 1798469163010,
+    "835ac8fc7105": 1798469163010,
+    "43e3549c526c": 1798469163010,
+    "afda4373a629": 1798469163010,
+    "a672c4e0dfb2": 1798469163010,
+    "5e10d98455de": 1798469163010,
+    "bd936eb7cbc7": 1798469163010,
+    "7dba0a03786a": 1798469163010,
+    "1aed9ba089e0": 1798469163010,
     "8e1ead918a3f": 1798467231939,
     "f606ef8138d0": 1798466145711,
     "33daa350bfdd": 1798466145711,
@@ -849,18 +858,60 @@
     "e766a1112b83": 1798126743745,
     "3dd8d6918666": 1798126743745,
     "075801c4b994": 1798126743745,
-    "df295a67e31d": 1798126743745,
-    "5c443e914c02": 1798126743745,
-    "aec2962921cf": 1798126743745,
-    "1d8ba72f252e": 1798123285657,
-    "4241ab5c0814": 1798123285657,
-    "a384c94d3728": 1798123285657,
-    "8c4d5bcf2a45": 1798123285657,
-    "ac2f4ed3c922": 1798123285657,
-    "d76ceeb9f561": 1798123285657,
-    "4445b5656cac": 1798123285657
+    "df295a67e31d": 1798126743745
   },
   "events": [
+    {
+      "id": "PYX-6FD47A80",
+      "date": "2026-12-28T14:05:03.682Z",
+      "firstSeen": "2026-12-28T14:05:03.682Z",
+      "lastSeen": "2026-12-28T14:05:03.682Z",
+      "sightingDate": "2026-12-27",
+      "lat": 51.4833,
+      "lng": 3.55,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Koudekerke, Netherlands",
+      "sector": "americas",
+      "title": {
+        "en": "UFO Sighting Reported in Koudekerke, Netherlands",
+        "it": "Avvistamento UFO segnalato a Koudekerke, Paesi Bassi",
+        "es": "Avistamiento de OVNIs reportado en Koudekerke, Países Bajos",
+        "pt": "Avistamento de OVNIs relatado em Koudekerke, Países Baixos",
+        "fr": "Observation d'OVNI signalée à Koudekerke, Pays-Bas",
+        "ru": "Сообщение о наблюдении НЛО в Коудекерке, Нидерланды",
+        "zh": "荷兰库德凯尔克报告不明飞行物目击事件",
+        "ar": "تم الإبلاغ عن مشاهدة جسم غامض في كوديكيرك، هولندا"
+      },
+      "summary": {
+        "en": "A new UFO sighting was officially registered in the Dutch database for the town of Koudekerke on December 27, 2026.",
+        "it": "Un nuovo avvistamento UFO è stato ufficialmente registrato nel database olandese per la città di Koudekerke il 27 dicembre 2026.",
+        "es": "Un nuevo avistamiento de OVNIs fue registrado oficialmente en la base de datos holandesa para la ciudad de Koudekerke el 27 de diciembre de 2026.",
+        "pt": "Um novo avistamento de OVNIs foi oficialmente registrado no banco de dados holandês para a cidade de Koudekerke em 27 de dezembro de 2026.",
+        "fr": "Une nouvelle observation d'OVNI a été officiellement enregistrée dans la base de données néerlandaise pour la ville de Koudekerke le 27 décembre 2026.",
+        "ru": "Новое наблюдение НЛО было официально зарегистрировано в голландской базе данных для города Коудекерке 27 декабря 2026 года.",
+        "zh": "2026年12月27日，荷兰数据库正式记录了一起发生在库德凯尔克的不明飞行物目击事件。",
+        "ar": "تم تسجيل مشاهدة جديدة لجسم غامض رسمياً في قاعدة البيانات الهولندية لبلدة كوديكيرك في 27 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "UFO report to the Dutch registry — Koudekerke, Zeeland (27 Dec 2026) Full account: lightf1ow.com/case/a7a38a57",
+          "url": "https://bsky.app/profile/did:plc:z4vhqgjx3b3zzuwqgcyicf57/post/3n5qcoknltr2u"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-95936213",
       "date": "2026-12-28T09:33:13.000Z",
