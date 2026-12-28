@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:24:20.213Z",
+  "updatedAt": "2026-12-28T22:30:03.002Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 1
+      "count": 13
     },
     "gnews": {
       "ok": true,
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 25
+      "count": 26
     },
     "mastodon": {
       "ok": true,
-      "count": 33
+      "count": 34
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-28T21:30:32.438Z",
-      "rawCount": 74,
-      "queued": 5,
-      "kept": 3
+      "updatedAt": "2026-12-28T22:30:02.976Z",
+      "rawCount": 88,
+      "queued": 10,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-28T21:44:37.275Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "3ec2cfdddeeb": 1798496998949,
+    "07839bb804d6": 1798496998949,
+    "3d6463619dfb": 1798496998949,
+    "9aaa4583dc88": 1798496998949,
+    "7fa06f8d0806": 1798496998949,
+    "7e0de8188b4d": 1798496998949,
+    "b949460f77df": 1798496998949,
+    "822962197d92": 1798496998949,
+    "5d1f0b512864": 1798496998949,
     "aec75e710776": 1798495874203,
     "45f791edd90b": 1798495023197,
     "e3dc86484ec0": 1798493425668,
@@ -849,18 +858,114 @@
     "c4f10f31e2a3": 1798163600135,
     "888b1479bb64": 1798162139839,
     "d5a0b004fe9a": 1798162139839,
-    "8e820a9cdf79": 1798159051972,
-    "27962eab9ade": 1798159051972,
-    "307a2ac534f3": 1798159051972,
-    "75b24017a227": 1798159051972,
-    "2fecec8aadea": 1798159051972,
-    "e3bb2cf104f8": 1798156433832,
-    "975e9696ac2b": 1798155052720,
-    "6a94154fd026": 1798155052720,
-    "4ace000a642a": 1798155052720,
-    "7e604d6c879b": 1798155052720
+    "8e820a9cdf79": 1798159051972
   },
   "events": [
+    {
+      "id": "PYX-B94F654A",
+      "date": "2026-12-28T21:38:58.729Z",
+      "firstSeen": "2026-12-17T08:12:27.000Z",
+      "lastSeen": "2026-12-28T21:38:58.729Z",
+      "lat": 41.7868,
+      "lng": -87.7522,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 12,
+      "channels": "GOOGLE NEWS CL, GOOGLE NEWS NZ, GOOGLE NEWS BR, BLUESKY PUBLIC",
+      "location": "Chicago, Illinois, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Southwest flight crew reports large unidentified object near Chicago Midway",
+        "it": "L'equipaggio di un volo Southwest segnala un grande oggetto non identificato vicino a Chicago Midway",
+        "es": "Tripulación de vuelo de Southwest reporta gran objeto no identificado cerca de Chicago Midway",
+        "pt": "Tripulação de voo da Southwest relata grande objeto não identificado perto de Chicago Midway",
+        "fr": "L'équipage d'un vol Southwest signale un grand objet non identifié près de Chicago Midway",
+        "ru": "Экипаж рейса Southwest сообщил о крупном неопознанном объекте рядом с Чикаго Мидуэй",
+        "zh": "西南航空机组人员报告芝加哥中途机场附近出现大型不明物体",
+        "ar": "طاقم رحلة ساوث ويست يبلغ عن جسم كبير مجهول الهوية بالقرب من مطار شيكاغو ميدواي"
+      },
+      "summary": {
+        "en": "The crew of a Southwest Airlines flight reported passing a large unidentified object while on approach to Chicago Midway Airport.",
+        "it": "L'equipaggio di un volo Southwest Airlines ha riferito di aver incrociato un grande oggetto non identificato durante l'avvicinamento all'aeroporto di Chicago Midway.",
+        "es": "La tripulación de un vuelo de Southwest Airlines informó haber pasado junto a un gran objeto no identificado mientras se aproximaba al aeropuerto Chicago Midway.",
+        "pt": "A tripulação de um voo da Southwest Airlines relatou ter passado por um grande objeto não identificado durante a aproximação ao Aeroporto Chicago Midway.",
+        "fr": "L'équipage d'un vol de Southwest Airlines a signalé avoir croisé un grand objet non identifié lors de l'approche de l'aéroport de Chicago Midway.",
+        "ru": "Экипаж рейса Southwest Airlines сообщил, что пролетел мимо крупного неопознанного объекта во время захода на посадку в аэропорт Чикаго Мидуэй.",
+        "zh": "西南航空的一架航班机组人员报告称，在接近芝加哥中途机场时经过了一个大型不明物体。",
+        "ar": "أبلغ طاقم رحلة تابعة لشركة ساوث ويست إيرلاينز عن مروره بجسم كبير مجهول الهوية أثناء اقترابه من مطار شيكاغو ميدواي."
+      },
+      "links": [
+        {
+          "source": "Google News CL",
+          "title": "La tripulación de un Southwest 737 informa de que pasó junto a un objeto no identificado «bastante grande» en la aproximación a Chicago Midway - Avi-Go",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XY2VlZUk3dnZOYklVUkJpM1E0TG1EaW9lbnhzdW54SGlaSDYtdl8tYTdUVk9qb09kYVFQQ3BIaC1GN200T3gzNHNyLTBYSmVhZmZwUVZBeFVxeXRYejdkSExkUXZnOXNRbHFfbXFfa2FWc3dyYjRfR2FiWHVEUQ?oc=5"
+        },
+        {
+          "source": "Google News NZ",
+          "title": "Southwest 737 Pilots Glimpse 'Rather Large' Mystery Object In Landing Lights Near Chicago",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX05MZlhxZ1hxTERSUjZkODBZd0Q3R2FrTEN4VkJ4T2l4MVNrdm1TbV9BdXRLUnBrclJYcFI2UHViNFlWUVhUalRRd2ZjMjNESnZsTVVHUVlLdnFzYWhocVNLS3pQNXdjTkxZdmRwUzMtenRHTGRSN3B5d0ZWZ25FRjVBV3BXNXZ6ZTZTSGZicmd1eXNGanlSS00taUVGUG5HOXc?oc=5"
+        },
+        {
+          "source": "Google News BR",
+          "title": "Tripulação de 737 da Southwest relata ter passado por objeto não identificado “bastante grande” na aproximação a Chicago Midway - Avi-Go",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YS1ZQWmtxOGZJeEstdDNUUllaY0oyMWw5VThuajdNMEprd01vYUpqc3hfZkhhcllwZVU5LUJJUTdzUlFTdDNJUlBSdldtUWhWZk5WYndrLU5HM0dxMllfR3hQMFJrWkpKUWF1T3RDMGlvdUFmanVBSHgtMktVdw?oc=5"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Southwest Airlines pilots reported a “rather large” UFO passing their aircraft at approximately 3,200 feet ...",
+          "url": "https://bsky.app/profile/did:plc:m7ocnguaqzm24zpu3xhj4sbv/post/3n4vojc7iw72r"
+        },
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "Just two days after the UFO sightings by Delta pilots over Oklahoma, there was another incident, reportet b...",
+          "url": "https://bsky.app/profile/did:plc:beclsti4thck2kx6xykfudjv/post/3n4vvenrwbc2z"
+        },
+        {
+          "source": "Google News PH",
+          "title": "Southwest pilots spot mysterious object near Chicago airport. What could it have been?",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMnBDNXBMT3NIMWpYRWprX0xJTTRieFRvT2JIMUhQakpqbUU5UXN6ZU50ai1ua0ZQSFlqeVFiUnNNN1JGejduY0xYMUJ2a2g0RUF4U3RkTzNaakZkeFBTbDgzNUhPeDd5X2hmblJEaWRkMC1XbFhmWmpOYWwwR3IwQ1A2aUNObEl2NFRSNG00RW1hd1ZCclE4UmtEOWtrbzQ1RUlQQ0VYQW5TR0FTTDF0TFFEdkYzb1h0ejhBcjFEWGRQalhPazU00gHbAUFVX3lxTE1uYzdoUTUtWnZBVVdWSnlZN0FOR3E5Y3FIR1hqSk5WTjBGcjJVbzZ5WTdHSG1ERWR3S212aXA0V3FMd0FjY3JlZXZFaldfdTFzTC1jVHByRjcwTUtLWDhtS1VNS1pEcEozcVB0MXFkdW9IME9fUUcwN25DQnpNNE1Sa21obkw0eFZxLV9kdE1JM1MtT3ZEbVBKRmxmOFhLZWg3cGhwcjRheVFINmJ4NTZTMFV2eGp1NlljOUdNbFlHNmNDNXREVm5mWHhNeUZUUGVFNWp2c24zQ0VfYw?oc=5"
+        },
+        {
+          "source": "Google News GH",
+          "title": "Southwest pilots spot \"rather large object\" in landing lights while approaching Chicago Midway Airport",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXZXM0lJRlpOd3JhNFQwWTJsQ05idGNIZC1zdC11Y2NQSFVhNE91VWc0bnlHR3BSSEZPOUU2MlpLRUE0OTJQN0dIOTVKeDdvdGhfTjZpcWxaczA3bGQwdkhmNVE1QUVtVUJ4dEwzNjNOV1hCc1ZFXzdxZ191d29VNTdDdDBHblZOQTIxRkY4SmkxRjRjNy1jejNiZVdrYVBHR2FEZw?oc=5"
+        },
+        {
+          "source": "Google News NZ",
+          "title": "Southwest Pilots Report Mystery Object Near Chicago Midway",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONTJ4Z2phTFpRaWpSakRwMWxVdmVPaTFHNnhyLThjMnNPVXZTQ1hSUVQ5d0QyeURMNUdnVWI3U2ZGREthUG0xVUI0WF9hQTgwalJUTWdidUxuTU9SVGo3LWxXQjBGdGd3bkFYS0NGbkNTVWRqbEhWY1huSmZ5aEhrcWVvQy13dXRHZEJHOXJlWGZNcUNZTGxFYkVjUG8wZm0waUY1eERyRUc?oc=5"
+        },
+        {
+          "source": "Google News KE",
+          "title": "Pilots spot mysterious, 'large object' in the sky over Chicago",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNUxZY0ZNbFpCWVRsblRjbVladFg4TlZNVVQtb3BWcl81R2REUTQwOWQyXzA5X3NvLThNZS05UWhiOUo2c0NyYTBQSlhrMzZiTjNNMlZYNFpVeFlheUhNZkhWSzlwUXRJRklJamNYaGcwZ05RMVVHaU5OM2libTRUZVpUbzA0YjNCNjhSQ3ptODdiZTViQXFHTVRHMNIBoAFBVV95cUxOeTJ5clBDMFVCQlVVMnY3Rm9sTFVPal9Hc3JPMnBMY2FXSG10RW1wbjRzWDJJWjJGNy03azNibnJ4aVdaQm9wVzBfTmZxa1FVOUhlN1lIOVFPVkdJVUs4UEVLRDA0OWpoaXNZaVVJdnJxSXFhUnRObk9YaDlCeDhJNmVBanE3TVRHVmxRSDM0Z3JheGxJb18tZS1KeEVGTFds?oc=5"
+        },
+        {
+          "source": "Google News ZH/TW",
+          "title": "那是什麼？美客機降落芝加哥 機師驚見空中有大型不明物體",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVU2I2aWw4LXlOQ2hWNjg1NkZzVDlOSHZEVDFVTk8xSFRhQ0lUZTkya0t0Z2NvQ29rRTRTMnNpdjhveGlieml6T0hrTjBPaWxQcmZ4UW5GeTQzVUlvUnQ3cGlNdkJRdXlD0gFuQVVfeXFMUGxXQzdSbS1VclNNdEhpdkRQRHNtbzFmcU9iUG13MmJxZWN4MXV1elFWZDdmWWY4LUxzTHY2cnY4NTFseXFsb2d1c0RUTkhlWXlBRHluUmJtN3ZfV0YyaGtfLUtwdjhtTTFuRW1KbUE?oc=5"
+        },
+        {
+          "source": "Google News PH",
+          "title": "Southwest pilots spotted something strange near Chicago Midway — and nobody can explain what it was",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVWtRdWRsam9pUnR2bjh6ZDBfVHN0aGp4azVHQjRQREw1cl9WNjlSNjF0bThraGNRNFZINjROano0aFFVNGZsbXVRdmZYWHBERFZRZk9KM2RRbWtyZlpSa3ByZW1tdEJTR2dyQUM3N3M2NzV4OGk2TDN0WWJEdnY5UmNWMUZuU21VQXl1UjUyVzhORXV6cUJ5MWxPZ2VtcFhheXpTZHpJd1ZIWGVLbVdVOVB5ZmJNOENXQWtWYkZYalhLRkNST01aWkxaWQ?oc=5"
+        },
+        {
+          "source": "Google News BR",
+          "title": "Pilotos relatam passagem por OVNI a 3.200 pés durante aproximação para pouso em Chicago",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SeHM2RDVCVlJXeVFiRTBRbFJrQW5xX2g0V3M4Ry1fZzZFTTQ0MTNCcW45VGxHalRvS29DUlhzTkh5YU1NanFZbVRGVnl1N1VvbUxzU3BqSFNHbUZtclA0RTFwQ3FtQlI3UjhMcDh3?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-4E41CB9E",
       "date": "2026-12-28T21:04:25.000Z",
@@ -3899,111 +4004,6 @@
           "source": "Bluesky (UFO or UAP)",
           "title": "New on Unexplained Feed: Giant UFO-Shaped Cloud Hovers Over Mount Fuji, Japan, Dec 23, 2026, UAP Sighting N...",
           "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5dsjplnks2c"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-B94F654A",
-      "date": "2026-12-23T03:01:04.000Z",
-      "firstSeen": "2026-12-17T08:12:27.000Z",
-      "lastSeen": "2026-12-23T03:01:04.000Z",
-      "lat": 41.7868,
-      "lng": -87.7522,
-      "region": "NA",
-      "domain": "air",
-      "state": 2,
-      "sources": 12,
-      "channels": "GOOGLE NEWS CL, GOOGLE NEWS NZ, GOOGLE NEWS BR, BLUESKY PUBLIC",
-      "location": "Chicago, Illinois, USA",
-      "sector": "americas",
-      "title": {
-        "en": "Southwest flight crew reports large unidentified object near Chicago Midway",
-        "it": "L'equipaggio di un volo Southwest segnala un grande oggetto non identificato vicino a Chicago Midway",
-        "es": "Tripulación de vuelo de Southwest reporta gran objeto no identificado cerca de Chicago Midway",
-        "pt": "Tripulação de voo da Southwest relata grande objeto não identificado perto de Chicago Midway",
-        "fr": "L'équipage d'un vol Southwest signale un grand objet non identifié près de Chicago Midway",
-        "ru": "Экипаж рейса Southwest сообщил о крупном неопознанном объекте рядом с Чикаго Мидуэй",
-        "zh": "西南航空机组人员报告芝加哥中途机场附近出现大型不明物体",
-        "ar": "طاقم رحلة ساوث ويست يبلغ عن جسم كبير مجهول الهوية بالقرب من مطار شيكاغو ميدواي"
-      },
-      "summary": {
-        "en": "The crew of a Southwest Airlines flight reported passing a large unidentified object while on approach to Chicago Midway Airport.",
-        "it": "L'equipaggio di un volo Southwest Airlines ha riferito di aver incrociato un grande oggetto non identificato durante l'avvicinamento all'aeroporto di Chicago Midway.",
-        "es": "La tripulación de un vuelo de Southwest Airlines informó haber pasado junto a un gran objeto no identificado mientras se aproximaba al aeropuerto Chicago Midway.",
-        "pt": "A tripulação de um voo da Southwest Airlines relatou ter passado por um grande objeto não identificado durante a aproximação ao Aeroporto Chicago Midway.",
-        "fr": "L'équipage d'un vol de Southwest Airlines a signalé avoir croisé un grand objet non identifié lors de l'approche de l'aéroport de Chicago Midway.",
-        "ru": "Экипаж рейса Southwest Airlines сообщил, что пролетел мимо крупного неопознанного объекта во время захода на посадку в аэропорт Чикаго Мидуэй.",
-        "zh": "西南航空的一架航班机组人员报告称，在接近芝加哥中途机场时经过了一个大型不明物体。",
-        "ar": "أبلغ طاقم رحلة تابعة لشركة ساوث ويست إيرلاينز عن مروره بجسم كبير مجهول الهوية أثناء اقترابه من مطار شيكاغو ميدواي."
-      },
-      "links": [
-        {
-          "source": "Google News CL",
-          "title": "La tripulación de un Southwest 737 informa de que pasó junto a un objeto no identificado «bastante grande» en la aproximación a Chicago Midway - Avi-Go",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XY2VlZUk3dnZOYklVUkJpM1E0TG1EaW9lbnhzdW54SGlaSDYtdl8tYTdUVk9qb09kYVFQQ3BIaC1GN200T3gzNHNyLTBYSmVhZmZwUVZBeFVxeXRYejdkSExkUXZnOXNRbHFfbXFfa2FWc3dyYjRfR2FiWHVEUQ?oc=5"
-        },
-        {
-          "source": "Google News NZ",
-          "title": "Southwest 737 Pilots Glimpse 'Rather Large' Mystery Object In Landing Lights Near Chicago",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOX05MZlhxZ1hxTERSUjZkODBZd0Q3R2FrTEN4VkJ4T2l4MVNrdm1TbV9BdXRLUnBrclJYcFI2UHViNFlWUVhUalRRd2ZjMjNESnZsTVVHUVlLdnFzYWhocVNLS3pQNXdjTkxZdmRwUzMtenRHTGRSN3B5d0ZWZ25FRjVBV3BXNXZ6ZTZTSGZicmd1eXNGanlSS00taUVGUG5HOXc?oc=5"
-        },
-        {
-          "source": "Google News BR",
-          "title": "Tripulação de 737 da Southwest relata ter passado por objeto não identificado “bastante grande” na aproximação a Chicago Midway - Avi-Go",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YS1ZQWmtxOGZJeEstdDNUUllaY0oyMWw5VThuajdNMEprd01vYUpqc3hfZkhhcllwZVU5LUJJUTdzUlFTdDNJUlBSdldtUWhWZk5WYndrLU5HM0dxMllfR3hQMFJrWkpKUWF1T3RDMGlvdUFmanVBSHgtMktVdw?oc=5"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Southwest Airlines pilots reported a “rather large” UFO passing their aircraft at approximately 3,200 feet ...",
-          "url": "https://bsky.app/profile/did:plc:m7ocnguaqzm24zpu3xhj4sbv/post/3n4vojc7iw72r"
-        },
-        {
-          "source": "Bluesky (UFO or UAP)",
-          "title": "Just two days after the UFO sightings by Delta pilots over Oklahoma, there was another incident, reportet b...",
-          "url": "https://bsky.app/profile/did:plc:beclsti4thck2kx6xykfudjv/post/3n4vvenrwbc2z"
-        },
-        {
-          "source": "Google News PH",
-          "title": "Southwest pilots spot mysterious object near Chicago airport. What could it have been?",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMnBDNXBMT3NIMWpYRWprX0xJTTRieFRvT2JIMUhQakpqbUU5UXN6ZU50ai1ua0ZQSFlqeVFiUnNNN1JGejduY0xYMUJ2a2g0RUF4U3RkTzNaakZkeFBTbDgzNUhPeDd5X2hmblJEaWRkMC1XbFhmWmpOYWwwR3IwQ1A2aUNObEl2NFRSNG00RW1hd1ZCclE4UmtEOWtrbzQ1RUlQQ0VYQW5TR0FTTDF0TFFEdkYzb1h0ejhBcjFEWGRQalhPazU00gHbAUFVX3lxTE1uYzdoUTUtWnZBVVdWSnlZN0FOR3E5Y3FIR1hqSk5WTjBGcjJVbzZ5WTdHSG1ERWR3S212aXA0V3FMd0FjY3JlZXZFaldfdTFzTC1jVHByRjcwTUtLWDhtS1VNS1pEcEozcVB0MXFkdW9IME9fUUcwN25DQnpNNE1Sa21obkw0eFZxLV9kdE1JM1MtT3ZEbVBKRmxmOFhLZWg3cGhwcjRheVFINmJ4NTZTMFV2eGp1NlljOUdNbFlHNmNDNXREVm5mWHhNeUZUUGVFNWp2c24zQ0VfYw?oc=5"
-        },
-        {
-          "source": "Google News GH",
-          "title": "Southwest pilots spot \"rather large object\" in landing lights while approaching Chicago Midway Airport",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWXZXM0lJRlpOd3JhNFQwWTJsQ05idGNIZC1zdC11Y2NQSFVhNE91VWc0bnlHR3BSSEZPOUU2MlpLRUE0OTJQN0dIOTVKeDdvdGhfTjZpcWxaczA3bGQwdkhmNVE1QUVtVUJ4dEwzNjNOV1hCc1ZFXzdxZ191d29VNTdDdDBHblZOQTIxRkY4SmkxRjRjNy1jejNiZVdrYVBHR2FEZw?oc=5"
-        },
-        {
-          "source": "Google News NZ",
-          "title": "Southwest Pilots Report Mystery Object Near Chicago Midway",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONTJ4Z2phTFpRaWpSakRwMWxVdmVPaTFHNnhyLThjMnNPVXZTQ1hSUVQ5d0QyeURMNUdnVWI3U2ZGREthUG0xVUI0WF9hQTgwalJUTWdidUxuTU9SVGo3LWxXQjBGdGd3bkFYS0NGbkNTVWRqbEhWY1huSmZ5aEhrcWVvQy13dXRHZEJHOXJlWGZNcUNZTGxFYkVjUG8wZm0waUY1eERyRUc?oc=5"
-        },
-        {
-          "source": "Google News KE",
-          "title": "Pilots spot mysterious, 'large object' in the sky over Chicago",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNUxZY0ZNbFpCWVRsblRjbVladFg4TlZNVVQtb3BWcl81R2REUTQwOWQyXzA5X3NvLThNZS05UWhiOUo2c0NyYTBQSlhrMzZiTjNNMlZYNFpVeFlheUhNZkhWSzlwUXRJRklJamNYaGcwZ05RMVVHaU5OM2libTRUZVpUbzA0YjNCNjhSQ3ptODdiZTViQXFHTVRHMNIBoAFBVV95cUxOeTJ5clBDMFVCQlVVMnY3Rm9sTFVPal9Hc3JPMnBMY2FXSG10RW1wbjRzWDJJWjJGNy03azNibnJ4aVdaQm9wVzBfTmZxa1FVOUhlN1lIOVFPVkdJVUs4UEVLRDA0OWpoaXNZaVVJdnJxSXFhUnRObk9YaDlCeDhJNmVBanE3TVRHVmxRSDM0Z3JheGxJb18tZS1KeEVGTFds?oc=5"
-        },
-        {
-          "source": "Google News ZH/TW",
-          "title": "那是什麼？美客機降落芝加哥 機師驚見空中有大型不明物體",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVU2I2aWw4LXlOQ2hWNjg1NkZzVDlOSHZEVDFVTk8xSFRhQ0lUZTkya0t0Z2NvQ29rRTRTMnNpdjhveGlieml6T0hrTjBPaWxQcmZ4UW5GeTQzVUlvUnQ3cGlNdkJRdXlD0gFuQVVfeXFMUGxXQzdSbS1VclNNdEhpdkRQRHNtbzFmcU9iUG13MmJxZWN4MXV1elFWZDdmWWY4LUxzTHY2cnY4NTFseXFsb2d1c0RUTkhlWXlBRHluUmJtN3ZfV0YyaGtfLUtwdjhtTTFuRW1KbUE?oc=5"
-        },
-        {
-          "source": "Google News PH",
-          "title": "Southwest pilots spotted something strange near Chicago Midway — and nobody can explain what it was",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVWtRdWRsam9pUnR2bjh6ZDBfVHN0aGp4azVHQjRQREw1cl9WNjlSNjF0bThraGNRNFZINjROano0aFFVNGZsbXVRdmZYWHBERFZRZk9KM2RRbWtyZlpSa3ByZW1tdEJTR2dyQUM3N3M2NzV4OGk2TDN0WWJEdnY5UmNWMUZuU21VQXl1UjUyVzhORXV6cUJ5MWxPZ2VtcFhheXpTZHpJd1ZIWGVLbVdVOVB5ZmJNOENXQWtWYkZYalhLRkNST01aWkxaWQ?oc=5"
-        },
-        {
-          "source": "Google News BR",
-          "title": "Pilotos relatam passagem por OVNI a 3.200 pés durante aproximação para pouso em Chicago",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SeHM2RDVCVlJXeVFiRTBRbFJrQW5xX2g0V3M4Ry1fZzZFTTQ0MTNCcW45VGxHalRvS29DUlhzTkh5YU1NanFZbVRGVnl1N1VvbUxzU3BqSFNHbUZtclA0RTFwQ3FtQlI3UjhMcDh3?oc=5"
         }
       ],
       "checks": {
