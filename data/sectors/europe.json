@@ -1,18 +1,18 @@
 {
   "sector": "europe",
-  "updatedAt": "2026-12-28T04:00:25.976Z",
+  "updatedAt": "2026-12-28T05:13:45.482Z",
   "rawCount": 43,
-  "queued": 0,
+  "queued": 1,
   "kept": 0,
   "aiVerifier": {
-    "enabled": false,
-    "model": "idle",
-    "idle": true
+    "enabled": true,
+    "model": "gemini-3.1-flash-lite",
+    "idle": false
   },
   "sources": {
     "gdelt": {
       "queried": true,
-      "ok": true,
+      "ok": false,
       "count": 0
     },
     "gnews": {
