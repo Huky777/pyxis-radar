@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T01:53:44.516Z",
+  "updatedAt": "2026-12-28T01:58:56.813Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 162
+      "count": 164
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 27
+      "count": 24
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-28T00:39:11.240Z",
-      "rawCount": 73,
+      "updatedAt": "2026-12-28T01:58:56.786Z",
+      "rawCount": 72,
       "queued": 10,
-      "kept": 0
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-28T01:11:48.552Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "db7b8a068303": 1798423089883,
+    "7c18d4f45d0f": 1798423089883,
+    "34635a998d32": 1798423089883,
+    "949c003244ed": 1798423089883,
+    "0be5e1fe4bdb": 1798423089883,
+    "f8b370383eff": 1798423089883,
+    "cc20c9ce79ca": 1798423089883,
+    "6db02ecf0459": 1798423089883,
+    "2f9d54435cef": 1798423089883,
     "8db871083a97": 1798422414100,
     "60f4178e66bb": 1798418298661,
     "228c330d5e3b": 1798418298661,
@@ -849,18 +858,60 @@
     "9eb2c321d2df": 1798077209587,
     "bfa00875c9bf": 1798077209587,
     "ac60e54bec44": 1798077209587,
-    "47c185c683f8": 1798077209587,
-    "f5ec7b05311b": 1798077209587,
-    "8815982cd7da": 1798077209587,
-    "ee2e99651bbf": 1798077209587,
-    "3be77a915538": 1798077209587,
-    "d1ed05c2c7ee": 1798077209587,
-    "6fc93008d63c": 1798076898481,
-    "03913f1a7f8c": 1798072681295,
-    "f86adabf3b5d": 1798072681295,
-    "b3e12fc2d109": 1798072681295
+    "47c185c683f8": 1798077209587
   },
   "events": [
+    {
+      "id": "PYX-8C50DD97",
+      "date": "2026-12-27T23:42:17.821Z",
+      "firstSeen": "2026-12-27T23:42:17.821Z",
+      "lastSeen": "2026-12-27T23:42:17.821Z",
+      "sightingDate": "2026-12-27",
+      "lat": 19.0413,
+      "lng": -98.2062,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Puebla, Mexico",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified aerial phenomenon reported in Puebla, Mexico",
+        "it": "Fenomeno aereo non identificato segnalato a Puebla, Messico",
+        "es": "Fenómeno aéreo no identificado reportado en Puebla, México",
+        "pt": "Fenômeno aéreo não identificado relatado em Puebla, México",
+        "fr": "Phénomène aérien non identifié signalé à Puebla, au Mexique",
+        "ru": "Неопознанное воздушное явление зафиксировано в Пуэбле, Мексика",
+        "zh": "墨西哥普埃布拉报告不明空中现象",
+        "ar": "ظاهرة جوية غير محددة تم الإبلاغ عنها في بويبلا، المكسيك"
+      },
+      "summary": {
+        "en": "An eyewitness report of an unidentified aerial phenomenon was documented in Puebla, Mexico, on December 27, 2026. No conventional explanation has been provided for the observation.",
+        "it": "Un rapporto di testimone oculare di un fenomeno aereo non identificato è stato documentato a Puebla, in Messico, il 27 dicembre 2026. Non è stata fornita alcuna spiegazione convenzionale per l'osservazione.",
+        "es": "Un informe de testigo ocular de un fenómeno aéreo no identificado fue documentado en Puebla, México, el 27 de diciembre de 2026. No se ha proporcionado ninguna explicación convencional para la observación.",
+        "pt": "Um relato de testemunha ocular de um fenômeno aéreo não identificado foi documentado em Puebla, México, em 27 de dezembro de 2026. Nenhuma explicação convencional foi fornecida para a observação.",
+        "fr": "Un témoignage oculaire d'un phénomène aérien non identifié a été documenté à Puebla, au Mexique, le 27 décembre 2026. Aucune explication conventionnelle n'a été fournie pour cette observation.",
+        "ru": "Отчет очевидца о неопознанном воздушном явлении был задокументирован в Пуэбле, Мексика, 27 декабря 2026 года. Обычного объяснения для этого наблюдения предоставлено не было.",
+        "zh": "2026年12月27日，墨西哥普埃布拉记录到一起不明空中现象的目击报告。目前尚未对该观测结果给出常规解释。",
+        "ar": "تم توثيق تقرير شاهد عيان عن ظاهرة جوية غير محددة في بويبلا، المكسيك، في 27 ديسمبر 2026. لم يتم تقديم أي تفسير تقليدي للمشاهدة."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "We are not alone in the universe. Puebla, Mexico. #UFO #OVNI #UAP #Aliens #ETs #Ebens #Anomaly #IBelieve 🛸 👽",
+          "url": "https://bsky.app/profile/did:plc:bsr2lipnrdzoe4ak7pb7whgn/post/3n5oshsi5uc2t"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-90117D2C",
       "date": "2026-12-27T20:16:34.000Z",
