@@ -1,7 +1,7 @@
 {
   "sector": "eurasia",
-  "updatedAt": "2026-12-29T16:07:57.473Z",
-  "rawCount": 28,
+  "updatedAt": "2026-12-29T17:08:40.680Z",
+  "rawCount": 34,
   "queued": 0,
   "kept": 0,
   "aiVerifier": {
@@ -18,7 +18,7 @@
     "gnews": {
       "queried": true,
       "ok": true,
-      "count": 28
+      "count": 34
     },
     "reddit": {
       "queried": false,
