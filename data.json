@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T10:57:08.833Z",
+  "updatedAt": "2026-12-29T11:09:11.344Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 168
+      "count": 169
     },
     "reddit": {
       "ok": false,
@@ -40,9 +40,9 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-29T10:11:46.013Z",
-      "rawCount": 36,
-      "queued": 3,
+      "updatedAt": "2026-12-29T11:09:11.317Z",
+      "rawCount": 37,
+      "queued": 4,
       "kept": 1
     },
     "apac": {
@@ -59,6 +59,9 @@
     }
   },
   "rejectedCache": {
+    "8b26930bd66d": 1798542546837,
+    "2f142b32268f": 1798542546837,
+    "d80377dd06af": 1798542546837,
     "55f6ded5fb10": 1798541826080,
     "a108ebdf027e": 1798540973856,
     "a44e9567acab": 1798540973856,
@@ -855,10 +858,7 @@
     "1cb242ecbb8d": 1798202131726,
     "967b717e4f2a": 1798202131726,
     "bc44e3719f16": 1798201324843,
-    "5d55e96fd570": 1798200490214,
-    "0732b52786f4": 1798200490214,
-    "660ecde3c573": 1798198327962,
-    "0a9da181a64c": 1798198327962
+    "5d55e96fd570": 1798200490214
   },
   "events": [
     {
@@ -1502,16 +1502,16 @@
     },
     {
       "id": "PYX-95936213",
-      "date": "2026-12-28T09:33:13.000Z",
+      "date": "2026-12-28T09:37:54.000Z",
       "firstSeen": "2026-12-28T09:33:13.000Z",
-      "lastSeen": "2026-12-28T09:33:13.000Z",
+      "lastSeen": "2026-12-28T09:37:54.000Z",
       "sightingDate": "2026-12-28",
       "lat": 35.6762,
       "lng": 139.6503,
       "region": "APAC",
       "domain": "air",
-      "state": 1,
-      "sources": 1,
+      "state": 2,
+      "sources": 2,
       "channels": "GOOGLE NEWS HK",
       "location": "Tokyo, Japan",
       "sector": "eurasia",
@@ -1540,6 +1540,11 @@
           "source": "Google News HK",
           "title": "日本上空驚見「不明飛行物」！多視角畫面曝光 網驚：這絕非AI | 民視新聞網",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXd2lEZHB4bU1XVGFYV29INEFQcl9jRnZ5UkVzYlhqOVVmTWU5Y1BRY3ZvOWVsRXhlMnpSdTYwUXJ5akUyWWhxU1lqdDZiOWloRnhYcUlB?oc=5"
+        },
+        {
+          "source": "Google News HK",
+          "title": "日本上空驚見「不明飛行物」！多視角畫面曝光 網驚：這絕非AI",
+          "url": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQSEl0bklpbGpMVTZsN0hJRmstMi1qLW9wRk52ZXdRUjkyNi1mVXZFSGNTWFp0UXMxSHgtNTVaNmNoak50eWVrTjFjMWpPOUFyQnU1YXpMOHJZNVNGeUs2RTJScFJsZU1YRVNoMlNMRTY5VVlySFpKMDM2TDl0VUxHWGRsMHFrdzVzWUxiRUl6anA3d2t5MERqVGlMRi1MWGtaVUk3c0tBbU5HSUR3aTBPRmJEQ0w1ZzFWLU5sVUdlQUhhdVBnTmJmYlBRNW1HY3o2WV9IMzM0cWFPR2RfUXRDOWVKSkl5dTNJbm9RUlhSMDYwYXotNE9DekVuQ1BUWjBRVG90T25sM0E4QXQxcldoaUxOcWx1VHhNVzd4RkZCckxka0JPSXdFWHpEODdNci1oQ3c0RklGa0N0SGhqVHpqYWRYeGR6aVdiM2R3UFdrWUVPOEZKVU9YcTRXUXFXTVdsNXhYY3BNcHp6SWxfTy1z?oc=5"
         }
       ],
       "checks": {
