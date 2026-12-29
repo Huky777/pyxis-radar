@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T17:08:40.706Z",
+  "updatedAt": "2026-12-29T17:19:54.597Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -46,10 +46,10 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-29T16:21:03.855Z",
+      "updatedAt": "2026-12-29T17:19:54.584Z",
       "rawCount": 48,
-      "queued": 1,
-      "kept": 0
+      "queued": 2,
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-29T16:31:45.839Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "a7b2540da21f": 1798564791145,
     "adc08342aa3d": 1798562423167,
     "8d7961f95c5a": 1798562423167,
     "745eae5cf1ef": 1798562423167,
@@ -857,10 +858,60 @@
     "795f9c46fbda": 1798229157877,
     "b6bac14c0b89": 1798229157877,
     "ec30317740c6": 1798229157877,
-    "03c0b3b60be5": 1798228595594,
-    "3c080bc38428": 1798227439459
+    "03c0b3b60be5": 1798228595594
   },
   "events": [
+    {
+      "id": "PYX-00DEF3A2",
+      "date": "2026-12-29T16:40:07.000Z",
+      "firstSeen": "2026-12-29T16:40:07.000Z",
+      "lastSeen": "2026-12-29T16:40:07.000Z",
+      "sightingDate": "2026-12-29",
+      "lat": 39.9355,
+      "lng": -91.3932,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS NZ",
+      "location": "Quincy, Illinois, USA",
+      "sector": "apac",
+      "title": {
+        "en": "Eyewitness Reports Black Boomerang Object Over Illinois",
+        "it": "Testimone avvista un oggetto a forma di boomerang nero sopra l'Illinois",
+        "es": "Testigo avista un objeto negro en forma de boomerang sobre Illinois",
+        "pt": "Testemunha avista objeto preto em forma de bumerangue sobre Illinois",
+        "fr": "Un témoin aperçoit un objet noir en forme de boomerang au-dessus de l'Illinois",
+        "ru": "Очевидец заметил черный объект в форме бумеранга над Иллинойсом",
+        "zh": "目击者在伊利诺伊州上空发现黑色回旋镖状物体",
+        "ar": "شاهد عيان يرصد جسماً أسود على شكل بوميرانغ فوق إلينوي"
+      },
+      "summary": {
+        "en": "An eyewitness in Quincy, Illinois, reported observing a black, boomerang-shaped object while skywatching for meteors on December 29, 2026.",
+        "it": "Un testimone a Quincy, Illinois, ha riferito di aver osservato un oggetto nero a forma di boomerang mentre osservava le meteore il 29 dicembre 2026.",
+        "es": "Un testigo en Quincy, Illinois, informó haber observado un objeto negro en forma de boomerang mientras observaba meteoros el 29 de diciembre de 2026.",
+        "pt": "Uma testemunha em Quincy, Illinois, relatou ter observado um objeto preto em forma de bumerangue enquanto observava meteoros em 29 de dezembro de 2026.",
+        "fr": "Un témoin à Quincy, dans l'Illinois, a déclaré avoir observé un objet noir en forme de boomerang alors qu'il observait des météores le 29 décembre 2026.",
+        "ru": "Очевидец в Куинси, штат Иллинойс, сообщил о наблюдении черного объекта в форме бумеранга во время наблюдения за метеорами 29 декабря 2026 года.",
+        "zh": "伊利诺伊州昆西的一名目击者报告称，在2026年12月29日观测流星时，发现了一个黑色的回旋镖状物体。",
+        "ar": "أبلغ شاهد عيان في كوينسي، إلينوي، عن رصد جسم أسود على شكل بوميرانغ أثناء مراقبة الشهب في 29 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Google News NZ",
+          "title": "Looking for Meteors, Illinois Eyewitness Spots Black Boomerang",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAyNmFhb0tacktOQURBSUswYngzSXFocUZ2UHJLTG8tYW1fZjNINWtxQV83Z01ZZTJYZHloT3lwSWVDcW52d3UtRDlmOEFTdlVKeDhRRGF1VmhkQzdfZkt0TnVkWQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "BSKY-3n4klor2aud26",
       "date": "2026-12-29T14:05:02.984Z",
