@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:57:59.582Z",
+  "updatedAt": "2026-12-29T22:08:57.526Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 172
+      "count": 171
     },
     "reddit": {
       "ok": false,
@@ -46,10 +46,10 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-29T21:15:51.190Z",
-      "rawCount": 50,
-      "queued": 1,
-      "kept": 1
+      "updatedAt": "2026-12-29T22:08:57.501Z",
+      "rawCount": 49,
+      "queued": 3,
+      "kept": 3
     },
     "africa_mena": {
       "updatedAt": "2026-12-29T21:24:47.899Z",
@@ -3227,7 +3227,7 @@
       "region": "APAC",
       "domain": "air",
       "state": 2,
-      "sources": 2,
+      "sources": 4,
       "channels": "GOOGLE NEWS IN, GOOGLE NEWS KR, GOOGLE NEWS ZA, GOOGLE NEWS NG",
       "location": "Yellow Sea, International Waters",
       "sector": "eurasia",
@@ -3261,6 +3261,16 @@
           "source": "Google News KR",
           "title": "서해에 뜬 '별 모양' UFO…미 국방부 \"설명 못할 미스터리\"",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUUZ2UnBORmtHbW5vWFJNOVFhaGswUVlMUVlDcWpsdkhHVTZjeXpYaTY4eGd0YVRlRGdYVDRxWndUeVdMdmRiVlRxS2RBa0Y4TFIwMnlsd0NCR0t5S05lZ1dud1JlenZFSTJqOWdZSjJtQ04wNU5GUWp4cFFKUjFlU0dUbW9oaGZqVFVrWWswNA?oc=5"
+        },
+        {
+          "source": "Google News KR",
+          "title": "서해에 뜬 '별 모양' UFO…美 국방부 \"설명 못할 미스터리\"",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSm9sVVI5S1dEUzIyTmJJQy1jbmZXWnBDc0s3aDhUZk1GN2wtSUNHcVR4MUYtNlNMRm9MV25mZXkweEZPWHdlWS13ekJ3OGdKVjdleFh2WXVfYXdYbkVEQ2lubGFZZDBLLTg5LW5xSF9mSzFISk54R3R3RHBxQlVBOQ?oc=5"
+        },
+        {
+          "source": "Google News KR",
+          "title": "한반도 서해상에 '육각 별 모양' UFO…적외선 센서 보던 미군 '깜짝'",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FeUVkZ0h1S2RXbXdZSkZrQmwxczhZNkRzNjJlcExydE1nUEM5dTZYOU00S0tsNzhTVjlCREZ6MWVlMnBFOXM2QUV5UlpyeW5PQmRVek1sOEVzQ2FmT2g1bFhFTFBuUFc20gFuQVVfeXFMTmMtR3lSTTl1UnNVTWw3S28tWkRkOU9GOUk1blk0QXgtZlJUTTVYMmgtRGRVTVlLREpNUElJVWl5SjJWUWpLcFBIY0s3QS03cnE4cFdfTlFwTWlqZTJxUDlmNlQ4ZTBNY3B4azlKaEE?oc=5"
         }
       ],
       "checks": {

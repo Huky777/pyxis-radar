@@ -1,9 +1,9 @@
 {
   "sector": "apac",
-  "updatedAt": "2026-12-29T21:15:51.190Z",
-  "rawCount": 50,
-  "queued": 1,
-  "kept": 1,
+  "updatedAt": "2026-12-29T22:08:57.501Z",
+  "rawCount": 49,
+  "queued": 3,
+  "kept": 3,
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite",
@@ -18,7 +18,7 @@
     "gnews": {
       "queried": true,
       "ok": true,
-      "count": 44
+      "count": 43
     },
     "reddit": {
       "queried": false,
