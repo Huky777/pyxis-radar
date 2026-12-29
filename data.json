@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:26:00.614Z",
+  "updatedAt": "2026-12-29T18:39:37.550Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 127
+      "count": 126
     },
     "reddit": {
       "ok": false,
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 25
+      "count": 28
     },
     "mastodon": {
       "ok": true,
-      "count": 30
+      "count": 24
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-29T17:38:04.006Z",
-      "rawCount": 74,
-      "queued": 5,
-      "kept": 0
+      "updatedAt": "2026-12-29T18:39:37.511Z",
+      "rawCount": 70,
+      "queued": 10,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-29T17:50:46.951Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "e2f10c8cf437": 1798569568267,
+    "9f292e3f34ba": 1798569568267,
+    "20eba8972965": 1798569568267,
+    "efdecbfdd329": 1798569568267,
+    "087192fdb8a8": 1798569568267,
+    "662ae712545c": 1798569568267,
+    "a0a5215beb8c": 1798569568267,
+    "e177efa4b77a": 1798569568267,
+    "597c50e8a011": 1798569568267,
     "0fb4b28998df": 1798568755625,
     "4f375bd84a28": 1798568755625,
     "fc407ca9dfd8": 1798567927327,
@@ -849,18 +858,60 @@
     "6680bef2d610": 1798234029143,
     "93e7fd71a6ec": 1798234029143,
     "0830dc30e876": 1798234029143,
-    "4859ddd8c100": 1798234029143,
-    "df794ab81d8f": 1798234029143,
-    "eeff17d6b459": 1798234029143,
-    "159929da45e3": 1798234029143,
-    "775075901610": 1798232912103,
-    "a13f6fe8e034": 1798231414633,
-    "be67e5149394": 1798230506483,
-    "905ba5be7217": 1798230506483,
-    "352c6ff48836": 1798230506483,
-    "11a12c027944": 1798230506483
+    "4859ddd8c100": 1798234029143
   },
   "events": [
+    {
+      "id": "PYX-F517537A",
+      "date": "2026-12-29T16:40:15.212Z",
+      "firstSeen": "2026-12-29T16:40:15.212Z",
+      "lastSeen": "2026-12-29T16:40:15.212Z",
+      "sightingDate": "2026-12-29",
+      "lat": 44.9591,
+      "lng": -89.6301,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Wausau, Wisconsin, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Mass UFO sighting reported across central and northern Wisconsin",
+        "it": "Avvistamento di massa di UFO segnalato nel Wisconsin centrale e settentrionale",
+        "es": "Avistamiento masivo de ovnis reportado en el centro y norte de Wisconsin",
+        "pt": "Avistamento em massa de OVNIs relatado no centro e norte de Wisconsin",
+        "fr": "Observation massive d'OVNI signalée dans le centre et le nord du Wisconsin",
+        "ru": "Массовое наблюдение НЛО в центральном и северном Висконсине",
+        "zh": "威斯康星州中北部报告大规模不明飞行物目击事件",
+        "ar": "تم الإبلاغ عن مشاهدة جماعية لجسم طائر مجهول في وسط وشمال ويسكونسن"
+      },
+      "summary": {
+        "en": "Over 500 witnesses reported observing an unidentified aerial phenomenon across central and northern Wisconsin today.",
+        "it": "Oltre 500 testimoni hanno riferito di aver osservato un fenomeno aereo non identificato nel Wisconsin centrale e settentrionale oggi.",
+        "es": "Más de 500 testigos informaron haber observado un fenómeno aéreo no identificado en el centro y norte de Wisconsin hoy.",
+        "pt": "Mais de 500 testemunhas relataram ter observado um fenômeno aéreo não identificado no centro e norte de Wisconsin hoje.",
+        "fr": "Plus de 500 témoins ont déclaré avoir observé un phénomène aérien non identifié dans le centre et le nord du Wisconsin aujourd'hui.",
+        "ru": "Более 500 свидетелей сообщили о наблюдении неопознанного воздушного явления в центральном и северном Висконсине сегодня.",
+        "zh": "今天，超过500名目击者报告在威斯康星州中北部观察到了不明空中现象。",
+        "ar": "أبلغ أكثر من 500 شاهد عن رصد ظاهرة جوية غير محددة الهوية عبر وسط وشمال ويسكونسن اليوم."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "UFO spotted by over 500 people in central to northern WI",
+          "url": "https://bsky.app/profile/did:plc:qn3vews2hilvecltbt7gh5yq/post/3n5t3sxwwvn26"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-00DEF3A2",
       "date": "2026-12-29T16:40:07.000Z",
