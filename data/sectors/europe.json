@@ -1,13 +1,13 @@
 {
   "sector": "europe",
-  "updatedAt": "2026-12-29T05:54:29.720Z",
-  "rawCount": 40,
-  "queued": 1,
+  "updatedAt": "2026-12-29T07:24:16.051Z",
+  "rawCount": 37,
+  "queued": 0,
   "kept": 0,
   "aiVerifier": {
-    "enabled": true,
-    "model": "gemini-3.1-flash-lite",
-    "idle": false
+    "enabled": false,
+    "model": "idle",
+    "idle": true
   },
   "sources": {
     "gdelt": {
@@ -33,7 +33,7 @@
     "mastodon": {
       "queried": true,
       "ok": true,
-      "count": 10
+      "count": 7
     }
   }
 }
