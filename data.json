@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T18:39:37.550Z",
+  "updatedAt": "2026-12-29T18:57:21.070Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -34,9 +34,9 @@
       "kept": 1
     },
     "europe": {
-      "updatedAt": "2026-12-29T17:50:46.951Z",
+      "updatedAt": "2026-12-29T18:57:21.052Z",
       "rawCount": 37,
-      "queued": 1,
+      "queued": 2,
       "kept": 1
     },
     "eurasia": {
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "29b19d308fbb": 1798570637943,
     "e2f10c8cf437": 1798569568267,
     "9f292e3f34ba": 1798569568267,
     "20eba8972965": 1798569568267,
@@ -857,8 +858,7 @@
     "ad48280e2917": 1798234029143,
     "6680bef2d610": 1798234029143,
     "93e7fd71a6ec": 1798234029143,
-    "0830dc30e876": 1798234029143,
-    "4859ddd8c100": 1798234029143
+    "0830dc30e876": 1798234029143
   },
   "events": [
     {
@@ -2364,8 +2364,8 @@
       "region": "EU",
       "domain": "air",
       "state": 0,
-      "sources": 3,
-      "channels": "BLUESKY PUBLIC, GOOGLE NEWS NZ",
+      "sources": 4,
+      "channels": "BLUESKY PUBLIC, GOOGLE NEWS NZ, GOOGLE NEWS ES",
       "location": "Finland",
       "sector": "americas",
       "title": {
@@ -2403,6 +2403,11 @@
           "source": "Google News NZ",
           "title": "Mystery object blasted from Finnish sky was Russian Kh-101 cruise missile, Finland’s president says",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QUkJwR2JkMmw2aVFLRVhVbzVIcEQ0UGZBS2wtMlpaMEU0RlVubU9LSm1GSFZGOHJVVVAyV0piLVVFc1hBVks1Mng4R3E?oc=5"
+        },
+        {
+          "source": "Google News ES",
+          "title": "Finlandia asegura \"muy probablemente\" que el objeto derribado el pasado miércoles era un misil ruso",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPMUw2cjRCNno4RFRDOGdjSkRzVkdCSU1xQ3hpVEU3Y2pHNkFmdGRBM0F5dllfUGpoMElsQWhoZkRfNzdXZUdyQnRkTkZ4TVgyRWtpNmpKakEydVhsSTRVSkVFT3pTRXE4X1gxbTdPaFBnZDdoTmx5Ty1iT0dXd0doUEJCeHhmcDgtX1dhNGdlS29BS2ZCTXFxckNZenl3UlMwUDdsN1ozSEREeHFfdVNWZGU3ckZKLXluZG1iSmJCNDBHdEdrNFZaYmEwMUF1LW93ZVUyLVZ2ZTdlWGNWajVYdWhMSGNrNi1hcjVNVXlaOE5HZjE4VVlwatIB-AFBVV95cUxQaXZORGdlSnY2YTdSQWFDUDlkRDhqNzE5ME4wZzRXQmhnVWZheGZ0c0c4UnlHZU9SUkFwRTVkTUF4YUpFRGhZV2h4Nm5tcElyNWM2Uk5wNUdpVXVqYVo3bHNTaFVKSTVkSGV1a1NKR2NGUjRwUmFYdG9wdFJfYzJrd2JyVUpOWE1lSEd5TGl2QnViM3RBTnlLdVlubFpEWVcxTFdaVzFWSU9XVWNlVDR5Wkt0S0RwUG9ENzU5dnhFXzlxSnJGYWZlYmRobTdjU0czaGhDejk2MHJXbktNN0FTRURaMlJKYlV5UHFQVi1qSjZjZEZOa01oVQ?oc=5"
         }
       ],
       "checks": {
