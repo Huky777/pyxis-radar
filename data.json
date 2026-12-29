@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T11:31:20.592Z",
+  "updatedAt": "2026-12-29T11:39:33.166Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 24
+      "count": 28
     },
     "mastodon": {
       "ok": true,
-      "count": 27
+      "count": 28
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-29T10:43:44.781Z",
-      "rawCount": 69,
-      "queued": 8,
-      "kept": 0
+      "updatedAt": "2026-12-29T11:39:33.143Z",
+      "rawCount": 74,
+      "queued": 10,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-29T10:57:08.812Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "a35a0a505597": 1798544370239,
+    "ae5f8a25227a": 1798544370239,
+    "74fc76318c3d": 1798544370239,
+    "bc0b88b5d706": 1798544370239,
+    "4ea5306bdb15": 1798544370239,
+    "88779efae78e": 1798544370239,
+    "e0998306e071": 1798544370239,
+    "3ecc46e057e9": 1798544370239,
+    "3d8df4118ea7": 1798544370239,
     "9c3dc40d34ee": 1798543298355,
     "8b26930bd66d": 1798542546837,
     "2f142b32268f": 1798542546837,
@@ -849,18 +858,60 @@
     "a42c0af70b09": 1798209559576,
     "91dd6708161a": 1798209559576,
     "92a2ac62eae5": 1798206297960,
-    "d82ead92b016": 1798206297960,
-    "e922ac523513": 1798206297960,
-    "a726141e146a": 1798206297960,
-    "4be560cadbbb": 1798205991673,
-    "eb785a4b13c1": 1798205287143,
-    "612b28e8363f": 1798203361200,
-    "1c5457b405c8": 1798202131726,
-    "1cb242ecbb8d": 1798202131726,
-    "967b717e4f2a": 1798202131726,
-    "bc44e3719f16": 1798201324843
+    "d82ead92b016": 1798206297960
   },
   "events": [
+    {
+      "id": "PYX-E9A93E12",
+      "date": "2026-12-29T10:52:10.259Z",
+      "firstSeen": "2026-12-29T10:52:10.259Z",
+      "lastSeen": "2026-12-29T10:52:10.259Z",
+      "sightingDate": "2026-12-29",
+      "lat": 57.7089,
+      "lng": 11.9746,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Gothenburg, Sweden",
+      "sector": "americas",
+      "title": {
+        "en": "Red-orange object sighting in Gothenburg",
+        "it": "Avvistamento di oggetto rosso-arancio a Göteborg",
+        "es": "Avistamiento de objeto rojo-naranja en Gotemburgo",
+        "pt": "Avistamento de objeto vermelho-alaranjado em Gotemburgo",
+        "fr": "Observation d'un objet rouge-orange à Göteborg",
+        "ru": "Наблюдение красно-оранжевого объекта в Гётеборге",
+        "zh": "哥德堡出现红橙色物体目击事件",
+        "ar": "رصد جسم أحمر برتقالي في غوتنبرغ"
+      },
+      "summary": {
+        "en": "A witness reported a red-orange spherical object descending over Kviberg Cemetery in Gothenburg after midnight.",
+        "it": "Un testimone ha riferito di un oggetto sferico rosso-arancio che scendeva sopra il cimitero di Kviberg a Göteborg dopo mezzanotte.",
+        "es": "Un testigo informó de un objeto esférico rojo-naranja que descendía sobre el cementerio de Kviberg en Gotemburgo después de la medianoche.",
+        "pt": "Uma testemunha relatou um objeto esférico vermelho-alaranjado descendo sobre o Cemitério Kviberg em Gotemburgo após a meia-noite.",
+        "fr": "Un témoin a signalé un objet sphérique rouge-orange descendant au-dessus du cimetière de Kviberg à Göteborg après minuit.",
+        "ru": "Свидетель сообщил о красно-оранжевом сферическом объекте, спускавшемся над кладбищем Квиберг в Гётеборге после полуночи.",
+        "zh": "一名目击者报告称，午夜过后，一个红橙色的球形物体在哥德堡的克维伯格公墓上空下降。",
+        "ar": "أبلغ شاهد عن جسم كروي أحمر برتقالي يهبط فوق مقبرة كفيبرغ في غوتنبرغ بعد منتصف الليل."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "After midnight in Gothenburg, a woman watched a red-orange ball the size of three basketballs sink slowly o...",
+          "url": "https://bsky.app/profile/did:plc:akamyvhk6gwklgg74p327ovw/post/3n5siekgrls2l"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-BC5E38AA",
       "date": "2026-12-29T04:02:40.000Z",
