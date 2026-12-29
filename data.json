@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:59:54.632Z",
+  "updatedAt": "2026-12-29T09:18:11.880Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 169
+      "count": 170
     },
     "reddit": {
       "ok": false,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-29T08:23:21.932Z",
+      "updatedAt": "2026-12-29T09:18:11.863Z",
       "rawCount": 36,
-      "queued": 4,
-      "kept": 2
+      "queued": 5,
+      "kept": 3
     },
     "apac": {
       "updatedAt": "2026-12-29T08:30:04.619Z",
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "6852ffbc7b1b": 1798535872944,
+    "6dbea76677a8": 1798535872944,
     "1a3a573a4cad": 1798533965749,
     "3e48fe1eab77": 1798533965749,
     "b75b05929ef4": 1798533965749,
@@ -856,9 +858,7 @@
     "85cf67b6841a": 1798195084083,
     "0d5f933ee703": 1798195084083,
     "5f2858320775": 1798195084083,
-    "2a2838b35751": 1798195084083,
-    "2a62fb7ef7f3": 1798195084083,
-    "fca2f63392e4": 1798195084083
+    "2a2838b35751": 1798195084083
   },
   "events": [
     {
@@ -4392,6 +4392,57 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-566F530D",
+      "date": "2026-12-22T12:58:14.000Z",
+      "firstSeen": "2026-12-22T12:58:14.000Z",
+      "lastSeen": "2026-12-22T12:58:14.000Z",
+      "sightingDate": "2026-12-22",
+      "lat": 58,
+      "lng": 59,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS KZ",
+      "location": "Ural Mountains, Russia",
+      "sector": "eurasia",
+      "title": {
+        "en": "Bright bolide observed over the Ural Mountains",
+        "it": "Luminoso bolide osservato sopra i monti Urali",
+        "es": "Brillante bólido observado sobre los montes Urales",
+        "pt": "Brilhante bólido observado sobre os montes Urais",
+        "fr": "Un bolide brillant observé au-dessus des montagnes de l'Oural",
+        "ru": "Яркий болид наблюдался над Уральскими горами",
+        "zh": "乌拉尔山脉上空观测到明亮的火流星",
+        "ar": "رصد كرة نارية ساطعة فوق جبال الأورال"
+      },
+      "summary": {
+        "en": "A bright meteor, identified as a bolide, was seen streaking across the sky over the Ural region on December 22.",
+        "it": "Un meteoro luminoso, identificato come un bolide, è stato visto attraversare il cielo sopra la regione degli Urali il 22 dicembre.",
+        "es": "Un meteoro brillante, identificado como un bólido, fue visto cruzando el cielo sobre la región de los Urales el 22 de diciembre.",
+        "pt": "Um meteoro brilhante, identificado como um bólido, foi visto cruzando o céu sobre a região dos Urais em 22 de dezembro.",
+        "fr": "Un météore brillant, identifié comme un bolide, a été vu traversant le ciel au-dessus de la région de l'Oural le 22 décembre.",
+        "ru": "Яркий метеор, идентифицированный как болид, пролетел по небу над Уральским регионом 22 декабря.",
+        "zh": "12月22日，乌拉尔地区上空观测到一颗被确认为火流星的明亮流星划过天空。",
+        "ar": "تم رصد نيزك ساطع، تم تحديده على أنه كرة نارية، وهو يعبر السماء فوق منطقة الأورال في 22 ديسمبر."
+      },
+      "links": [
+        {
+          "source": "Google News KZ",
+          "title": "Над Уралом пролетел яркий болид",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5PRUd6Ql9MMFhZM25KZHRjSE5DTnRQU1lrSkJlam1WOTN4Skg3Z29rUmhFMVAwUUk3blB5NHlSalVFbXNjLUlpLWV3?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: meteor/bolide"
       },
       "notes": [],
       "aiVerified": true
