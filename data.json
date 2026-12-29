@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T03:55:09.542Z",
+  "updatedAt": "2026-12-29T04:05:59.989Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 171
+      "count": 167
     },
     "reddit": {
       "ok": false,
@@ -34,10 +34,10 @@
       "kept": 1
     },
     "europe": {
-      "updatedAt": "2026-12-29T01:53:09.967Z",
-      "rawCount": 44,
+      "updatedAt": "2026-12-29T04:05:59.978Z",
+      "rawCount": 40,
       "queued": 1,
-      "kept": 0
+      "kept": 1
     },
     "eurasia": {
       "updatedAt": "2026-12-29T02:09:46.670Z",
@@ -861,6 +861,57 @@
     "d2c42cac59d7": 1798173946943
   },
   "events": [
+    {
+      "id": "PYX-BC5E38AA",
+      "date": "2026-12-29T04:02:40.000Z",
+      "firstSeen": "2026-12-29T04:02:40.000Z",
+      "lastSeen": "2026-12-29T04:02:40.000Z",
+      "sightingDate": "2026-12-29",
+      "lat": 24.5,
+      "lng": 58.5,
+      "region": "APAC",
+      "domain": "sea",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS ES",
+      "location": "Gulf of Oman, Oman",
+      "sector": "europe",
+      "title": {
+        "en": "Unidentified object strikes tanker off the coast of Oman",
+        "it": "Oggetto non identificato colpisce una petroliera al largo dell'Oman",
+        "es": "Objeto no identificado golpea a un petrolero frente a la costa de Omán",
+        "pt": "Objeto não identificado atinge navio-tanque na costa de Omã",
+        "fr": "Un objet non identifié percute un pétrolier au large de l'Oman",
+        "ru": "Неопознанный объект столкнулся с танкером у побережья Омана",
+        "zh": "不明物体在阿曼海岸附近撞击油轮",
+        "ar": "جسم مجهول يصطدم بناقلة نفط قبالة ساحل عمان"
+      },
+      "summary": {
+        "en": "A tanker reported a collision with an unidentified object in the Gulf of Oman today. Authorities are currently investigating the incident.",
+        "it": "Una petroliera ha segnalato oggi una collisione con un oggetto non identificato nel Golfo di Oman. Le autorità stanno indagando sull'incidente.",
+        "es": "Un petrolero informó hoy de una colisión con un objeto no identificado en el Golfo de Omán. Las autoridades están investigando el incidente.",
+        "pt": "Um navio-tanque relatou hoje uma colisão com um objeto não identificado no Golfo de Omã. As autoridades estão investigando o incidente.",
+        "fr": "Un pétrolier a signalé aujourd'hui une collision avec un objet non identifié dans le golfe d'Oman. Les autorités enquêtent actuellement sur l'incident.",
+        "ru": "Сегодня танкер сообщил о столкновении с неопознанным объектом в Оманском заливе. Власти расследуют инцидент.",
+        "zh": "一艘油轮今天报告在阿曼湾与一个不明物体发生碰撞。当局目前正在调查该事件。",
+        "ar": "أبلغت ناقلة نفط اليوم عن اصطدام بجسم مجهول في خليج عمان. وتقوم السلطات حالياً بالتحقيق في الحادث."
+      },
+      "links": [
+        {
+          "source": "Google News ES",
+          "title": "UKMTO: Un petrolero fue embestido por un objeto no identificado frente a las costas de Omán.",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOemk5OXBvUVlNTHFTbkp3VXZWeHpIdG9feHUyZ1ZwTDZaY0xSNEp5b2R5YWFwR2IxWDRWTXg0NXU2a0lGaWlxXzlSc2I3NVVMZ1ZuckM0R3pvcVdRVnBfazItTDhUQXk2MlV3V2FXWGt1UHVXTnFMN1E0SWt0QklORmM4VDBVUE9wbWJVaERESXk?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "SECTOR WATCH",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-B49E2125",
       "date": "2026-12-29T02:46:07.000Z",
