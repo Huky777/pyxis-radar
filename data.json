@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:54:29.747Z",
+  "updatedAt": "2026-12-29T06:43:52.300Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 162
+      "count": 160
     },
     "reddit": {
       "ok": false,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-29T04:25:21.935Z",
-      "rawCount": 37,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-29T06:43:52.281Z",
+      "rawCount": 35,
+      "queued": 2,
+      "kept": 2
     },
     "apac": {
       "updatedAt": "2026-12-29T05:29:40.130Z",
@@ -2848,6 +2848,67 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-149090AB",
+      "date": "2026-12-26T07:49:01.000Z",
+      "firstSeen": "2026-12-25T20:17:12.000Z",
+      "lastSeen": "2026-12-26T07:49:01.000Z",
+      "sightingDate": "2026-12-25",
+      "lat": 36.5,
+      "lng": 125.5,
+      "region": "APAC",
+      "domain": "air",
+      "state": 2,
+      "sources": 3,
+      "channels": "GOOGLE NEWS KR, GOOGLE NEWS ZH/TW",
+      "location": "Yellow Sea, South Korea",
+      "sector": "apac",
+      "title": {
+        "en": "Hexagonal star-shaped object detected over the Yellow Sea",
+        "it": "Oggetto a forma di stella esagonale rilevato sul Mar Giallo",
+        "es": "Objeto con forma de estrella hexagonal detectado sobre el Mar Amarillo",
+        "pt": "Objeto em forma de estrela hexagonal detectado sobre o Mar Amarelo",
+        "fr": "Objet en forme d'étoile hexagonale détecté au-dessus de la mer Jaune",
+        "ru": "Над Желтым морем обнаружен объект в форме шестиугольной звезды",
+        "zh": "黄海上空发现六角星形物体",
+        "ar": "تم رصد جسم على شكل نجمة سداسية فوق البحر الأصفر"
+      },
+      "summary": {
+        "en": "US military infrared sensors reportedly tracked an unidentified hexagonal star-shaped object over the Yellow Sea today.",
+        "it": "I sensori a infrarossi dell'esercito americano avrebbero tracciato oggi un oggetto non identificato a forma di stella esagonale sul Mar Giallo.",
+        "es": "Los sensores infrarrojos del ejército estadounidense supuestamente rastrearon hoy un objeto no identificado con forma de estrella hexagonal sobre el Mar Amarillo.",
+        "pt": "Sensores infravermelhos do exército dos EUA supostamente rastrearam hoje um objeto não identificado em forma de estrela hexagonal sobre o Mar Amarelo.",
+        "fr": "Les capteurs infrarouges de l'armée américaine auraient suivi aujourd'hui un objet non identifié en forme d'étoile hexagonale au-dessus de la mer Jaune.",
+        "ru": "Инфракрасные датчики американских военных, как сообщается, отследили сегодня над Желтым морем неопознанный объект в форме шестиугольной звезды.",
+        "zh": "据报道，美国军方红外传感器今天在黄海上空追踪到一个不明六角星形物体。",
+        "ar": "أفادت تقارير أن أجهزة الاستشعار بالأشعة تحت الحمراء التابعة للجيش الأمريكي تتبعت اليوم جسماً مجهولاً على شكل نجمة سداسية فوق البحر الأصفر."
+      },
+      "links": [
+        {
+          "source": "Google News KR",
+          "title": "한반도 서해상에 '육각 별 모양' UFO…적외선 센서 보던 미군 '깜짝'",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FeUVkZ0h1S2RXbXdZSkZrQmwxczhZNkRzNjJlcExydE1nUEM5dTZYOU00S0tsNzhTVjlCREZ6MWVlMnBFOXM2QUV5UlpyeW5PQmRVek1sOEVzQ2FmT2g1bFhFTFBuUFc2?oc=5"
+        },
+        {
+          "source": "Google News KR",
+          "title": "서해에 뜬 '별 모양' UFO…미 국방부 \"설명 못할 미스터리\"",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcHdZdHhLbDUyZGpFcXUwMjJJcUJhX1JXSU5DUncyTVExRjZzaEtOZThsMWVYd3JEY3BZZHdORk51M09UclhFcXk0UnZrNjFqbXNXdDBRcnhBUElsTGFmQ2J2aGNpcVVDd3F3OFhpZnBzZDFBVUNOVUVoWklQejdjbGg1Z08tamFqWXByQUk1Q3NVVnhzNmNsWG9kT19UNlZ0R2JrWnJB?oc=5"
+        },
+        {
+          "source": "Google News ZH/TW",
+          "title": "幽浮飛到韓國? 朝鮮半島西海域 拍到不明飛行物｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwbTRZb2tzZnhQTGVBQ2JoeDBwc3pETjVZR1lzREhVSjRaLUs4WXE4QUEyTGRfWUk3SXdqeHB3eFp1cE15OFMwNF91NW4wbkVNUDg3SGR3?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-47364B74",
       "date": "2026-12-26T07:38:09.000Z",
       "firstSeen": "2026-12-26T07:38:09.000Z",
@@ -2948,62 +3009,6 @@
           "source": "Google News KR",
           "title": "서해에 뜬 '별 모양' UFO…미 국방부 \"설명 못할 미스터리\"",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMnNJOHpqTk80Rmx1bHNwTjlDQ0o2UUhYTjRyM0FieTZNN1hlNzZxUDVUUXFQaGU5eEdvSkFiZkFnMUZ2ZkpIV2QyMGx6UEZDVW9OeG9tYUJjWlZXazktSm1xNWJmRGl3UUtCMWR5RWhmMTR5bS16ekZGRXhyeUkxcHdDaUM5Zw?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-149090AB",
-      "date": "2026-12-26T07:36:48.000Z",
-      "firstSeen": "2026-12-25T20:17:12.000Z",
-      "lastSeen": "2026-12-26T07:36:48.000Z",
-      "sightingDate": "2026-12-25",
-      "lat": 36.5,
-      "lng": 125.5,
-      "region": "APAC",
-      "domain": "air",
-      "state": 2,
-      "sources": 2,
-      "channels": "GOOGLE NEWS KR",
-      "location": "Yellow Sea, South Korea",
-      "sector": "apac",
-      "title": {
-        "en": "Hexagonal star-shaped object detected over the Yellow Sea",
-        "it": "Oggetto a forma di stella esagonale rilevato sul Mar Giallo",
-        "es": "Objeto con forma de estrella hexagonal detectado sobre el Mar Amarillo",
-        "pt": "Objeto em forma de estrela hexagonal detectado sobre o Mar Amarelo",
-        "fr": "Objet en forme d'étoile hexagonale détecté au-dessus de la mer Jaune",
-        "ru": "Над Желтым морем обнаружен объект в форме шестиугольной звезды",
-        "zh": "黄海上空发现六角星形物体",
-        "ar": "تم رصد جسم على شكل نجمة سداسية فوق البحر الأصفر"
-      },
-      "summary": {
-        "en": "US military infrared sensors reportedly tracked an unidentified hexagonal star-shaped object over the Yellow Sea today.",
-        "it": "I sensori a infrarossi dell'esercito americano avrebbero tracciato oggi un oggetto non identificato a forma di stella esagonale sul Mar Giallo.",
-        "es": "Los sensores infrarrojos del ejército estadounidense supuestamente rastrearon hoy un objeto no identificado con forma de estrella hexagonal sobre el Mar Amarillo.",
-        "pt": "Sensores infravermelhos do exército dos EUA supostamente rastrearam hoje um objeto não identificado em forma de estrela hexagonal sobre o Mar Amarelo.",
-        "fr": "Les capteurs infrarouges de l'armée américaine auraient suivi aujourd'hui un objet non identifié en forme d'étoile hexagonale au-dessus de la mer Jaune.",
-        "ru": "Инфракрасные датчики американских военных, как сообщается, отследили сегодня над Желтым морем неопознанный объект в форме шестиугольной звезды.",
-        "zh": "据报道，美国军方红外传感器今天在黄海上空追踪到一个不明六角星形物体。",
-        "ar": "أفادت تقارير أن أجهزة الاستشعار بالأشعة تحت الحمراء التابعة للجيش الأمريكي تتبعت اليوم جسماً مجهولاً على شكل نجمة سداسية فوق البحر الأصفر."
-      },
-      "links": [
-        {
-          "source": "Google News KR",
-          "title": "한반도 서해상에 '육각 별 모양' UFO…적외선 센서 보던 미군 '깜짝'",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9FeUVkZ0h1S2RXbXdZSkZrQmwxczhZNkRzNjJlcExydE1nUEM5dTZYOU00S0tsNzhTVjlCREZ6MWVlMnBFOXM2QUV5UlpyeW5PQmRVek1sOEVzQ2FmT2g1bFhFTFBuUFc2?oc=5"
-        },
-        {
-          "source": "Google News KR",
-          "title": "서해에 뜬 '별 모양' UFO…미 국방부 \"설명 못할 미스터리\"",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcHdZdHhLbDUyZGpFcXUwMjJJcUJhX1JXSU5DUncyTVExRjZzaEtOZThsMWVYd3JEY3BZZHdORk51M09UclhFcXk0UnZrNjFqbXNXdDBRcnhBUElsTGFmQ2J2aGNpcVVDd3F3OFhpZnBzZDFBVUNOVUVoWklQejdjbGg1Z08tamFqWXByQUk1Q3NVVnhzNmNsWG9kT19UNlZ0R2JrWnJB?oc=5"
         }
       ],
       "checks": {
@@ -4489,6 +4494,57 @@
         "ais": "NONE",
         "sat": "MATCH: SpaceX rocket launch",
         "weather": "AI: SpaceX rocket launch"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-4E1E11FD",
+      "date": "2026-12-22T11:42:00.000Z",
+      "firstSeen": "2026-12-22T11:42:00.000Z",
+      "lastSeen": "2026-12-22T11:42:00.000Z",
+      "sightingDate": "2026-12-22",
+      "lat": 59,
+      "lng": 59,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS KZ",
+      "location": "Ural Mountains, Russia",
+      "sector": "eurasia",
+      "title": {
+        "en": "Green bolide meteor observed over the Ural Mountains",
+        "it": "Meteora bolide verde osservata sopra i Monti Urali",
+        "es": "Meteoro bólido verde observado sobre los Montes Urales",
+        "pt": "Meteoro bólido verde observado sobre os Montes Urais",
+        "fr": "Météore bolide vert observé au-dessus des montagnes de l'Oural",
+        "ru": "Зеленый болид замечен над Уральскими горами",
+        "zh": "乌拉尔山上空观测到绿色火流星",
+        "ar": "رصد نيزك بوليد أخضر فوق جبال الأورال"
+      },
+      "summary": {
+        "en": "Scientists confirmed that the bright green light seen over the Ural region was a bolide meteor. It was a natural astronomical event.",
+        "it": "Gli scienziati hanno confermato che la luce verde brillante vista sopra la regione degli Urali era un meteoro bolide. Si è trattato di un evento astronomico naturale.",
+        "es": "Los científicos confirmaron que la luz verde brillante vista sobre la región de los Urales era un meteoro bólido. Fue un evento astronómico natural.",
+        "pt": "Cientistas confirmaram que a luz verde brilhante vista sobre a região dos Urais era um meteoro bólido. Foi um evento astronômico natural.",
+        "fr": "Les scientifiques ont confirmé que la lumière verte brillante vue au-dessus de la région de l'Oural était un météore bolide. Il s'agissait d'un événement astronomique naturel.",
+        "ru": "Ученые подтвердили, что яркий зеленый свет, замеченный над Уральским регионом, был болидом. Это было естественное астрономическое явление.",
+        "zh": "科学家证实，在乌拉尔地区看到的明亮绿光是一颗火流星。这是一次自然的天文现象。",
+        "ar": "أكد العلماء أن الضوء الأخضر الساطع الذي شوهد فوق منطقة الأورال كان نيزكاً بوليدياً. لقد كان حدثاً فلكياً طبيعياً."
+      },
+      "links": [
+        {
+          "source": "Google News KZ",
+          "title": "Учёные объяснили природу зелёного болида, вспыхнувшего в декабре над Уралом",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LQi0zT3JCQVFDX3Y0ZmNVVFpudFZocFRKM3hTVlBudnJwa3V4Z05tVkZHSEdCVUV5djgyQTJuLXp2Zkwwel9Bck93Qk84UQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: meteor/bolide"
       },
       "notes": [],
       "aiVerified": true
