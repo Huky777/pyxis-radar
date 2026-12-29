@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:53:09.987Z",
+  "updatedAt": "2026-12-29T02:09:46.688Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 1
+      "count": 0
     },
     "gnews": {
       "ok": true,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-28T23:57:19.714Z",
-      "rawCount": 38,
-      "queued": 2,
-      "kept": 0
+      "updatedAt": "2026-12-29T02:09:46.670Z",
+      "rawCount": 37,
+      "queued": 3,
+      "kept": 1
     },
     "apac": {
       "updatedAt": "2026-12-29T00:08:00.747Z",
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "80e7f7c077be": 1798510182493,
+    "0af9ab1a61e0": 1798510182493,
     "b3c7954d775e": 1798509186948,
     "c47056e2ad3e": 1798506264918,
     "a726b3562774": 1798506264918,
@@ -856,11 +858,60 @@
     "dd0c96fc531e": 1798170099912,
     "c8c7286a276f": 1798170099912,
     "ac27d2f297b0": 1798170099912,
-    "acf81bd861a1": 1798170099912,
-    "b07ebbaa2c96": 1798170099912,
-    "6dc3c61800ea": 1798170099912
+    "acf81bd861a1": 1798170099912
   },
   "events": [
+    {
+      "id": "PYX-2D47ABA8",
+      "date": "2026-12-29T01:30:00.000Z",
+      "firstSeen": "2026-12-29T01:30:00.000Z",
+      "lastSeen": "2026-12-29T01:30:00.000Z",
+      "sightingDate": "2026-12-28",
+      "lat": 22.4333,
+      "lng": 114.1833,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS ZH/CN",
+      "location": "Tolo Harbour, Hong Kong",
+      "sector": "eurasia",
+      "title": {
+        "en": "Mysterious golden light beam observed over Tolo Harbour",
+        "it": "Misterioso raggio di luce dorata osservato sopra Tolo Harbour",
+        "es": "Misterioso rayo de luz dorada observado sobre Tolo Harbour",
+        "pt": "Misterioso feixe de luz dourada observado sobre Tolo Harbour",
+        "fr": "Mystérieux faisceau de lumière dorée observé au-dessus de Tolo Harbour",
+        "ru": "Над гаванью Толо замечен загадочный золотой луч света",
+        "zh": "吐露港上空出现神秘金色光束",
+        "ar": "رصد شعاع ضوئي ذهبي غامض فوق ميناء تولو"
+      },
+      "summary": {
+        "en": "Witnesses reported a mysterious golden beam of light crossing the sky over Tolo Harbour during dusk. The object's origin remains unidentified.",
+        "it": "I testimoni hanno segnalato un misterioso raggio di luce dorata che ha attraversato il cielo sopra Tolo Harbour al crepuscolo. L'origine dell'oggetto rimane non identificata.",
+        "es": "Testigos informaron de un misterioso rayo de luz dorada que cruzó el cielo sobre Tolo Harbour durante el atardecer. El origen del objeto sigue sin identificarse.",
+        "pt": "Testemunhas relataram um misterioso feixe de luz dourada cruzando o céu sobre Tolo Harbour ao anoitecer. A origem do objeto permanece não identificada.",
+        "fr": "Des témoins ont signalé un mystérieux faisceau de lumière dorée traversant le ciel au-dessus de Tolo Harbour au crépuscule. L'origine de l'objet reste non identifiée.",
+        "ru": "Очевидцы сообщили о загадочном золотом луче света, пересекшем небо над гаванью Толо в сумерках. Происхождение объекта остается неустановленным.",
+        "zh": "目击者报告称，黄昏时分吐露港上空出现一道神秘的金色光束划破天空。该物体的来源尚不明确。",
+        "ar": "أبلغ شهود عيان عن رصد شعاع ضوئي ذهبي غامض يعبر السماء فوق ميناء تولو عند الغسق. لا يزال أصل الجسم غير محدد."
+      },
+      "links": [
+        {
+          "source": "Google News ZH/CN",
+          "title": "东张西望报料｜吐露港公路上空现神秘金色光束 划破黄昏天空 目击者惊问：UFO？",
+          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxNNmp4d3o1TzRHXzVPTkloMEFGYVVGS2VOWlkxcndqY2V0cDluLVktOEVrZVk5TFVTT3pnMHRkc2tuQXlYRWRyVlJKQ1dYRGZkUDNuVVRGWF8zYlpOUlVxaTRpMjZRckhoS01CZ0tLQk9GSi1LS0pFRVJfcV96dk0zVS1VT1hBSHNoNkxiSVFaRHJ6VUlmX0lvZ3djQjB1ODFyMFFabTNrV3pGYjRDYV9XY19pZDQwaEhseGVEWExJVnVyZjQyR0RSR21fYVFjSzhpemtyRnVib0VPdGw5S1VrSjNlUjlKeTU5eGlDbmpxSFo1YmR4a0N6NjJNYzBuQUxUbmJSU09YM3ItMExNXzI4NzVIcXdNQmphWm11bzlNNGN1NzlKOUdxaXRxeXJnY2xMRTBZSnJIUXBtR01wcDNscDZjZlliYk1hYXBqWDVuRFpudkdNYXJaTGFoVHE0Ums2cENiMzRoVkhJZ2lfb0JQZDlkQmpEMzlsTUl5eWNOMzR1NmFBakhKRGpHUGhnX2tBNVdKT3Fpa2lKWEZFSzZDUzNwZDZZX1h6SWswYzZYTFZ5eXdvdWk3d0pRRzVmVlJQSmFEak5OSEJRakZqaElGNDlGUXZ1TXpkNDJUU29lamJKVVVSNHNpcm5Ea1lsbnpCQzFLcUFqdUM2SUJaS1ZyZDZPazIzMTdLeG8xM053MGxSOG53ak4xeFo1NmFDZ1pEbkpWMzVVRQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-4F61C4CA",
       "date": "2026-12-29T00:57:51.929Z",
