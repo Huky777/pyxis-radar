@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:54:46.873Z",
+  "updatedAt": "2026-12-29T23:02:53.966Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 131
+      "count": 126
     },
     "reddit": {
       "ok": false,
@@ -46,10 +46,10 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-29T22:08:57.501Z",
-      "rawCount": 49,
+      "updatedAt": "2026-12-29T23:02:53.951Z",
+      "rawCount": 44,
       "queued": 3,
-      "kept": 3
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-29T22:18:32.513Z",
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "b51471023312": 1798585370192,
+    "634796237743": 1798585370192,
     "1e31672d8f3a": 1798583215496,
     "b3aa3bcda19a": 1798583215496,
     "901276b1f186": 1798583215496,
@@ -856,9 +858,7 @@
     "706a4589b771": 1798256139370,
     "dc828bba1c02": 1798256139370,
     "24f7508470d6": 1798256139370,
-    "cf8290cb0155": 1798256139370,
-    "b663b55df639": 1798256139370,
-    "952eec769657": 1798256139370
+    "cf8290cb0155": 1798256139370
   },
   "events": [
     {
@@ -3166,7 +3166,7 @@
       "region": "APAC",
       "domain": "air",
       "state": 2,
-      "sources": 3,
+      "sources": 4,
       "channels": "GOOGLE NEWS KR, GOOGLE NEWS ZH/TW",
       "location": "Yellow Sea, South Korea",
       "sector": "apac",
@@ -3205,6 +3205,11 @@
           "source": "Google News ZH/TW",
           "title": "幽浮飛到韓國? 朝鮮半島西海域 拍到不明飛行物｜TVBS新聞 @TVBSNEWS01 │ TVBS新聞網",
           "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwbTRZb2tzZnhQTGVBQ2JoeDBwc3pETjVZR1lzREhVSjRaLUs4WXE4QUEyTGRfWUk3SXdqeHB3eFp1cE15OFMwNF91NW4wbkVNUDg3SGR3?oc=5"
+        },
+        {
+          "source": "Google News KR",
+          "title": "서해 상공 ‘별 모양 UFO’…6건 더 있었다",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtR3Y3Z1F4clpqODNKLW9qaWx6MGt4VU1ycW92cEwyX2s5TWk4N215b1VWV1oxWkhGNWZkLTh2Z1JnZ29ZcWZaMWExTWxSSUVwSTMxc0tDaExLcjMtTUE?oc=5"
         }
       ],
       "checks": {
