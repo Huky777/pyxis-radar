@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T12:14:48.893Z",
+  "updatedAt": "2026-12-29T12:29:44.053Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 170
+      "count": 173
     },
     "reddit": {
       "ok": false,
@@ -52,10 +52,10 @@
       "kept": 1
     },
     "africa_mena": {
-      "updatedAt": "2026-12-29T11:31:20.567Z",
-      "rawCount": 28,
-      "queued": 1,
-      "kept": 1
+      "updatedAt": "2026-12-29T12:29:44.044Z",
+      "rawCount": 31,
+      "queued": 3,
+      "kept": 3
     }
   },
   "rejectedCache": {
@@ -862,6 +862,57 @@
   },
   "events": [
     {
+      "id": "PYX-BAA36732",
+      "date": "2026-12-29T11:10:00.000Z",
+      "firstSeen": "2026-12-29T11:10:00.000Z",
+      "lastSeen": "2026-12-29T11:10:00.000Z",
+      "sightingDate": "2026-12-29",
+      "lat": 41.0944,
+      "lng": 30.4003,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS SA",
+      "location": "Sakarya, Turkey",
+      "sector": "africa_mena",
+      "title": {
+        "en": "Unidentified drone discovered on Sakarya beach",
+        "it": "Drone non identificato scoperto sulla spiaggia di Sakarya",
+        "es": "Dron no identificado descubierto en la playa de Sakarya",
+        "pt": "Drone não identificado descoberto na praia de Sakarya",
+        "fr": "Drone non identifié découvert sur la plage de Sakarya",
+        "ru": "Неопознанный беспилотник обнаружен на пляже Сакарья",
+        "zh": "在萨卡里亚海滩发现不明无人机",
+        "ar": "العثور على طائرة بدون طيار مجهولة الهوية على شاطئ صقاريا"
+      },
+      "summary": {
+        "en": "Local authorities in Sakarya, Turkey, recovered an unidentified drone washed up on the coastline. The origin and purpose of the device remain unknown.",
+        "it": "Le autorità locali di Sakarya, in Turchia, hanno recuperato un drone non identificato sulla costa. L'origine e lo scopo del dispositivo rimangono sconosciuti.",
+        "es": "Las autoridades locales de Sakarya, Turquía, recuperaron un dron no identificado en la costa. El origen y el propósito del dispositivo siguen siendo desconocidos.",
+        "pt": "As autoridades locais de Sakarya, na Turquia, recuperaram um drone não identificado na costa. A origem e o propósito do dispositivo permanecem desconhecidos.",
+        "fr": "Les autorités locales de Sakarya, en Turquie, ont récupéré un drone non identifié sur la côte. L'origine et le but de l'appareil restent inconnus.",
+        "ru": "Местные власти в Сакарье, Турция, обнаружили неопознанный беспилотник на побережье. Происхождение и назначение устройства остаются неизвестными.",
+        "zh": "土耳其萨卡里亚当地当局在海岸线上发现了一架不明无人机。该设备的来源和用途尚不清楚。",
+        "ar": "استعادت السلطات المحلية في صقاريا بتركيا طائرة بدون طيار مجهولة الهوية جرفتها المياه على الساحل. ولا يزال أصل الجهاز والغرض منه غير معروفين."
+      },
+      "links": [
+        {
+          "source": "Google News SA",
+          "title": "صقاريا التركية.. العثور على طائرة مسيرة مجهولة المصدر على الشاطئ",
+          "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPTGtmcXNrUFJCTnI4QklhTWpJR1Q1NVZuVUdvQzFkaG1mSXhYQXMyZGM2WWZtaWhxcWN1QjJtVDJRRmJheG9rWlZRWUNUUS1wekFDQXljN3FsVmxNckJZa1VmVUZaang0RUN5S0RZb2tvVGo0cE40NUZrZWhyVW1GMFZtTjVRVzlVNVZaNzVEN1FJdWd6SDNIdXR6VEVNTHM5bDJPUzhCZEtuRllsekFReUNudG1lMkRSRldaRmI1ZFk4akRCanZJVFcxb1BxSlM4djFHeUpTLVVOWGRuNncxYWc2Z2lMNjRMcngzMkFha05WMzhDek5BMEFodk1mZmVIaVdpZmNjMGNOWk1naTQzRlhxRTFXN29YYUJ1eTQyekpWRnZF?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-E9A93E12",
       "date": "2026-12-29T10:52:10.259Z",
       "firstSeen": "2026-12-29T10:52:10.259Z",
@@ -1369,7 +1420,7 @@
       "region": "EU",
       "domain": "air",
       "state": 0,
-      "sources": 9,
+      "sources": 10,
       "channels": "GOOGLE NEWS BR, BLUESKY PUBLIC, GDELT 2.0, GOOGLE NEWS MX",
       "location": "Central Finland, Finland",
       "sector": "americas",
@@ -1438,6 +1489,11 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "Finland shot down an unidentified aerial object on Dec. 23. Investigators have now identified it as a Russi...",
           "url": "https://bsky.app/profile/did:plc:lwn65jgkw6v6abjml4yjyoo3/post/3n5qkokjm6s2y"
+        },
+        {
+          "source": "Google News AE",
+          "title": "فنلندا: الجسم الذي أسقطناه في مجالنا الجوي صاروخ كروز روسي",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9yODMta0ZtN1oyRkFnQVNTNUYwb212QVc4RlU2LU9CSDlQSXBMeDNyV2hfMHEyc2MtSEdkQTZ4MDlOdnY4?oc=5"
         }
       ],
       "checks": {
