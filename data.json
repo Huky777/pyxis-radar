@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:33:06.841Z",
+  "updatedAt": "2026-12-29T01:04:39.142Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 27
+      "count": 23
     },
     "mastodon": {
       "ok": true,
-      "count": 33
+      "count": 32
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-28T23:31:28.450Z",
-      "rawCount": 76,
+      "updatedAt": "2026-12-29T01:04:39.128Z",
+      "rawCount": 71,
       "queued": 10,
-      "kept": 1
+      "kept": 3
     },
     "europe": {
       "updatedAt": "2026-12-28T23:46:59.060Z",
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "c47056e2ad3e": 1798506264918,
+    "a726b3562774": 1798506264918,
+    "33cc1b1982ab": 1798506264918,
+    "d04581917db4": 1798506264918,
+    "db193323ac6e": 1798506264918,
+    "4bcee4969447": 1798506264918,
+    "b3f4d876d8f3": 1798506264918,
     "8e9e6adfa46a": 1798502237425,
     "9cccfabc2475": 1798502237425,
     "de63c1fe212c": 1798501617359,
@@ -851,16 +858,90 @@
     "acf81bd861a1": 1798170099912,
     "b07ebbaa2c96": 1798170099912,
     "6dc3c61800ea": 1798170099912,
-    "efd937885f5b": 1798170099912,
-    "72bd117bab18": 1798169573086,
-    "f451e5732bba": 1798168880794,
-    "499ccadbe95b": 1798168179450,
-    "47754730388f": 1798166523647,
-    "724f9c8e64a1": 1798166523647,
-    "c6fd110b6dfd": 1798166523647,
-    "1b6bc33c1189": 1798166523647
+    "efd937885f5b": 1798170099912
   },
   "events": [
+    {
+      "id": "PYX-4F61C4CA",
+      "date": "2026-12-29T00:57:51.929Z",
+      "firstSeen": "2026-12-21T12:13:52.685Z",
+      "lastSeen": "2026-12-29T00:57:51.929Z",
+      "sightingDate": "2026-12-21",
+      "lat": 56.1304,
+      "lng": -106.3468,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 7,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Canada",
+      "sector": "americas",
+      "title": {
+        "en": "Multiple UFO encounters reported in Canada",
+        "it": "Segnalati molteplici incontri UFO in Canada",
+        "es": "Múltiples encuentros con OVNIs reportados en Canadá",
+        "pt": "Múltiplos encontros com OVNIs relatados no Canadá",
+        "fr": "Multiples rencontres avec des OVNIs signalées au Canada",
+        "ru": "В Канаде сообщается о многочисленных встречах с НЛО",
+        "zh": "加拿大报告多起不明飞行物目击事件",
+        "ar": "الإبلاغ عن مواجهات متعددة مع أجسام طائرة مجهولة في كندا"
+      },
+      "summary": {
+        "en": "Witnesses in Canada reported multiple encounters with an unidentified aerial object on the morning of December 21, 2026.",
+        "it": "Testimoni in Canada hanno riferito di molteplici incontri con un oggetto aereo non identificato la mattina del 21 dicembre 2026.",
+        "es": "Testigos en Canadá informaron de múltiples encuentros con un objeto aéreo no identificado la mañana del 21 de diciembre de 2026.",
+        "pt": "Testemunhas no Canadá relataram múltiplos encontros com um objeto aéreo não identificado na manhã de 21 de dezembro de 2026.",
+        "fr": "Des témoins au Canada ont signalé de multiples rencontres avec un objet aérien non identifié le matin du 21 décembre 2026.",
+        "ru": "Очевидцы в Канаде сообщили о многочисленных встречах с неопознанным летающим объектом утром 21 декабря 2026 года.",
+        "zh": "加拿大目击者报告称，2026年12月21日上午多次目击到不明飞行物。",
+        "ar": "أبلغ شهود في كندا عن مواجهات متعددة مع جسم طائر مجهول الهوية في صباح يوم 21 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "A Regular Visiting UFO Temporarily Manifests Multiple encounters this morning. #UFO #UAP #disclosure #newea...",
+          "url": "https://bsky.app/profile/did:plc:p3qd7wvgivat2dk4bste3hlv/post/3n56j7c2zw22y"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "A Regular Visiting UFO Responds by Powering Up @ 45 Seconds The triangle powered up within moments. A cloak...",
+          "url": "https://bsky.app/profile/did:plc:p3qd7wvgivat2dk4bste3hlv/post/3n57pottscs2f"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Multiple Objects & the Black Triangle Powers Up Brighter than a Star The second object appears @ 13 secs, t...",
+          "url": "https://bsky.app/profile/did:plc:p3qd7wvgivat2dk4bste3hlv/post/3n5b2cftwzc2g"
+        },
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "A Regular Visiting UFO Responds by Powering Up @ 10 Seconds The object dims at 15 seconds and powers up aga...",
+          "url": "https://bsky.app/profile/did:plc:p3qd7wvgivat2dk4bste3hlv/post/3n5qvd2va6226"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "A Regular Visiting UFO Appears December 28th, 2026 #UFO #UAP #Canada",
+          "url": "https://bsky.app/profile/did:plc:p3qd7wvgivat2dk4bste3hlv/post/3n5rh5tyvpc2q"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "A Regular Visiting UFO Manifests through the Clouds @ 14 Secs December 28th, 2026 It's a pretty active sky ...",
+          "url": "https://bsky.app/profile/did:plc:p3qd7wvgivat2dk4bste3hlv/post/3n5rh4gwkgk2q"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "A Second Object Appears/Vanishes @ 38 Secs & Responds by Powering Up @ 1:27 Multiple encounters this evenin...",
+          "url": "https://bsky.app/profile/did:plc:p3qd7wvgivat2dk4bste3hlv/post/3n5rh2xdqws2q"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-B94F654A",
       "date": "2026-12-28T21:38:58.729Z",
@@ -1062,72 +1143,6 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "New on Unexplained Feed: Bright UFO Lights Dance Over Lake Charlevoix At Young State Park, Michigan, Dec 27...",
           "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5r24f74462t"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-4F61C4CA",
-      "date": "2026-12-28T19:38:39.567Z",
-      "firstSeen": "2026-12-21T12:13:52.685Z",
-      "lastSeen": "2026-12-28T19:38:39.567Z",
-      "sightingDate": "2026-12-21",
-      "lat": 56.1304,
-      "lng": -106.3468,
-      "region": "NA",
-      "domain": "air",
-      "state": 2,
-      "sources": 4,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Canada",
-      "sector": "americas",
-      "title": {
-        "en": "Multiple UFO encounters reported in Canada",
-        "it": "Segnalati molteplici incontri UFO in Canada",
-        "es": "Múltiples encuentros con OVNIs reportados en Canadá",
-        "pt": "Múltiplos encontros com OVNIs relatados no Canadá",
-        "fr": "Multiples rencontres avec des OVNIs signalées au Canada",
-        "ru": "В Канаде сообщается о многочисленных встречах с НЛО",
-        "zh": "加拿大报告多起不明飞行物目击事件",
-        "ar": "الإبلاغ عن مواجهات متعددة مع أجسام طائرة مجهولة في كندا"
-      },
-      "summary": {
-        "en": "Witnesses in Canada reported multiple encounters with an unidentified aerial object on the morning of December 21, 2026.",
-        "it": "Testimoni in Canada hanno riferito di molteplici incontri con un oggetto aereo non identificato la mattina del 21 dicembre 2026.",
-        "es": "Testigos en Canadá informaron de múltiples encuentros con un objeto aéreo no identificado la mañana del 21 de diciembre de 2026.",
-        "pt": "Testemunhas no Canadá relataram múltiplos encontros com um objeto aéreo não identificado na manhã de 21 de dezembro de 2026.",
-        "fr": "Des témoins au Canada ont signalé de multiples rencontres avec un objet aérien non identifié le matin du 21 décembre 2026.",
-        "ru": "Очевидцы в Канаде сообщили о многочисленных встречах с неопознанным летающим объектом утром 21 декабря 2026 года.",
-        "zh": "加拿大目击者报告称，2026年12月21日上午多次目击到不明飞行物。",
-        "ar": "أبلغ شهود في كندا عن مواجهات متعددة مع جسم طائر مجهول الهوية في صباح يوم 21 ديسمبر 2026."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "A Regular Visiting UFO Temporarily Manifests Multiple encounters this morning. #UFO #UAP #disclosure #newea...",
-          "url": "https://bsky.app/profile/did:plc:p3qd7wvgivat2dk4bste3hlv/post/3n56j7c2zw22y"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "A Regular Visiting UFO Responds by Powering Up @ 45 Seconds The triangle powered up within moments. A cloak...",
-          "url": "https://bsky.app/profile/did:plc:p3qd7wvgivat2dk4bste3hlv/post/3n57pottscs2f"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Multiple Objects & the Black Triangle Powers Up Brighter than a Star The second object appears @ 13 secs, t...",
-          "url": "https://bsky.app/profile/did:plc:p3qd7wvgivat2dk4bste3hlv/post/3n5b2cftwzc2g"
-        },
-        {
-          "source": "Bluesky (UFO or UAP)",
-          "title": "A Regular Visiting UFO Responds by Powering Up @ 10 Seconds The object dims at 15 seconds and powers up aga...",
-          "url": "https://bsky.app/profile/did:plc:p3qd7wvgivat2dk4bste3hlv/post/3n5qvd2va6226"
         }
       ],
       "checks": {
