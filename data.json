@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T02:59:40.430Z",
+  "updatedAt": "2026-12-29T03:55:09.542Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 170
+      "count": 171
     },
     "reddit": {
       "ok": false,
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 23
+      "count": 26
     },
     "mastodon": {
       "ok": true,
-      "count": 31
+      "count": 30
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-29T01:04:39.128Z",
-      "rawCount": 71,
+      "updatedAt": "2026-12-29T03:55:09.525Z",
+      "rawCount": 74,
       "queued": 10,
-      "kept": 3
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-29T01:53:09.967Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "20e5f05851ae": 1798516497915,
+    "7af7b0b16e71": 1798516497915,
+    "3e6a4f95735c": 1798516497915,
+    "0615136cc0b2": 1798516497915,
+    "66bba6332202": 1798516497915,
+    "a64eed427823": 1798516497915,
+    "5d7ecabfdc4b": 1798516497915,
+    "8e6ec9836371": 1798516497915,
+    "7f50455be996": 1798516497915,
     "008826c3526d": 1798513177423,
     "efcb1646f0aa": 1798513177423,
     "80e7f7c077be": 1798510182493,
@@ -849,18 +858,60 @@
     "e1961deafb41": 1798175777177,
     "4cba5f3518b1": 1798173946943,
     "0d196a643886": 1798173946943,
-    "d2c42cac59d7": 1798173946943,
-    "9a8011995648": 1798173946943,
-    "b8fd0236764a": 1798173946943,
-    "2337ef74c9c1": 1798173546676,
-    "5f3ac8393af6": 1798172893348,
-    "86dc1c76acea": 1798170099912,
-    "bd1c0c31e700": 1798170099912,
-    "ebe78c9ab56e": 1798170099912,
-    "dd0c96fc531e": 1798170099912,
-    "c8c7286a276f": 1798170099912
+    "d2c42cac59d7": 1798173946943
   },
   "events": [
+    {
+      "id": "PYX-B49E2125",
+      "date": "2026-12-29T02:46:07.000Z",
+      "firstSeen": "2026-12-29T02:46:07.000Z",
+      "lastSeen": "2026-12-29T02:46:07.000Z",
+      "sightingDate": "2026-12-24",
+      "lat": 9.7489,
+      "lng": -83.7534,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Costa Rica",
+      "sector": "americas",
+      "title": {
+        "en": "Slow-moving green object observed over Costa Rica",
+        "it": "Oggetto verde a movimento lento osservato sopra la Costa Rica",
+        "es": "Objeto verde de movimiento lento observado sobre Costa Rica",
+        "pt": "Objeto verde de movimento lento observado sobre a Costa Rica",
+        "fr": "Objet vert à mouvement lent observé au-dessus du Costa Rica",
+        "ru": "Медленно движущийся зеленый объект замечен над Коста-Рикой",
+        "zh": "在哥斯达黎加上空观察到缓慢移动的绿色物体",
+        "ar": "جسم أخضر بطيء الحركة تمت مشاهدته فوق كوستاريكا"
+      },
+      "summary": {
+        "en": "Witnesses reported a green object moving slowly across the sky in Costa Rica on December 24, 2026, resembling a meteor but with anomalous speed.",
+        "it": "Testimoni hanno segnalato un oggetto verde che si muoveva lentamente nel cielo della Costa Rica il 24 dicembre 2026, simile a una meteora ma con velocità anomala.",
+        "es": "Testigos informaron de un objeto verde que se movía lentamente por el cielo de Costa Rica el 24 de diciembre de 2026, similar a un meteoro pero con velocidad anómala.",
+        "pt": "Testemunhas relataram um objeto verde movendo-se lentamente pelo céu da Costa Rica em 24 de dezembro de 2026, semelhante a um meteoro, mas com velocidade anômala.",
+        "fr": "Des témoins ont signalé un objet vert se déplaçant lentement dans le ciel du Costa Rica le 24 décembre 2026, ressemblant à un météore mais avec une vitesse anormale.",
+        "ru": "Очевидцы сообщили о зеленом объекте, медленно двигавшемся по небу над Коста-Рикой 24 декабря 2026 года, напоминающем метеор, но с аномальной скоростью.",
+        "zh": "目击者报告称，2026年12月24日，哥斯达黎加上空出现一个缓慢移动的绿色物体，类似于流星，但速度异常。",
+        "ar": "أبلغ شهود عيان عن جسم أخضر يتحرك ببطء عبر سماء كوستاريكا في 24 ديسمبر 2026، يشبه النيزك ولكنه يتمتع بسرعة غير طبيعية."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: Green UFO Disguised As A Meteor Crosses Costa Rica Far Too Slowly, Dec 24, 2026, U...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5rn7hd2x22n"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-2D47ABA8",
       "date": "2026-12-29T01:30:00.000Z",
