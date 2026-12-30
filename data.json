@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T18:22:53.339Z",
+  "updatedAt": "2026-12-30T18:38:09.232Z",
   "aiVerifier": {
     "enabled": true,
-    "model": "gemini-3.5-flash-lite"
+    "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 180
+      "count": 179
     },
     "reddit": {
       "ok": false,
@@ -23,15 +23,15 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 32
+      "count": 30
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-30T17:36:02.113Z",
-      "rawCount": 80,
-      "queued": 10,
-      "kept": 0
+      "updatedAt": "2026-12-30T18:38:09.216Z",
+      "rawCount": 77,
+      "queued": 9,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-30T17:49:14.950Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "c09df80914da": 1798655885389,
+    "f8a991a53176": 1798655885389,
+    "f70949ce21dc": 1798655885389,
+    "3c30524eace4": 1798655885389,
+    "bb6b4f8d75be": 1798655885389,
+    "9550eea20cb7": 1798655885389,
+    "2c3f49d27cdb": 1798655885389,
+    "c5ae84ab3a73": 1798655885389,
     "3386ab5e4869": 1798654222656,
     "ccc997a2ca0d": 1798652950166,
     "db4e52a9faee": 1798652950166,
@@ -850,17 +858,60 @@
     "8dbff817c4ec": 1798331728040,
     "688ef9cd7d90": 1798331728040,
     "eaddf08d65a4": 1798328295156,
-    "363f75455e7b": 1798327378490,
-    "1722090aedb1": 1798327378490,
-    "ea2013ad0e89": 1798327378490,
-    "5b14ecb22895": 1798327378490,
-    "fb49bbc1eb43": 1798327378490,
-    "2c566f98ddf7": 1798323865114,
-    "b30e1b70ffa5": 1798323865114,
-    "9ae34d035d98": 1798323865114,
-    "0424a4bb9183": 1798322010416
+    "363f75455e7b": 1798327378490
   },
   "events": [
+    {
+      "id": "PYX-C753BD2D",
+      "date": "2026-12-30T18:18:24.000Z",
+      "firstSeen": "2026-12-30T18:18:24.000Z",
+      "lastSeen": "2026-12-30T18:18:24.000Z",
+      "sightingDate": "2026-12-30",
+      "lat": 14.473,
+      "lng": -90.881,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS MX",
+      "location": "Volcan de Fuego, Guatemala",
+      "sector": "americas",
+      "title": {
+        "en": "Luminous object observed during Volcan de Fuego eruption",
+        "it": "Oggetto luminoso osservato durante l'eruzione del Volcan de Fuego",
+        "es": "Objeto luminoso observado durante la erupción del Volcán de Fuego",
+        "pt": "Objeto luminoso observado durante a erupção do Volcán de Fuego",
+        "fr": "Objet lumineux observé lors de l'éruption du Volcan de Fuego",
+        "ru": "Светящийся объект, замеченный во время извержения вулкана Фуэго",
+        "zh": "富埃戈火山喷发期间观测到的发光物体",
+        "ar": "جسم مضيء تمت ملاحظته أثناء ثوران بركان فويغو"
+      },
+      "summary": {
+        "en": "Witnesses captured footage of an unidentified luminous object near the crater during the eruption of Volcan de Fuego in Guatemala.",
+        "it": "I testimoni hanno ripreso un oggetto luminoso non identificato vicino al cratere durante l'eruzione del Volcan de Fuego in Guatemala.",
+        "es": "Testigos captaron imágenes de un objeto luminoso no identificado cerca del cráter durante la erupción del Volcán de Fuego en Guatemala.",
+        "pt": "Testemunhas capturaram imagens de um objeto luminoso não identificado perto da cratera durante a erupção do Volcán de Fuego na Guatemala.",
+        "fr": "Des témoins ont filmé un objet lumineux non identifié près du cratère lors de l'éruption du Volcan de Fuego au Guatemala.",
+        "ru": "Очевидцы засняли неопознанный светящийся объект рядом с кратером во время извержения вулкана Фуэго в Гватемале.",
+        "zh": "目击者在危地马拉富埃戈火山喷发期间，拍摄到了火山口附近出现的不明发光物体。",
+        "ar": "التقط شهود عيان لقطات لجسم مضيء مجهول الهوية بالقرب من فوهة البركان أثناء ثوران بركان فويغو في غواتيمالا."
+      },
+      "links": [
+        {
+          "source": "Google News MX",
+          "title": "VIDEO. Extraño objeto luminoso sorprende durante erupción del Volcán de Fuego",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX1BMZnlMbXlxcFZnT3NMdk4xOHc5SUtjdmtuRVY3VlFjRC1CdUVGNURQRG9vQ0xlSHE4UktsOEZZSkkzYjZWaEdpRVdiMExrZzV5UHBNWmZCbmNzQzhGaGNvai1RVUpLLUJkdWJBYkxzTGlkSEVfTWZkTHBGUERfblJNSXVqclZqaU9jcGNsSjk0cEtWcW1uV1R6am5Cajd4bXBxaDdJZmFIYjVXTGtBaHVJZU42S1VVeENmWTBSbDZzQQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-B4F04DCE",
       "date": "2026-12-30T15:01:34.468Z",
