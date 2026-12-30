@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:07:47.603Z",
+  "updatedAt": "2026-12-30T16:20:24.195Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 157
+      "count": 159
     },
     "reddit": {
       "ok": false,
@@ -46,10 +46,10 @@
       "kept": 0
     },
     "apac": {
-      "updatedAt": "2026-12-30T15:19:23.505Z",
-      "rawCount": 49,
-      "queued": 2,
-      "kept": 0
+      "updatedAt": "2026-12-30T16:20:24.177Z",
+      "rawCount": 51,
+      "queued": 1,
+      "kept": 1
     },
     "africa_mena": {
       "updatedAt": "2026-12-30T15:32:40.599Z",
@@ -3925,16 +3925,16 @@
     },
     {
       "id": "PYX-645A5A48",
-      "date": "2026-12-25T12:00:00.000Z",
+      "date": "2026-12-25T12:13:19.000Z",
       "firstSeen": "2026-12-23T12:47:13.000Z",
-      "lastSeen": "2026-12-25T12:00:00.000Z",
+      "lastSeen": "2026-12-25T12:13:19.000Z",
       "sightingDate": "2026-12-23",
       "lat": 67.9222,
       "lng": 26.5046,
       "region": "EU",
       "domain": "air",
       "state": 0,
-      "sources": 8,
+      "sources": 9,
       "channels": "GOOGLE NEWS DE, GOOGLE NEWS ZH/TW, GOOGLE NEWS BR, GDELT 2.0",
       "location": "Lapland, Finland",
       "sector": "europe",
@@ -3998,6 +3998,11 @@
           "source": "Google News AE",
           "title": "فنلندا.. العثور على حطام جسم طائر مجهول أسقطته القوات الجوية",
           "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQZVhzcnBORlZxYkRfSVdIb2tkZnlOdUd5QlRZZmIweGdCaHhLUTVuenNkV2E1ZS1JRDhUOS1YQWRKLTNndnNtaHdjTWg5cHVPQk5yampqTTlHNWlJZU4wNWg4a2tpQzlLWENXVG93ZHBQOU1TcmdYUzQ2WmVVZ0NiZTBjMWlOb0l0NjFmOTFuTWdmNllzY2UwYVVMOEZqLTBFQ29Vc201ZTUzQkV2WDRzSTI5QUUyYmFhb3M3dWZYLXhKR2k0TFVBRGg5WWxMNTBKYnhsc1NpNHZMdzVRTHR5MU1tQ1RfMm5laW1NUERIdWowc2RRUXZ0MEZYQnoydWx5VDJIN09aYTljaDhobXIyWGRKcTBsYXhIc3h6QnZIUVN2UXFiYVF4aFRuSjJxalVQU2g2di1HeS0waDhuLWJJd2dycw?oc=5"
+        },
+        {
+          "source": "Google News AU",
+          "title": "Mystery object blasted from Finnish sky was Russian Kh-101 cruise missile, Finland’s president says",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ3NlYTVoV0wyLTEzamZZcnEzcG5hMXA4dS1nN0JES1dVazFZWnp2VEJlcU5zWWlhUFFCR1VRVDhUd1JSMzIwZXJXWWxKS1VwekltNkxJdmpENVlRd1RoLWpxaHNZU245N2tjdUwzNUFqYXVUcVQteDFvcDZsbG83T1dCWQ?oc=5"
         }
       ],
       "checks": {
