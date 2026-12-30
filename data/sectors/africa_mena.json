@@ -1,9 +1,9 @@
 {
   "sector": "africa_mena",
-  "updatedAt": "2026-12-30T04:40:19.210Z",
-  "rawCount": 34,
-  "queued": 1,
-  "kept": 1,
+  "updatedAt": "2026-12-30T05:38:35.366Z",
+  "rawCount": 35,
+  "queued": 2,
+  "kept": 0,
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite",
@@ -18,7 +18,7 @@
     "gnews": {
       "queried": true,
       "ok": true,
-      "count": 34
+      "count": 35
     },
     "reddit": {
       "queried": false,
