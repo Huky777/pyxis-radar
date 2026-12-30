@@ -1,24 +1,24 @@
 {
   "sector": "eurasia",
-  "updatedAt": "2026-12-30T11:03:02.177Z",
-  "rawCount": 19,
-  "queued": 2,
-  "kept": 1,
+  "updatedAt": "2026-12-30T11:58:37.780Z",
+  "rawCount": 34,
+  "queued": 0,
+  "kept": 0,
   "aiVerifier": {
-    "enabled": true,
-    "model": "gemini-3.1-flash-lite",
-    "idle": false
+    "enabled": false,
+    "model": "idle",
+    "idle": true
   },
   "sources": {
     "gdelt": {
       "queried": true,
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     "gnews": {
       "queried": true,
       "ok": true,
-      "count": 19
+      "count": 34
     },
     "reddit": {
       "queried": false,
