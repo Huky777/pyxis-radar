@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T09:42:15.551Z",
+  "updatedAt": "2026-12-30T09:53:50.328Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -34,9 +34,9 @@
       "kept": 0
     },
     "europe": {
-      "updatedAt": "2026-12-30T08:17:32.624Z",
+      "updatedAt": "2026-12-30T09:53:50.302Z",
       "rawCount": 37,
-      "queued": 2,
+      "queued": 0,
       "kept": 0
     },
     "eurasia": {
