@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:36:34.264Z",
+  "updatedAt": "2026-12-30T19:43:38.084Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 27
+      "count": 25
     },
     "mastodon": {
       "ok": true,
@@ -28,9 +28,9 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-30T18:38:09.216Z",
-      "rawCount": 77,
-      "queued": 9,
+      "updatedAt": "2026-12-30T19:43:38.063Z",
+      "rawCount": 75,
+      "queued": 5,
       "kept": 1
     },
     "europe": {
@@ -59,6 +59,10 @@
     }
   },
   "rejectedCache": {
+    "a6943341b816": 1798659811411,
+    "4d28a791e821": 1798659811411,
+    "e83cccf34f4a": 1798659811411,
+    "595ddbd9e26f": 1798659811411,
     "8545a77fb4d5": 1798658211722,
     "84868a80e61f": 1798656961044,
     "28fd3d61c50a": 1798656961044,
@@ -854,13 +858,60 @@
     "e393fd41ad37": 1798333360741,
     "f4a3792380d3": 1798331728040,
     "d73f226f4110": 1798331728040,
-    "dd9e631634d3": 1798331728040,
-    "12e35f602241": 1798331728040,
-    "8f3242248b12": 1798331728040,
-    "908bae308dce": 1798331728040,
-    "8dbff817c4ec": 1798331728040
+    "dd9e631634d3": 1798331728040
   },
   "events": [
+    {
+      "id": "PYX-7ACDD379",
+      "date": "2026-12-30T18:30:40.379Z",
+      "firstSeen": "2026-12-30T18:30:40.379Z",
+      "lastSeen": "2026-12-30T18:30:40.379Z",
+      "sightingDate": "2026-12-30",
+      "lat": 19.2833,
+      "lng": -99.65,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Toluca, Mexico",
+      "sector": "americas",
+      "title": {
+        "en": "Worm-shaped object and swarm reported near Toluca Airport",
+        "it": "Oggetto a forma di verme e sciame segnalati vicino all'aeroporto di Toluca",
+        "es": "Objeto con forma de gusano y enjambre reportados cerca del aeropuerto de Toluca",
+        "pt": "Objeto em forma de verme e enxame relatados perto do aeroporto de Toluca",
+        "fr": "Objet en forme de ver et essaim signalés près de l'aéroport de Toluca",
+        "ru": "Червеобразный объект и рой замечены возле аэропорта Толука",
+        "zh": "托卢卡机场附近出现蠕虫状物体和光团群",
+        "ar": "تم الإبلاغ عن جسم على شكل دودة وسرب بالقرب من مطار تولوكا"
+      },
+      "summary": {
+        "en": "Witnesses captured video of a worm-shaped light and a glowing swarm near Toluca Airport on December 30, 2026.",
+        "it": "I testimoni hanno ripreso un video di una luce a forma di verme e uno sciame luminoso vicino all'aeroporto di Toluca il 30 dicembre 2026.",
+        "es": "Los testigos capturaron un video de una luz con forma de gusano y un enjambre brillante cerca del aeropuerto de Toluca el 30 de diciembre de 2026.",
+        "pt": "Testemunhas capturaram um vídeo de uma luz em forma de verme e um enxame brilhante perto do aeroporto de Toluca em 30 de dezembro de 2026.",
+        "fr": "Des témoins ont capturé une vidéo d'une lumière en forme de ver et d'un essaim brillant près de l'aéroport de Toluca le 30 décembre 2026.",
+        "ru": "Свидетели засняли на видео червеобразный свет и светящийся рой возле аэропорта Толука 30 декабря 2026 года.",
+        "zh": "目击者于2026年12月30日在托卢卡机场附近拍摄到了蠕虫状光和发光群体的视频。",
+        "ar": "التقط شهود عيان مقطع فيديو لضوء على شكل دودة وسرب متوهج بالقرب من مطار تولوكا في 30 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "🛸 Daytime Video Shows Worm-Shaped Light and Glowing Swarm Near Toluca Airport, Mexico 📍 Toluca, State of ...",
+          "url": "https://bsky.app/profile/did:plc:ryghxvusbiklqo2sqokg2sno/post/3n5vshdpf3g2o"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-C753BD2D",
       "date": "2026-12-30T18:18:24.000Z",
