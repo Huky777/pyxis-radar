@@ -1,6 +1,6 @@
 {
   "sector": "africa_mena",
-  "updatedAt": "2026-12-30T19:36:34.244Z",
+  "updatedAt": "2026-12-30T20:28:32.988Z",
   "rawCount": 36,
   "queued": 0,
   "kept": 0,
@@ -12,7 +12,7 @@
   "sources": {
     "gdelt": {
       "queried": true,
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     "gnews": {
