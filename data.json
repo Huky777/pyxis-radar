@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:38:12.966Z",
+  "updatedAt": "2026-12-30T16:53:01.341Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 173
+      "count": 178
     },
     "reddit": {
       "ok": false,
@@ -34,10 +34,10 @@
       "kept": 0
     },
     "europe": {
-      "updatedAt": "2026-12-30T15:54:41.426Z",
-      "rawCount": 35,
-      "queued": 1,
-      "kept": 1
+      "updatedAt": "2026-12-30T16:53:01.320Z",
+      "rawCount": 40,
+      "queued": 8,
+      "kept": 6
     },
     "eurasia": {
       "updatedAt": "2026-12-30T16:07:47.581Z",
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "79f976561bdf": 1798649568711,
+    "1502e5d9969a": 1798649568711,
     "fb03929979ba": 1798648686425,
     "e9a1378ca607": 1798648686425,
     "e07db93f9951": 1798648686425,
@@ -856,9 +858,7 @@
     "23ff927f9d94": 1798320275701,
     "97abd69b357e": 1798319714345,
     "5b9f24951981": 1798318945655,
-    "09d8b5149c15": 1798318482077,
-    "5597c29abfd7": 1798316623672,
-    "40079a3e19d2": 1798316623672
+    "09d8b5149c15": 1798318482077
   },
   "events": [
     {
@@ -2553,6 +2553,112 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-645A5A48",
+      "date": "2026-12-27T20:53:57.000Z",
+      "firstSeen": "2026-12-23T12:47:13.000Z",
+      "lastSeen": "2026-12-27T20:53:57.000Z",
+      "sightingDate": "2026-12-23",
+      "lat": 67.9222,
+      "lng": 26.5046,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 12,
+      "channels": "GOOGLE NEWS DE, GOOGLE NEWS ZH/TW, GOOGLE NEWS BR, GDELT 2.0",
+      "location": "Lapland, Finland",
+      "sector": "europe",
+      "title": {
+        "en": "Finnish fighter jets intercept and destroy drone over Lapland",
+        "it": "Caccia finlandesi intercettano e distruggono un drone sopra la Lapponia",
+        "es": "Cazas finlandeses interceptan y destruyen un dron sobre Laponia",
+        "pt": "Caças finlandeses interceptam e destroem drone sobre a Lapônia",
+        "fr": "Des avions de chasse finlandais interceptent et détruisent un drone au-dessus de la Laponie",
+        "ru": "Финские истребители перехватили и уничтожили беспилотник над Лапландией",
+        "zh": "芬兰战斗机在拉普兰上空拦截并摧毁了一架无人机",
+        "ar": "مقاتلات فنلندية تعترض وتدمر طائرة بدون طيار فوق لابلاند"
+      },
+      "summary": {
+        "en": "Finnish Air Force jets engaged and neutralized an unidentified drone detected in northern Finnish airspace earlier today.",
+        "it": "I jet dell'aeronautica finlandese hanno ingaggiato e neutralizzato un drone non identificato rilevato nello spazio aereo finlandese settentrionale oggi.",
+        "es": "Aviones de la Fuerza Aérea finlandesa interceptaron y neutralizaron un dron no identificado detectado en el espacio aéreo del norte de Finlandia hoy.",
+        "pt": "Jatos da Força Aérea finlandesa engajaram e neutralizaram um drone não identificado detectado no espaço aéreo do norte da Finlândia hoje.",
+        "fr": "Des avions de l'armée de l'air finlandaise ont engagé et neutralisé un drone non identifié détecté dans l'espace aérien du nord de la Finlande aujourd'hui.",
+        "ru": "Самолеты ВВС Финляндии перехватили и нейтрализовали неопознанный беспилотник, обнаруженный сегодня в воздушном пространстве на севере страны.",
+        "zh": "芬兰空军喷气式飞机今天在芬兰北部领空拦截并摧毁了一架身份不明的无人机。",
+        "ar": "اشتبكت طائرات تابعة للقوات الجوية الفنلندية مع طائرة بدون طيار مجهولة الهوية تم رصدها في المجال الجوي لشمال فنلندا اليوم وقامت بتحييدها."
+      },
+      "links": [
+        {
+          "source": "Google News DE",
+          "title": "Mitten in Nato-Land Finnland: Kampfjets schießen mutmaßliche Drohne ab - T-Online",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVWRQWmxjVnhfc3J2YkU1S3pYS2VwdFRjNE5BS28yU2hyb3BVa0FpNEtCYXcyM1MzVWdxY1Q1cVpaWnQ3eTk3U1lVMEhpcHZuRnBuOGptZjY3RDBmTmRwQS00Z0NoYUhsYlZQY044eHpqX3ZRS29QaGVRV01ncFRhNEtSVTFjT2FSU3ZLYkVDVGlGaXVJMGFBNUZkOEtzdnkxaC1rOGtqcnROc2RSX2loUmp5TlRKVW9WNzJVbWJGa1lLdU5lcWxhem1hZlVwNFdNa0Q3YVVZRk9udDFGYWpHRGxiZ2JhOHYw?oc=5"
+        },
+        {
+          "source": "Google News DE",
+          "title": "Herkunft unklar: Finnische Luftwaffe schießt unbekanntes Flugobjekt ab",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSU4tM3ZZcGM0SDdoYlFKcjlUU0Rsb3l5US1wckFnVFgtUVJ6Y3l5UTMzX005SlRseG9lOGE2V1F4ZkgtRmN5YzlYS1hMbU9sbTBGTmd6LUp2RTc4TEI4NXNnRU1Uem1fSG92S213cHJjWmg1M0NrR1FUblJXUGZOZWljM2tZMzc3MEVzS3ZzOTZLTW5VeVJrLVNBVThDY3VxanlPaEM1cEZLLXhXYjZTejMwQlFQX1BLVFBtVXRaWHVOMHY5VEpfS1dycVI?oc=5"
+        },
+        {
+          "source": "Google News DE",
+          "title": "Finnlands Luftwaffe schießt mit Kampfjet unbekanntes Flugobjekt ab",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVU1fQ201S2lmOHlUa0c1d0pzNFNWT2NOU2FmemtPM0VEYm1OY3BORW5YVm02ZG1YNS1TTUhJMXBUOGNLZVFSU0Zhb0hwUWk2SmROWm5QVnJfSjgyU1BkRGlETm9DYlhHOTdlYTdDLWx2MXYwbWk0R1NTb0VDNkwxdzNuWWxhdUI1TlZWdjJreGhkaDFNOGU3dlZuSk5ienRlejRQMWxjSlItN0d0aVlQdnRrTHk3Mmg2SVE?oc=5"
+        },
+        {
+          "source": "Google News ZH/TW",
+          "title": "二戰以來首次，芬蘭空軍 F/A-18 擊落越境不明飛行物",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRlhSYzJkSjFINl9ENXdxaDREdzJXUS1BcTJfbVN4RFJaNWFKcF9PRGNQN2ZNR0xlQWQxdk1zbGdyMkpOektRN0QzYmE3UUFGNkpidWlOOWFZcGo4d19IakptY1JIS1IzZXZHVEZyU1IxTElESFdwTWItYWhQZDJGVHF6ZWhDUzJzLXNkQUw2NHBQbVRSRk5WMnFwWjlmd2RIWWQ3UEhR?oc=5"
+        },
+        {
+          "source": "Google News BR",
+          "title": "Finlândia derruba objeto que cruzou fronteira russa e redes fazem piada com Papai Noel",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUklpZ0NTLTVIZnQ3Vl9HR0FkMU9mSThYZzFnN1cxMmI3UTluUWNuRlphZGkyMG9vaV93dkZQVnYzdHpaREdxZk5uWWdCSDFNby1ocWwxMHpvZEZ3TEp1WlJkRl95eWllcFlmZUtKeUxlc1lMV0JqN29HTmRXWkxVWXRadEZoZGRScVVTRlV5SnpXZkN6aENZS3hnaXJRMGU5a3JhbjFMTC05MGRCV1N6NTVONlU0a2EwMlE?oc=5"
+        },
+        {
+          "source": "GDELT 2.0",
+          "title": "Finlandia dice que el objeto derribado el miércoles era muy probablemente un misil de crucero ruso Kh - 101",
+          "url": "https://www.larazon.es/internacional/finlandia-dice-que-objeto-derribado-miercoles-era-muy-probablemente-misil-ruso_202612256b2e51d9182d56027db87170.html"
+        },
+        {
+          "source": "Google News DE",
+          "title": "Testet Putin die Nato?: Finnland schießt unbekanntes Flugobjekt ab",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTzFESDhFMFlpTEZ6dENLM3BRR3paa3NxUkpKZGg5ZkNIbDlzOUc2dzRoY21pRmVfRUtjcmdxYS0wVHZFQzBJRGl2X3FHdDRRT2pXSnpUQnVvYXlHRlU3THlsWUVidDZNU0VrQS1DY2llMTRlUzhoLTNqaUVHT2FpTUZnbnBueXI1VUppR3JOTXRjaUsxc09SaWV4NjVQVW56VlJMZTVDWHh4b25Za25od3dhMHcwV3J1YWFSc2RfX05RZGM?oc=5"
+        },
+        {
+          "source": "Google News AE",
+          "title": "فنلندا.. العثور على حطام جسم طائر مجهول أسقطته القوات الجوية",
+          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQZVhzcnBORlZxYkRfSVdIb2tkZnlOdUd5QlRZZmIweGdCaHhLUTVuenNkV2E1ZS1JRDhUOS1YQWRKLTNndnNtaHdjTWg5cHVPQk5yampqTTlHNWlJZU4wNWg4a2tpQzlLWENXVG93ZHBQOU1TcmdYUzQ2WmVVZ0NiZTBjMWlOb0l0NjFmOTFuTWdmNllzY2UwYVVMOEZqLTBFQ29Vc201ZTUzQkV2WDRzSTI5QUUyYmFhb3M3dWZYLXhKR2k0TFVBRGg5WWxMNTBKYnhsc1NpNHZMdzVRTHR5MU1tQ1RfMm5laW1NUERIdWowc2RRUXZ0MEZYQnoydWx5VDJIN09aYTljaDhobXIyWGRKcTBsYXhIc3h6QnZIUVN2UXFiYVF4aFRuSjJxalVQU2g2di1HeS0waDhuLWJJd2dycw?oc=5"
+        },
+        {
+          "source": "Google News AU",
+          "title": "Mystery object blasted from Finnish sky was Russian Kh-101 cruise missile, Finland’s president says",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ3NlYTVoV0wyLTEzamZZcnEzcG5hMXA4dS1nN0JES1dVazFZWnp2VEJlcU5zWWlhUFFCR1VRVDhUd1JSMzIwZXJXWWxKS1VwekltNkxJdmpENVlRd1RoLWpxaHNZU245N2tjdUwzNUFqYXVUcVQteDFvcDZsbG83T1dCWQ?oc=5"
+        },
+        {
+          "source": "Google News ES",
+          "title": "Confirmado: el misil interceptado en Finlandia era de Rusia y revelan cuál era su objetivo",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQmc0VW1MMWdCUnlGU0RrZ3BrQjN4WVY0NGo4alI0QklrTHdIQjFIeVNkVlJOWUhHX3ZzNkxESjNsNTZIZzZqNFhfSDdqUVBSMTBfajE2Q01MWW9ucnRkNFpkMllfU1h5Q25QVGpFNHBINmN0ZTY0cktuU2Q1Y1NsbjZXRzdNWVptcGRrd1lkeDhfNF9XbjNTcUs5eEJLYXk1NzI0OXdNcFBVSjBzM1E?oc=5"
+        },
+        {
+          "source": "Google News DE",
+          "title": "Finnische Luftwaffe schießt unbekanntes Flugobjekt ab",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRXkxbnd2ak5FQ3BfRWZQZWpfTVk0ZmZrYnFHa0VQNmtoVUZob0h2NDRsVUczVzVvTTJsYlcwc2d2SEFzdExBczVpaEVNYXNpTFZ1b3ZCSDJSblhFLXU5SGhOSzNMTjl2ZFJWenJZTWt3dDRiUzV5NEYxRU5GQTdtUWIwYkR5Mjg0bnhXajdLWk83UkhCc2JodkRLbm9hVDV4a1djMFZMM1FDazdGT3c?oc=5"
+        },
+        {
+          "source": "Google News DE",
+          "title": "Finnische Luftwaffe schiesst Flugobjekt ab",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdldKeG1TcVk2YUd3V0F2UWcyMGx4TC1USU8xRnJRc0tad0pUNDloVzdYT3ZqOUZHN21ZRV9XNkw5TUYzbmUwSjZpdmZVOUpkb013QWF2WGQ3c25YNk8zbUZMQ0ZWTnB0VWlCN05QVFdFQ0E5dlF2TURCV0tYUjMxejFVQVUxcmRQOWc?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: military drone"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-90117D2C",
       "date": "2026-12-27T20:16:34.000Z",
       "firstSeen": "2026-12-23T17:58:20.002Z",
@@ -3919,97 +4025,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "AI: drone"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-645A5A48",
-      "date": "2026-12-25T12:13:19.000Z",
-      "firstSeen": "2026-12-23T12:47:13.000Z",
-      "lastSeen": "2026-12-25T12:13:19.000Z",
-      "sightingDate": "2026-12-23",
-      "lat": 67.9222,
-      "lng": 26.5046,
-      "region": "EU",
-      "domain": "air",
-      "state": 0,
-      "sources": 9,
-      "channels": "GOOGLE NEWS DE, GOOGLE NEWS ZH/TW, GOOGLE NEWS BR, GDELT 2.0",
-      "location": "Lapland, Finland",
-      "sector": "europe",
-      "title": {
-        "en": "Finnish fighter jets intercept and destroy drone over Lapland",
-        "it": "Caccia finlandesi intercettano e distruggono un drone sopra la Lapponia",
-        "es": "Cazas finlandeses interceptan y destruyen un dron sobre Laponia",
-        "pt": "Caças finlandeses interceptam e destroem drone sobre a Lapônia",
-        "fr": "Des avions de chasse finlandais interceptent et détruisent un drone au-dessus de la Laponie",
-        "ru": "Финские истребители перехватили и уничтожили беспилотник над Лапландией",
-        "zh": "芬兰战斗机在拉普兰上空拦截并摧毁了一架无人机",
-        "ar": "مقاتلات فنلندية تعترض وتدمر طائرة بدون طيار فوق لابلاند"
-      },
-      "summary": {
-        "en": "Finnish Air Force jets engaged and neutralized an unidentified drone detected in northern Finnish airspace earlier today.",
-        "it": "I jet dell'aeronautica finlandese hanno ingaggiato e neutralizzato un drone non identificato rilevato nello spazio aereo finlandese settentrionale oggi.",
-        "es": "Aviones de la Fuerza Aérea finlandesa interceptaron y neutralizaron un dron no identificado detectado en el espacio aéreo del norte de Finlandia hoy.",
-        "pt": "Jatos da Força Aérea finlandesa engajaram e neutralizaram um drone não identificado detectado no espaço aéreo do norte da Finlândia hoje.",
-        "fr": "Des avions de l'armée de l'air finlandaise ont engagé et neutralisé un drone non identifié détecté dans l'espace aérien du nord de la Finlande aujourd'hui.",
-        "ru": "Самолеты ВВС Финляндии перехватили и нейтрализовали неопознанный беспилотник, обнаруженный сегодня в воздушном пространстве на севере страны.",
-        "zh": "芬兰空军喷气式飞机今天在芬兰北部领空拦截并摧毁了一架身份不明的无人机。",
-        "ar": "اشتبكت طائرات تابعة للقوات الجوية الفنلندية مع طائرة بدون طيار مجهولة الهوية تم رصدها في المجال الجوي لشمال فنلندا اليوم وقامت بتحييدها."
-      },
-      "links": [
-        {
-          "source": "Google News DE",
-          "title": "Mitten in Nato-Land Finnland: Kampfjets schießen mutmaßliche Drohne ab - T-Online",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVWRQWmxjVnhfc3J2YkU1S3pYS2VwdFRjNE5BS28yU2hyb3BVa0FpNEtCYXcyM1MzVWdxY1Q1cVpaWnQ3eTk3U1lVMEhpcHZuRnBuOGptZjY3RDBmTmRwQS00Z0NoYUhsYlZQY044eHpqX3ZRS29QaGVRV01ncFRhNEtSVTFjT2FSU3ZLYkVDVGlGaXVJMGFBNUZkOEtzdnkxaC1rOGtqcnROc2RSX2loUmp5TlRKVW9WNzJVbWJGa1lLdU5lcWxhem1hZlVwNFdNa0Q3YVVZRk9udDFGYWpHRGxiZ2JhOHYw?oc=5"
-        },
-        {
-          "source": "Google News DE",
-          "title": "Herkunft unklar: Finnische Luftwaffe schießt unbekanntes Flugobjekt ab",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSU4tM3ZZcGM0SDdoYlFKcjlUU0Rsb3l5US1wckFnVFgtUVJ6Y3l5UTMzX005SlRseG9lOGE2V1F4ZkgtRmN5YzlYS1hMbU9sbTBGTmd6LUp2RTc4TEI4NXNnRU1Uem1fSG92S213cHJjWmg1M0NrR1FUblJXUGZOZWljM2tZMzc3MEVzS3ZzOTZLTW5VeVJrLVNBVThDY3VxanlPaEM1cEZLLXhXYjZTejMwQlFQX1BLVFBtVXRaWHVOMHY5VEpfS1dycVI?oc=5"
-        },
-        {
-          "source": "Google News DE",
-          "title": "Finnlands Luftwaffe schießt mit Kampfjet unbekanntes Flugobjekt ab",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVU1fQ201S2lmOHlUa0c1d0pzNFNWT2NOU2FmemtPM0VEYm1OY3BORW5YVm02ZG1YNS1TTUhJMXBUOGNLZVFSU0Zhb0hwUWk2SmROWm5QVnJfSjgyU1BkRGlETm9DYlhHOTdlYTdDLWx2MXYwbWk0R1NTb0VDNkwxdzNuWWxhdUI1TlZWdjJreGhkaDFNOGU3dlZuSk5ienRlejRQMWxjSlItN0d0aVlQdnRrTHk3Mmg2SVE?oc=5"
-        },
-        {
-          "source": "Google News ZH/TW",
-          "title": "二戰以來首次，芬蘭空軍 F/A-18 擊落越境不明飛行物",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRlhSYzJkSjFINl9ENXdxaDREdzJXUS1BcTJfbVN4RFJaNWFKcF9PRGNQN2ZNR0xlQWQxdk1zbGdyMkpOektRN0QzYmE3UUFGNkpidWlOOWFZcGo4d19IakptY1JIS1IzZXZHVEZyU1IxTElESFdwTWItYWhQZDJGVHF6ZWhDUzJzLXNkQUw2NHBQbVRSRk5WMnFwWjlmd2RIWWQ3UEhR?oc=5"
-        },
-        {
-          "source": "Google News BR",
-          "title": "Finlândia derruba objeto que cruzou fronteira russa e redes fazem piada com Papai Noel",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUklpZ0NTLTVIZnQ3Vl9HR0FkMU9mSThYZzFnN1cxMmI3UTluUWNuRlphZGkyMG9vaV93dkZQVnYzdHpaREdxZk5uWWdCSDFNby1ocWwxMHpvZEZ3TEp1WlJkRl95eWllcFlmZUtKeUxlc1lMV0JqN29HTmRXWkxVWXRadEZoZGRScVVTRlV5SnpXZkN6aENZS3hnaXJRMGU5a3JhbjFMTC05MGRCV1N6NTVONlU0a2EwMlE?oc=5"
-        },
-        {
-          "source": "GDELT 2.0",
-          "title": "Finlandia dice que el objeto derribado el miércoles era muy probablemente un misil de crucero ruso Kh - 101",
-          "url": "https://www.larazon.es/internacional/finlandia-dice-que-objeto-derribado-miercoles-era-muy-probablemente-misil-ruso_202612256b2e51d9182d56027db87170.html"
-        },
-        {
-          "source": "Google News DE",
-          "title": "Testet Putin die Nato?: Finnland schießt unbekanntes Flugobjekt ab",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTzFESDhFMFlpTEZ6dENLM3BRR3paa3NxUkpKZGg5ZkNIbDlzOUc2dzRoY21pRmVfRUtjcmdxYS0wVHZFQzBJRGl2X3FHdDRRT2pXSnpUQnVvYXlHRlU3THlsWUVidDZNU0VrQS1DY2llMTRlUzhoLTNqaUVHT2FpTUZnbnBueXI1VUppR3JOTXRjaUsxc09SaWV4NjVQVW56VlJMZTVDWHh4b25Za25od3dhMHcwV3J1YWFSc2RfX05RZGM?oc=5"
-        },
-        {
-          "source": "Google News AE",
-          "title": "فنلندا.. العثور على حطام جسم طائر مجهول أسقطته القوات الجوية",
-          "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxQZVhzcnBORlZxYkRfSVdIb2tkZnlOdUd5QlRZZmIweGdCaHhLUTVuenNkV2E1ZS1JRDhUOS1YQWRKLTNndnNtaHdjTWg5cHVPQk5yampqTTlHNWlJZU4wNWg4a2tpQzlLWENXVG93ZHBQOU1TcmdYUzQ2WmVVZ0NiZTBjMWlOb0l0NjFmOTFuTWdmNllzY2UwYVVMOEZqLTBFQ29Vc201ZTUzQkV2WDRzSTI5QUUyYmFhb3M3dWZYLXhKR2k0TFVBRGg5WWxMNTBKYnhsc1NpNHZMdzVRTHR5MU1tQ1RfMm5laW1NUERIdWowc2RRUXZ0MEZYQnoydWx5VDJIN09aYTljaDhobXIyWGRKcTBsYXhIc3h6QnZIUVN2UXFiYVF4aFRuSjJxalVQU2g2di1HeS0waDhuLWJJd2dycw?oc=5"
-        },
-        {
-          "source": "Google News AU",
-          "title": "Mystery object blasted from Finnish sky was Russian Kh-101 cruise missile, Finland’s president says",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ3NlYTVoV0wyLTEzamZZcnEzcG5hMXA4dS1nN0JES1dVazFZWnp2VEJlcU5zWWlhUFFCR1VRVDhUd1JSMzIwZXJXWWxKS1VwekltNkxJdmpENVlRd1RoLWpxaHNZU245N2tjdUwzNUFqYXVUcVQteDFvcDZsbG83T1dCWQ?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "AI: military drone"
       },
       "notes": [],
       "aiVerified": true
