@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:00:34.184Z",
+  "updatedAt": "2026-12-30T21:14:27.347Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -46,7 +46,7 @@
       "kept": 1
     },
     "apac": {
-      "updatedAt": "2026-12-30T20:16:06.118Z",
+      "updatedAt": "2026-12-30T21:14:27.325Z",
       "rawCount": 51,
       "queued": 0,
       "kept": 0
@@ -9314,60 +9314,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-5758F693",
-      "date": "2026-12-15T21:01:38.000Z",
-      "firstSeen": "2026-12-15T21:01:38.000Z",
-      "lastSeen": "2026-12-15T21:01:38.000Z",
-      "lat": 42.9634,
-      "lng": -85.6681,
-      "region": "NA",
-      "domain": "air",
-      "state": 0,
-      "sources": 2,
-      "channels": "GDELT 2.0",
-      "location": "Grand Rapids, USA",
-      "title": {
-        "en": "Grand Rapids residents report strange lights in sky",
-        "it": "Residenti di Grand Rapids segnalano luci strane nel cielo",
-        "es": "Residentes de Grand Rapids reportan luces extrañas en el cielo",
-        "pt": "Residentes de Grand Rapids relatam luzes estranhas no céu",
-        "fr": "Des résidents de Grand Rapids signalent des lumières étranges dans le ciel",
-        "ru": "Жители Гранд-Рапидс сообщают о странных огнях в небе",
-        "zh": "大急流城居民报告天空中出现奇怪光点",
-        "ar": "سكان غراند رابيدز يبلغون عن أضواء غريبة في السماء"
-      },
-      "summary": {
-        "en": "Local reports of strange lights in the sky over Grand Rapids have been attributed to Christmas light displays.",
-        "it": "Le segnalazioni locali di luci strane nel cielo sopra Grand Rapids sono state attribuite alle luminarie natalizie.",
-        "es": "Los informes locales de luces extrañas en el cielo sobre Grand Rapids han sido atribuidos a exhibiciones de luces navideñas.",
-        "pt": "Relatos locais de luzes estranhas no céu sobre Grand Rapids foram atribuídos a exibições de luzes de Natal.",
-        "fr": "Les signalements locaux de lumières étranges dans le ciel au-dessus de Grand Rapids ont été attribués à des décorations de Noël.",
-        "ru": "Местные сообщения о странных огнях в небе над Гранд-Рапидс были объяснены рождественскими иллюминациями.",
-        "zh": "大急流城上空出现奇怪光点的当地报告已被归因于圣诞灯饰。",
-        "ar": "تمت إرجاع التقارير المحلية عن أضواء غريبة في السماء فوق غراند رابيدز إلى عروض أضواء عيد الميلاد."
-      },
-      "links": [
-        {
-          "source": "GDELT 2.0",
-          "title": "Grand Rapids Christmas Lights Are Causing Confusion in Michigan",
-          "url": "https://wrkr.com/ixp/689/p/grand-rapids-strange-lights/"
-        },
-        {
-          "source": "GDELT 2.0",
-          "title": "Kalamazoo UFO Sighting Describes Strange Shape-Shifting Object",
-          "url": "https://wkfr.com/kalamazoo-ufo-sighting-report/"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "AI: Christmas lights"
       },
       "notes": [],
       "aiVerified": true
