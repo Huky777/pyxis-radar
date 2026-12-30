@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:50:38.167Z",
+  "updatedAt": "2026-12-30T09:10:13.252Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-30T07:34:16.592Z",
+      "updatedAt": "2026-12-30T09:10:13.226Z",
       "rawCount": 33,
-      "queued": 1,
-      "kept": 0
+      "queued": 2,
+      "kept": 1
     },
     "apac": {
       "updatedAt": "2026-12-30T07:43:40.640Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "66edd62f50db": 1798621810091,
     "a6b666cfdb98": 1798620616868,
     "3ccdb484827c": 1798620616868,
     "a89df312e2f3": 1798620616868,
@@ -857,10 +858,60 @@
     "f8fc01928e91": 1798285890842,
     "0cf3e49349ab": 1798285890842,
     "c6d5583dc527": 1798284180649,
-    "54055486e5b6": 1798284180649,
-    "eb5353f295ca": 1798284180649
+    "54055486e5b6": 1798284180649
   },
   "events": [
+    {
+      "id": "PYX-554ACF92",
+      "date": "2026-12-30T08:28:34.000Z",
+      "firstSeen": "2026-12-30T08:28:34.000Z",
+      "lastSeen": "2026-12-30T08:28:34.000Z",
+      "sightingDate": "2026-12-30",
+      "lat": 54.7351,
+      "lng": 55.9587,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS KZ",
+      "location": "Bashkortostan Border, Russia",
+      "sector": "eurasia",
+      "title": {
+        "en": "Meteor Sighted Over Bashkortostan Border",
+        "it": "Meteora avvistata sopra il confine del Bashkortostan",
+        "es": "Meteoro avistado sobre la frontera de Bashkortostán",
+        "pt": "Meteoro avistado sobre a fronteira do Bascortostão",
+        "fr": "Météore aperçu au-dessus de la frontière du Bachkortostan",
+        "ru": "Метеор замечен над границей Башкирии",
+        "zh": "巴什科尔托斯坦边境上空出现流星",
+        "ar": "رصد نيزك فوق حدود باشكورتوستان"
+      },
+      "summary": {
+        "en": "Witnesses captured video footage of a meteor streaking across the sky near the border of Bashkortostan on December 30, 2026.",
+        "it": "I testimoni hanno ripreso un video di una meteora che attraversava il cielo vicino al confine del Bashkortostan il 30 dicembre 2026.",
+        "es": "Los testigos capturaron imágenes de video de un meteoro cruzando el cielo cerca de la frontera de Bashkortostán el 30 de diciembre de 2026.",
+        "pt": "Testemunhas capturaram imagens de vídeo de um meteoro cruzando o céu perto da fronteira do Bascortostão em 30 de dezembro de 2026.",
+        "fr": "Des témoins ont capturé des images vidéo d'un météore traversant le ciel près de la frontière du Bachkortostan le 30 décembre 2026.",
+        "ru": "Очевидцы сняли на видео метеор, пролетевший по небу недалеко от границы Башкирии 30 декабря 2026 года.",
+        "zh": "目击者拍摄了2026年12月30日巴什科尔托斯坦边境附近天空中的流星视频。",
+        "ar": "التقط شهود عيان لقطات فيديو لنيزك يعبر السماء بالقرب من حدود باشكورتوستان في 30 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Google News KZ",
+          "title": "На границе с Башкирией сняли на видео метеорит",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1adzFwRjVWOVFKczdJd3lCT1BTUHZSQ2xuYmxaTHhOS3NKNzZSZmNjOVhiR1dFQTFJeHlJN2h3cUY2Tm5OMk9CV2lra1hnTjNZdnFLdk1aa01Fb1U?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: meteor"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-3474DDA8",
       "date": "2026-12-30T06:30:58.000Z",
