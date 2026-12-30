@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:25:36.620Z",
+  "updatedAt": "2026-12-30T22:30:52.183Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 183
+      "count": 182
     },
     "reddit": {
       "ok": false,
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 20
+      "count": 24
     },
     "mastodon": {
       "ok": true,
-      "count": 22
+      "count": 30
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-30T21:31:03.734Z",
-      "rawCount": 61,
-      "queued": 5,
-      "kept": 0
+      "updatedAt": "2026-12-30T22:30:52.169Z",
+      "rawCount": 72,
+      "queued": 10,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-30T21:45:57.514Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "7bd427e44239": 1798669850296,
+    "0ac28256890b": 1798669850296,
+    "d73f226f4110": 1798669850296,
+    "f5b950c71142": 1798669850296,
+    "dea8b8ebd861": 1798669850296,
+    "d68766f56c86": 1798669850296,
+    "9876d800ff81": 1798669850296,
+    "5d1b5beb0247": 1798669850296,
+    "fdc6cc677ab5": 1798669850296,
     "cf2a45d1dccb": 1798669534623,
     "0e2f0ef8d869": 1798668769457,
     "f6551b0ea111": 1798668769457,
@@ -849,18 +858,60 @@
     "5c22d8c65eba": 1798344708343,
     "d1ba172f4e5e": 1798344708343,
     "698cdbab6496": 1798342891642,
-    "ae8ed39bc292": 1798342891642,
-    "3388b46a0397": 1798342891642,
-    "3e4fde7f2e1f": 1798342891642,
-    "acc0a3587fd4": 1798342891642,
-    "0198c2eef3c8": 1798339187258,
-    "f6fdb2291c64": 1798339187258,
-    "106fbb9cafbb": 1798339187258,
-    "08a33149c7a8": 1798339187258,
-    "276801b98bb1": 1798339187258,
-    "55fc26c3a63f": 1798339187258
+    "ae8ed39bc292": 1798342891642
   },
   "events": [
+    {
+      "id": "PYX-1E1B0BAE",
+      "date": "2026-12-30T21:32:51.000Z",
+      "firstSeen": "2026-12-30T21:32:51.000Z",
+      "lastSeen": "2026-12-30T21:32:51.000Z",
+      "sightingDate": "2026-12-23",
+      "lat": 21.1733,
+      "lng": -97.7333,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Cerro Azul, Mexico",
+      "sector": "americas",
+      "title": {
+        "en": "Bright Object Observed Over Cerro Azul, Mexico",
+        "it": "Oggetto luminoso avvistato sopra Cerro Azul, Messico",
+        "es": "Objeto brillante observado sobre Cerro Azul, México",
+        "pt": "Objeto brilhante observado sobre Cerro Azul, México",
+        "fr": "Objet brillant observé au-dessus de Cerro Azul, Mexique",
+        "ru": "Яркий объект замечен над Серро-Асуль, Мексика",
+        "zh": "在墨西哥塞罗阿苏尔上空观测到的明亮物体",
+        "ar": "جسم ساطع تمت مشاهدته فوق سيرو أزول، المكسيك"
+      },
+      "summary": {
+        "en": "Witnesses reported a large, bright unidentified aerial object flying in daylight over Cerro Azul on December 23, 2026.",
+        "it": "Testimoni hanno segnalato un grande e luminoso oggetto aereo non identificato in volo diurno sopra Cerro Azul il 23 dicembre 2026.",
+        "es": "Testigos informaron sobre un objeto aéreo no identificado grande y brillante volando a plena luz del día sobre Cerro Azul el 23 de diciembre de 2026.",
+        "pt": "Testemunhas relataram um grande e brilhante objeto aéreo não identificado voando à luz do dia sobre Cerro Azul em 23 de dezembro de 2026.",
+        "fr": "Des témoins ont signalé un grand objet aérien non identifié et brillant volant en plein jour au-dessus de Cerro Azul le 23 décembre 2026.",
+        "ru": "Очевидцы сообщили о крупном ярком неопознанном воздушном объекте, летевшем днем над Серро-Асуль 23 декабря 2026 года.",
+        "zh": "目击者报告称，2026年12月23日，一个大型明亮的不明飞行物在塞罗阿苏尔上空飞行。",
+        "ar": "أبلغ شهود عيان عن جسم جوي كبير ومشرق غير محدد الهوية يحلق في وضح النهار فوق سيرو أزول في 23 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: Huge Bright UFO Crosses The Blue Sky In Broad Daylight Over Cerro Azul, Veracruz, ...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5w4n4zg4w2c"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-8776FD77",
       "date": "2026-12-30T20:00:16.000Z",
