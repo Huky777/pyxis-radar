@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:43:51.563Z",
+  "updatedAt": "2026-12-30T13:50:48.165Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 175
+      "count": 176
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 30
+      "count": 27
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-30T12:40:08.913Z",
-      "rawCount": 80,
+      "updatedAt": "2026-12-30T13:50:48.137Z",
+      "rawCount": 78,
       "queued": 10,
-      "kept": 0
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-30T12:59:10.433Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "5872d7b26371": 1798638645749,
+    "c98b82e9676f": 1798638645749,
+    "0fe04c174cfa": 1798638645749,
+    "647a463da2da": 1798638645749,
+    "d4f975dd44dd": 1798638645749,
+    "7d97f4875b4f": 1798638645749,
+    "1d1e45dfea2e": 1798638645749,
+    "6404cc2d32fe": 1798638645749,
+    "504e5fd532e8": 1798638645749,
     "20f1c4e4b232": 1798637490365,
     "d6baa4c6357d": 1798634407782,
     "634b7a445445": 1798634407782,
@@ -849,16 +858,7 @@
     "2242e6a02975": 1798302437982,
     "bd39700a0aa4": 1798302437982,
     "b28da9569734": 1798302437982,
-    "b3902919e1d4": 1798302437982,
-    "53c090632458": 1798302437982,
-    "208b20ebe98c": 1798302437982,
-    "617ed4ef7e61": 1798300856208,
-    "849d09dfd9c2": 1798300856208,
-    "34607142d567": 1798300383528,
-    "569a1f6ad061": 1798300383528,
-    "79b6bcb4730a": 1798299570686,
-    "7fdfc3b0ddd4": 1798298634306,
-    "3a76fdd6f530": 1798298634306
+    "b3902919e1d4": 1798302437982
   },
   "events": [
     {
@@ -2013,6 +2013,57 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "AI: nacreous clouds"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-981C7B27",
+      "date": "2026-12-28T14:51:00.000Z",
+      "firstSeen": "2026-12-28T14:51:00.000Z",
+      "lastSeen": "2026-12-28T14:51:00.000Z",
+      "sightingDate": "2026-12-28",
+      "lat": 35.4676,
+      "lng": -97.5164,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS CA",
+      "location": "Oklahoma, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified Black Cube Object Observed Over Oklahoma",
+        "it": "Oggetto cubico nero non identificato osservato sopra l'Oklahoma",
+        "es": "Objeto cúbico negro no identificado observado sobre Oklahoma",
+        "pt": "Objeto cúbico preto não identificado observado sobre Oklahoma",
+        "fr": "Objet cubique noir non identifié observé au-dessus de l'Oklahoma",
+        "ru": "Неопознанный черный кубический объект замечен над Оклахомой",
+        "zh": "在俄克拉荷马州上空观察到不明黑色立方体物体",
+        "ar": "جسم مكعب أسود مجهول الهوية تمت مشاهدته فوق أوكلاهوما"
+      },
+      "summary": {
+        "en": "Witnesses reported a black cube-shaped UAP hovering over Oklahoma on December 28, 2026. The object remains unidentified.",
+        "it": "Testimoni hanno segnalato un UAP a forma di cubo nero che sorvolava l'Oklahoma il 28 dicembre 2026. L'oggetto rimane non identificato.",
+        "es": "Testigos informaron sobre un UAP con forma de cubo negro sobrevolando Oklahoma el 28 de diciembre de 2026. El objeto permanece sin identificar.",
+        "pt": "Testemunhas relataram um UAP em forma de cubo preto sobrevoando Oklahoma em 28 de dezembro de 2026. O objeto permanece não identificado.",
+        "fr": "Des témoins ont signalé un UAP en forme de cube noir survolant l'Oklahoma le 28 décembre 2026. L'objet reste non identifié.",
+        "ru": "Очевидцы сообщили о черном кубическом НЛО, зависшем над Оклахомой 28 декабря 2026 года. Объект остается неопознанным.",
+        "zh": "目击者报告称，2026年12月28日，一个黑色立方体状UAP在俄克拉荷马州上空盘旋。该物体身份不明。",
+        "ar": "أبلغ شهود عيان عن جسم طائر مجهول على شكل مكعب أسود يحوم فوق أوكلاهوما في 28 ديسمبر 2026. لا يزال الجسم مجهول الهوية."
+      },
+      "links": [
+        {
+          "source": "Google News CA",
+          "title": "PART 2 📌'd #unexplained #ufosightings #UFO #uap #oklahoma unexplained Black cube UAP sighting over Oklahoma.",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOb01qbGtjVVhkNl9UUVFWa0VZWDlqRTBGbzZNWWtoNnNNR0gyQnA0d3gwUVdjcmJ3Rkp2SDZoZG9WZFlrdTc3MWdBeUVvSE15VDdYd0xUdmI4SWJ4bWVESWYtd2RaTGNTelUxVk9laGx6YUI1T0F1V1ROVHhyZVdKYTE4cnN3TkpOVUlkRk03RjdpOW5mS0ZSU1ZrdEhGMlpnM0hfNkI1WkN5SVl6aUxDUjVqOE5rVTdYWFowam1lLXBfTDR6c3J1aGZ3SWZVVnU5ODQxbnpiV1p4eFV1cWpJa2QyekZzRmY2c3hXbXVXRDZFZ2JkSXpv?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
       },
       "notes": [],
       "aiVerified": true
