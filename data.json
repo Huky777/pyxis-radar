@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T10:51:23.361Z",
+  "updatedAt": "2026-12-30T11:03:02.200Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 161
+      "count": 158
     },
     "reddit": {
       "ok": false,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-30T10:07:15.527Z",
-      "rawCount": 22,
-      "queued": 1,
-      "kept": 0
+      "updatedAt": "2026-12-30T11:03:02.177Z",
+      "rawCount": 19,
+      "queued": 2,
+      "kept": 1
     },
     "apac": {
       "updatedAt": "2026-12-30T10:17:15.485Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "6f1405da3307": 1798628578792,
     "3588076412a6": 1798627155801,
     "dc35f405aa03": 1798627155801,
     "3cd5fa6986c9": 1798627155801,
@@ -857,10 +858,60 @@
     "e746b88e1539": 1798292908830,
     "191015890db8": 1798292268608,
     "baeaa1d3f48e": 1798292268608,
-    "68d9e5c1882d": 1798292268608,
-    "f985189e5746": 1798292268608
+    "68d9e5c1882d": 1798292268608
   },
   "events": [
+    {
+      "id": "PYX-3E287674",
+      "date": "2026-12-30T09:07:00.000Z",
+      "firstSeen": "2026-12-30T09:07:00.000Z",
+      "lastSeen": "2026-12-30T09:07:00.000Z",
+      "sightingDate": "2026-12-30",
+      "lat": 42.5048,
+      "lng": 27.4626,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS RU",
+      "location": "Burgas, Bulgaria",
+      "sector": "eurasia",
+      "title": {
+        "en": "Unidentified aerial objects reported by residents in Burgas",
+        "it": "Oggetti volanti non identificati segnalati dai residenti a Burgas",
+        "es": "Objetos voladores no identificados reportados por residentes en Burgas",
+        "pt": "Objetos voadores não identificados relatados por residentes em Burgas",
+        "fr": "Objets volants non identifiés signalés par des résidents à Bourgas",
+        "ru": "Неопознанные летающие объекты замечены жителями Бургаса",
+        "zh": "布尔加斯居民报告发现不明飞行物",
+        "ar": "سكان بورغاس يبلغون عن رصد أجسام طائرة مجهولة"
+      },
+      "summary": {
+        "en": "Residents in the coastal city of Burgas reported sightings of unidentified aerial objects today. Local authorities have not yet provided an explanation for the phenomena.",
+        "it": "I residenti della città costiera di Burgas hanno segnalato oggi l'avvistamento di oggetti volanti non identificati. Le autorità locali non hanno ancora fornito spiegazioni.",
+        "es": "Los residentes de la ciudad costera de Burgas informaron hoy sobre avistamientos de objetos voladores no identificados. Las autoridades locales aún no han dado explicaciones.",
+        "pt": "Residentes na cidade costeira de Burgas relataram avistamentos de objetos voadores não identificados hoje. As autoridades locais ainda não forneceram explicações.",
+        "fr": "Des résidents de la ville côtière de Bourgas ont signalé aujourd'hui l'observation d'objets volants non identifiés. Les autorités locales n'ont pas encore fourni d'explication.",
+        "ru": "Жители прибрежного города Бургас сообщили сегодня о наблюдении неопознанных летающих объектов. Местные власти пока не предоставили объяснений.",
+        "zh": "布尔加斯沿海城市的居民今天报告称看到了不明飞行物。当地政府尚未对这些现象做出解释。",
+        "ar": "أبلغ سكان مدينة بورغاس الساحلية اليوم عن رصد أجسام طائرة مجهولة. ولم تقدم السلطات المحلية أي تفسير لهذه الظواهر حتى الآن."
+      },
+      "links": [
+        {
+          "source": "Google News RU",
+          "title": "Неопознанные летающие объекты вызвали обеспокоенность у жителей Болгарии",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTBFWlJKaGRrME9xS05rVmpFVkhUalhLTTEzS0VQT1NEbFpBem9hbXc1b01VTmxPanZyNmRjcmZzM2RtVTI0ZTBjYS13VFFPWW02RDUyZWItSENJcU0yM0dLYjdxNkhTSkpRQlVGTEEteXRnMHowN3FFLUlDeEpuR1dkcWVmWXpPVEkwNWFudFY0WFB2ZmM5Yw?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-554ACF92",
       "date": "2026-12-30T08:28:34.000Z",
