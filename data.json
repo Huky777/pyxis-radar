@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T20:49:26.530Z",
+  "updatedAt": "2026-12-30T21:00:34.184Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-30T20:04:43.316Z",
+      "updatedAt": "2026-12-30T21:00:34.161Z",
       "rawCount": 36,
-      "queued": 0,
-      "kept": 0
+      "queued": 1,
+      "kept": 1
     },
     "apac": {
       "updatedAt": "2026-12-30T20:16:06.118Z",
@@ -2171,6 +2171,57 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-74E4AA6B",
+      "date": "2026-12-28T16:19:39.000Z",
+      "firstSeen": "2026-12-28T16:19:39.000Z",
+      "lastSeen": "2026-12-28T16:19:39.000Z",
+      "sightingDate": "2026-12-28",
+      "lat": 55.7558,
+      "lng": 37.6173,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS RU",
+      "location": "Moscow, Russia",
+      "sector": "eurasia",
+      "title": {
+        "en": "Meteor observed over Moscow",
+        "it": "Meteora osservata sopra Mosca",
+        "es": "Meteoro observado sobre Moscú",
+        "pt": "Meteoro observado sobre Moscou",
+        "fr": "Météore observé au-dessus de Moscou",
+        "ru": "Метеор наблюдался над Москвой",
+        "zh": "在莫斯科上空观测到的流星",
+        "ar": "رصد نيزك فوق موسكو"
+      },
+      "summary": {
+        "en": "A meteor was sighted over Moscow on December 28, 2026. Authorities identified the object as a natural celestial event.",
+        "it": "Una meteora è stata avvistata sopra Mosca il 28 dicembre 2026. Le autorità hanno identificato l'oggetto come un evento celeste naturale.",
+        "es": "Un meteoro fue avistado sobre Moscú el 28 de diciembre de 2026. Las autoridades identificaron el objeto como un evento celeste natural.",
+        "pt": "Um meteoro foi avistado sobre Moscou em 28 de dezembro de 2026. As autoridades identificaram o objeto como um evento celeste natural.",
+        "fr": "Un météore a été aperçu au-dessus de Moscou le 28 décembre 2026. Les autorités ont identifié l'objet comme un événement céleste naturel.",
+        "ru": "28 декабря 2026 года над Москвой наблюдался метеор. Власти классифицировали объект как естественное небесное явление.",
+        "zh": "2026年12月28日，莫斯科上空观测到一颗流星。当局已确认该物体为自然天体事件。",
+        "ar": "تم رصد نيزك فوق موسكو في 28 ديسمبر 2026. وقد حددت السلطات الجسم على أنه حدث سماوي طبيعي."
+      },
+      "links": [
+        {
+          "source": "Google News RU",
+          "title": "Метеор над Москвой: названо место падения осколков",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56Q1Y5d2RtMkRMeDgydnhhRjdaZ1VNX3BYUTFCRnY4aWhJdTBlUXAzV3NDd3Blblp3dDBvdmNxSVZYeThGVkxuLXF3XzJsVUpsVlJvSDUwNlpNdjJEOG93NW9iZm9zb2JoUmRubjZzbndTVmxIMEU3UA?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: meteor"
       },
       "notes": [],
       "aiVerified": true
