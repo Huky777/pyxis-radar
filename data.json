@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T15:32:40.613Z",
+  "updatedAt": "2026-12-30T15:40:58.317Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 29
+      "count": 25
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-30T14:43:52.692Z",
-      "rawCount": 81,
-      "queued": 10,
-      "kept": 0
+      "updatedAt": "2026-12-30T15:40:58.287Z",
+      "rawCount": 77,
+      "queued": 9,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-30T14:57:34.549Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "9102a450f04a": 1798645241404,
+    "7a1c15cb85db": 1798645241404,
+    "449f270d36c2": 1798645241404,
+    "8d439316f0a8": 1798645241404,
+    "f435d1dd7fcd": 1798645241404,
+    "69e43ad44aae": 1798645241404,
+    "4dfc23895c91": 1798645241404,
+    "195985025e50": 1798645241404,
     "f22ee7b2bbdf": 1798643959321,
     "1571ba3e6cb1": 1798643959321,
     "65c8999a2988": 1798642652674,
@@ -850,17 +858,60 @@
     "48138dff2568": 1798316623672,
     "0e5aa2ca7801": 1798316623672,
     "7f074bef0ff4": 1798316623672,
-    "72d04495c040": 1798316623672,
-    "0df6d1bfd250": 1798313305827,
-    "4f5973414ee3": 1798311862878,
-    "9648fd366fb4": 1798309676151,
-    "905ee172d246": 1798309676151,
-    "72016fd63f4e": 1798309676151,
-    "4dd89fbcaef7": 1798309676151,
-    "926f097a2cb6": 1798309676151,
-    "becc915c6035": 1798308829938
+    "72d04495c040": 1798316623672
   },
   "events": [
+    {
+      "id": "PYX-B4F04DCE",
+      "date": "2026-12-30T15:01:34.468Z",
+      "firstSeen": "2026-12-30T15:01:34.468Z",
+      "lastSeen": "2026-12-30T15:01:34.468Z",
+      "sightingDate": "2026-12-30",
+      "lat": 40.7539,
+      "lng": -86.0686,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Peru, Indiana, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified aerial object reported in Peru, Indiana",
+        "it": "Oggetto aereo non identificato segnalato a Peru, Indiana",
+        "es": "Objeto aéreo no identificado reportado en Peru, Indiana",
+        "pt": "Objeto aéreo não identificado relatado em Peru, Indiana",
+        "fr": "Objet aérien non identifié signalé à Peru, Indiana",
+        "ru": "Неопознанный воздушный объект замечен в Перу, Индиана",
+        "zh": "印第安纳州秘鲁市报告不明空中物体",
+        "ar": "رصد جسم جوي مجهول في بيرو، إنديانا"
+      },
+      "summary": {
+        "en": "A witness reported observing a flying saucer with portholes near Peru, Indiana on December 30, 2026.",
+        "it": "Un testimone ha riferito di aver osservato un disco volante con oblò vicino a Peru, Indiana, il 30 dicembre 2026.",
+        "es": "Un testigo informó haber observado un platillo volador con ojos de buey cerca de Peru, Indiana, el 30 de diciembre de 2026.",
+        "pt": "Uma testemunha relatou ter observado um disco voador com vigias perto de Peru, Indiana, em 30 de dezembro de 2026.",
+        "fr": "Un témoin a rapporté avoir observé une soucoupe volante avec des hublots près de Peru, Indiana, le 30 décembre 2026.",
+        "ru": "Свидетель сообщил о наблюдении летающей тарелки с иллюминаторами недалеко от Перу, штат Индиана, 30 декабря 2026 года.",
+        "zh": "一名目击者报告称，2026年12月30日在印第安纳州秘鲁市附近观察到一个带有舷窗的飞碟。",
+        "ar": "أبلغ شاهد عن رصد صحن طائر به نوافذ بالقرب من بيرو، إنديانا في 30 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "One witness near Peru, Indiana was in the middle of a conversation with God when a flying saucer showed up,...",
+          "url": "https://bsky.app/profile/did:plc:xbaycm5iip2d4rhnyqa55cx6/post/3n5vgrgxepd23"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-3E287674",
       "date": "2026-12-30T09:07:00.000Z",
