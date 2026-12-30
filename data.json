@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T08:17:32.644Z",
+  "updatedAt": "2026-12-30T08:50:38.167Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 163
+      "count": 164
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 21
+      "count": 26
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-30T07:58:53.348Z",
-      "rawCount": 69,
-      "queued": 3,
-      "kept": 0
+      "updatedAt": "2026-12-30T08:50:38.115Z",
+      "rawCount": 75,
+      "queued": 10,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-30T08:17:32.624Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "a6b666cfdb98": 1798620616868,
+    "3ccdb484827c": 1798620616868,
+    "a89df312e2f3": 1798620616868,
+    "e532119b63cd": 1798620616868,
+    "4c31ae664fea": 1798620616868,
+    "516121d54de6": 1798620616868,
+    "0254e49be6a4": 1798620616868,
+    "e1aee7a73383": 1798620616868,
+    "58a9dd53ed05": 1798620616868,
     "608aeda8145b": 1798618648404,
     "306b80cc8d55": 1798618648404,
     "05bb592d8b3d": 1798617529609,
@@ -849,18 +858,70 @@
     "0cf3e49349ab": 1798285890842,
     "c6d5583dc527": 1798284180649,
     "54055486e5b6": 1798284180649,
-    "eb5353f295ca": 1798284180649,
-    "62d56d5a4abc": 1798284180649,
-    "e02744bb3f01": 1798284180649,
-    "98eb72caf848": 1798284180649,
-    "28ec44264fa6": 1798284180649,
-    "550cb0591c35": 1798284180649,
-    "66edd62f50db": 1798282357291,
-    "644539bf36f5": 1798282357291,
-    "93247ab31028": 1798280690342,
-    "1e630837e66d": 1798280690342
+    "eb5353f295ca": 1798284180649
   },
   "events": [
+    {
+      "id": "PYX-3474DDA8",
+      "date": "2026-12-30T06:30:58.000Z",
+      "firstSeen": "2026-12-25T18:50:50.000Z",
+      "lastSeen": "2026-12-30T06:30:58.000Z",
+      "sightingDate": "2026-12-16",
+      "lat": 49.1071,
+      "lng": -122.801,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 3,
+      "channels": "BLUESKY PUBLIC, GOOGLE NEWS US",
+      "location": "Surrey, Canada",
+      "sector": "americas",
+      "title": {
+        "en": "Distorted aerial anomaly observed over Surrey, British Columbia",
+        "it": "Anomalia aerea distorta osservata sopra Surrey, Columbia Britannica",
+        "es": "Anomalía aérea distorsionada observada sobre Surrey, Columbia Británica",
+        "pt": "Anomalia aérea distorcida observada sobre Surrey, Colúmbia Britânica",
+        "fr": "Anomalie aérienne déformée observée au-dessus de Surrey, Colombie-Britannique",
+        "ru": "Искаженная воздушная аномалия, замеченная над Сурреем, Британская Колумбия",
+        "zh": "在不列颠哥伦比亚省萨里市上空观察到扭曲的空中异常现象",
+        "ar": "تم رصد ظاهرة جوية مشوهة فوق ساري، كولومبيا البريطانية"
+      },
+      "summary": {
+        "en": "Witnesses reported a distorted patch of air hovering erratically over Surrey, BC, on December 16, 2026.",
+        "it": "Testimoni hanno segnalato una zona d'aria distorta che fluttuava in modo irregolare sopra Surrey, BC, il 16 dicembre 2026.",
+        "es": "Testigos informaron de un parche de aire distorsionado que flotaba erráticamente sobre Surrey, BC, el 16 de diciembre de 2026.",
+        "pt": "Testemunhas relataram uma mancha de ar distorcida pairando erraticamente sobre Surrey, BC, em 16 de dezembro de 2026.",
+        "fr": "Des témoins ont signalé une zone d'air déformée planant de manière erratique au-dessus de Surrey, en Colombie-Britannique, le 16 décembre 2026.",
+        "ru": "Очевидцы сообщили об искаженном участке воздуха, беспорядочно зависшем над Сурреем, Британская Колумбия, 16 декабря 2026 года.",
+        "zh": "目击者报告称，2026年12月16日，不列颠哥伦比亚省萨里市上空出现了一片不规则盘旋的扭曲空气。",
+        "ar": "أبلغ شهود عيان عن رصد بقعة مشوهة من الهواء تحوم بشكل غير منتظم فوق ساري، كولومبيا البريطانية، في 16 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Distorted patch of air hovered erratically over Surrey, BC —… 📍 Surrey, Metro Vancouver Regional District,...",
+          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n5jbathr342y"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Top post from r/UFOs in the last day. #UFOSky: Distorted patch of air hovered erratically over Surrey, BC —...",
+          "url": "https://bsky.app/profile/did:plc:tvh2rhc4ijxbvbwllxdscqxw/post/3n5lethdtf62s"
+        },
+        {
+          "source": "Google News US",
+          "title": "Video: UFO caught on video during Vancouver Canadians baseball game",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWnAwWjExb2ozenpaTUlmOVIxLThXR0VwV2FTSjBPNWVlQk9KQ0tuSW5fWXNZUWxGWHUzeVVqTDNDa1hBeG5lTERrYzBKLW96eGUzdW1vajF1X29nRF9PQTl3Zy1iem8zSzFHYlZvQlM4eWl5aHJnSTNMVjJRVFVLbkZtd05nckNiU2lzNlZrZmtCS1JSQTZTQ2JaazJWdw?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-A192B36F",
       "date": "2026-12-30T03:01:08.000Z",
@@ -2876,62 +2937,6 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "New on Unexplained Feed: 900 Meter Dome UFO Sticking Out Of The Ice In Antarctica, Dec 26, 2026, UAP Sighti...",
           "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5lyjz2ixd26"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-3474DDA8",
-      "date": "2026-12-26T15:00:17.157Z",
-      "firstSeen": "2026-12-25T18:50:50.000Z",
-      "lastSeen": "2026-12-26T15:00:17.157Z",
-      "sightingDate": "2026-12-16",
-      "lat": 49.1071,
-      "lng": -122.801,
-      "region": "NA",
-      "domain": "air",
-      "state": 2,
-      "sources": 2,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Surrey, Canada",
-      "sector": "americas",
-      "title": {
-        "en": "Distorted aerial anomaly observed over Surrey, British Columbia",
-        "it": "Anomalia aerea distorta osservata sopra Surrey, Columbia Britannica",
-        "es": "Anomalía aérea distorsionada observada sobre Surrey, Columbia Británica",
-        "pt": "Anomalia aérea distorcida observada sobre Surrey, Colúmbia Britânica",
-        "fr": "Anomalie aérienne déformée observée au-dessus de Surrey, Colombie-Britannique",
-        "ru": "Искаженная воздушная аномалия, замеченная над Сурреем, Британская Колумбия",
-        "zh": "在不列颠哥伦比亚省萨里市上空观察到扭曲的空中异常现象",
-        "ar": "تم رصد ظاهرة جوية مشوهة فوق ساري، كولومبيا البريطانية"
-      },
-      "summary": {
-        "en": "Witnesses reported a distorted patch of air hovering erratically over Surrey, BC, on December 16, 2026.",
-        "it": "Testimoni hanno segnalato una zona d'aria distorta che fluttuava in modo irregolare sopra Surrey, BC, il 16 dicembre 2026.",
-        "es": "Testigos informaron de un parche de aire distorsionado que flotaba erráticamente sobre Surrey, BC, el 16 de diciembre de 2026.",
-        "pt": "Testemunhas relataram uma mancha de ar distorcida pairando erraticamente sobre Surrey, BC, em 16 de dezembro de 2026.",
-        "fr": "Des témoins ont signalé une zone d'air déformée planant de manière erratique au-dessus de Surrey, en Colombie-Britannique, le 16 décembre 2026.",
-        "ru": "Очевидцы сообщили об искаженном участке воздуха, беспорядочно зависшем над Сурреем, Британская Колумбия, 16 декабря 2026 года.",
-        "zh": "目击者报告称，2026年12月16日，不列颠哥伦比亚省萨里市上空出现了一片不规则盘旋的扭曲空气。",
-        "ar": "أبلغ شهود عيان عن رصد بقعة مشوهة من الهواء تحوم بشكل غير منتظم فوق ساري، كولومبيا البريطانية، في 16 ديسمبر 2026."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Distorted patch of air hovered erratically over Surrey, BC —… 📍 Surrey, Metro Vancouver Regional District,...",
-          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n5jbathr342y"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "Top post from r/UFOs in the last day. #UFOSky: Distorted patch of air hovered erratically over Surrey, BC —...",
-          "url": "https://bsky.app/profile/did:plc:tvh2rhc4ijxbvbwllxdscqxw/post/3n5lethdtf62s"
         }
       ],
       "checks": {
