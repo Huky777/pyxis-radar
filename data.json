@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T01:47:43.103Z",
+  "updatedAt": "2026-12-30T01:53:20.883Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 172
+      "count": 175
     },
     "reddit": {
       "ok": false,
@@ -19,18 +19,18 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 29
+      "count": 30
     },
     "mastodon": {
       "ok": true,
-      "count": 31
+      "count": 30
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-30T00:36:58.743Z",
-      "rawCount": 77,
-      "queued": 9,
+      "updatedAt": "2026-12-30T01:53:20.862Z",
+      "rawCount": 80,
+      "queued": 10,
       "kept": 1
     },
     "europe": {
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "3cc3c09212ce": 1798595598972,
+    "c2bcd971dcf8": 1798595598972,
+    "1f78283af292": 1798595598972,
+    "70c896576513": 1798595598972,
+    "8a3377c8acb6": 1798595598972,
+    "f381729ec09d": 1798595598972,
+    "bb15bfbd1749": 1798595598972,
+    "18c16632cf37": 1798595598972,
+    "7e0c7eef7cad": 1798595598972,
     "dbbb3c67bd0c": 1798595257428,
     "29575bfa0b5d": 1798595257428,
     "a3d95789d4fb": 1798594091317,
@@ -849,18 +858,60 @@
     "25ddb63276eb": 1798264032283,
     "139596e6288e": 1798264032283,
     "52e96a9a169b": 1798263154534,
-    "1a1ddb2d9adb": 1798263154534,
-    "ed0c52e11024": 1798263154534,
-    "eb5ebbf2a491": 1798263154534,
-    "ac45a8de451c": 1798263154534,
-    "945e3945bf8c": 1798263154534,
-    "17964c70e3cb": 1798263154534,
-    "d66726d54a48": 1798263154534,
-    "30add7ac9f9b": 1798263154534,
-    "a76f52f3d2de": 1798262080389,
-    "426a97292853": 1798262080389
+    "1a1ddb2d9adb": 1798263154534
   },
   "events": [
+    {
+      "id": "PYX-A192B36F",
+      "date": "2026-12-30T03:01:08.000Z",
+      "firstSeen": "2026-12-30T03:01:08.000Z",
+      "lastSeen": "2026-12-30T03:01:08.000Z",
+      "sightingDate": "2026-12-30",
+      "lat": 48.6833,
+      "lng": -122.6667,
+      "region": "NA",
+      "domain": "sea",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Lummi Island, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified Object Disappears from Seabed Near Lummi Island",
+        "it": "Oggetto non identificato scompare dal fondale vicino a Lummi Island",
+        "es": "Objeto no identificado desaparece del lecho marino cerca de Lummi Island",
+        "pt": "Objeto não identificado desaparece do leito marinho perto de Lummi Island",
+        "fr": "Un objet non identifié disparaît du fond marin près de Lummi Island",
+        "ru": "Неопознанный объект исчез с морского дна у острова Ламми",
+        "zh": "不明物体在卢米岛附近海床消失",
+        "ar": "جسم مجهول يختفي من قاع البحر بالقرب من جزيرة لومي"
+      },
+      "summary": {
+        "en": "Witnesses report that an unidentified object, which had previously crashed into the water, vanished from the seabed near Lummi Island.",
+        "it": "I testimoni riferiscono che un oggetto non identificato, precedentemente precipitato in acqua, è svanito dal fondale vicino a Lummi Island.",
+        "es": "Testigos informan que un objeto no identificado, que se había estrellado previamente en el agua, desapareció del lecho marino cerca de Lummi Island.",
+        "pt": "Testemunhas relatam que um objeto não identificado, que havia caído na água anteriormente, desapareceu do leito marinho perto de Lummi Island.",
+        "fr": "Des témoins rapportent qu'un objet non identifié, qui s'était précédemment écrasé dans l'eau, a disparu du fond marin près de Lummi Island.",
+        "ru": "Свидетели сообщают, что неопознанный объект, ранее упавший в воду, исчез с морского дна недалеко от острова Ламми.",
+        "zh": "目击者报告称，一个此前坠入水中的不明物体在卢米岛附近的海床上消失了。",
+        "ar": "أفاد شهود عيان أن جسماً مجهولاً، كان قد سقط في الماء سابقاً، اختفى من قاع البحر بالقرب من جزيرة لومي."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Alas syöksynyt UFO katosi merenpohjasta Lummi-saaren viereltä",
+          "url": "https://bsky.app/profile/did:plc:f5txtbqbtte3ifuynrucado5/post/3n5txsmsk772k"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "SECTOR WATCH",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-4F61C4CA",
       "date": "2026-12-30T00:23:35.405Z",
