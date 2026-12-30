@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:36:17.041Z",
+  "updatedAt": "2026-12-30T03:44:34.206Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 22
+      "count": 14
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-30T02:43:00.412Z",
-      "rawCount": 71,
-      "queued": 9,
-      "kept": 0
+      "updatedAt": "2026-12-30T03:44:34.190Z",
+      "rawCount": 63,
+      "queued": 7,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-30T02:56:13.803Z",
@@ -59,6 +59,12 @@
     }
   },
   "rejectedCache": {
+    "7f90a5bfed5f": 1798602266910,
+    "4cc581e8e93b": 1798602266910,
+    "13e3b89ee28c": 1798602266910,
+    "5cc9683680b6": 1798602266910,
+    "e3dd55f04259": 1798602266910,
+    "2294b3fc72a9": 1798602266910,
     "a76f52f3d2de": 1798600967588,
     "c6578e0c90f0": 1798600967588,
     "f74451d549cc": 1798600280150,
@@ -852,13 +858,7 @@
     "e078b40e3d91": 1798273650267,
     "e1f7b3f59848": 1798273650267,
     "b34b72326c1e": 1798273025307,
-    "03ea25e63c3a": 1798271898853,
-    "c58107104ae9": 1798271898853,
-    "c3395546c3b7": 1798271146235,
-    "8534a94ddc5d": 1798270797962,
-    "7d191218aae6": 1798269900513,
-    "cedf51283f5f": 1798269900513,
-    "53c1429b5ee2": 1798267003781
+    "03ea25e63c3a": 1798271898853
   },
   "events": [
     {
@@ -906,6 +906,57 @@
       "checks": {
         "adsb": "PENDING",
         "ais": "SECTOR WATCH",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-04664E4D",
+      "date": "2026-12-30T02:30:19.000Z",
+      "firstSeen": "2026-12-30T02:30:19.000Z",
+      "lastSeen": "2026-12-30T02:30:19.000Z",
+      "sightingDate": "2026-12-20",
+      "lat": 43.6481,
+      "lng": 51.1722,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Aktau, Kazakhstan",
+      "sector": "americas",
+      "title": {
+        "en": "Jellyfish-Shaped Object Reported Near Aktau",
+        "it": "Oggetto a forma di medusa segnalato vicino ad Aktau",
+        "es": "Objeto con forma de medusa reportado cerca de Aktau",
+        "pt": "Objeto em forma de água-viva relatado perto de Aktau",
+        "fr": "Objet en forme de méduse signalé près d'Aktau",
+        "ru": "Объект в форме медузы замечен недалеко от Актау",
+        "zh": "阿克套附近出现水母状不明飞行物",
+        "ar": "رصد جسم على شكل قنديل البحر بالقرب من أكتاو"
+      },
+      "summary": {
+        "en": "An unidentified aerial object resembling a jellyfish with long tentacles was observed hovering over the Caspian Sea near Aktau on December 20, 2026.",
+        "it": "Un oggetto aereo non identificato simile a una medusa con lunghi tentacoli è stato osservato librarsi sul Mar Caspio vicino ad Aktau il 20 dicembre 2026.",
+        "es": "Un objeto aéreo no identificado que se asemeja a una medusa con largos tentáculos fue observado flotando sobre el Mar Caspio cerca de Aktau el 20 de diciembre de 2026.",
+        "pt": "Um objeto aéreo não identificado semelhante a uma água-viva com longos tentáculos foi observado pairando sobre o Mar Cáspio perto de Aktau em 20 de dezembro de 2026.",
+        "fr": "Un objet aérien non identifié ressemblant à une méduse avec de longs tentacules a été observé au-dessus de la mer Caspienne près d'Aktau le 20 décembre 2026.",
+        "ru": "Неопознанный летающий объект, напоминающий медузу с длинными щупальцами, был замечен парящим над Каспийским морем недалеко от Актау 20 декабря 2026 года.",
+        "zh": "2026年12月20日，在阿克套附近的里海上空，观察到一个类似带有长触须水母的不明飞行物。",
+        "ar": "تم رصد جسم جوي مجهول يشبه قنديل البحر ذو مجسات طويلة وهو يحوم فوق بحر قزوين بالقرب من أكتاو في 20 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: Jellyfish UFO With Long Tentacles Hovers Over Caspian Sea Near Aktau, Kazakhstan, ...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5u4s4kota2t"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
       },
