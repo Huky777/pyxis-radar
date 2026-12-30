@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T18:56:06.266Z",
+  "updatedAt": "2026-12-30T19:16:54.652Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 181
+      "count": 182
     },
     "reddit": {
       "ok": false,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-30T17:59:30.590Z",
-      "rawCount": 34,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-30T19:16:54.638Z",
+      "rawCount": 35,
+      "queued": 2,
+      "kept": 1
     },
     "apac": {
       "updatedAt": "2026-12-30T18:11:12.202Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "8545a77fb4d5": 1798658211722,
     "84868a80e61f": 1798656961044,
     "28fd3d61c50a": 1798656961044,
     "c09df80914da": 1798655885389,
@@ -857,8 +858,7 @@
     "12e35f602241": 1798331728040,
     "8f3242248b12": 1798331728040,
     "908bae308dce": 1798331728040,
-    "8dbff817c4ec": 1798331728040,
-    "688ef9cd7d90": 1798331728040
+    "8dbff817c4ec": 1798331728040
   },
   "events": [
     {
@@ -952,6 +952,57 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "One witness near Peru, Indiana was in the middle of a conversation with God when a flying saucer showed up,...",
           "url": "https://bsky.app/profile/did:plc:xbaycm5iip2d4rhnyqa55cx6/post/3n5vgrgxepd23"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-ED32F00A",
+      "date": "2026-12-30T14:24:07.000Z",
+      "firstSeen": "2026-12-30T14:24:07.000Z",
+      "lastSeen": "2026-12-30T14:24:07.000Z",
+      "sightingDate": "2026-12-30",
+      "lat": 48.3619,
+      "lng": 27.0764,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS RU",
+      "location": "Briceni, Moldova",
+      "sector": "eurasia",
+      "title": {
+        "en": "Unidentified Flying Object Reported Near Briceni",
+        "it": "Oggetto volante non identificato segnalato vicino a Briceni",
+        "es": "Objeto volador no identificado reportado cerca de Briceni",
+        "pt": "Objeto voador não identificado relatado perto de Briceni",
+        "fr": "Objet volant non identifié signalé près de Briceni",
+        "ru": "Неопознанный летающий объект замечен недалеко от Бричан",
+        "zh": "布里切尼附近报告出现不明飞行物",
+        "ar": "الإبلاغ عن جسم طائر مجهول الهوية بالقرب من بريتشيني"
+      },
+      "summary": {
+        "en": "Eyewitnesses reported an unidentified flying object in the sky near the town of Briceni, Moldova, on December 30, 2026.",
+        "it": "Testimoni oculari hanno segnalato un oggetto volante non identificato nel cielo vicino alla città di Briceni, in Moldavia, il 30 dicembre 2026.",
+        "es": "Testigos presenciales informaron de un objeto volador no identificado en el cielo cerca de la ciudad de Briceni, Moldavia, el 30 de diciembre de 2026.",
+        "pt": "Testemunhas oculares relataram um objeto voador não identificado no céu perto da cidade de Briceni, na Moldávia, em 30 de dezembro de 2026.",
+        "fr": "Des témoins oculaires ont signalé un objet volant non identifié dans le ciel près de la ville de Briceni, en Moldavie, le 30 décembre 2026.",
+        "ru": "Очевидцы сообщили о неопознанном летающем объекте в небе недалеко от города Бричаны, Молдова, 30 декабря 2026 года.",
+        "zh": "2026年12月30日，目击者报告在摩尔多瓦布里切尼镇附近的天空中发现了一个不明飞行物。",
+        "ar": "أبلغ شهود عيان عن جسم طائر مجهول الهوية في السماء بالقرب من بلدة بريتشيني، مولدوفا، في 30 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Google News RU",
+          "title": "Недалеко от Бричан был замечен неопознанный летающий объект",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcEVhQWxYOU9OeWExT1FkQ1FKWEpLZ1FldDN2UjFQbVhNVEtYMHNIdnNaV1ZWV2xXUjdDUjlsUFdTN05oWGlCaDZZMXBISW84UndvUEU1NmluNmtOcGstQVhXREhhMDRIYU9jbzY1UEVydXFQTVZ2UDdIVHFnUHBpTnNkLVE5Q1dwbGRRRWRLT3dZbHhKaXF2ag?oc=5"
         }
       ],
       "checks": {
