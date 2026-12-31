@@ -1,8 +1,8 @@
 {
   "sector": "americas",
-  "updatedAt": "2026-12-31T06:52:37.970Z",
-  "rawCount": 73,
-  "queued": 10,
+  "updatedAt": "2026-12-31T08:01:12.563Z",
+  "rawCount": 69,
+  "queued": 2,
   "kept": 0,
   "aiVerifier": {
     "enabled": true,
@@ -28,7 +28,7 @@
     "bluesky": {
       "queried": true,
       "ok": true,
-      "count": 27
+      "count": 23
     },
     "mastodon": {
       "queried": true,
