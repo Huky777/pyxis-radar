@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-31T08:56:11.157Z",
+  "updatedAt": "2026-12-31T09:07:58.510Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 179
+      "count": 180
     },
     "reddit": {
       "ok": false,
@@ -40,8 +40,8 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-31T07:37:28.074Z",
-      "rawCount": 36,
+      "updatedAt": "2026-12-31T09:07:58.486Z",
+      "rawCount": 37,
       "queued": 3,
       "kept": 1
     },
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "ac2918bc5bdd": 1798708075504,
+    "cf64c7160c14": 1798708075504,
     "eeb348e4d9ec": 1798704071101,
     "93273e30a54d": 1798704071101,
     "fc9436c35e8a": 1798703778069,
@@ -856,9 +858,7 @@
     "901138facb53": 1798388820712,
     "c8404eb4b9ba": 1798388820712,
     "0d736b8af663": 1798388820712,
-    "2991ee12e6b2": 1798388820712,
-    "bf47bd51b0c8": 1798388820712,
-    "51c25607ca4c": 1798388820712
+    "2991ee12e6b2": 1798388820712
   },
   "events": [
     {
@@ -4844,9 +4844,9 @@
       "lng": 56.2342,
       "region": "EU",
       "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "GOOGLE NEWS RU",
+      "state": 2,
+      "sources": 2,
+      "channels": "GOOGLE NEWS RU, GOOGLE NEWS KZ",
       "location": "Perm, Russia",
       "sector": "eurasia",
       "title": {
@@ -4874,6 +4874,11 @@
           "source": "Google News RU",
           "title": "Жители Перми заметили в небе над городом необычный светящийся шар",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUjIwUzM3V0hYaVBoXzRRcFFCazNTRjNpeDM2WlJIbEVGbDhxZkVFSEZJYWlGTTZTejVzMVF2R1VFOFZFM3luWHM5dkRoa2FNQ0k0OGNCYzJFQW9CbzlwNG81QnFYWmlNS19oRXlWdU01UzB1YmhVNk82OWNfampKbGpTcGNUQkxtS0J2S29NSGNNYXVMY2h2aVRzcV9lZTl6NlE?oc=5"
+        },
+        {
+          "source": "Google News KZ",
+          "title": "Пермяки заметили в небе странный объект: он светится и неподвижно висит на месте - 24 декабря 2026",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1NUNUaEw5X1RQNXhoNTBabk84cHNfZVdLaFZBQjJfempjS2ZfeUlkTTVmTkRsT2o3Q0dsUDU1cWNPVzZnQWRVN25fNGZkMVpCS0ZkalUtTTY?oc=5"
         }
       ],
       "checks": {
