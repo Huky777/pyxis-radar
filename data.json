@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:10:31.522Z",
+  "updatedAt": "2026-12-31T18:24:30.716Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 184
+      "count": 185
     },
     "reddit": {
       "ok": false,
@@ -52,10 +52,10 @@
       "kept": 2
     },
     "africa_mena": {
-      "updatedAt": "2026-12-31T17:30:42.440Z",
-      "rawCount": 37,
+      "updatedAt": "2026-12-31T18:24:30.697Z",
+      "rawCount": 38,
       "queued": 2,
-      "kept": 1
+      "kept": 2
     }
   },
   "rejectedCache": {
@@ -861,6 +861,57 @@
     "4fcdeab73f7a": 1798437354360
   },
   "events": [
+    {
+      "id": "PYX-E5FAE884",
+      "date": "2026-12-31T17:33:00.000Z",
+      "firstSeen": "2026-12-31T17:33:00.000Z",
+      "lastSeen": "2026-12-31T17:33:00.000Z",
+      "sightingDate": "2026-12-31",
+      "lat": 41,
+      "lng": 50,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS ZA",
+      "location": "Caspian Sea",
+      "sector": "africa_mena",
+      "title": {
+        "en": "Jellyfish-shaped aerial object observed over the Caspian Sea",
+        "it": "Oggetto aereo a forma di medusa osservato sopra il Mar Caspio",
+        "es": "Objeto aéreo con forma de medusa observado sobre el Mar Caspio",
+        "pt": "Objeto aéreo em forma de água-viva observado sobre o Mar Cáspio",
+        "fr": "Objet aérien en forme de méduse observé au-dessus de la mer Caspienne",
+        "ru": "Над Каспийским морем замечен воздушный объект в форме медузы",
+        "zh": "里海上空观测到水母状空中物体",
+        "ar": "رصد جسم جوي على شكل قنديل البحر فوق بحر قزوين"
+      },
+      "summary": {
+        "en": "An unidentified aerial object resembling a jellyfish was reported by observers over the Caspian Sea on December 31, 2026.",
+        "it": "Un oggetto aereo non identificato simile a una medusa è stato segnalato da osservatori sopra il Mar Caspio il 31 dicembre 2026.",
+        "es": "Un objeto aéreo no identificado que se asemeja a una medusa fue reportado por observadores sobre el Mar Caspio el 31 de diciembre de 2026.",
+        "pt": "Um objeto aéreo não identificado semelhante a uma água-viva foi relatado por observadores sobre o Mar Cáspio em 31 de dezembro de 2026.",
+        "fr": "Un objet aérien non identifié ressemblant à une méduse a été signalé par des observateurs au-dessus de la mer Caspienne le 31 décembre 2026.",
+        "ru": "31 декабря 2026 года над Каспийским морем наблюдатели заметили неопознанный воздушный объект, напоминающий медузу.",
+        "zh": "2026年12月31日，观测者在里海上空报告发现了一个类似水母的不明空中物体。",
+        "ar": "أبلغ مراقبون عن جسم جوي مجهول الهوية يشبه قنديل البحر فوق بحر قزوين في 31 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Google News ZA",
+          "title": "Watch: 'Jellyfish' UFO Spotted Over Caspian Sea",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdFd3YkZ6Vlp3WkJkN0JIQjBONGtNNkw1RzVFa3VndXFqTGtGcGtxY18zVnVUenV1R3BnanVLa181Yi1sVEQtX0xCbTNud25iampxSURiY2kzYnJiR04xemJhU0k3eGRvOE5uczEzd2VLempwUUdfd1hPeC1MSy1Za0ExR3VpSTNlNHdIY2kzSE5fdjRFSnpJV3oyVHJJdGFTeDIwUXFhck5iamNDNjVidGtaWFREOWQ4Ym01Yg?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-E0CBFAF6",
       "date": "2026-12-31T17:13:20.616Z",
