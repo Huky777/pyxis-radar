@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:04:36.353Z",
+  "updatedAt": "2026-12-31T11:15:28.111Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 179
+      "count": 178
     },
     "reddit": {
       "ok": false,
@@ -46,10 +46,10 @@
       "kept": 1
     },
     "apac": {
-      "updatedAt": "2026-12-31T10:19:08.212Z",
-      "rawCount": 52,
-      "queued": 1,
-      "kept": 1
+      "updatedAt": "2026-12-31T11:15:28.070Z",
+      "rawCount": 51,
+      "queued": 4,
+      "kept": 2
     },
     "africa_mena": {
       "updatedAt": "2026-12-31T10:34:21.008Z",
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "c297d4e5e18e": 1798715723988,
+    "dbbc9930218e": 1798715723988,
     "bcdd716c48a4": 1798715073657,
     "4c06bc63bc31": 1798713708250,
     "7e36bc3ebefc": 1798713708250,
@@ -856,9 +858,7 @@
     "817550739fa1": 1798399747062,
     "3915ac74b0b8": 1798399747062,
     "1b5d8f5a443a": 1798396162447,
-    "4fb00e5a6907": 1798396162447,
-    "4a62cf133b1e": 1798396162447,
-    "f1392e6ec985": 1798396162447
+    "4fb00e5a6907": 1798396162447
   },
   "events": [
     {
@@ -873,7 +873,7 @@
       "domain": "air",
       "state": 1,
       "sources": 1,
-      "channels": "GOOGLE NEWS IN, GOOGLE NEWS GH",
+      "channels": "GOOGLE NEWS IN, GOOGLE NEWS GH, GOOGLE NEWS PH",
       "location": "Nagpur, India",
       "sector": "eurasia",
       "title": {
