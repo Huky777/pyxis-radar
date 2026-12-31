@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:55:53.992Z",
+  "updatedAt": "2026-12-31T23:07:16.962Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -46,10 +46,10 @@
       "kept": 2
     },
     "apac": {
-      "updatedAt": "2026-12-31T22:08:08.849Z",
+      "updatedAt": "2026-12-31T23:07:16.950Z",
       "rawCount": 50,
       "queued": 3,
-      "kept": 2
+      "kept": 3
     },
     "africa_mena": {
       "updatedAt": "2026-12-31T22:22:46.963Z",
@@ -1074,6 +1074,57 @@
           "source": "Google News PH",
           "title": "Watch: 'Jellyfish' UFO Spotted Over Caspian Sea - 1310 WIBA",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZG5yNkVwOEk4YVFPbkZ3YUNXN29mTWlkak1wZ0tOVWItRm1wT0FZak5TNVdiRFNCcXJVc2VsdW9EM1FhMzBkNGhDM3lWYUFFQWV2TXhJR0RvS3BTNDRjcDI3d2g0WVNPbUlZNlhFOHJwX2dvR01OWjRsc2JIZ0ZwbHlPbDNFTzE4clRFak5SWmpHNGN0UkhDajJYUVlyOVBaTzR5NHlyZHFMVEtHVUhHSmFDMElOQQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-B8393968",
+      "date": "2026-12-31T17:33:00.000Z",
+      "firstSeen": "2026-12-31T17:33:00.000Z",
+      "lastSeen": "2026-12-31T17:33:00.000Z",
+      "sightingDate": "2026-12-31",
+      "lat": 42,
+      "lng": 50,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS PH",
+      "location": "Caspian Sea, Kazakhstan/Russia/Azerbaijan",
+      "sector": "apac",
+      "title": {
+        "en": "Jellyfish-shaped aerial object spotted over the Caspian Sea",
+        "it": "Oggetto aereo a forma di medusa avvistato sopra il Mar Caspio",
+        "es": "Objeto aéreo con forma de medusa avistado sobre el Mar Caspio",
+        "pt": "Objeto aéreo em forma de água-viva avistado sobre o Mar Cáspio",
+        "fr": "Objet aérien en forme de méduse repéré au-dessus de la mer Caspienne",
+        "ru": "Над Каспийским морем замечен воздушный объект в форме медузы",
+        "zh": "里海上空发现水母状空中物体",
+        "ar": "تم رصد جسم جوي على شكل قنديل البحر فوق بحر قزوين"
+      },
+      "summary": {
+        "en": "An unidentified aerial object resembling a jellyfish was reported over the Caspian Sea. Observers noted its unusual movement patterns.",
+        "it": "Un oggetto aereo non identificato simile a una medusa è stato segnalato sopra il Mar Caspio. Gli osservatori hanno notato i suoi insoliti schemi di movimento.",
+        "es": "Se informó de un objeto aéreo no identificado con forma de medusa sobre el Mar Caspio. Los observadores notaron sus patrones de movimiento inusuales.",
+        "pt": "Um objeto aéreo não identificado semelhante a uma água-viva foi relatado sobre o Mar Cáspio. Os observadores notaram seus padrões de movimento incomuns.",
+        "fr": "Un objet aérien non identifié ressemblant à une méduse a été signalé au-dessus de la mer Caspienne. Les observateurs ont noté ses schémas de mouvement inhabituels.",
+        "ru": "Над Каспийским морем был замечен неопознанный воздушный объект, напоминающий медузу. Наблюдатели отметили его необычные траектории движения.",
+        "zh": "据报道，里海上空出现了一个类似水母的不明空中物体。观察者注意到了其不寻常的运动模式。",
+        "ar": "تم الإبلاغ عن جسم جوي مجهول الهوية يشبه قنديل البحر فوق بحر قزوين. ولاحظ المراقبون أنماط حركته غير العادية."
+      },
+      "links": [
+        {
+          "source": "Google News PH",
+          "title": "Watch: 'Jellyfish' UFO Spotted Over Caspian Sea | News Radio 1190 KEX | Coast to Coast AM with George Noory",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbV9hRVNhODFFZkd5NzV3NGh0UzlUc21aTFUwS1gxN1pUSFhXZDVUY3N2MjZ3WFR5VFBTZVhYUnI4TzhTeFVoc0xIOTViMUhMVlp4SURVVXdCbm9vdGs5R1VRMS0xbjVEUnVwZUhxT3RIcEhmcFFpdHpFRXE3c3k1ZzJkMGtmNzZuZkRXT3JOUHYwbnFaSTlHanFyMHhVUzNEUWpWMmlrSG5iSFBnZWx6WG4tNDJoazFEdXc?oc=5"
         }
       ],
       "checks": {
