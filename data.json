@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:43:36.166Z",
+  "updatedAt": "2026-12-31T22:55:53.992Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 181
+      "count": 182
     },
     "reddit": {
       "ok": false,
@@ -40,10 +40,10 @@
       "kept": 1
     },
     "eurasia": {
-      "updatedAt": "2026-12-31T21:56:09.684Z",
-      "rawCount": 37,
-      "queued": 2,
-      "kept": 1
+      "updatedAt": "2026-12-31T22:55:53.975Z",
+      "rawCount": 38,
+      "queued": 3,
+      "kept": 2
     },
     "apac": {
       "updatedAt": "2026-12-31T22:08:08.849Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "7017edb12393": 1798757750197,
     "028cefd0aa62": 1798756114492,
     "5d28ff5efb63": 1798756114492,
     "f5ded94977f5": 1798756114492,
@@ -857,8 +858,7 @@
     "8e1ead918a3f": 1798467231939,
     "f606ef8138d0": 1798466145711,
     "33daa350bfdd": 1798466145711,
-    "bfc0d80882ff": 1798466145711,
-    "422c38636c36": 1798466145711
+    "bfc0d80882ff": 1798466145711
   },
   "events": [
     {
@@ -1197,9 +1197,9 @@
       "lng": 69.2075,
       "region": "APAC",
       "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "GOOGLE NEWS ZH/CN",
+      "state": 2,
+      "sources": 2,
+      "channels": "GOOGLE NEWS ZH/CN, GOOGLE NEWS ZH/TW",
       "location": "Kabul, Afghanistan",
       "sector": "eurasia",
       "title": {
@@ -1227,6 +1227,11 @@
           "source": "Google News ZH/CN",
           "title": "一闪而过与缓慢飞行阿富汗天空的两种不明光点(图) 不明飛行物| 不明物體| 神祕 | 探秘寻真",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VVHU0UHlZb3pVdlZGXzgzLUtvMkhHZk1VVlRKa2pkbXJGTlhGcml3QjdRcGdrYk1vT1F1OXIyM29MdVJwYVpBNEhnRllmMlFNRjg1MTZHZVdLN0hOcGItaUJUTjN1ZEdudlQ4?oc=5"
+        },
+        {
+          "source": "Google News ZH/TW",
+          "title": "一闪而过与缓慢飞行 阿富汗天空的两种不明光点(图)",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53SFlGT3M5SThDQnFsYl81amgxVmRXNGkyampPRXphOEVubkp1cXEyZnIyUW9oNHBrNVNOZzJLYU1KWnhSaXZNbERaajA5RUFHRzFYT2xLc0Y?oc=5"
         }
       ],
       "checks": {
