@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:07:16.962Z",
+  "updatedAt": "2026-12-31T23:19:12.997Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 182
+      "count": 185
     },
     "reddit": {
       "ok": false,
@@ -52,13 +52,15 @@
       "kept": 3
     },
     "africa_mena": {
-      "updatedAt": "2026-12-31T22:22:46.963Z",
-      "rawCount": 36,
-      "queued": 1,
-      "kept": 1
+      "updatedAt": "2026-12-31T23:19:12.977Z",
+      "rawCount": 39,
+      "queued": 4,
+      "kept": 2
     }
   },
   "rejectedCache": {
+    "931565da64b9": 1798759148773,
+    "72ac48e6d09a": 1798759148773,
     "7017edb12393": 1798757750197,
     "028cefd0aa62": 1798756114492,
     "5d28ff5efb63": 1798756114492,
@@ -856,9 +858,7 @@
     "7dba0a03786a": 1798469163010,
     "1aed9ba089e0": 1798469163010,
     "8e1ead918a3f": 1798467231939,
-    "f606ef8138d0": 1798466145711,
-    "33daa350bfdd": 1798466145711,
-    "bfc0d80882ff": 1798466145711
+    "f606ef8138d0": 1798466145711
   },
   "events": [
     {
@@ -1036,7 +1036,7 @@
       "domain": "air",
       "state": 2,
       "sources": 3,
-      "channels": "GOOGLE NEWS ZA, GOOGLE NEWS PH",
+      "channels": "GOOGLE NEWS ZA, GOOGLE NEWS PH, GOOGLE NEWS NG",
       "location": "Caspian Sea",
       "sector": "africa_mena",
       "title": {
