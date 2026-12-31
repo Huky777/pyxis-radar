@@ -1,7 +1,7 @@
 {
   "sector": "europe",
-  "updatedAt": "2026-12-31T18:52:18.058Z",
-  "rawCount": 40,
+  "updatedAt": "2026-12-31T19:48:29.540Z",
+  "rawCount": 41,
   "queued": 1,
   "kept": 0,
   "aiVerifier": {
@@ -18,7 +18,7 @@
     "gnews": {
       "queried": true,
       "ok": true,
-      "count": 33
+      "count": 34
     },
     "reddit": {
       "queried": false,
