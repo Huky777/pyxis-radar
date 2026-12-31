@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:51:17.909Z",
+  "updatedAt": "2026-12-31T17:59:45.059Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 186
+      "count": 185
     },
     "reddit": {
       "ok": false,
@@ -40,9 +40,9 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-31T17:07:51.388Z",
-      "rawCount": 37,
-      "queued": 3,
+      "updatedAt": "2026-12-31T17:59:45.045Z",
+      "rawCount": 36,
+      "queued": 1,
       "kept": 1
     },
     "apac": {
