@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T11:39:09.842Z",
+  "updatedAt": "2026-12-31T11:48:23.122Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 175
+      "count": 177
     },
     "reddit": {
       "ok": false,
@@ -34,10 +34,10 @@
       "kept": 0
     },
     "europe": {
-      "updatedAt": "2026-12-31T10:53:15.154Z",
-      "rawCount": 39,
-      "queued": 0,
-      "kept": 0
+      "updatedAt": "2026-12-31T11:48:23.105Z",
+      "rawCount": 41,
+      "queued": 1,
+      "kept": 1
     },
     "eurasia": {
       "updatedAt": "2026-12-31T11:04:36.331Z",
@@ -2655,8 +2655,8 @@
       "region": "EU",
       "domain": "air",
       "state": 0,
-      "sources": 1,
-      "channels": "MASTODON (mastodon.social)",
+      "sources": 2,
+      "channels": "MASTODON (mastodon.social), GOOGLE NEWS DE",
       "location": "Kitzingen, Germany",
       "sector": "americas",
       "title": {
@@ -2684,6 +2684,11 @@
           "source": "Mastodon #ufo",
           "title": "Kein # Polarlicht , kein # UFO , einfach ein Gewächshaus – trotzdem spektakulär. Der Himmel bei # Kitzingen...",
           "url": "https://mastodon.online/@Komodore68/117862773515525252"
+        },
+        {
+          "source": "Google News DE",
+          "title": "Albertshofen: Lichtphänomen am Himmel: Warum es über Kitzingen nachts pink leuchtet - Main-Post",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOE4yTGoyelJhSUkydlRndkhETXdPWm9QenZwbHoyLW1zb0hWVUVUNmpUemlwSmVzV2lzak1FbUdYVFRIUHZEYThQa3htVnl3d2J4eGZTLXl3WWtIYmlSOTM3TkkzMV9hSWo5UnZDREtkZjd4ZmRDVHhZRTQtTDVjQzFXOHNmUTFXVnY2dTF2VGNVc0NqVnF6dzY0Y2VweU5oYXphQmVHdU13elhobkxpOUlyV2c0RGVDZ1EwajUzTXQtV0RVaFBZRQ?oc=5"
         }
       ],
       "checks": {
