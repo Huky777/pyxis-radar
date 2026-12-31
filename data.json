@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:08:04.035Z",
+  "updatedAt": "2026-12-31T19:19:17.197Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 178
+      "count": 177
     },
     "reddit": {
       "ok": false,
@@ -46,10 +46,10 @@
       "kept": 1
     },
     "apac": {
-      "updatedAt": "2026-12-31T18:10:31.509Z",
-      "rawCount": 52,
+      "updatedAt": "2026-12-31T19:19:17.187Z",
+      "rawCount": 51,
       "queued": 3,
-      "kept": 2
+      "kept": 3
     },
     "africa_mena": {
       "updatedAt": "2026-12-31T18:24:30.697Z",
@@ -922,9 +922,9 @@
       "lng": 50,
       "region": "EU",
       "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "GOOGLE NEWS ZA",
+      "state": 2,
+      "sources": 2,
+      "channels": "GOOGLE NEWS ZA, GOOGLE NEWS PH",
       "location": "Caspian Sea",
       "sector": "africa_mena",
       "title": {
@@ -952,6 +952,11 @@
           "source": "Google News ZA",
           "title": "Watch: 'Jellyfish' UFO Spotted Over Caspian Sea",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdFd3YkZ6Vlp3WkJkN0JIQjBONGtNNkw1RzVFa3VndXFqTGtGcGtxY18zVnVUenV1R3BnanVLa181Yi1sVEQtX0xCbTNud25iampxSURiY2kzYnJiR04xemJhU0k3eGRvOE5uczEzd2VLempwUUdfd1hPeC1MSy1Za0ExR3VpSTNlNHdIY2kzSE5fdjRFSnpJV3oyVHJJdGFTeDIwUXFhck5iamNDNjVidGtaWFREOWQ4Ym01Yg?oc=5"
+        },
+        {
+          "source": "Google News PH",
+          "title": "Watch: 'Jellyfish' UFO Spotted Over Caspian Sea | Newsradio WTAM 1100 | Coast to Coast AM with George Noory",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU2RMN080eVVXanV0TVJLc3c2VG1kNjFUajFNVDM4UTg2dG9MZnF0QmcxWHVqcnlONXloVFpsTThIODhGTFZnQ2xvTTV1Q3ZpSWY2akxRbE1yYzFWODdSM0ktd0ZkS0VQNWxvUlViLThKc1JLZ3hSQU5DaVZQTkpnZDhTUlBQd0tPMUNGQWR0Y2FXLV9vaU1tUUdVLW5NSVVybENnalh0aEg5Q1JHOVlRYmp1ZDJ3UQ?oc=5"
         }
       ],
       "checks": {
