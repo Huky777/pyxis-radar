@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T14:57:26.715Z",
+  "updatedAt": "2026-12-31T15:08:46.125Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 160
+      "count": 172
     },
     "reddit": {
       "ok": false,
@@ -40,10 +40,10 @@
       "kept": 0
     },
     "eurasia": {
-      "updatedAt": "2026-12-31T14:17:15.763Z",
-      "rawCount": 24,
-      "queued": 1,
-      "kept": 1
+      "updatedAt": "2026-12-31T15:08:46.113Z",
+      "rawCount": 36,
+      "queued": 5,
+      "kept": 2
     },
     "apac": {
       "updatedAt": "2026-12-31T14:25:20.926Z",
@@ -59,6 +59,9 @@
     }
   },
   "rejectedCache": {
+    "a1fce67e51e9": 1798729720779,
+    "47857b099dee": 1798729720779,
+    "fb7e3e347d6d": 1798729720779,
     "63ff33162a14": 1798729044391,
     "a7f030e92626": 1798729044391,
     "0a189b881ae6": 1798728223487,
@@ -855,12 +858,60 @@
     "08705cca4bc3": 1798418298661,
     "c38fb593fb91": 1798418298661,
     "4a480b461e89": 1798418298661,
-    "c6653c89f06e": 1798418298661,
-    "9c9e7e0374ee": 1798418298661,
-    "238e30084211": 1798418298661,
-    "861c04695f84": 1798418298661
+    "c6653c89f06e": 1798418298661
   },
   "events": [
+    {
+      "id": "PYX-E4829178",
+      "date": "2026-12-31T13:50:00.000Z",
+      "firstSeen": "2026-12-31T13:50:00.000Z",
+      "lastSeen": "2026-12-31T13:50:00.000Z",
+      "sightingDate": "2026-12-31",
+      "lat": 34.5553,
+      "lng": 69.2075,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS ZH/CN",
+      "location": "Kabul, Afghanistan",
+      "sector": "eurasia",
+      "title": {
+        "en": "Two unidentified light phenomena observed over Kabul sky",
+        "it": "Due fenomeni luminosi non identificati osservati sopra il cielo di Kabul",
+        "es": "Dos fenómenos de luz no identificados observados sobre el cielo de Kabul",
+        "pt": "Dois fenômenos de luz não identificados observados sobre o céu de Cabul",
+        "fr": "Deux phénomènes lumineux non identifiés observés au-dessus du ciel de Kaboul",
+        "ru": "Два неопознанных световых явления наблюдались в небе над Кабулом",
+        "zh": "喀布尔上空观测到两种不明光现象",
+        "ar": "رصد ظاهرتين ضوئيتين مجهولتين فوق سماء كابول"
+      },
+      "summary": {
+        "en": "Witnesses in Kabul reported two distinct types of unidentified lights, one moving rapidly and another moving slowly across the sky.",
+        "it": "Testimoni a Kabul hanno segnalato due distinti tipi di luci non identificate, una che si muoveva rapidamente e l'altra lentamente nel cielo.",
+        "es": "Testigos en Kabul informaron de dos tipos distintos de luces no identificadas, una que se movía rápidamente y otra lentamente por el cielo.",
+        "pt": "Testemunhas em Cabul relataram dois tipos distintos de luzes não identificadas, uma movendo-se rapidamente e outra lentamente pelo céu.",
+        "fr": "Des témoins à Kaboul ont signalé deux types distincts de lumières non identifiées, l'une se déplaçant rapidement et l'autre lentement dans le ciel.",
+        "ru": "Очевидцы в Кабуле сообщили о двух различных типах неопознанных огней: один двигался быстро, другой медленно по небу.",
+        "zh": "喀布尔的目击者报告了两种不同类型的不明光，一种在天空中快速移动，另一种缓慢移动。",
+        "ar": "أبلغ شهود عيان في كابول عن نوعين متميزين من الأضواء المجهولة، أحدهما يتحرك بسرعة والآخر يتحرك ببطء عبر السماء."
+      },
+      "links": [
+        {
+          "source": "Google News ZH/CN",
+          "title": "一闪而过与缓慢飞行阿富汗天空的两种不明光点(图) 不明飛行物| 不明物體| 神祕 | 探秘寻真",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VVHU0UHlZb3pVdlZGXzgzLUtvMkhHZk1VVlRKa2pkbXJGTlhGcml3QjdRcGdrYk1vT1F1OXIyM29MdVJwYVpBNEhnRllmMlFNRjg1MTZHZVdLN0hOcGItaUJUTjN1ZEdudlQ4?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-5A122CFD",
       "date": "2026-12-31T06:52:08.000Z",
