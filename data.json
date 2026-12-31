@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:38:35.943Z",
+  "updatedAt": "2026-12-31T05:45:47.705Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -23,15 +23,15 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 30
+      "count": 31
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-31T04:47:27.750Z",
-      "rawCount": 72,
-      "queued": 9,
-      "kept": 0
+      "updatedAt": "2026-12-31T05:45:47.684Z",
+      "rawCount": 73,
+      "queued": 6,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-31T05:00:12.556Z",
@@ -59,6 +59,11 @@
     }
   },
   "rejectedCache": {
+    "319b623b2194": 1798695945797,
+    "777f0bc84bcd": 1798695945797,
+    "edfab27d55c9": 1798695945797,
+    "b977a0665505": 1798695945797,
+    "14bac787af68": 1798695945797,
     "a17e74acd5de": 1798695514429,
     "77cf779804d7": 1798694872737,
     "c1b308d1a269": 1798694872737,
@@ -853,12 +858,7 @@
     "b6830cfa2398": 1798383245523,
     "48a92ba079ef": 1798381610907,
     "edc3aa2b8259": 1798381610907,
-    "8ec64752003b": 1798381610907,
-    "8292764c771b": 1798381610907,
-    "af8496b79ce5": 1798381161278,
-    "fc42b98529f7": 1798381161278,
-    "a4ba0dac6ffb": 1798379474546,
-    "51ec34a962cf": 1798378805266
+    "8ec64752003b": 1798381610907
   },
   "events": [
     {
@@ -906,6 +906,57 @@
       "checks": {
         "adsb": "PENDING",
         "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-245253B4",
+      "date": "2026-12-31T01:59:02.000Z",
+      "firstSeen": "2026-12-31T01:59:02.000Z",
+      "lastSeen": "2026-12-31T01:59:02.000Z",
+      "sightingDate": "2026-12-31",
+      "lat": 22,
+      "lng": 38,
+      "region": "APAC",
+      "domain": "sea",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS BR",
+      "location": "Red Sea, Saudi Arabia",
+      "sector": "americas",
+      "title": {
+        "en": "Oil Tanker Struck by Unidentified Object in Red Sea",
+        "it": "Petroliera colpita da oggetto non identificato nel Mar Rosso",
+        "es": "Petrolero golpeado por objeto no identificado en el Mar Rojo",
+        "pt": "Petroleiro atingido por objeto não identificado no Mar Vermelho",
+        "fr": "Un pétrolier frappé par un objet non identifié en mer Rouge",
+        "ru": "Нефтяной танкер поражен неопознанным объектом в Красном море",
+        "zh": "一艘油轮在红海被不明物体击中",
+        "ar": "ناقلة نفط تتعرض لضربة من جسم مجهول في البحر الأحمر"
+      },
+      "summary": {
+        "en": "An oil tanker reported being struck by an unidentified object while navigating the Red Sea off the coast of Saudi Arabia.",
+        "it": "Una petroliera ha riferito di essere stata colpita da un oggetto non identificato mentre navigava nel Mar Rosso al largo della costa dell'Arabia Saudita.",
+        "es": "Un petrolero informó haber sido golpeado por un objeto no identificado mientras navegaba por el Mar Rojo frente a la costa de Arabia Saudita.",
+        "pt": "Um petroleiro relatou ter sido atingido por um objeto não identificado enquanto navegava no Mar Vermelho, na costa da Arábia Saudita.",
+        "fr": "Un pétrolier a signalé avoir été frappé par un objet non identifié alors qu'il naviguait en mer Rouge au large des côtes de l'Arabie saoudite.",
+        "ru": "Нефтяной танкер сообщил об ударе неопознанного объекта во время навигации в Красном море у побережья Саудовской Аравии.",
+        "zh": "一艘油轮报告称在沙特阿拉伯海岸附近的红海航行时被不明物体击中。",
+        "ar": "أبلغت ناقلة نفط عن تعرضها لضربة من جسم مجهول أثناء إبحارها في البحر الأحمر قبالة ساحل المملكة العربية السعودية."
+      },
+      "links": [
+        {
+          "source": "Google News BR",
+          "title": "Petroleiro atingido por objeto não identificado na Arábia Saudita.",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPdmZ5V3RPalROemxyYUZLZ2ZVU0ZsM3g2R3AzY3NVTmZZbmd0NkcxWi1sQmRRbGt0cVo3T3F4VnZVa2owMENhQXNDMl9vRTV3MUNpN2F0c1ljWGNDaFV0RGVJTVNRMGdjaTNWbGNmcVdDRUsta0t6dHVtTQ?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "SECTOR WATCH",
         "sat": "NONE",
         "weather": "CLEAR"
       },
