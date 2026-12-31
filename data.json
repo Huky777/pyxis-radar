@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:21:19.666Z",
+  "updatedAt": "2026-12-31T21:28:30.861Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 8
     },
     "gnews": {
       "ok": true,
-      "count": 180
+      "count": 179
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 29
+      "count": 28
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-31T20:30:26.985Z",
-      "rawCount": 77,
+      "updatedAt": "2026-12-31T21:28:30.839Z",
+      "rawCount": 83,
       "queued": 10,
-      "kept": 0
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-31T20:45:26.024Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "92089fc4fc65": 1798752502264,
+    "aa47a80f6abd": 1798752502264,
+    "ce6b4f25192b": 1798752502264,
+    "5b4d53804160": 1798752502264,
+    "92e9b8ba02ce": 1798752502264,
+    "0284e26ed10a": 1798752502264,
+    "0a00eabc50bd": 1798752502264,
+    "946a8a8aef5b": 1798752502264,
     "fa02a69a0599": 1798752077126,
     "75b2f8bc8b62": 1798750703271,
     "10d6aff23f51": 1798749924408,
@@ -850,17 +858,121 @@
     "5827060e68a0": 1798461884781,
     "53554b17969a": 1798461884781,
     "0bceb2c07bd9": 1798461884781,
-    "f70e7d3b1768": 1798461884781,
-    "b0a19ced0c7d": 1798461884781,
-    "30812d1cf0c1": 1798457998208,
-    "bfa00875c9bf": 1798457998208,
-    "da210614b6e1": 1798457998208,
-    "b6d15030e50f": 1798457998208,
-    "88776f63f215": 1798457998208,
-    "ecd5425c5340": 1798456265341,
-    "fdc2e47ab1ae": 1798454681495
+    "f70e7d3b1768": 1798461884781
   },
   "events": [
+    {
+      "id": "PYX-C753BD2D",
+      "date": "2026-12-31T20:54:24.000Z",
+      "firstSeen": "2026-12-30T18:18:24.000Z",
+      "lastSeen": "2026-12-31T20:54:24.000Z",
+      "sightingDate": "2026-12-30",
+      "lat": 14.473,
+      "lng": -90.881,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "GOOGLE NEWS MX, BLUESKY PUBLIC",
+      "location": "Volcan de Fuego, Guatemala",
+      "sector": "americas",
+      "title": {
+        "en": "Luminous object observed during Volcan de Fuego eruption",
+        "it": "Oggetto luminoso osservato durante l'eruzione del Volcan de Fuego",
+        "es": "Objeto luminoso observado durante la erupción del Volcán de Fuego",
+        "pt": "Objeto luminoso observado durante a erupção do Volcán de Fuego",
+        "fr": "Objet lumineux observé lors de l'éruption du Volcan de Fuego",
+        "ru": "Светящийся объект, замеченный во время извержения вулкана Фуэго",
+        "zh": "富埃戈火山喷发期间观测到的发光物体",
+        "ar": "جسم مضيء تمت ملاحظته أثناء ثوران بركان فويغو"
+      },
+      "summary": {
+        "en": "Witnesses captured footage of an unidentified luminous object near the crater during the eruption of Volcan de Fuego in Guatemala.",
+        "it": "I testimoni hanno ripreso un oggetto luminoso non identificato vicino al cratere durante l'eruzione del Volcan de Fuego in Guatemala.",
+        "es": "Testigos captaron imágenes de un objeto luminoso no identificado cerca del cráter durante la erupción del Volcán de Fuego en Guatemala.",
+        "pt": "Testemunhas capturaram imagens de um objeto luminoso não identificado perto da cratera durante a erupção do Volcán de Fuego na Guatemala.",
+        "fr": "Des témoins ont filmé un objet lumineux non identifié près du cratère lors de l'éruption du Volcan de Fuego au Guatemala.",
+        "ru": "Очевидцы засняли неопознанный светящийся объект рядом с кратером во время извержения вулкана Фуэго в Гватемале.",
+        "zh": "目击者在危地马拉富埃戈火山喷发期间，拍摄到了火山口附近出现的不明发光物体。",
+        "ar": "التقط شهود عيان لقطات لجسم مضيء مجهول الهوية بالقرب من فوهة البركان أثناء ثوران بركان فويغو في غواتيمالا."
+      },
+      "links": [
+        {
+          "source": "Google News MX",
+          "title": "VIDEO. Extraño objeto luminoso sorprende durante erupción del Volcán de Fuego",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX1BMZnlMbXlxcFZnT3NMdk4xOHc5SUtjdmtuRVY3VlFjRC1CdUVGNURQRG9vQ0xlSHE4UktsOEZZSkkzYjZWaEdpRVdiMExrZzV5UHBNWmZCbmNzQzhGaGNvai1RVUpLLUJkdWJBYkxzTGlkSEVfTWZkTHBGUERfblJNSXVqclZqaU9jcGNsSjk0cEtWcW1uV1R6am5Cajd4bXBxaDdJZmFIYjVXTGtBaHVJZU42S1VVeENmWTBSbDZzQQ?oc=5"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: Bright UFO Streaks Down Into Erupting Volcano Crater Over Volcan de Fuego, Guatema...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5ykxbqxrp2n"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-5A122CFD",
+      "date": "2026-12-31T20:54:22.000Z",
+      "firstSeen": "2026-12-31T06:52:08.000Z",
+      "lastSeen": "2026-12-31T20:54:22.000Z",
+      "sightingDate": "2026-12-31",
+      "lat": 21.1458,
+      "lng": 79.0882,
+      "region": "APAC",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "GOOGLE NEWS IN, GOOGLE NEWS GH, GOOGLE NEWS PH, GOOGLE NEWS NG",
+      "location": "Nagpur, India",
+      "sector": "eurasia",
+      "title": {
+        "en": "Unidentified aerial phenomenon reported over Nagpur",
+        "it": "Fenomeno aereo non identificato segnalato sopra Nagpur",
+        "es": "Fenómeno aéreo no identificado reportado sobre Nagpur",
+        "pt": "Fenômeno aéreo não identificado relatado sobre Nagpur",
+        "fr": "Phénomène aérien non identifié signalé au-dessus de Nagpur",
+        "ru": "Неопознанный воздушный феномен над Нагпуром",
+        "zh": "那格浦尔上空报告出现不明空中现象",
+        "ar": "تم الإبلاغ عن ظاهرة جوية مجهولة فوق ناغبور"
+      },
+      "summary": {
+        "en": "Witnesses in Nagpur reported a bright light streaking across the sky accompanied by ground vibrations.",
+        "it": "Testimoni a Nagpur hanno segnalato una luce brillante che attraversava il cielo accompagnata da vibrazioni al suolo.",
+        "es": "Testigos en Nagpur informaron de una luz brillante que cruzaba el cielo acompañada de vibraciones en el suelo.",
+        "pt": "Testemunhas em Nagpur relataram uma luz brilhante cruzando o céu acompanhada por vibrações no solo.",
+        "fr": "Des témoins à Nagpur ont signalé une lumière vive traversant le ciel, accompagnée de vibrations au sol.",
+        "ru": "Очевидцы в Нагпуре сообщили о ярком свете в небе, сопровождавшемся вибрациями почвы.",
+        "zh": "那格浦尔的目击者报告称，一道明亮的光划过天空，并伴有地面震动。",
+        "ar": "أبلغ شهود عيان في ناغبور عن ضوء ساطع يعبر السماء مصحوباً باهتزازات أرضية."
+      },
+      "links": [
+        {
+          "source": "Google News IN",
+          "title": "UFO landing in Nagpur? Bright light steaks across sky, vibrations felt",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbV9HWDZ1ZUZnWG9zcVYzaGFRYzY2WENaQzQ3emlxUTBSRmhpMVNwVU4tR3IyTGt0NlUwbDdtMVVISGtyU2ZRUmE4Wmw1ZWNMMklyNG5rcm15OW5VQzRvVFF5b283T2ZxeGlEYUhyTXg2anY0V3pyN3JreXhaYWxuNWJZX2FTakh0emxXNVo0SWtsUWdCQTQ2T0Znem5oSVZsbzRKX0YyMUlTemx1ekc1bUo4bl9RUGEzaUJqZnNOT1RnVUlEeXVQVnhFdFIxMEtQWWlVcWx0MzVhYUhVdmJ4QVBZWXB6SVXSAeoBQVVfeXFMTkpwTzU1STlWY2VYS2N6Umx3WFpwWDFlcG1WQXlJbHQtY184OVV3b1BNU2tiM2N6UTdNY2Zqa25aNnFEUTB5SS1KdlFSU0VTczVEMDgtMjVrR3diTDhiQ290eFFYWjlEaDNEUGZFOEJTdTBYZXdJclY5S1RweW1KRnBKSVlPR1RGWTRLLUZfWkNfQlBrTnl6cS1keTFwMlMyaGJHM2NHNzg5TXBVVlJ0Z29rVWg2c1JNbnNjR0pBRlVJb1dYdVlUYnlaV1BfY2MzeldpcHdTaU5MajBvaFpfaTlaMWFwZXJDUWFn?oc=5"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: Huge Orange UFO Crosses The Sky Over Nagpur, India, Houses Shake And Police Search...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5ykxa4yma2c"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-80638EB8",
       "date": "2026-12-31T18:00:39.000Z",
@@ -1115,57 +1227,6 @@
           "source": "Google News ZH/CN",
           "title": "一闪而过与缓慢飞行阿富汗天空的两种不明光点(图) 不明飛行物| 不明物體| 神祕 | 探秘寻真",
           "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VVHU0UHlZb3pVdlZGXzgzLUtvMkhHZk1VVlRKa2pkbXJGTlhGcml3QjdRcGdrYk1vT1F1OXIyM29MdVJwYVpBNEhnRllmMlFNRjg1MTZHZVdLN0hOcGItaUJUTjN1ZEdudlQ4?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-5A122CFD",
-      "date": "2026-12-31T06:52:08.000Z",
-      "firstSeen": "2026-12-31T06:52:08.000Z",
-      "lastSeen": "2026-12-31T06:52:08.000Z",
-      "sightingDate": "2026-12-31",
-      "lat": 21.1458,
-      "lng": 79.0882,
-      "region": "APAC",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "GOOGLE NEWS IN, GOOGLE NEWS GH, GOOGLE NEWS PH, GOOGLE NEWS NG",
-      "location": "Nagpur, India",
-      "sector": "eurasia",
-      "title": {
-        "en": "Unidentified aerial phenomenon reported over Nagpur",
-        "it": "Fenomeno aereo non identificato segnalato sopra Nagpur",
-        "es": "Fenómeno aéreo no identificado reportado sobre Nagpur",
-        "pt": "Fenômeno aéreo não identificado relatado sobre Nagpur",
-        "fr": "Phénomène aérien non identifié signalé au-dessus de Nagpur",
-        "ru": "Неопознанный воздушный феномен над Нагпуром",
-        "zh": "那格浦尔上空报告出现不明空中现象",
-        "ar": "تم الإبلاغ عن ظاهرة جوية مجهولة فوق ناغبور"
-      },
-      "summary": {
-        "en": "Witnesses in Nagpur reported a bright light streaking across the sky accompanied by ground vibrations.",
-        "it": "Testimoni a Nagpur hanno segnalato una luce brillante che attraversava il cielo accompagnata da vibrazioni al suolo.",
-        "es": "Testigos en Nagpur informaron de una luz brillante que cruzaba el cielo acompañada de vibraciones en el suelo.",
-        "pt": "Testemunhas em Nagpur relataram uma luz brilhante cruzando o céu acompanhada por vibrações no solo.",
-        "fr": "Des témoins à Nagpur ont signalé une lumière vive traversant le ciel, accompagnée de vibrations au sol.",
-        "ru": "Очевидцы в Нагпуре сообщили о ярком свете в небе, сопровождавшемся вибрациями почвы.",
-        "zh": "那格浦尔的目击者报告称，一道明亮的光划过天空，并伴有地面震动。",
-        "ar": "أبلغ شهود عيان في ناغبور عن ضوء ساطع يعبر السماء مصحوباً باهتزازات أرضية."
-      },
-      "links": [
-        {
-          "source": "Google News IN",
-          "title": "UFO landing in Nagpur? Bright light steaks across sky, vibrations felt",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbV9HWDZ1ZUZnWG9zcVYzaGFRYzY2WENaQzQ3emlxUTBSRmhpMVNwVU4tR3IyTGt0NlUwbDdtMVVISGtyU2ZRUmE4Wmw1ZWNMMklyNG5rcm15OW5VQzRvVFF5b283T2ZxeGlEYUhyTXg2anY0V3pyN3JreXhaYWxuNWJZX2FTakh0emxXNVo0SWtsUWdCQTQ2T0Znem5oSVZsbzRKX0YyMUlTemx1ekc1bUo4bl9RUGEzaUJqZnNOT1RnVUlEeXVQVnhFdFIxMEtQWWlVcWx0MzVhYUhVdmJ4QVBZWXB6SVXSAeoBQVVfeXFMTkpwTzU1STlWY2VYS2N6Umx3WFpwWDFlcG1WQXlJbHQtY184OVV3b1BNU2tiM2N6UTdNY2Zqa25aNnFEUTB5SS1KdlFSU0VTczVEMDgtMjVrR3diTDhiQ290eFFYWjlEaDNEUGZFOEJTdTBYZXdJclY5S1RweW1KRnBKSVlPR1RGWTRLLUZfWkNfQlBrTnl6cS1keTFwMlMyaGJHM2NHNzg5TXBVVlJ0Z29rVWg2c1JNbnNjR0pBRlVJb1dYdVlUYnlaV1BfY2MzeldpcHdTaU5MajBvaFpfaTlaMWFwZXJDUWFn?oc=5"
         }
       ],
       "checks": {
@@ -1471,57 +1532,6 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "🛸 Daytime Video Shows Worm-Shaped Light and Glowing Swarm Near Toluca Airport, Mexico 📍 Toluca, State of ...",
           "url": "https://bsky.app/profile/did:plc:ryghxvusbiklqo2sqokg2sno/post/3n5vshdpf3g2o"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-C753BD2D",
-      "date": "2026-12-30T18:18:24.000Z",
-      "firstSeen": "2026-12-30T18:18:24.000Z",
-      "lastSeen": "2026-12-30T18:18:24.000Z",
-      "sightingDate": "2026-12-30",
-      "lat": 14.473,
-      "lng": -90.881,
-      "region": "NA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "GOOGLE NEWS MX",
-      "location": "Volcan de Fuego, Guatemala",
-      "sector": "americas",
-      "title": {
-        "en": "Luminous object observed during Volcan de Fuego eruption",
-        "it": "Oggetto luminoso osservato durante l'eruzione del Volcan de Fuego",
-        "es": "Objeto luminoso observado durante la erupción del Volcán de Fuego",
-        "pt": "Objeto luminoso observado durante a erupção do Volcán de Fuego",
-        "fr": "Objet lumineux observé lors de l'éruption du Volcan de Fuego",
-        "ru": "Светящийся объект, замеченный во время извержения вулкана Фуэго",
-        "zh": "富埃戈火山喷发期间观测到的发光物体",
-        "ar": "جسم مضيء تمت ملاحظته أثناء ثوران بركان فويغو"
-      },
-      "summary": {
-        "en": "Witnesses captured footage of an unidentified luminous object near the crater during the eruption of Volcan de Fuego in Guatemala.",
-        "it": "I testimoni hanno ripreso un oggetto luminoso non identificato vicino al cratere durante l'eruzione del Volcan de Fuego in Guatemala.",
-        "es": "Testigos captaron imágenes de un objeto luminoso no identificado cerca del cráter durante la erupción del Volcán de Fuego en Guatemala.",
-        "pt": "Testemunhas capturaram imagens de um objeto luminoso não identificado perto da cratera durante a erupção do Volcán de Fuego na Guatemala.",
-        "fr": "Des témoins ont filmé un objet lumineux non identifié près du cratère lors de l'éruption du Volcan de Fuego au Guatemala.",
-        "ru": "Очевидцы засняли неопознанный светящийся объект рядом с кратером во время извержения вулкана Фуэго в Гватемале.",
-        "zh": "目击者在危地马拉富埃戈火山喷发期间，拍摄到了火山口附近出现的不明发光物体。",
-        "ar": "التقط شهود عيان لقطات لجسم مضيء مجهول الهوية بالقرب من فوهة البركان أثناء ثوران بركان فويغو في غواتيمالا."
-      },
-      "links": [
-        {
-          "source": "Google News MX",
-          "title": "VIDEO. Extraño objeto luminoso sorprende durante erupción del Volcán de Fuego",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX1BMZnlMbXlxcFZnT3NMdk4xOHc5SUtjdmtuRVY3VlFjRC1CdUVGNURQRG9vQ0xlSHE4UktsOEZZSkkzYjZWaEdpRVdiMExrZzV5UHBNWmZCbmNzQzhGaGNvai1RVUpLLUJkdWJBYkxzTGlkSEVfTWZkTHBGUERfblJNSXVqclZqaU9jcGNsSjk0cEtWcW1uV1R6am5Cajd4bXBxaDdJZmFIYjVXTGtBaHVJZU42S1VVeENmWTBSbDZzQQ?oc=5"
         }
       ],
       "checks": {
