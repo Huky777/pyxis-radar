@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:24:30.716Z",
+  "updatedAt": "2026-12-31T18:36:56.785Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 8
+      "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 185
+      "count": 183
     },
     "reddit": {
       "ok": false,
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 24
+      "count": 28
     },
     "mastodon": {
       "ok": true,
-      "count": 29
+      "count": 30
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-31T17:37:55.321Z",
-      "rawCount": 79,
+      "updatedAt": "2026-12-31T18:36:56.766Z",
+      "rawCount": 74,
       "queued": 10,
-      "kept": 2
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-31T17:51:17.888Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "36763bff1b4d": 1798742212061,
+    "cac6a8bdc124": 1798742212061,
+    "faf1e041bf79": 1798742212061,
+    "5d94ca18b9ec": 1798742212061,
+    "5af52764968d": 1798742212061,
+    "bfae2e3a5966": 1798742212061,
+    "442f66475339": 1798742212061,
+    "0b45486260c2": 1798742212061,
+    "3c1244f16c50": 1798742212061,
     "4c740b0eea93": 1798740627169,
     "13cecd96ac87": 1798739475473,
     "48159dda75d2": 1798739475473,
@@ -849,18 +858,60 @@
     "3137aadd65ba": 1798445419427,
     "476819c28ca3": 1798444706674,
     "8bf6006a35d4": 1798444326822,
-    "40343720d4c7": 1798443070824,
-    "70f3c8e60d4c": 1798441355424,
-    "976560b6e34c": 1798441355424,
-    "da902a35a1e3": 1798440047031,
-    "4d25f540344e": 1798437354360,
-    "ed85195dd70e": 1798437354360,
-    "34a503f98fbf": 1798437354360,
-    "d6fd869a90bb": 1798437354360,
-    "90e7887fac0b": 1798437354360,
-    "4fcdeab73f7a": 1798437354360
+    "40343720d4c7": 1798443070824
   },
   "events": [
+    {
+      "id": "PYX-80638EB8",
+      "date": "2026-12-31T18:00:39.000Z",
+      "firstSeen": "2026-12-31T18:00:39.000Z",
+      "lastSeen": "2026-12-31T18:00:39.000Z",
+      "sightingDate": "2026-12-30",
+      "lat": 50.266,
+      "lng": -5.0527,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Cornwall, United Kingdom",
+      "sector": "americas",
+      "title": {
+        "en": "White spherical object observed hovering over Cornwall",
+        "it": "Oggetto sferico bianco avvistato in volo sopra la Cornovaglia",
+        "es": "Objeto esférico blanco observado sobrevolando Cornualles",
+        "pt": "Objeto esférico branco observado pairando sobre a Cornualha",
+        "fr": "Objet sphérique blanc observé en vol stationnaire au-dessus des Cornouailles",
+        "ru": "Белый сферический объект завис над Корнуоллом",
+        "zh": "在康沃尔上空观察到一个白色球形物体",
+        "ar": "جسم كروي أبيض شوهد يحوم فوق كورنوال"
+      },
+      "summary": {
+        "en": "Witnesses reported a white spherical object hovering in the sky over Cornwall on December 30, 2026. The object remained stationary before the sighting was logged.",
+        "it": "Testimoni hanno segnalato un oggetto sferico bianco in volo stazionario sopra la Cornovaglia il 30 dicembre 2026. L'oggetto è rimasto fermo prima che l'avvistamento venisse registrato.",
+        "es": "Testigos informaron de un objeto esférico blanco sobrevolando Cornualles el 30 de diciembre de 2026. El objeto permaneció estático antes de que se registrara el avistamiento.",
+        "pt": "Testemunhas relataram um objeto esférico branco pairando no céu sobre a Cornualha em 30 de dezembro de 2026. O objeto permaneceu estacionário antes do registro do avistamento.",
+        "fr": "Des témoins ont signalé un objet sphérique blanc en vol stationnaire au-dessus des Cornouailles le 30 décembre 2026. L'objet est resté immobile avant que l'observation ne soit enregistrée.",
+        "ru": "Очевидцы сообщили о белом сферическом объекте, зависшем в небе над Корнуоллом 30 декабря 2026 года. Объект оставался неподвижным до момента фиксации наблюдения.",
+        "zh": "目击者报告称，2026年12月30日，一个白色球形物体在康沃尔上空盘旋。在记录该目击事件之前，该物体保持静止状态。",
+        "ar": "أبلغ شهود عيان عن جسم كروي أبيض يحوم في السماء فوق كورنوال في 30 ديسمبر 2026. ظل الجسم ثابتاً قبل تسجيل المشاهدة."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "White spherical object hovering over Cornwall, England — Dec 30, 2026, 11:00 PM 📍 Cornwall, England, Unite...",
+          "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n5ybamoqd62i"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-E5FAE884",
       "date": "2026-12-31T17:33:00.000Z",
