@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:35:16.674Z",
+  "updatedAt": "2026-12-31T03:42:40.190Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 10
     },
     "gnews": {
       "ok": true,
-      "count": 175
+      "count": 178
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 23
+      "count": 25
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-31T02:42:21.705Z",
-      "rawCount": 66,
-      "queued": 10,
-      "kept": 0
+      "updatedAt": "2026-12-31T03:42:40.167Z",
+      "rawCount": 81,
+      "queued": 9,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2026-12-31T02:56:10.349Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "9648fd366fb4": 1798688552179,
+    "eb90c4790969": 1798688552179,
+    "b29723b432c4": 1798688552179,
+    "c9702570008a": 1798688552179,
+    "bcdcbe14f9ac": 1798688552179,
+    "1e95dc6f281c": 1798688552179,
+    "ee480fa12dc6": 1798688552179,
+    "96e7ddabe539": 1798688552179,
     "b6cba0f1200b": 1798687402621,
     "86efa1578a96": 1798687402621,
     "f5ddaf468654": 1798687402621,
@@ -850,17 +858,60 @@
     "d5595b8ab879": 1798371000508,
     "04ee047d78ef": 1798367169855,
     "8bbb1eefd636": 1798367169855,
-    "cf02e2d630ec": 1798367169855,
-    "4b0ab912ce14": 1798363750424,
-    "ebc48042a833": 1798363750424,
-    "cc4092478e79": 1798363750424,
-    "be3269a98432": 1798363750424,
-    "aae1f1fdc141": 1798363750424,
-    "f3533c3a254a": 1798362773903,
-    "95d10103965a": 1798362072907,
-    "46815f6e8e2c": 1798361396724
+    "cf02e2d630ec": 1798367169855
   },
   "events": [
+    {
+      "id": "PYX-4962F950",
+      "date": "2026-12-31T02:39:00.000Z",
+      "firstSeen": "2026-12-31T02:39:00.000Z",
+      "lastSeen": "2026-12-31T02:39:00.000Z",
+      "sightingDate": "2026-12-28",
+      "lat": 36.5036,
+      "lng": -80.6079,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Mount Airy, United States",
+      "sector": "americas",
+      "title": {
+        "en": "Red UFO Sighted Over Mount Airy",
+        "it": "UFO rosso avvistato sopra Mount Airy",
+        "es": "OVNI rojo avistado sobre Mount Airy",
+        "pt": "OVNI vermelho avistado sobre Mount Airy",
+        "fr": "OVNI rouge aperçu au-dessus de Mount Airy",
+        "ru": "Красный НЛО замечен над Маунт-Эйри",
+        "zh": "在埃里山上方发现红色不明飞行物",
+        "ar": "جسم طائر مجهول أحمر شوهد فوق ماونت إيري"
+      },
+      "summary": {
+        "en": "Witnesses reported a glowing red object moving across the night sky in Mount Airy, North Carolina, on December 28, 2026.",
+        "it": "Testimoni hanno segnalato un oggetto rosso luminoso che si muoveva nel cielo notturno a Mount Airy, North Carolina, il 28 dicembre 2026.",
+        "es": "Testigos informaron de un objeto rojo brillante moviéndose por el cielo nocturno en Mount Airy, Carolina del Norte, el 28 de diciembre de 2026.",
+        "pt": "Testemunhas relataram um objeto vermelho brilhante movendo-se pelo céu noturno em Mount Airy, Carolina do Norte, em 28 de dezembro de 2026.",
+        "fr": "Des témoins ont signalé un objet rouge brillant se déplaçant dans le ciel nocturne à Mount Airy, en Caroline du Nord, le 28 décembre 2026.",
+        "ru": "Свидетели сообщили о светящемся красном объекте, движущемся по ночному небу в Маунт-Эйри, Северная Каролина, 28 декабря 2026 года.",
+        "zh": "目击者报告称，2026年12月28日，北卡罗来纳州埃里山的夜空中出现了一个发光的红色物体。",
+        "ar": "أبلغ شهود عيان عن جسم أحمر متوهج يتحرك عبر سماء الليل في ماونت إيري، كارولاينا الشمالية، في 28 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: Glowing Red UFO Streaks Across The Night Sky Over Mount Airy, North Carolina, Dec ...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5wnqkgdzg2z"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-1E1B0BAE",
       "date": "2026-12-30T21:32:51.000Z",
