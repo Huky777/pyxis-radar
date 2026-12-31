@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T12:10:49.433Z",
+  "updatedAt": "2026-12-31T12:28:55.459Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 1
     },
     "gnews": {
       "ok": true,
-      "count": 133
+      "count": 134
     },
     "reddit": {
       "ok": false,
@@ -52,13 +52,15 @@
       "kept": 0
     },
     "africa_mena": {
-      "updatedAt": "2026-12-31T11:30:27.431Z",
-      "rawCount": 33,
-      "queued": 2,
+      "updatedAt": "2026-12-31T12:28:55.438Z",
+      "rawCount": 35,
+      "queued": 3,
       "kept": 1
     }
   },
   "rejectedCache": {
+    "a689bf636a66": 1798720131799,
+    "72e1b79b49ca": 1798720131799,
     "467896475e8a": 1798717144528,
     "5fc9614a880d": 1798717144528,
     "f76fc04fb3d8": 1798717144528,
@@ -856,9 +858,7 @@
     "0c07897a2225": 1798401227448,
     "5017f35c016d": 1798401227448,
     "df75f61715e5": 1798401227448,
-    "8b8838f4a500": 1798400550120,
-    "4e18bdd73791": 1798399747062,
-    "7cf28c11cd9c": 1798399747062
+    "8b8838f4a500": 1798400550120
   },
   "events": [
     {
@@ -873,7 +873,7 @@
       "domain": "air",
       "state": 1,
       "sources": 1,
-      "channels": "GOOGLE NEWS IN, GOOGLE NEWS GH, GOOGLE NEWS PH",
+      "channels": "GOOGLE NEWS IN, GOOGLE NEWS GH, GOOGLE NEWS PH, GOOGLE NEWS NG",
       "location": "Nagpur, India",
       "sector": "eurasia",
       "title": {
