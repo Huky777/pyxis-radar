@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T17:30:42.466Z",
+  "updatedAt": "2026-12-31T17:37:55.338Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 8
     },
     "gnews": {
       "ok": true,
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 30
+      "count": 24
     },
     "mastodon": {
       "ok": true,
-      "count": 15
+      "count": 29
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2026-12-31T16:40:28.625Z",
-      "rawCount": 63,
+      "updatedAt": "2026-12-31T17:37:55.321Z",
+      "rawCount": 79,
       "queued": 10,
-      "kept": 0
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2026-12-31T16:53:45.239Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "fb963f6b5489": 1798738668886,
+    "a1fe4ad7918a": 1798738668886,
+    "92d057480a52": 1798738668886,
+    "2c718f1e344a": 1798738668886,
+    "b8926e4a6473": 1798738668886,
+    "204c6d02003c": 1798738668886,
+    "85c8abe44cee": 1798738668886,
+    "1d7de52176c2": 1798738668886,
     "41104de23c11": 1798738196588,
     "8e9ef3f9fb29": 1798737487725,
     "369f4b6bbff6": 1798736867774,
@@ -850,17 +858,111 @@
     "4fcdeab73f7a": 1798437354360,
     "0f4c845f1bfe": 1798434823644,
     "2049182d6490": 1798433843435,
-    "0b2fe3ceb996": 1798433843435,
-    "9446df02c0d0": 1798433843435,
-    "10065e30c20d": 1798433843435,
-    "ee2fcb5c0a28": 1798433843435,
-    "7c9ef5bfe00a": 1798433843435,
-    "a7428134e7f6": 1798433470356,
-    "1e547320a5dc": 1798433470356,
-    "748b8302eee2": 1798431857499,
-    "e3760370f686": 1798429722624
+    "0b2fe3ceb996": 1798433843435
   },
   "events": [
+    {
+      "id": "PYX-E0CBFAF6",
+      "date": "2026-12-31T17:13:20.616Z",
+      "firstSeen": "2026-12-31T17:13:20.616Z",
+      "lastSeen": "2026-12-31T17:13:20.616Z",
+      "sightingDate": "2026-12-31",
+      "lat": 39.5501,
+      "lng": -105.7821,
+      "region": "NA",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Colorado, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Stationary Cloud Reported as UFO in Colorado",
+        "it": "Nuvola stazionaria segnalata come UFO in Colorado",
+        "es": "Nube estacionaria reportada como OVNI en Colorado",
+        "pt": "Nuvem estacionária relatada como OVNI no Colorado",
+        "fr": "Nuage stationnaire signalé comme OVNI au Colorado",
+        "ru": "Стационарное облако, принятое за НЛО в Колорадо",
+        "zh": "科罗拉多州静止云被误报为不明飞行物",
+        "ar": "سحابة ثابتة تم الإبلاغ عنها كجسم غامض في كولورادو"
+      },
+      "summary": {
+        "en": "Witnesses identified a stationary cloud formation in Colorado that was initially mistaken for an unidentified object.",
+        "it": "I testimoni hanno identificato una formazione nuvolosa stazionaria in Colorado che era stata inizialmente scambiata per un oggetto non identificato.",
+        "es": "Los testigos identificaron una formación de nubes estacionaria en Colorado que inicialmente se confundió con un objeto no identificado.",
+        "pt": "Testemunhas identificaram uma formação de nuvens estacionária no Colorado que foi inicialmente confundida com um objeto não identificado.",
+        "fr": "Des témoins ont identifié une formation nuageuse stationnaire au Colorado qui avait été initialement prise pour un objet non identifié.",
+        "ru": "Свидетели идентифицировали стационарное облачное образование в Колорадо, которое изначально было принято за неопознанный объект.",
+        "zh": "目击者在科罗拉多州发现了一个静止的云层，最初被误认为是不明飞行物。",
+        "ar": "حدد الشهود تشكيلاً سحابياً ثابتاً في كولورادو تم الخلط بينه في البداية وبين جسم غير محدد."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "This UFO over Colorado is actually a cloud that refuses to move.",
+          "url": "https://bsky.app/profile/did:plc:mwqyj7qzg5chm6aaoro6a3fn/post/3n5y6lya5ms2f"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: Stationary cloud"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-4384E922",
+      "date": "2026-12-31T16:30:54.885Z",
+      "firstSeen": "2026-12-31T16:30:54.885Z",
+      "lastSeen": "2026-12-31T16:30:54.885Z",
+      "sightingDate": "2026-12-31",
+      "lat": 40.7336,
+      "lng": -98.4333,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Gardiner, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Law Officer Reports Anomalous Orbs in Gardiner",
+        "it": "Agente di polizia segnala sfere anomale a Gardiner",
+        "es": "Oficial de policía reporta orbes anómalos en Gardiner",
+        "pt": "Oficial de polícia relata orbes anômalos em Gardiner",
+        "fr": "Un agent de police signale des orbes anormaux à Gardiner",
+        "ru": "Сотрудник полиции сообщает об аномальных сферах в Гардинере",
+        "zh": "警官报告在加迪纳发现异常球体",
+        "ar": "ضابط شرطة يبلغ عن كرات غامضة في غاردينر"
+      },
+      "summary": {
+        "en": "A law enforcement officer reported observing darting white orbs that changed color to red over Gardiner, Nebraska.",
+        "it": "Un agente delle forze dell'ordine ha riferito di aver osservato sfere bianche scattanti che cambiavano colore in rosso sopra Gardiner, Nebraska.",
+        "es": "Un oficial de la ley informó haber observado orbes blancos rápidos que cambiaron de color a rojo sobre Gardiner, Nebraska.",
+        "pt": "Um oficial da lei relatou ter observado orbes brancos rápidos que mudaram de cor para vermelho sobre Gardiner, Nebraska.",
+        "fr": "Un agent des forces de l'ordre a déclaré avoir observé des orbes blancs rapides qui ont changé de couleur pour devenir rouges au-dessus de Gardiner, dans le Nebraska.",
+        "ru": "Сотрудник правоохранительных органов сообщил о наблюдении быстрых белых сфер, которые изменили цвет на красный над Гардинером, штат Небраска.",
+        "zh": "一名执法人员报告称，在内布拉斯加州加迪纳上空观察到快速移动的白色球体，随后变为红色。",
+        "ar": "أبلغ ضابط إنفاذ قانون عن مشاهدة كرات بيضاء سريعة الحركة تغير لونها إلى الأحمر فوق غاردينر، نبراسكا."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "🛸 Law Officer Reports Darting White Orbs That Turned Red Over Gardiner, Nebraska 📍 Gardiner, Nebraska, Un...",
+          "url": "https://bsky.app/profile/did:plc:ryghxvusbiklqo2sqokg2sno/post/3n5y4a4k2hj2l"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-E4829178",
       "date": "2026-12-31T13:50:00.000Z",
