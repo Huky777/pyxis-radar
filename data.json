@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:30:31.732Z",
+  "updatedAt": "2027-01-01T16:38:39.925Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,18 +19,18 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 29
+      "count": 27
     },
     "mastodon": {
       "ok": true,
-      "count": 31
+      "count": 32
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2027-01-01T15:41:02.010Z",
-      "rawCount": 77,
-      "queued": 8,
+      "updatedAt": "2027-01-01T16:38:39.901Z",
+      "rawCount": 76,
+      "queued": 10,
       "kept": 1
     },
     "europe": {
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "700b78e214ce": 1798821513085,
+    "2a151f5d9bbd": 1798821513085,
+    "b153076072bc": 1798821513085,
+    "f28d97bd0576": 1798821513085,
+    "9ea5d9ad9455": 1798821513085,
+    "95d9f52c601a": 1798821513085,
+    "2c2b7b9bdd36": 1798821513085,
+    "041a31078dad": 1798821513085,
+    "fe84888e329e": 1798821513085,
     "06744d88a02b": 1798821025614,
     "8534a94ddc5d": 1798821025614,
     "4631e22e7a4f": 1798821025614,
@@ -849,16 +858,7 @@
     "33bff6aecd88": 1798540973856,
     "4a7742eabafb": 1798540973856,
     "081ba95e4587": 1798539094548,
-    "777b14d6d182": 1798539094548,
-    "5503d05d99e5": 1798537414621,
-    "55a3e2585c7d": 1798537414621,
-    "3d93b821223b": 1798537414621,
-    "83ffbd7345cc": 1798536311848,
-    "baf5eaeed1ab": 1798536311848,
-    "41fcd574770a": 1798536311848,
-    "6852ffbc7b1b": 1798535872944,
-    "6dbea76677a8": 1798535872944,
-    "1a3a573a4cad": 1798533965749
+    "777b14d6d182": 1798539094548
   },
   "events": [
     {
@@ -2578,6 +2578,57 @@
       "checks": {
         "adsb": "PENDING",
         "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-2043AFD8",
+      "date": "2026-12-29T04:58:24.000Z",
+      "firstSeen": "2026-12-29T04:58:24.000Z",
+      "lastSeen": "2026-12-29T04:58:24.000Z",
+      "sightingDate": "2026-12-29",
+      "lat": 21.4735,
+      "lng": 59.5,
+      "region": "APAC",
+      "domain": "sea",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS BR",
+      "location": "Coast of Oman, Oman",
+      "sector": "americas",
+      "title": {
+        "en": "Tanker struck by unidentified object off Oman",
+        "it": "Petroliera colpita da oggetto non identificato al largo dell'Oman",
+        "es": "Petrolero golpeado por objeto no identificado frente a Omán",
+        "pt": "Petroleiro atingido por objeto não identificado ao largo de Omã",
+        "fr": "Un pétrolier frappé par un objet non identifié au large d'Oman",
+        "ru": "Танкер поражен неопознанным объектом у берегов Омана",
+        "zh": "阿曼海岸外油轮遭不明物体撞击",
+        "ar": "ناقلة نفط تتعرض لضربة من جسم مجهول قبالة سواحل عمان"
+      },
+      "summary": {
+        "en": "UKMTO reported a tanker was struck by an unidentified object off the coast of Oman on December 29.",
+        "it": "L'UKMTO ha riferito che una petroliera è stata colpita da un oggetto non identificato al largo della costa dell'Oman il 29 dicembre.",
+        "es": "La UKMTO informó que un petrolero fue golpeado por un objeto no identificado frente a la costa de Omán el 29 de diciembre.",
+        "pt": "A UKMTO informou que um petroleiro foi atingido por um objeto não identificado ao largo da costa de Omã em 29 de dezembro.",
+        "fr": "L'UKMTO a rapporté qu'un pétrolier a été frappé par un objet non identifié au large des côtes d'Oman le 29 décembre.",
+        "ru": "UKMTO сообщило, что 29 декабря танкер был поражен неопознанным объектом у побережья Омана.",
+        "zh": "英国海上贸易行动办公室（UKMTO）报告称，12月29日一艘油轮在阿曼海岸外遭不明物体撞击。",
+        "ar": "أفادت هيئة عمليات التجارة البحرية في المملكة المتحدة (UKMTO) أن ناقلة نفط تعرضت لضربة من جسم مجهول قبالة سواحل عمان في 29 ديسمبر."
+      },
+      "links": [
+        {
+          "source": "Google News BR",
+          "title": "UKMTO: Petroleiro atingido por objeto não identificado na costa de Omã.",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM0hJMjVkNnNicjVHNWJlRlpSeWl4ZnQtNUZXWENWbm9hUzZqTG1VSm84a09LZDkycl9iOUVMZ2U5YmFSV01vRDNZaV8yc1ZYbzN5V2pUMFZzYTlmLXhOcDlTelJFZ01RcWtaZTlOcXlBS1lZQ0FoWk1ia0toSGFrQldtaWhQME9sMUFZaEFZenc?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "SECTOR WATCH",
         "sat": "NONE",
         "weather": "CLEAR"
       },
