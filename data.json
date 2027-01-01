@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:21:01.143Z",
+  "updatedAt": "2027-01-01T03:38:00.046Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 177
+      "count": 175
     },
     "reddit": {
       "ok": false,
@@ -52,8 +52,8 @@
       "kept": 2
     },
     "africa_mena": {
-      "updatedAt": "2027-01-01T01:53:16.005Z",
-      "rawCount": 39,
+      "updatedAt": "2027-01-01T03:38:00.020Z",
+      "rawCount": 37,
       "queued": 1,
       "kept": 1
     }
