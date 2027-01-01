@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T01:53:16.029Z",
+  "updatedAt": "2027-01-01T01:57:20.134Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 14
     },
     "gnews": {
       "ok": true,
-      "count": 184
+      "count": 185
     },
     "reddit": {
       "ok": false,
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 23
+      "count": 21
     },
     "mastodon": {
       "ok": true,
-      "count": 28
+      "count": 27
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2027-01-01T00:39:16.014Z",
-      "rawCount": 69,
-      "queued": 8,
-      "kept": 0
+      "updatedAt": "2027-01-01T01:57:20.119Z",
+      "rawCount": 81,
+      "queued": 10,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2027-01-01T01:10:08.958Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "30162f38fab2": 1798768622227,
+    "bca61275cefe": 1798768622227,
+    "ffaab23979d5": 1798768622227,
+    "95a6dea9ed92": 1798768622227,
+    "22d983d49dbf": 1798768622227,
+    "e6c8ca7a356f": 1798768622227,
+    "dc6f3d7fd26c": 1798768622227,
+    "304bf98b38d2": 1798768622227,
+    "f7de3a966177": 1798768622227,
     "08fddfe7ebae": 1798767918662,
     "06c27f84413a": 1798763949423,
     "86b87d46f522": 1798763949423,
@@ -849,16 +858,7 @@
     "4b8139e5709c": 1798476123405,
     "592eefa351dc": 1798476123405,
     "53af3a1aa826": 1798476123405,
-    "d79334747855": 1798476123405,
-    "2790eb30faec": 1798476123405,
-    "af36d3b909b7": 1798475557758,
-    "25b89860ea5e": 1798474856384,
-    "73b8f1d4dfb5": 1798473277377,
-    "9d7265055484": 1798473277377,
-    "c2f5032cb599": 1798473277377,
-    "bc5bfe8da7d6": 1798473277377,
-    "f9178c9496ec": 1798472468282,
-    "83f61964e327": 1798472468282
+    "d79334747855": 1798476123405
   },
   "events": [
     {
@@ -872,7 +872,7 @@
       "region": "APAC",
       "domain": "air",
       "state": 2,
-      "sources": 3,
+      "sources": 4,
       "channels": "GOOGLE NEWS IN, GOOGLE NEWS GH, GOOGLE NEWS PH, GOOGLE NEWS NG",
       "location": "Nagpur, India",
       "sector": "eurasia",
@@ -911,6 +911,11 @@
           "source": "GDELT 2.0",
           "title": "UFO Sightings Daily: Huge Orange UFO Crosses The Sky Over Nagpur, India, Houses Shake And Police Search Finds Nothing, Dec 30, 2026, UAP Sighting News.",
           "url": "https://www.ufosightingsdaily.com/2026/12/huge-orange-ufo-crosses-sky-over-nagpur.html"
+        },
+        {
+          "source": "GDELT 2.0",
+          "title": "UFO Sightings Daily: Nagpur",
+          "url": "https://www.ufosightingsdaily.com/search/label/Nagpur"
         }
       ],
       "checks": {
