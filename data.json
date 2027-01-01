@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:19:00.644Z",
+  "updatedAt": "2027-01-01T05:28:25.767Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -46,10 +46,10 @@
       "kept": 1
     },
     "apac": {
-      "updatedAt": "2027-01-01T04:30:01.623Z",
+      "updatedAt": "2027-01-01T05:28:25.747Z",
       "rawCount": 50,
-      "queued": 2,
-      "kept": 2
+      "queued": 3,
+      "kept": 3
     },
     "africa_mena": {
       "updatedAt": "2027-01-01T04:43:23.441Z",
@@ -4921,6 +4921,62 @@
       "aiVerified": true
     },
     {
+      "id": "PYX-3AB7E2D6",
+      "date": "2026-12-25T08:50:14.000Z",
+      "firstSeen": "2026-12-20T02:51:32.632Z",
+      "lastSeen": "2026-12-25T08:50:14.000Z",
+      "sightingDate": "2026-12-20",
+      "lat": 37.5407,
+      "lng": -77.436,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "BLUESKY PUBLIC, GOOGLE NEWS NZ",
+      "location": "Richmond, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Two fireballs observed over Richmond",
+        "it": "Due palle di fuoco osservate sopra Richmond",
+        "es": "Dos bolas de fuego observadas sobre Richmond",
+        "pt": "Duas bolas de fogo observadas sobre Richmond",
+        "fr": "Deux boules de feu observées au-dessus de Richmond",
+        "ru": "Две огненные шары замечены над Ричмондом",
+        "zh": "里士满上空出现两个火球",
+        "ar": "كرتان ناريتان شوهدتا فوق ريتشموند"
+      },
+      "summary": {
+        "en": "An eyewitness reported two silent fireballs moving west to east over Richmond, Virginia, on December 20, 2026.",
+        "it": "Un testimone oculare ha riferito di due palle di fuoco silenziose che si muovevano da ovest a est sopra Richmond, Virginia, il 20 dicembre 2026.",
+        "es": "Un testigo informó haber visto dos bolas de fuego silenciosas moviéndose de oeste a este sobre Richmond, Virginia, el 20 de diciembre de 2026.",
+        "pt": "Uma testemunha relatou duas bolas de fogo silenciosas movendo-se de oeste para leste sobre Richmond, Virgínia, em 20 de dezembro de 2026.",
+        "fr": "Un témoin a rapporté deux boules de feu silencieuses se déplaçant d'ouest en est au-dessus de Richmond, en Virginie, le 20 décembre 2026.",
+        "ru": "Очевидец сообщил о двух бесшумных огненных шарах, движущихся с запада на восток над Ричмондом, штат Вирджиния, 20 декабря 2026 года.",
+        "zh": "一名目击者报告称，2026年12月20日，两个无声火球从西向东飞过弗吉尼亚州里士满上空。",
+        "ar": "أبلغ شاهد عيان عن كرتين ناريتين صامتتين تتحركان من الغرب إلى الشرق فوق ريتشموند، فيرجينيا، في 20 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "What the heck did I just witness? Two silent fireballs moving through the sky over in RVA moving from west ...",
+          "url": "https://bsky.app/profile/did:plc:acjklalnpptxamznuwaneqgk/post/3n52zctlodk2q"
+        },
+        {
+          "source": "Google News NZ",
+          "title": "WHY WERE TWO MYSTERIOUS OBJECTS FLYING SIDE BY SIDE OVER VIRGINIA?! 👀 On December 19, 2026, around 9:40 PM ET, witnesses across Virginia, Maryland, and the East Coast reportedly spotted something extraordinary in the night sk...",
+          "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxORVRhLUx3S0V2YTN0QXJ3UnphRlFkWFE4RWJoVnlUNlNiREFnWjEyNkpZM1ZudmtRWEtHc2V3ckptZEh1LVBiYnV4SV8zOVJrM2dIZDZlUEpqczAxSTdHaTBURGpNYzB4TDNXRXEzUmVvYmhqclZzM2g4YlMtNFhDUHF6M04zR3JKUXFtbEp0WVJlVGRVY3NkMHdhUnVTclJEcmZVS1VTMndBZC00VXJVeDFfTzR4ZVMwamJ2cllZaHVadzN0YjlDR19nb2pOZjhjVlMwNkFDWHFLeWtHVzhRbE1vU3ZVUFk3NVFHWnVNTUNzVk5qSHpuTGRNdFB0NXhKNTdRX3ZoNDFCY19GTHhReWpRTHluWWprTUpDblRmdFRiSkloZEMzT1dpekdIbVMyWFJIUVNETVhEU1FFQ21vdW80cjFacHlxNUlobGhydWt4N1p2U1FxX2ZpSTc1X2xpa3VKeFFLQ29zbFhfeVJKWlA1NVl4QUFTNThFWEtxVUJvLTdURWcxcFhXc3RBejhveEY0Zg?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
       "id": "PYX-FB450A1B",
       "date": "2026-12-25T04:43:36.540Z",
       "firstSeen": "2026-12-20T04:23:11.401Z",
@@ -7351,57 +7407,6 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "New on Unexplained Feed: OMG Rare Catch! Two Silent White Light Entities Streak Across Sky Then Stop And Ho...",
           "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n53omubeyd2b"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-3AB7E2D6",
-      "date": "2026-12-20T02:51:32.632Z",
-      "firstSeen": "2026-12-20T02:51:32.632Z",
-      "lastSeen": "2026-12-20T02:51:32.632Z",
-      "sightingDate": "2026-12-20",
-      "lat": 37.5407,
-      "lng": -77.436,
-      "region": "NA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Richmond, USA",
-      "sector": "americas",
-      "title": {
-        "en": "Two fireballs observed over Richmond",
-        "it": "Due palle di fuoco osservate sopra Richmond",
-        "es": "Dos bolas de fuego observadas sobre Richmond",
-        "pt": "Duas bolas de fogo observadas sobre Richmond",
-        "fr": "Deux boules de feu observées au-dessus de Richmond",
-        "ru": "Две огненные шары замечены над Ричмондом",
-        "zh": "里士满上空出现两个火球",
-        "ar": "كرتان ناريتان شوهدتا فوق ريتشموند"
-      },
-      "summary": {
-        "en": "An eyewitness reported two silent fireballs moving west to east over Richmond, Virginia, on December 20, 2026.",
-        "it": "Un testimone oculare ha riferito di due palle di fuoco silenziose che si muovevano da ovest a est sopra Richmond, Virginia, il 20 dicembre 2026.",
-        "es": "Un testigo informó haber visto dos bolas de fuego silenciosas moviéndose de oeste a este sobre Richmond, Virginia, el 20 de diciembre de 2026.",
-        "pt": "Uma testemunha relatou duas bolas de fogo silenciosas movendo-se de oeste para leste sobre Richmond, Virgínia, em 20 de dezembro de 2026.",
-        "fr": "Un témoin a rapporté deux boules de feu silencieuses se déplaçant d'ouest en est au-dessus de Richmond, en Virginie, le 20 décembre 2026.",
-        "ru": "Очевидец сообщил о двух бесшумных огненных шарах, движущихся с запада на восток над Ричмондом, штат Вирджиния, 20 декабря 2026 года.",
-        "zh": "一名目击者报告称，2026年12月20日，两个无声火球从西向东飞过弗吉尼亚州里士满上空。",
-        "ar": "أبلغ شاهد عيان عن كرتين ناريتين صامتتين تتحركان من الغرب إلى الشرق فوق ريتشموند، فيرجينيا، في 20 ديسمبر 2026."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "What the heck did I just witness? Two silent fireballs moving through the sky over in RVA moving from west ...",
-          "url": "https://bsky.app/profile/did:plc:acjklalnpptxamznuwaneqgk/post/3n52zctlodk2q"
         }
       ],
       "checks": {
