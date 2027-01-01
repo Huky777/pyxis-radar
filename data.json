@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:11:05.629Z",
+  "updatedAt": "2027-01-01T12:27:18.701Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 177
+      "count": 178
     },
     "reddit": {
       "ok": false,
@@ -52,10 +52,10 @@
       "kept": 1
     },
     "africa_mena": {
-      "updatedAt": "2027-01-01T11:29:12.194Z",
-      "rawCount": 39,
-      "queued": 1,
-      "kept": 1
+      "updatedAt": "2027-01-01T12:27:18.686Z",
+      "rawCount": 40,
+      "queued": 2,
+      "kept": 2
     }
   },
   "rejectedCache": {
@@ -1033,6 +1033,57 @@
           "source": "Google News CL",
           "title": "VIDEO: Misterioso objeto es captado entrando al cráter del volcán de Fuego en plena erupción",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORGo3SkM3UDhQY01wSVdxTnVkSDVWRGU5TWpENTVwV2IxeDR2dVdMTTBXVVZ2WERWbV9lRlg2eEppTTRMc3NuZ0x1RGs5NDNUMGRhZFN6UDVDVUNldGZhMkFFbDVBYVNVaUxEODRIT3RWZF9EUm1xRG4tU0hxSm91Nmhqb2dXTS03NDdDSjdhcml4STNTMnJVUTJlM3Zhdw?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-9AF59681",
+      "date": "2027-01-01T00:35:00.000Z",
+      "firstSeen": "2027-01-01T00:35:00.000Z",
+      "lastSeen": "2027-01-01T00:35:00.000Z",
+      "sightingDate": "2026-12-31",
+      "lat": 50.895,
+      "lng": -1.765,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS ZA",
+      "location": "South Gorley, United Kingdom",
+      "sector": "africa_mena",
+      "title": {
+        "en": "Four orange lights observed over South Gorley on New Year's Eve",
+        "it": "Quattro luci arancioni osservate sopra South Gorley a Capodanno",
+        "es": "Cuatro luces naranjas observadas sobre South Gorley en Nochevieja",
+        "pt": "Quatro luzes laranjas observadas sobre South Gorley na véspera de Ano Novo",
+        "fr": "Quatre lumières orange observées au-dessus de South Gorley lors du réveillon",
+        "ru": "Четыре оранжевых огня замечены над Саут-Горли в канун Нового года",
+        "zh": "新年前夜在南戈利上空观察到四个橙色光点",
+        "ar": "رصد أربعة أضواء برتقالية فوق ساوث غورلي ليلة رأس السنة"
+      },
+      "summary": {
+        "en": "Residents in South Gorley reported seeing four distinct orange lights in the sky during the New Year's Eve celebrations.",
+        "it": "I residenti di South Gorley hanno riferito di aver visto quattro distinte luci arancioni nel cielo durante i festeggiamenti di Capodanno.",
+        "es": "Los residentes de South Gorley informaron haber visto cuatro luces naranjas distintas en el cielo durante las celebraciones de Nochevieja.",
+        "pt": "Residentes em South Gorley relataram ter visto quatro luzes laranjas distintas no céu durante as celebrações da véspera de Ano Novo.",
+        "fr": "Les résidents de South Gorley ont signalé avoir vu quatre lumières orange distinctes dans le ciel lors des célébrations du réveillon du Nouvel An.",
+        "ru": "Жители Саут-Горли сообщили, что видели четыре отчетливых оранжевых огня в небе во время празднования кануна Нового года.",
+        "zh": "南戈利的居民报告称，在新年前夜的庆祝活动中，天空中出现了四个明显的橙色光点。",
+        "ar": "أفاد سكان ساوث غورلي برؤية أربعة أضواء برتقالية مميزة في السماء أثناء احتفالات ليلة رأس السنة."
+      },
+      "links": [
+        {
+          "source": "Google News ZA",
+          "title": "Four orange lights reported over South Gorley on New Year's Eve",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRE9oTlZ3dlA0UmZZcFFYSEVJRGM2emp3cktqUEZHY0R2OXR4MlZzU09vZFQzeVZLemZWbmQydzRBbTY1cTFQNllvR1NkYlRRWDhxeUlNVGVtRkN6X2JjU0t1SkxVOEZzMnFoNVNxbUp3M2tsV19KMmJYTzBGclVYV0drZERfakRleXJhQ1JzamczOEx5Si1ZV0xWTEZYT0ZrYnc?oc=5"
         }
       ],
       "checks": {
