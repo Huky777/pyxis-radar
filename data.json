@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-01T01:32:59.515Z",
+  "updatedAt": "2027-01-01T01:45:23.868Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 172
+      "count": 174
     },
     "reddit": {
       "ok": false,
@@ -46,8 +46,8 @@
       "kept": 1
     },
     "apac": {
-      "updatedAt": "2027-01-01T00:02:37.626Z",
-      "rawCount": 49,
+      "updatedAt": "2027-01-01T01:45:23.845Z",
+      "rawCount": 51,
       "queued": 4,
       "kept": 3
     },
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "08fddfe7ebae": 1798767918662,
     "06c27f84413a": 1798763949423,
     "86b87d46f522": 1798763949423,
     "87c1aaaf8dc5": 1798763949423,
@@ -857,8 +858,7 @@
     "c2f5032cb599": 1798473277377,
     "bc5bfe8da7d6": 1798473277377,
     "f9178c9496ec": 1798472468282,
-    "83f61964e327": 1798472468282,
-    "d342467faece": 1798472468282
+    "83f61964e327": 1798472468282
   },
   "events": [
     {
@@ -1151,8 +1151,8 @@
       "lng": 50,
       "region": "APAC",
       "domain": "air",
-      "state": 1,
-      "sources": 1,
+      "state": 2,
+      "sources": 2,
       "channels": "GOOGLE NEWS PH",
       "location": "Caspian Sea, Kazakhstan/Russia/Azerbaijan",
       "sector": "apac",
@@ -1181,6 +1181,11 @@
           "source": "Google News PH",
           "title": "Watch: 'Jellyfish' UFO Spotted Over Caspian Sea | News Radio 1190 KEX | Coast to Coast AM with George Noory",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbV9hRVNhODFFZkd5NzV3NGh0UzlUc21aTFUwS1gxN1pUSFhXZDVUY3N2MjZ3WFR5VFBTZVhYUnI4TzhTeFVoc0xIOTViMUhMVlp4SURVVXdCbm9vdGs5R1VRMS0xbjVEUnVwZUhxT3RIcEhmcFFpdHpFRXE3c3k1ZzJkMGtmNzZuZkRXT3JOUHYwbnFaSTlHanFyMHhVUzNEUWpWMmlrSG5iSFBnZWx6WG4tNDJoazFEdXc?oc=5"
+        },
+        {
+          "source": "Google News PH",
+          "title": "Watch: 'Jellyfish' UFO Spotted Over Caspian Sea",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSE50ZUdiblQtZC1zWkhkbnpGZXFMM1pZNGxaWmtjUXZrOXhkaFlQcFJLRGRyLTc4VHBEUFRFOUZ5Y1VnMFF2b3gyLTZLdjdPMEJPZnZzMzZ6LVo2WlYxdGNrNFVjQ2xrMXhTcVhxSU5wN0xhMVB0VWt1V2x2a2w4RGRrSkI1WmpRVUxxRzV0YmdBNmJvZFgxNkI5dFRNdmpFbmhfWHE2Z1FnZ1JsOFhlUUlBenAxZw?oc=5"
         }
       ],
       "checks": {
