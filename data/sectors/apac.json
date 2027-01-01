@@ -1,8 +1,8 @@
 {
   "sector": "apac",
-  "updatedAt": "2027-01-01T03:21:01.127Z",
+  "updatedAt": "2027-01-01T04:30:01.623Z",
   "rawCount": 50,
-  "queued": 4,
+  "queued": 2,
   "kept": 2,
   "aiVerifier": {
     "enabled": true,
@@ -18,7 +18,7 @@
     "gnews": {
       "queried": true,
       "ok": true,
-      "count": 43
+      "count": 44
     },
     "reddit": {
       "queried": false,
@@ -33,7 +33,7 @@
     "mastodon": {
       "queried": true,
       "ok": true,
-      "count": 7
+      "count": 6
     }
   }
 }
