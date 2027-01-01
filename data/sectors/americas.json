@@ -1,9 +1,9 @@
 {
   "sector": "americas",
-  "updatedAt": "2027-01-01T05:50:22.951Z",
-  "rawCount": 72,
-  "queued": 10,
-  "kept": 1,
+  "updatedAt": "2027-01-01T06:55:46.559Z",
+  "rawCount": 71,
+  "queued": 2,
+  "kept": 0,
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite",
@@ -28,7 +28,7 @@
     "bluesky": {
       "queried": true,
       "ok": true,
-      "count": 28
+      "count": 27
     },
     "mastodon": {
       "queried": true,
