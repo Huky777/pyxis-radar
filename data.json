@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T10:52:55.742Z",
+  "updatedAt": "2027-01-01T11:03:53.687Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -40,7 +40,7 @@
       "kept": 1
     },
     "eurasia": {
-      "updatedAt": "2027-01-01T10:07:39.035Z",
+      "updatedAt": "2027-01-01T11:03:53.664Z",
       "rawCount": 36,
       "queued": 1,
       "kept": 1
@@ -8791,56 +8791,6 @@
         "weather": "CLEAR"
       },
       "isWitness": true,
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-70CE8DCE",
-      "date": "2026-12-17T10:56:59.000Z",
-      "firstSeen": "2026-12-17T10:56:59.000Z",
-      "lastSeen": "2026-12-17T10:56:59.000Z",
-      "lat": 34.7466,
-      "lng": 113.6253,
-      "region": "APAC",
-      "domain": "air",
-      "state": 0,
-      "sources": 1,
-      "channels": "GOOGLE NEWS ZH/CN",
-      "location": "Henan Province, China",
-      "sector": "eurasia",
-      "title": {
-        "en": "Light train observed in Henan night sky",
-        "it": "Treno di luci osservato nel cielo notturno dell'Henan",
-        "es": "Tren de luces observado en el cielo nocturno de Henan",
-        "pt": "Trem de luzes observado no céu noturno de Henan",
-        "fr": "Train de lumières observé dans le ciel nocturne du Henan",
-        "ru": "Поезд огней замечен в ночном небе провинции Хэнань",
-        "zh": "河南夜空出现光点列队",
-        "ar": "رصد قطار من الأضواء في سماء ليل خنان"
-      },
-      "summary": {
-        "en": "A series of bright lights moving in a line was filmed over Henan. Local observatories identified the sighting as a Starlink satellite train.",
-        "it": "Una serie di luci luminose che si muovevano in linea è stata filmata sopra l'Henan. Gli osservatori locali hanno identificato l'avvistamento come un treno di satelliti Starlink.",
-        "es": "Una serie de luces brillantes moviéndose en línea fue filmada sobre Henan. Los observatorios locales identificaron el avistamiento como un tren de satélites Starlink.",
-        "pt": "Uma série de luzes brilhantes movendo-se em linha foi filmada sobre Henan. Observatórios locais identificaram o avistamento como um trem de satélites Starlink.",
-        "fr": "Une série de lumières brillantes se déplaçant en ligne a été filmée au-dessus du Henan. Les observatoires locaux ont identifié l'observation comme un train de satellites Starlink.",
-        "ru": "Серия ярких огней, движущихся в линию, была заснята над провинцией Хэнань. Местные обсерватории идентифицировали это как поезд спутников Starlink.",
-        "zh": "河南上空拍摄到一串光点排成一线移动。当地天文台已确认该目击事件为星链卫星列队。",
-        "ar": "تم تصوير سلسلة من الأضواء الساطعة تتحرك في خط مستقيم فوق خنان. وحددت المراصد المحلية المشاهدة على أنها قطار أقمار صناعية من ستارلينك."
-      },
-      "links": [
-        {
-          "source": "Google News ZH/CN",
-          "title": "有片｜河南夜空长串光点高速移动如「银河列车」 当地天文馆揭UFO真相 - 东张+",
-          "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPLTNlR0FkaExNY2ljQXJRQlhCZVJSOXU5U3JfekJlalA2N0R4amM5eERpR1hnbFdjb0pPbHZSSDBBcS1SNjhvTkFvNmhPYjBPOXNyUGR1YjA2azM5XzJ3Umd3aklmX2RnRmNoamZfb05uUTRFRmVLZW5SQjdDZEdTUjJxOHdkd0xzRThlUHNYcWV3MHVhU3B6MVBOMVFEdkdiTnh0LXpnbGlxUGRlZHFaQ0VsUFJ0R0NDdF84aWFMb21NYmJtU2FUdWFfMlJmZkZ1ZzZ3bkZtZDhLRDQ0a0poQlRxZ05SVmRzXzVnTXM4aXd1YXprS1JhNjgtSk5TUzFSMVh6OWpSRm9VaGdIUWdYWE4xS21hZ0NoUmU3M1J5aHlYdjItOE9tUUJNSG5sR3VuM0VWdnEySWw0SEt5MkdBOFhBOHlpYm5jRkFsbFRJNENEU0dRRW5DbkprZ3FiV18zd2hkaHh2UldPTzhiU0RNN2lENGN0TF8tcktyallrZm9ZSnFDX0U4N1VhaVpnNGpwckdxWnNVN0owbGNSUHdnSnZLMTMtTkk5OFQ5RjdqN3JxaTJYV3hIRkdOcw?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "MATCH: Starlink satellite train",
-        "weather": "AI: Starlink satellite train"
-      },
-      "notes": [],
       "aiVerified": true
     },
     {
