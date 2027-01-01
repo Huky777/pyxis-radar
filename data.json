@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T21:19:42.260Z",
+  "updatedAt": "2027-01-01T21:27:54.659Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 14
+      "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 175
+      "count": 145
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 27
+      "count": 26
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2027-01-01T20:28:55.474Z",
-      "rawCount": 89,
-      "queued": 7,
-      "kept": 0
+      "updatedAt": "2027-01-01T21:27:54.637Z",
+      "rawCount": 44,
+      "queued": 10,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2027-01-01T20:44:51.975Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "bfdfed12917f": 1798838867117,
+    "cb4eda6a2f39": 1798838867117,
+    "d7ed8b5451d0": 1798838867117,
+    "b032f482543d": 1798838867117,
+    "a89d7eda7385": 1798838867117,
+    "c9a5e333a9a0": 1798838867117,
+    "e5c5561e6353": 1798838867117,
+    "22fcfca00489": 1798838867117,
+    "ca2aef99fafb": 1798838867117,
     "23923b615709": 1798835324927,
     "910418fdfe04": 1798835324927,
     "8320e93a8566": 1798835324927,
@@ -849,18 +858,65 @@
     "f8115d21b7da": 1798558815584,
     "95fac04de49a": 1798558363301,
     "35690656633b": 1798557708519,
-    "cb50d82f56ee": 1798556866340,
-    "b04977a836d9": 1798556169964,
-    "551633c271b5": 1798555258411,
-    "6f8f49a705fe": 1798555258411,
-    "649a99244f7c": 1798555258411,
-    "f9521c3dab76": 1798555258411,
-    "4a351dea2eda": 1798555258411,
-    "c0b41c17b8b9": 1798555258411,
-    "537e8c16726b": 1798555258411,
-    "d8580da07684": 1798555258411
+    "cb50d82f56ee": 1798556866340
   },
   "events": [
+    {
+      "id": "PYX-05A7566E",
+      "date": "2027-01-01T20:37:39.000Z",
+      "firstSeen": "2026-12-27T02:39:39.000Z",
+      "lastSeen": "2027-01-01T20:37:39.000Z",
+      "sightingDate": "2026-12-20",
+      "lat": 46.5153,
+      "lng": -87.3156,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Chocolay Township, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Multiple Spherical Objects Observed in Michigan",
+        "it": "Osservati molteplici oggetti sferici in Michigan",
+        "es": "Múltiples objetos esféricos observados en Michigan",
+        "pt": "Múltiplos objetos esféricos observados em Michigan",
+        "fr": "Multiples objets sphériques observés dans le Michigan",
+        "ru": "В Мичигане наблюдались многочисленные сферические объекты",
+        "zh": "在密歇根州观察到多个球形物体",
+        "ar": "رصد أجسام كروية متعددة في ميشيغان"
+      },
+      "summary": {
+        "en": "Witnesses reported five white spherical objects moving over Chocolay Township, Michigan, on December 20, 2026.",
+        "it": "I testimoni hanno segnalato cinque oggetti sferici bianchi in movimento sopra Chocolay Township, Michigan, il 20 dicembre 2026.",
+        "es": "Testigos informaron de cinco objetos esféricos blancos moviéndose sobre Chocolay Township, Michigan, el 20 de diciembre de 2026.",
+        "pt": "Testemunhas relataram cinco objetos esféricos brancos movendo-se sobre Chocolay Township, Michigan, em 20 de dezembro de 2026.",
+        "fr": "Des témoins ont signalé cinq objets sphériques blancs se déplaçant au-dessus de Chocolay Township, dans le Michigan, le 20 décembre 2026.",
+        "ru": "20 декабря 2026 года свидетели сообщили о пяти белых сферических объектах, движущихся над тауншипом Чоколей, штат Мичиган.",
+        "zh": "目击者报告称，2026年12月20日，五个白色球形物体在密歇根州乔科莱镇上空移动。",
+        "ar": "أبلغ شهود عيان عن خمسة أجسام كروية بيضاء تتحرك فوق بلدة تشوكولاي، ميشيغان، في 20 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: Five White Sphere UFOs Appear And Move Over Chocolay Township, Michigan, Dec 20, 2...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5mlw2kyov2n"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: Five White Sphere UFOs Appear And Move In Straight Lines Over Chocolay Township, M...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n632ibda6h2z"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-36D83687",
       "date": "2027-01-01T15:51:12.532Z",
@@ -4042,57 +4098,6 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "Four brightening and dimming points hovering in place over Wrząca Śl… 📍 Wrząca Śląska, Góra County, Lower ...",
           "url": "https://bsky.app/profile/did:plc:djbrk7omo54tavwib4qvhaub/post/3n5mqywqdfk2i"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-05A7566E",
-      "date": "2026-12-27T02:39:39.000Z",
-      "firstSeen": "2026-12-27T02:39:39.000Z",
-      "lastSeen": "2026-12-27T02:39:39.000Z",
-      "sightingDate": "2026-12-20",
-      "lat": 46.5153,
-      "lng": -87.3156,
-      "region": "NA",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Chocolay Township, USA",
-      "sector": "americas",
-      "title": {
-        "en": "Multiple Spherical Objects Observed in Michigan",
-        "it": "Osservati molteplici oggetti sferici in Michigan",
-        "es": "Múltiples objetos esféricos observados en Michigan",
-        "pt": "Múltiplos objetos esféricos observados em Michigan",
-        "fr": "Multiples objets sphériques observés dans le Michigan",
-        "ru": "В Мичигане наблюдались многочисленные сферические объекты",
-        "zh": "在密歇根州观察到多个球形物体",
-        "ar": "رصد أجسام كروية متعددة في ميشيغان"
-      },
-      "summary": {
-        "en": "Witnesses reported five white spherical objects moving over Chocolay Township, Michigan, on December 20, 2026.",
-        "it": "I testimoni hanno segnalato cinque oggetti sferici bianchi in movimento sopra Chocolay Township, Michigan, il 20 dicembre 2026.",
-        "es": "Testigos informaron de cinco objetos esféricos blancos moviéndose sobre Chocolay Township, Michigan, el 20 de diciembre de 2026.",
-        "pt": "Testemunhas relataram cinco objetos esféricos brancos movendo-se sobre Chocolay Township, Michigan, em 20 de dezembro de 2026.",
-        "fr": "Des témoins ont signalé cinq objets sphériques blancs se déplaçant au-dessus de Chocolay Township, dans le Michigan, le 20 décembre 2026.",
-        "ru": "20 декабря 2026 года свидетели сообщили о пяти белых сферических объектах, движущихся над тауншипом Чоколей, штат Мичиган.",
-        "zh": "目击者报告称，2026年12月20日，五个白色球形物体在密歇根州乔科莱镇上空移动。",
-        "ar": "أبلغ شهود عيان عن خمسة أجسام كروية بيضاء تتحرك فوق بلدة تشوكولاي، ميشيغان، في 20 ديسمبر 2026."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "New on Unexplained Feed: Five White Sphere UFOs Appear And Move Over Chocolay Township, Michigan, Dec 20, 2...",
-          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5mlw2kyov2n"
         }
       ],
       "checks": {
