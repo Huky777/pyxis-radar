@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:41:44.181Z",
+  "updatedAt": "2027-01-01T05:50:22.973Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 182
+      "count": 180
     },
     "reddit": {
       "ok": false,
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 22
+      "count": 28
     },
     "mastodon": {
       "ok": true,
-      "count": 26
+      "count": 27
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2027-01-01T04:51:36.063Z",
-      "rawCount": 67,
-      "queued": 6,
-      "kept": 0
+      "updatedAt": "2027-01-01T05:50:22.951Z",
+      "rawCount": 72,
+      "queued": 10,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2027-01-01T05:02:56.709Z",
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "3f190bb423c4": 1798782620762,
+    "521730d11cf9": 1798782620762,
+    "a9d5ad4b136c": 1798782620762,
+    "f08ee6757a89": 1798782620762,
+    "8fec84016ac3": 1798782620762,
+    "24924bb5ef96": 1798782620762,
+    "c85e16fc141e": 1798782620762,
+    "13738dfa6ee1": 1798782620762,
+    "806a1294861b": 1798782620762,
     "b3ce33265546": 1798780737935,
     "e1bac179c49f": 1798779087451,
     "4e0a23a14af1": 1798779087451,
@@ -849,18 +858,60 @@
     "cbe161b95ee8": 1798489809218,
     "0d6e2192ae8e": 1798489809218,
     "8abe6e096c6a": 1798489338622,
-    "099bf17b9a8f": 1798488027946,
-    "24152bf8ec95": 1798487605648,
-    "0ea65c60b50b": 1798486873962,
-    "43a17c21bbed": 1798486873962,
-    "63f40bb9e495": 1798486873962,
-    "3b3daa4c4816": 1798486873962,
-    "d61d4645d0f1": 1798486873962,
-    "9bb0c2f35116": 1798486873962,
-    "0b8003fd86a7": 1798486873962,
-    "2f15925f8f34": 1798486873962
+    "099bf17b9a8f": 1798488027946
   },
   "events": [
+    {
+      "id": "PYX-D5CD553F",
+      "date": "2027-01-01T05:03:05.024Z",
+      "firstSeen": "2027-01-01T05:03:05.024Z",
+      "lastSeen": "2027-01-01T05:03:05.024Z",
+      "sightingDate": "2027-01-01",
+      "lat": 28.6122,
+      "lng": -80.8076,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Titusville, United States",
+      "sector": "americas",
+      "title": {
+        "en": "Silver Orb Observed Over Titusville Space Facility",
+        "it": "Globo d'argento avvistato sopra la struttura spaziale di Titusville",
+        "es": "Orbe plateado observado sobre las instalaciones espaciales de Titusville",
+        "pt": "Orbe prateado observado sobre instalação espacial em Titusville",
+        "fr": "Orbe argenté observé au-dessus de l'installation spatiale de Titusville",
+        "ru": "Серебристый шар замечен над космическим объектом в Тайтусвилле",
+        "zh": "在泰特斯维尔航天设施上空观察到银色球体",
+        "ar": "رصد جسم كروي فضي فوق منشأة تايتسفيل الفضائية"
+      },
+      "summary": {
+        "en": "Eyewitnesses in Titusville, Florida, reported a silver spherical object hovering near a spacecraft launch preparation site on January 1, 2027.",
+        "it": "Testimoni oculari a Titusville, in Florida, hanno segnalato un oggetto sferico argentato in volo stazionario vicino a un sito di preparazione al lancio spaziale il 1° gennaio 2027.",
+        "es": "Testigos presenciales en Titusville, Florida, informaron sobre un objeto esférico plateado flotando cerca de un sitio de preparación de lanzamiento de naves espaciales el 1 de enero de 2027.",
+        "pt": "Testemunhas oculares em Titusville, Flórida, relataram um objeto esférico prateado pairando perto de um local de preparação de lançamento de espaçonaves em 1 de janeiro de 2027.",
+        "fr": "Des témoins oculaires à Titusville, en Floride, ont signalé un objet sphérique argenté en vol stationnaire près d'un site de préparation au lancement de vaisseaux spatiaux le 1er janvier 2027.",
+        "ru": "Очевидцы в Тайтусвилле, штат Флорида, сообщили о серебристом сферическом объекте, зависшем рядом с местом подготовки к запуску космического корабля 1 января 2027 года.",
+        "zh": "2027年1月1日，佛罗里达州泰特斯维尔的目击者报告称，在航天器发射准备现场附近发现了一个银色球体。",
+        "ar": "أبلغ شهود عيان في تايتسفيل بولاية فلوريدا عن جسم كروي فضي يحوم بالقرب من موقع التحضير لإطلاق مركبة فضائية في 1 يناير 2027."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "It is live. Silver Orb Over Titusville. Workers filmed a sphere over the place spacecraft are prepared for ...",
+          "url": "https://bsky.app/profile/did:plc:7wrqplzvxaejdpuidfr4yav2/post/3n5zgb3vdgc2h"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-C753BD2D",
       "date": "2027-01-01T02:51:18.000Z",
