@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T15:33:22.799Z",
+  "updatedAt": "2027-01-01T15:41:02.034Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -28,9 +28,9 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2027-01-01T14:43:13.302Z",
+      "updatedAt": "2027-01-01T15:41:02.010Z",
       "rawCount": 77,
-      "queued": 10,
+      "queued": 8,
       "kept": 1
     },
     "europe": {
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "956b113573e3": 1798818055695,
+    "69b552ba8e0d": 1798818055695,
+    "6f9eb2b1c40f": 1798818055695,
+    "10c4d71f031d": 1798818055695,
+    "31999fb9a675": 1798818055695,
+    "cace5b9f6392": 1798818055695,
+    "b2e0875fc8f1": 1798818055695,
     "be1af4eae752": 1798817593897,
     "b8c77cd7fbee": 1798816903238,
     "2426bc2bb963": 1798816020300,
@@ -851,16 +858,65 @@
     "4d7ef4773b76": 1798533965749,
     "6eb36e756fe7": 1798533965749,
     "e6d51e622ab3": 1798533965749,
-    "d2c011001e82": 1798533965749,
-    "5fe782989d5e": 1798532596379,
-    "d5a0b004fe9a": 1798532596379,
-    "1e2208acacd8": 1798527851963,
-    "daa57f81aa50": 1798527851963,
-    "af191b94a8a3": 1798527851963,
-    "78a89a901793": 1798527851963,
-    "06744d88a02b": 1798527438402
+    "d2c011001e82": 1798533965749
   },
   "events": [
+    {
+      "id": "PYX-76D2B4E8",
+      "date": "2027-01-01T14:47:10.000Z",
+      "firstSeen": "2026-12-26T20:52:54.000Z",
+      "lastSeen": "2027-01-01T14:47:10.000Z",
+      "sightingDate": "2026-12-26",
+      "lat": -82.8628,
+      "lng": 135,
+      "region": "ANTARCTIC",
+      "domain": "air",
+      "state": 2,
+      "sources": 2,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Antarctica",
+      "sector": "americas",
+      "title": {
+        "en": "Large Dome-Shaped Object Reported in Antarctica",
+        "it": "Segnalato un grande oggetto a forma di cupola in Antartide",
+        "es": "Reportan un gran objeto en forma de cúpula en la Antártida",
+        "pt": "Relatado um grande objeto em forma de cúpula na Antártida",
+        "fr": "Un grand objet en forme de dôme signalé en Antarctique",
+        "ru": "В Антарктиде замечен крупный объект куполообразной формы",
+        "zh": "南极洲报告出现大型圆顶状物体",
+        "ar": "الإبلاغ عن جسم كبير على شكل قبة في القارة القطبية الجنوبية"
+      },
+      "summary": {
+        "en": "Eyewitness reports describe a 900-meter dome-shaped object protruding from the ice in Antarctica on December 26, 2026.",
+        "it": "Testimoni oculari descrivono un oggetto a forma di cupola di 900 metri che sporge dal ghiaccio in Antartide il 26 dicembre 2026.",
+        "es": "Testigos oculares describen un objeto en forma de cúpula de 900 metros que sobresale del hielo en la Antártida el 26 de diciembre de 2026.",
+        "pt": "Testemunhas oculares descrevem um objeto em forma de cúpula de 900 metros saindo do gelo na Antártida em 26 de dezembro de 2026.",
+        "fr": "Des témoins oculaires décrivent un objet en forme de dôme de 900 mètres dépassant de la glace en Antarctique le 26 décembre 2026.",
+        "ru": "Очевидцы сообщают о 900-метровом куполообразном объекте, выступающем из льда в Антарктиде 26 декабря 2026 года.",
+        "zh": "目击者报告称，2026年12月26日，南极洲冰层中突出了一个900米长的圆顶状物体。",
+        "ar": "تصف تقارير شهود العيان جسماً على شكل قبة يبلغ طوله 900 متر يبرز من الجليد في القارة القطبية الجنوبية في 26 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: 900 Meter Dome UFO Sticking Out Of The Ice In Antarctica, Dec 26, 2026, UAP Sighti...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5lyjz2ixd26"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: 40-Meter Elongated UFO Found Landed On The Ice In Antarctica, Jan 1, 2027, UAP Sig...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n62gvkgqla2t"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "BSKY-3n4klor2aud26",
       "date": "2027-01-01T14:05:03.769Z",
@@ -4150,57 +4206,6 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "AI: drone crash"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-76D2B4E8",
-      "date": "2026-12-26T20:52:54.000Z",
-      "firstSeen": "2026-12-26T20:52:54.000Z",
-      "lastSeen": "2026-12-26T20:52:54.000Z",
-      "sightingDate": "2026-12-26",
-      "lat": -82.8628,
-      "lng": 135,
-      "region": "ANTARCTIC",
-      "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "BLUESKY PUBLIC",
-      "location": "Antarctica",
-      "sector": "americas",
-      "title": {
-        "en": "Large Dome-Shaped Object Reported in Antarctica",
-        "it": "Segnalato un grande oggetto a forma di cupola in Antartide",
-        "es": "Reportan un gran objeto en forma de cúpula en la Antártida",
-        "pt": "Relatado um grande objeto em forma de cúpula na Antártida",
-        "fr": "Un grand objet en forme de dôme signalé en Antarctique",
-        "ru": "В Антарктиде замечен крупный объект куполообразной формы",
-        "zh": "南极洲报告出现大型圆顶状物体",
-        "ar": "الإبلاغ عن جسم كبير على شكل قبة في القارة القطبية الجنوبية"
-      },
-      "summary": {
-        "en": "Eyewitness reports describe a 900-meter dome-shaped object protruding from the ice in Antarctica on December 26, 2026.",
-        "it": "Testimoni oculari descrivono un oggetto a forma di cupola di 900 metri che sporge dal ghiaccio in Antartide il 26 dicembre 2026.",
-        "es": "Testigos oculares describen un objeto en forma de cúpula de 900 metros que sobresale del hielo en la Antártida el 26 de diciembre de 2026.",
-        "pt": "Testemunhas oculares descrevem um objeto em forma de cúpula de 900 metros saindo do gelo na Antártida em 26 de dezembro de 2026.",
-        "fr": "Des témoins oculaires décrivent un objet en forme de dôme de 900 mètres dépassant de la glace en Antarctique le 26 décembre 2026.",
-        "ru": "Очевидцы сообщают о 900-метровом куполообразном объекте, выступающем из льда в Антарктиде 26 декабря 2026 года.",
-        "zh": "目击者报告称，2026年12月26日，南极洲冰层中突出了一个900米长的圆顶状物体。",
-        "ar": "تصف تقارير شهود العيان جسماً على شكل قبة يبلغ طوله 900 متر يبرز من الجليد في القارة القطبية الجنوبية في 26 ديسمبر 2026."
-      },
-      "links": [
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "New on Unexplained Feed: 900 Meter Dome UFO Sticking Out Of The Ice In Antarctica, Dec 26, 2026, UAP Sighti...",
-          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5lyjz2ixd26"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
       },
       "notes": [],
       "aiVerified": true
