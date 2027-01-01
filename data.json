@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:58:02.553Z",
+  "updatedAt": "2027-01-01T13:20:06.275Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 178
+      "count": 177
     },
     "reddit": {
       "ok": false,
@@ -40,10 +40,10 @@
       "kept": 1
     },
     "eurasia": {
-      "updatedAt": "2027-01-01T11:58:15.800Z",
-      "rawCount": 38,
-      "queued": 1,
-      "kept": 1
+      "updatedAt": "2027-01-01T13:20:06.256Z",
+      "rawCount": 37,
+      "queued": 2,
+      "kept": 2
     },
     "apac": {
       "updatedAt": "2027-01-01T12:11:05.609Z",
@@ -2627,17 +2627,17 @@
     },
     {
       "id": "PYX-2D47ABA8",
-      "date": "2026-12-29T01:30:00.000Z",
+      "date": "2026-12-29T01:55:52.000Z",
       "firstSeen": "2026-12-29T01:30:00.000Z",
-      "lastSeen": "2026-12-29T01:30:00.000Z",
+      "lastSeen": "2026-12-29T01:55:52.000Z",
       "sightingDate": "2026-12-28",
       "lat": 22.4333,
       "lng": 114.1833,
       "region": "APAC",
       "domain": "air",
-      "state": 1,
-      "sources": 1,
-      "channels": "GOOGLE NEWS ZH/CN",
+      "state": 2,
+      "sources": 2,
+      "channels": "GOOGLE NEWS ZH/CN, GOOGLE NEWS HK",
       "location": "Tolo Harbour, Hong Kong",
       "sector": "eurasia",
       "title": {
@@ -2665,6 +2665,11 @@
           "source": "Google News ZH/CN",
           "title": "东张西望报料｜吐露港公路上空现神秘金色光束 划破黄昏天空 目击者惊问：UFO？",
           "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxNNmp4d3o1TzRHXzVPTkloMEFGYVVGS2VOWlkxcndqY2V0cDluLVktOEVrZVk5TFVTT3pnMHRkc2tuQXlYRWRyVlJKQ1dYRGZkUDNuVVRGWF8zYlpOUlVxaTRpMjZRckhoS01CZ0tLQk9GSi1LS0pFRVJfcV96dk0zVS1VT1hBSHNoNkxiSVFaRHJ6VUlmX0lvZ3djQjB1ODFyMFFabTNrV3pGYjRDYV9XY19pZDQwaEhseGVEWExJVnVyZjQyR0RSR21fYVFjSzhpemtyRnVib0VPdGw5S1VrSjNlUjlKeTU5eGlDbmpxSFo1YmR4a0N6NjJNYzBuQUxUbmJSU09YM3ItMExNXzI4NzVIcXdNQmphWm11bzlNNGN1NzlKOUdxaXRxeXJnY2xMRTBZSnJIUXBtR01wcDNscDZjZlliYk1hYXBqWDVuRFpudkdNYXJaTGFoVHE0Ums2cENiMzRoVkhJZ2lfb0JQZDlkQmpEMzlsTUl5eWNOMzR1NmFBakhKRGpHUGhnX2tBNVdKT3Fpa2lKWEZFSzZDUzNwZDZZX1h6SWswYzZYTFZ5eXdvdWk3d0pRRzVmVlJQSmFEak5OSEJRakZqaElGNDlGUXZ1TXpkNDJUU29lamJKVVVSNHNpcm5Ea1lsbnpCQzFLcUFqdUM2SUJaS1ZyZDZPazIzMTdLeG8xM053MGxSOG53ak4xeFo1NmFDZ1pEbkpWMzVVRQ?oc=5"
+        },
+        {
+          "source": "Google News HK",
+          "title": "東張西望報料｜吐露港公路上空現神秘金色光束 劃破黃昏天空 目擊者驚問：UFO？ - 東張+",
+          "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxOVnpaZEliSy1VUGxSYnRZdnd6TWJzUzFhWnJuVnN2cGcwR1VrVDZaRUNuUDg0YnFZQzBoZkFyRVBDZ2JaSGNudmZfWEU5OXBRUjhaYVdvRF9YMzNsRFVMckQ4SW1CSlVSYVNoSnR2N1NVd2hyVnFpcnQ0OFlJazR4N1V1T2p1TW1XUlBOVUREOWlWR2FwOGs3Z296XzFkMi0wRHRkY202VnZBaW51ZmNnbWNXQTRBWWRJaHJXSndBMmVGN2lvdVAtazV6aWctU3k5UzFxbFNWcW5GX2RFV3ZwbGVmQTNZbG1wcTVEY1Zyc3liV0E2c055Zk5EY1RFVDk3alk2bm5kTlRGUDZScDhqSGFrYmY1OE5hbXdScmo1Mkd0NUFpb0FpaHBDclJicEY0R0ZxSHlFMVBJaFFJNzFJWlB2UEUyTkFrMlNvdXFNUUxSMVVHYU1hQkNSN2h5R1BYOTVoZGowVFFPd2s0NWUyLVBFejd0aVZEbmxHNXIxcEh1b0xncW1hTVBwMUNLb0M1QTRHN0t5OTg1SlotdFFiT2syeE1QUTI3MFhUcFI2Z3NSbW13QUxENmRHYXZNV1dZWkZtdjdPaDlCWEhERm9EX1hKWGhDTHFmb2R0bXJncVNsQzBDV2xONnBRMjlUMGFfYnFEQUxPclJqRnFNd0pSYllKRUdjeTdxQS1PQmNPR0c0cGpJczlsNWZseU9sQjJvV1ktdF8xVQ?oc=5"
         }
       ],
       "checks": {
