@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T17:25:13.581Z",
+  "updatedAt": "2027-01-01T17:30:05.056Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 13
     },
     "gnews": {
       "ok": true,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 27
+      "count": 28
     },
     "mastodon": {
       "ok": true,
@@ -28,8 +28,8 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2027-01-01T16:38:39.901Z",
-      "rawCount": 76,
+      "updatedAt": "2027-01-01T17:30:05.034Z",
+      "rawCount": 90,
       "queued": 10,
       "kept": 1
     },
@@ -59,6 +59,15 @@
     }
   },
   "rejectedCache": {
+    "774d31b336ff": 1798824603384,
+    "acd58ea56d12": 1798824603384,
+    "e6ebb5c7a488": 1798824603384,
+    "f71ab7013df1": 1798824603384,
+    "623dca3831cc": 1798824603384,
+    "b3ca2fe60b4c": 1798824603384,
+    "f18fa2f7e023": 1798824603384,
+    "f9ad1cc888f9": 1798824603384,
+    "0d1b7ea587ba": 1798824603384,
     "18199462b861": 1798822278846,
     "700b78e214ce": 1798821513085,
     "2a151f5d9bbd": 1798821513085,
@@ -849,18 +858,60 @@
     "8b26930bd66d": 1798542546837,
     "2f142b32268f": 1798542546837,
     "d80377dd06af": 1798542546837,
-    "55f6ded5fb10": 1798541826080,
-    "a108ebdf027e": 1798540973856,
-    "a44e9567acab": 1798540973856,
-    "256e06c826ae": 1798540973856,
-    "55796e70a2a6": 1798540973856,
-    "244a4e664991": 1798540973856,
-    "a973caf84e6e": 1798540973856,
-    "33bff6aecd88": 1798540973856,
-    "4a7742eabafb": 1798540973856,
-    "081ba95e4587": 1798539094548
+    "55f6ded5fb10": 1798541826080
   },
   "events": [
+    {
+      "id": "PYX-36D83687",
+      "date": "2027-01-01T15:51:12.532Z",
+      "firstSeen": "2027-01-01T15:51:12.532Z",
+      "lastSeen": "2027-01-01T15:51:12.532Z",
+      "sightingDate": "2026-12-29",
+      "lat": 26.7056,
+      "lng": -80.0364,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Palm Beach, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified Aerial Phenomenon Observed in Palm Beach",
+        "it": "Fenomeno aereo non identificato osservato a Palm Beach",
+        "es": "Fenómeno aéreo no identificado observado en Palm Beach",
+        "pt": "Fenômeno aéreo não identificado observado em Palm Beach",
+        "fr": "Phénomène aérien non identifié observé à Palm Beach",
+        "ru": "Неопознанное воздушное явление, замеченное в Палм-Бич",
+        "zh": "在棕榈滩观测到的不明空中现象",
+        "ar": "ظاهرة جوية غير محددة تم رصدها في بالم بيتش"
+      },
+      "summary": {
+        "en": "Witnesses reported an unidentified aerial phenomenon over Palm Beach, Florida, on December 29, 2026.",
+        "it": "Testimoni hanno segnalato un fenomeno aereo non identificato sopra Palm Beach, Florida, il 29 dicembre 2026.",
+        "es": "Testigos informaron de un fenómeno aéreo no identificado sobre Palm Beach, Florida, el 29 de diciembre de 2026.",
+        "pt": "Testemunhas relataram um fenômeno aéreo não identificado sobre Palm Beach, Flórida, em 29 de dezembro de 2026.",
+        "fr": "Des témoins ont signalé un phénomène aérien non identifié au-dessus de Palm Beach, en Floride, le 29 décembre 2026.",
+        "ru": "Свидетели сообщили о неопознанном воздушном явлении над Палм-Бич, штат Флорида, 29 декабря 2026 года.",
+        "zh": "目击者报告称，2026年12月29日，佛罗里达州棕榈滩上空出现不明空中现象。",
+        "ar": "أبلغ شهود عيان عن ظاهرة جوية غير محددة فوق بالم بيتش، فلوريدا، في 29 ديسمبر 2026."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "OVNI en Palm Beach, Florida, USA. 🇺🇸 29.12.2026. #ufo #uap",
+          "url": "https://bsky.app/profile/did:plc:ppd773d4wnof6p7moqfnaj5g/post/3n62khzvpls2i"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-76D2B4E8",
       "date": "2027-01-01T14:47:10.000Z",
