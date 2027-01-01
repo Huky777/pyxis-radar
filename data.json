@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:38:00.046Z",
+  "updatedAt": "2027-01-01T03:47:19.361Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 175
+      "count": 178
     },
     "reddit": {
       "ok": false,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2027-01-01T02:47:42.214Z",
-      "rawCount": 66,
-      "queued": 7,
-      "kept": 0
+      "updatedAt": "2027-01-01T03:47:19.338Z",
+      "rawCount": 69,
+      "queued": 4,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2027-01-01T02:59:29.772Z",
@@ -59,6 +59,9 @@
     }
   },
   "rejectedCache": {
+    "a364bd9f54e7": 1798775235543,
+    "a92ce66f9078": 1798775235543,
+    "946834db4413": 1798775235543,
     "25b89860ea5e": 1798773657096,
     "43704cf735d6": 1798773657096,
     "57076e11b0ab": 1798772931278,
@@ -855,12 +858,70 @@
     "eb68a1eaddd2": 1798479547488,
     "d491b3cd1597": 1798479547488,
     "8163ff20cfd4": 1798479547488,
-    "2212f489c27b": 1798479547488,
-    "37fabac31db6": 1798478452682,
-    "0003a5c3fa87": 1798478452682,
-    "2426bc2bb963": 1798477907125
+    "2212f489c27b": 1798479547488
   },
   "events": [
+    {
+      "id": "PYX-C753BD2D",
+      "date": "2027-01-01T02:51:18.000Z",
+      "firstSeen": "2026-12-30T18:18:24.000Z",
+      "lastSeen": "2027-01-01T02:51:18.000Z",
+      "sightingDate": "2026-12-30",
+      "lat": 14.473,
+      "lng": -90.881,
+      "region": "NA",
+      "domain": "air",
+      "state": 2,
+      "sources": 3,
+      "channels": "GOOGLE NEWS MX, BLUESKY PUBLIC, GOOGLE NEWS CL",
+      "location": "Volcan de Fuego, Guatemala",
+      "sector": "americas",
+      "title": {
+        "en": "Luminous object observed during Volcan de Fuego eruption",
+        "it": "Oggetto luminoso osservato durante l'eruzione del Volcan de Fuego",
+        "es": "Objeto luminoso observado durante la erupción del Volcán de Fuego",
+        "pt": "Objeto luminoso observado durante a erupção do Volcán de Fuego",
+        "fr": "Objet lumineux observé lors de l'éruption du Volcan de Fuego",
+        "ru": "Светящийся объект, замеченный во время извержения вулкана Фуэго",
+        "zh": "富埃戈火山喷发期间观测到的发光物体",
+        "ar": "جسم مضيء تمت ملاحظته أثناء ثوران بركان فويغو"
+      },
+      "summary": {
+        "en": "Witnesses captured footage of an unidentified luminous object near the crater during the eruption of Volcan de Fuego in Guatemala.",
+        "it": "I testimoni hanno ripreso un oggetto luminoso non identificato vicino al cratere durante l'eruzione del Volcan de Fuego in Guatemala.",
+        "es": "Testigos captaron imágenes de un objeto luminoso no identificado cerca del cráter durante la erupción del Volcán de Fuego en Guatemala.",
+        "pt": "Testemunhas capturaram imagens de um objeto luminoso não identificado perto da cratera durante a erupção do Volcán de Fuego na Guatemala.",
+        "fr": "Des témoins ont filmé un objet lumineux non identifié près du cratère lors de l'éruption du Volcan de Fuego au Guatemala.",
+        "ru": "Очевидцы засняли неопознанный светящийся объект рядом с кратером во время извержения вулкана Фуэго в Гватемале.",
+        "zh": "目击者在危地马拉富埃戈火山喷发期间，拍摄到了火山口附近出现的不明发光物体。",
+        "ar": "التقط شهود عيان لقطات لجسم مضيء مجهول الهوية بالقرب من فوهة البركان أثناء ثوران بركان فويغو في غواتيمالا."
+      },
+      "links": [
+        {
+          "source": "Google News MX",
+          "title": "VIDEO. Extraño objeto luminoso sorprende durante erupción del Volcán de Fuego",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX1BMZnlMbXlxcFZnT3NMdk4xOHc5SUtjdmtuRVY3VlFjRC1CdUVGNURQRG9vQ0xlSHE4UktsOEZZSkkzYjZWaEdpRVdiMExrZzV5UHBNWmZCbmNzQzhGaGNvai1RVUpLLUJkdWJBYkxzTGlkSEVfTWZkTHBGUERfblJNSXVqclZqaU9jcGNsSjk0cEtWcW1uV1R6am5Cajd4bXBxaDdJZmFIYjVXTGtBaHVJZU42S1VVeENmWTBSbDZzQQ?oc=5"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: Bright UFO Streaks Down Into Erupting Volcano Crater Over Volcan de Fuego, Guatema...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5ykxbqxrp2n"
+        },
+        {
+          "source": "Google News CL",
+          "title": "VIDEO: Misterioso objeto es captado entrando al cráter del volcán de Fuego en plena erupción",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORGo3SkM3UDhQY01wSVdxTnVkSDVWRGU5TWpENTVwV2IxeDR2dVdMTTBXVVZ2WERWbV9lRlg2eEppTTRMc3NuZ0x1RGs5NDNUMGRhZFN6UDVDVUNldGZhMkFFbDVBYVNVaUxEODRIT3RWZF9EUm1xRG4tU0hxSm91Nmhqb2dXTS03NDdDSjdhcml4STNTMnJVUTJlM3Zhdw?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-5A122CFD",
       "date": "2026-12-31T23:01:49.000Z",
@@ -967,62 +1028,6 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "Paranormal News in 60 seconds 👻 Army helicopter passed 15 feet from a motionless black cylinder, a triangl...",
           "url": "https://bsky.app/profile/did:plc:tozcuixgvdkmwkjbr6sa2dko/post/3n5yqwdnjuc2n"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-C753BD2D",
-      "date": "2026-12-31T20:54:24.000Z",
-      "firstSeen": "2026-12-30T18:18:24.000Z",
-      "lastSeen": "2026-12-31T20:54:24.000Z",
-      "sightingDate": "2026-12-30",
-      "lat": 14.473,
-      "lng": -90.881,
-      "region": "NA",
-      "domain": "air",
-      "state": 2,
-      "sources": 2,
-      "channels": "GOOGLE NEWS MX, BLUESKY PUBLIC",
-      "location": "Volcan de Fuego, Guatemala",
-      "sector": "americas",
-      "title": {
-        "en": "Luminous object observed during Volcan de Fuego eruption",
-        "it": "Oggetto luminoso osservato durante l'eruzione del Volcan de Fuego",
-        "es": "Objeto luminoso observado durante la erupción del Volcán de Fuego",
-        "pt": "Objeto luminoso observado durante a erupção do Volcán de Fuego",
-        "fr": "Objet lumineux observé lors de l'éruption du Volcan de Fuego",
-        "ru": "Светящийся объект, замеченный во время извержения вулкана Фуэго",
-        "zh": "富埃戈火山喷发期间观测到的发光物体",
-        "ar": "جسم مضيء تمت ملاحظته أثناء ثوران بركان فويغو"
-      },
-      "summary": {
-        "en": "Witnesses captured footage of an unidentified luminous object near the crater during the eruption of Volcan de Fuego in Guatemala.",
-        "it": "I testimoni hanno ripreso un oggetto luminoso non identificato vicino al cratere durante l'eruzione del Volcan de Fuego in Guatemala.",
-        "es": "Testigos captaron imágenes de un objeto luminoso no identificado cerca del cráter durante la erupción del Volcán de Fuego en Guatemala.",
-        "pt": "Testemunhas capturaram imagens de um objeto luminoso não identificado perto da cratera durante a erupção do Volcán de Fuego na Guatemala.",
-        "fr": "Des témoins ont filmé un objet lumineux non identifié près du cratère lors de l'éruption du Volcan de Fuego au Guatemala.",
-        "ru": "Очевидцы засняли неопознанный светящийся объект рядом с кратером во время извержения вулкана Фуэго в Гватемале.",
-        "zh": "目击者在危地马拉富埃戈火山喷发期间，拍摄到了火山口附近出现的不明发光物体。",
-        "ar": "التقط شهود عيان لقطات لجسم مضيء مجهول الهوية بالقرب من فوهة البركان أثناء ثوران بركان فويغو في غواتيمالا."
-      },
-      "links": [
-        {
-          "source": "Google News MX",
-          "title": "VIDEO. Extraño objeto luminoso sorprende durante erupción del Volcán de Fuego",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNX1BMZnlMbXlxcFZnT3NMdk4xOHc5SUtjdmtuRVY3VlFjRC1CdUVGNURQRG9vQ0xlSHE4UktsOEZZSkkzYjZWaEdpRVdiMExrZzV5UHBNWmZCbmNzQzhGaGNvai1RVUpLLUJkdWJBYkxzTGlkSEVfTWZkTHBGUERfblJNSXVqclZqaU9jcGNsSjk0cEtWcW1uV1R6am5Cajd4bXBxaDdJZmFIYjVXTGtBaHVJZU42S1VVeENmWTBSbDZzQQ?oc=5"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "New on Unexplained Feed: Bright UFO Streaks Down Into Erupting Volcano Crater Over Volcan de Fuego, Guatema...",
-          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5ykxbqxrp2n"
         }
       ],
       "checks": {
