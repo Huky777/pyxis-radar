@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2027-01-01T15:41:02.034Z",
+  "updatedAt": "2027-01-01T15:53:44.127Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": true,
+      "ok": false,
       "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 174
+      "count": 175
     },
     "reddit": {
       "ok": false,
@@ -34,9 +34,9 @@
       "kept": 1
     },
     "europe": {
-      "updatedAt": "2027-01-01T14:54:14.716Z",
-      "rawCount": 38,
-      "queued": 1,
+      "updatedAt": "2027-01-01T15:53:44.113Z",
+      "rawCount": 39,
+      "queued": 2,
       "kept": 1
     },
     "eurasia": {
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "5a6700641f47": 1798818821356,
     "956b113573e3": 1798818055695,
     "69b552ba8e0d": 1798818055695,
     "6f9eb2b1c40f": 1798818055695,
@@ -857,8 +858,7 @@
     "b75b05929ef4": 1798533965749,
     "4d7ef4773b76": 1798533965749,
     "6eb36e756fe7": 1798533965749,
-    "e6d51e622ab3": 1798533965749,
-    "d2c011001e82": 1798533965749
+    "e6d51e622ab3": 1798533965749
   },
   "events": [
     {
