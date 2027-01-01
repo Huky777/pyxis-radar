@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T07:57:03.022Z",
+  "updatedAt": "2027-01-01T08:04:44.540Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 27
+      "count": 28
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2027-01-01T06:55:46.559Z",
-      "rawCount": 71,
+      "updatedAt": "2027-01-01T08:04:44.522Z",
+      "rawCount": 72,
       "queued": 2,
-      "kept": 0
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2027-01-01T07:16:04.905Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "854fba290494": 1798790681932,
     "8abe6e096c6a": 1798790220204,
     "118a63e78fe2": 1798786544371,
     "000a10541e24": 1798786544371,
@@ -857,10 +858,80 @@
     "51f6d645c7a8": 1798492272730,
     "0b2b8e05334d": 1798489809218,
     "01b2da8d621f": 1798489809218,
-    "6587ec3ac14c": 1798489809218,
-    "59665b6c2a58": 1798489809218
+    "6587ec3ac14c": 1798489809218
   },
   "events": [
+    {
+      "id": "PYX-5A122CFD",
+      "date": "2027-01-01T07:50:40.656Z",
+      "firstSeen": "2026-12-31T06:52:08.000Z",
+      "lastSeen": "2027-01-01T07:50:40.656Z",
+      "sightingDate": "2026-12-31",
+      "lat": 21.1458,
+      "lng": 79.0882,
+      "region": "APAC",
+      "domain": "air",
+      "state": 2,
+      "sources": 5,
+      "channels": "GOOGLE NEWS IN, GOOGLE NEWS GH, GOOGLE NEWS PH, GOOGLE NEWS NG",
+      "location": "Nagpur, India",
+      "sector": "eurasia",
+      "title": {
+        "en": "Unidentified aerial phenomenon reported over Nagpur",
+        "it": "Fenomeno aereo non identificato segnalato sopra Nagpur",
+        "es": "Fenómeno aéreo no identificado reportado sobre Nagpur",
+        "pt": "Fenômeno aéreo não identificado relatado sobre Nagpur",
+        "fr": "Phénomène aérien non identifié signalé au-dessus de Nagpur",
+        "ru": "Неопознанный воздушный феномен над Нагпуром",
+        "zh": "那格浦尔上空报告出现不明空中现象",
+        "ar": "تم الإبلاغ عن ظاهرة جوية مجهولة فوق ناغبور"
+      },
+      "summary": {
+        "en": "Witnesses in Nagpur reported a bright light streaking across the sky accompanied by ground vibrations.",
+        "it": "Testimoni a Nagpur hanno segnalato una luce brillante che attraversava il cielo accompagnata da vibrazioni al suolo.",
+        "es": "Testigos en Nagpur informaron de una luz brillante que cruzaba el cielo acompañada de vibraciones en el suelo.",
+        "pt": "Testemunhas em Nagpur relataram uma luz brilhante cruzando o céu acompanhada por vibrações no solo.",
+        "fr": "Des témoins à Nagpur ont signalé une lumière vive traversant le ciel, accompagnée de vibrations au sol.",
+        "ru": "Очевидцы в Нагпуре сообщили о ярком свете в небе, сопровождавшемся вибрациями почвы.",
+        "zh": "那格浦尔的目击者报告称，一道明亮的光划过天空，并伴有地面震动。",
+        "ar": "أبلغ شهود عيان في ناغبور عن ضوء ساطع يعبر السماء مصحوباً باهتزازات أرضية."
+      },
+      "links": [
+        {
+          "source": "Google News IN",
+          "title": "UFO landing in Nagpur? Bright light steaks across sky, vibrations felt",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbV9HWDZ1ZUZnWG9zcVYzaGFRYzY2WENaQzQ3emlxUTBSRmhpMVNwVU4tR3IyTGt0NlUwbDdtMVVISGtyU2ZRUmE4Wmw1ZWNMMklyNG5rcm15OW5VQzRvVFF5b283T2ZxeGlEYUhyTXg2anY0V3pyN3JreXhaYWxuNWJZX2FTakh0emxXNVo0SWtsUWdCQTQ2T0Znem5oSVZsbzRKX0YyMUlTemx1ekc1bUo4bl9RUGEzaUJqZnNOT1RnVUlEeXVQVnhFdFIxMEtQWWlVcWx0MzVhYUhVdmJ4QVBZWXB6SVXSAeoBQVVfeXFMTkpwTzU1STlWY2VYS2N6Umx3WFpwWDFlcG1WQXlJbHQtY184OVV3b1BNU2tiM2N6UTdNY2Zqa25aNnFEUTB5SS1KdlFSU0VTczVEMDgtMjVrR3diTDhiQ290eFFYWjlEaDNEUGZFOEJTdTBYZXdJclY5S1RweW1KRnBKSVlPR1RGWTRLLUZfWkNfQlBrTnl6cS1keTFwMlMyaGJHM2NHNzg5TXBVVlJ0Z29rVWg2c1JNbnNjR0pBRlVJb1dYdVlUYnlaV1BfY2MzeldpcHdTaU5MajBvaFpfaTlaMWFwZXJDUWFn?oc=5"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "New on Unexplained Feed: Huge Orange UFO Crosses The Sky Over Nagpur, India, Houses Shake And Police Search...",
+          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5ykxa4yma2c"
+        },
+        {
+          "source": "GDELT 2.0",
+          "title": "UFO Sightings Daily: Huge Orange UFO Crosses The Sky Over Nagpur, India, Houses Shake And Police Search Finds Nothing, Dec 30, 2026, UAP Sighting News.",
+          "url": "https://www.ufosightingsdaily.com/2026/12/huge-orange-ufo-crosses-sky-over-nagpur.html"
+        },
+        {
+          "source": "GDELT 2.0",
+          "title": "UFO Sightings Daily: Nagpur",
+          "url": "https://www.ufosightingsdaily.com/search/label/Nagpur"
+        },
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "This week in the unknown, Dec 26 - Jan 1. A fireball and booms over villages near Nagpur, a glowing ball ab...",
+          "url": "https://bsky.app/profile/did:plc:akamyvhk6gwklgg74p327ovw/post/3n5zpmrpmxk2u"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-D5CD553F",
       "date": "2027-01-01T05:03:05.024Z",
@@ -962,72 +1033,6 @@
           "source": "Google News CL",
           "title": "VIDEO: Misterioso objeto es captado entrando al cráter del volcán de Fuego en plena erupción",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORGo3SkM3UDhQY01wSVdxTnVkSDVWRGU5TWpENTVwV2IxeDR2dVdMTTBXVVZ2WERWbV9lRlg2eEppTTRMc3NuZ0x1RGs5NDNUMGRhZFN6UDVDVUNldGZhMkFFbDVBYVNVaUxEODRIT3RWZF9EUm1xRG4tU0hxSm91Nmhqb2dXTS03NDdDSjdhcml4STNTMnJVUTJlM3Zhdw?oc=5"
-        }
-      ],
-      "checks": {
-        "adsb": "PENDING",
-        "ais": "NONE",
-        "sat": "NONE",
-        "weather": "CLEAR"
-      },
-      "notes": [],
-      "aiVerified": true
-    },
-    {
-      "id": "PYX-5A122CFD",
-      "date": "2026-12-31T23:01:49.000Z",
-      "firstSeen": "2026-12-31T06:52:08.000Z",
-      "lastSeen": "2026-12-31T23:01:49.000Z",
-      "sightingDate": "2026-12-31",
-      "lat": 21.1458,
-      "lng": 79.0882,
-      "region": "APAC",
-      "domain": "air",
-      "state": 2,
-      "sources": 4,
-      "channels": "GOOGLE NEWS IN, GOOGLE NEWS GH, GOOGLE NEWS PH, GOOGLE NEWS NG",
-      "location": "Nagpur, India",
-      "sector": "eurasia",
-      "title": {
-        "en": "Unidentified aerial phenomenon reported over Nagpur",
-        "it": "Fenomeno aereo non identificato segnalato sopra Nagpur",
-        "es": "Fenómeno aéreo no identificado reportado sobre Nagpur",
-        "pt": "Fenômeno aéreo não identificado relatado sobre Nagpur",
-        "fr": "Phénomène aérien non identifié signalé au-dessus de Nagpur",
-        "ru": "Неопознанный воздушный феномен над Нагпуром",
-        "zh": "那格浦尔上空报告出现不明空中现象",
-        "ar": "تم الإبلاغ عن ظاهرة جوية مجهولة فوق ناغبور"
-      },
-      "summary": {
-        "en": "Witnesses in Nagpur reported a bright light streaking across the sky accompanied by ground vibrations.",
-        "it": "Testimoni a Nagpur hanno segnalato una luce brillante che attraversava il cielo accompagnata da vibrazioni al suolo.",
-        "es": "Testigos en Nagpur informaron de una luz brillante que cruzaba el cielo acompañada de vibraciones en el suelo.",
-        "pt": "Testemunhas em Nagpur relataram uma luz brilhante cruzando o céu acompanhada por vibrações no solo.",
-        "fr": "Des témoins à Nagpur ont signalé une lumière vive traversant le ciel, accompagnée de vibrations au sol.",
-        "ru": "Очевидцы в Нагпуре сообщили о ярком свете в небе, сопровождавшемся вибрациями почвы.",
-        "zh": "那格浦尔的目击者报告称，一道明亮的光划过天空，并伴有地面震动。",
-        "ar": "أبلغ شهود عيان في ناغبور عن ضوء ساطع يعبر السماء مصحوباً باهتزازات أرضية."
-      },
-      "links": [
-        {
-          "source": "Google News IN",
-          "title": "UFO landing in Nagpur? Bright light steaks across sky, vibrations felt",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbV9HWDZ1ZUZnWG9zcVYzaGFRYzY2WENaQzQ3emlxUTBSRmhpMVNwVU4tR3IyTGt0NlUwbDdtMVVISGtyU2ZRUmE4Wmw1ZWNMMklyNG5rcm15OW5VQzRvVFF5b283T2ZxeGlEYUhyTXg2anY0V3pyN3JreXhaYWxuNWJZX2FTakh0emxXNVo0SWtsUWdCQTQ2T0Znem5oSVZsbzRKX0YyMUlTemx1ekc1bUo4bl9RUGEzaUJqZnNOT1RnVUlEeXVQVnhFdFIxMEtQWWlVcWx0MzVhYUhVdmJ4QVBZWXB6SVXSAeoBQVVfeXFMTkpwTzU1STlWY2VYS2N6Umx3WFpwWDFlcG1WQXlJbHQtY184OVV3b1BNU2tiM2N6UTdNY2Zqa25aNnFEUTB5SS1KdlFSU0VTczVEMDgtMjVrR3diTDhiQ290eFFYWjlEaDNEUGZFOEJTdTBYZXdJclY5S1RweW1KRnBKSVlPR1RGWTRLLUZfWkNfQlBrTnl6cS1keTFwMlMyaGJHM2NHNzg5TXBVVlJ0Z29rVWg2c1JNbnNjR0pBRlVJb1dYdVlUYnlaV1BfY2MzeldpcHdTaU5MajBvaFpfaTlaMWFwZXJDUWFn?oc=5"
-        },
-        {
-          "source": "Bluesky (UFO / UFOsky / UAP)",
-          "title": "New on Unexplained Feed: Huge Orange UFO Crosses The Sky Over Nagpur, India, Houses Shake And Police Search...",
-          "url": "https://bsky.app/profile/did:plc:ylwftrrcitc36fwqjkoaneju/post/3n5ykxa4yma2c"
-        },
-        {
-          "source": "GDELT 2.0",
-          "title": "UFO Sightings Daily: Huge Orange UFO Crosses The Sky Over Nagpur, India, Houses Shake And Police Search Finds Nothing, Dec 30, 2026, UAP Sighting News.",
-          "url": "https://www.ufosightingsdaily.com/2026/12/huge-orange-ufo-crosses-sky-over-nagpur.html"
-        },
-        {
-          "source": "GDELT 2.0",
-          "title": "UFO Sightings Daily: Nagpur",
-          "url": "https://www.ufosightingsdaily.com/search/label/Nagpur"
         }
       ],
       "checks": {
