@@ -1,13 +1,13 @@
 {
   "sector": "europe",
-  "updatedAt": "2027-01-02T07:57:33.123Z",
-  "rawCount": 34,
-  "queued": 1,
-  "kept": 1,
+  "updatedAt": "2027-01-02T08:49:22.193Z",
+  "rawCount": 6,
+  "queued": 0,
+  "kept": 0,
   "aiVerifier": {
-    "enabled": true,
-    "model": "gemini-3.1-flash-lite",
-    "idle": false
+    "enabled": false,
+    "model": "idle",
+    "idle": true
   },
   "sources": {
     "gdelt": {
@@ -17,8 +17,8 @@
     },
     "gnews": {
       "queried": true,
-      "ok": true,
-      "count": 28
+      "ok": false,
+      "count": 0
     },
     "reddit": {
       "queried": false,
