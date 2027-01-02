@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T02:29:23.418Z",
+  "updatedAt": "2027-01-02T02:38:43.283Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 127
+      "count": 125
     },
     "reddit": {
       "ok": false,
@@ -19,19 +19,19 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 22
+      "count": 26
     },
     "mastodon": {
       "ok": true,
-      "count": 28
+      "count": 27
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2027-01-02T01:48:08.816Z",
-      "rawCount": 69,
-      "queued": 10,
-      "kept": 0
+      "updatedAt": "2027-01-02T02:38:43.261Z",
+      "rawCount": 70,
+      "queued": 9,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2027-01-02T01:59:11.452Z",
@@ -59,6 +59,14 @@
     }
   },
   "rejectedCache": {
+    "ee29054ed58f": 1798857516290,
+    "581a13c02314": 1798857516290,
+    "62264e4b98e6": 1798857516290,
+    "45581eb7127c": 1798857516290,
+    "8558cffe0bd3": 1798857516290,
+    "73c35cb73c3b": 1798857516290,
+    "68bebd0f6a8b": 1798857516290,
+    "aaba5b8bf4e6": 1798857516290,
     "fc407ca9dfd8": 1798856455580,
     "8f93445265c6": 1798854487931,
     "e15e601ef8d5": 1798854487931,
@@ -850,17 +858,60 @@
     "919519c04328": 1798573357699,
     "a512c35ff714": 1798573357699,
     "109bdb0189d3": 1798573357699,
-    "92bf04524d88": 1798573357699,
-    "fa54910ffe54": 1798572958261,
-    "9179864762b8": 1798572958261,
-    "29b19d308fbb": 1798570637943,
-    "e2f10c8cf437": 1798569568267,
-    "9f292e3f34ba": 1798569568267,
-    "20eba8972965": 1798569568267,
-    "efdecbfdd329": 1798569568267,
-    "087192fdb8a8": 1798569568267
+    "92bf04524d88": 1798573357699
   },
   "events": [
+    {
+      "id": "PYX-A4839B77",
+      "date": "2027-01-02T01:44:34.316Z",
+      "firstSeen": "2027-01-02T01:44:34.316Z",
+      "lastSeen": "2027-01-02T01:44:34.316Z",
+      "sightingDate": "2027-01-02",
+      "lat": 25.7617,
+      "lng": -80.1918,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Miami, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified Aerial Objects Reported Over Miami",
+        "it": "Oggetti aerei non identificati segnalati sopra Miami",
+        "es": "Objetos aéreos no identificados reportados sobre Miami",
+        "pt": "Objetos aéreos não identificados relatados sobre Miami",
+        "fr": "Objets aériens non identifiés signalés au-dessus de Miami",
+        "ru": "Неопознанные воздушные объекты замечены над Майами",
+        "zh": "迈阿密上空出现不明飞行物",
+        "ar": "الإبلاغ عن أجسام جوية مجهولة الهوية فوق ميامي"
+      },
+      "summary": {
+        "en": "Eyewitnesses in Miami reported sightings of unidentified aerial objects. Local authorities have not yet provided an official explanation for the event.",
+        "it": "Testimoni oculari a Miami hanno segnalato avvistamenti di oggetti aerei non identificati. Le autorità locali non hanno ancora fornito una spiegazione ufficiale.",
+        "es": "Testigos oculares en Miami informaron avistamientos de objetos aéreos no identificados. Las autoridades locales aún no han proporcionado una explicación oficial.",
+        "pt": "Testemunhas oculares em Miami relataram avistamentos de objetos aéreos não identificados. As autoridades locais ainda não forneceram uma explicação oficial.",
+        "fr": "Des témoins oculaires à Miami ont signalé des observations d'objets aériens non identifiés. Les autorités locales n'ont pas encore fourni d'explication officielle.",
+        "ru": "Очевидцы в Майами сообщили о наблюдении неопознанных воздушных объектов. Местные власти пока не предоставили официальных объяснений.",
+        "zh": "迈阿密的目击者报告称看到了不明飞行物。当地政府尚未对该事件给出官方解释。",
+        "ar": "أبلغ شهود عيان في ميامي عن مشاهدة أجسام جوية مجهولة الهوية. ولم تقدم السلطات المحلية تفسيراً رسمياً للحدث بعد."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "NEWS FLASH: Cuban UFOs spotted over Miami. US UFOs have taken off from Area 51 in response.",
+          "url": "https://bsky.app/profile/did:plc:gx2nijd7q7cdfpf5id3zf53p/post/3n63ln2gehc2s"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-69E0EACC",
       "date": "2027-01-01T23:27:45.286Z",
