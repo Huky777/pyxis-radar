@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T07:39:20.479Z",
+  "updatedAt": "2027-01-02T07:44:48.029Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 22
+      "count": 24
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2027-01-02T06:35:52.344Z",
-      "rawCount": 67,
+      "updatedAt": "2027-01-02T07:44:48.001Z",
+      "rawCount": 69,
       "queued": 5,
-      "kept": 0
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2027-01-02T06:58:16.228Z",
@@ -59,6 +59,10 @@
     }
   },
   "rejectedCache": {
+    "7c25e71737b3": 1798875883390,
+    "b4fe41afb8aa": 1798875883390,
+    "ffaa3f816ba8": 1798875883390,
+    "cc04dabe2ee9": 1798875883390,
     "89454cdbbcfe": 1798875557587,
     "147f3c472a0c": 1798875107447,
     "b85b4b9c2597": 1798873093767,
@@ -854,13 +858,60 @@
     "0801ded3777a": 1798586763659,
     "ad7e2d95d157": 1798586763659,
     "f65eb0025f36": 1798586220970,
-    "b51471023312": 1798585370192,
-    "634796237743": 1798585370192,
-    "1e31672d8f3a": 1798583215496,
-    "b3aa3bcda19a": 1798583215496,
-    "901276b1f186": 1798583215496
+    "b51471023312": 1798585370192
   },
   "events": [
+    {
+      "id": "PYX-37D87E09",
+      "date": "2027-01-02T05:58:36.878Z",
+      "firstSeen": "2027-01-02T05:58:36.878Z",
+      "lastSeen": "2027-01-02T05:58:36.878Z",
+      "sightingDate": "2027-01-02",
+      "lat": 54.0167,
+      "lng": 38.2667,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Novomoskovsk, Russia",
+      "sector": "americas",
+      "title": {
+        "en": "Drone Attack Reported in Novomoskovsk",
+        "it": "Attacco di droni segnalato a Novomoskovsk",
+        "es": "Ataque de drones reportado en Novomoskovsk",
+        "pt": "Ataque de drones relatado em Novomoskovsk",
+        "fr": "Attaque de drones signalée à Novomoskovsk",
+        "ru": "Сообщение об атаке беспилотников в Новомосковске",
+        "zh": "新莫斯科夫斯克发生无人机袭击报告",
+        "ar": "الإبلاغ عن هجوم بطائرات بدون طيار في نوفوموسكوفسك"
+      },
+      "summary": {
+        "en": "Local reports indicate the Azot plant in Novomoskovsk was targeted by military drones, misidentified as UFOs in the source text.",
+        "it": "I rapporti locali indicano che l'impianto Azot a Novomoskovsk è stato preso di mira da droni militari, erroneamente identificati come UFO nel testo originale.",
+        "es": "Los informes locales indican que la planta Azot en Novomoskovsk fue blanco de drones militares, identificados erróneamente como OVNIs en el texto original.",
+        "pt": "Relatórios locais indicam que a fábrica Azot em Novomoskovsk foi alvo de drones militares, identificados erroneamente como OVNIs no texto original.",
+        "fr": "Des rapports locaux indiquent que l'usine Azot à Novomoskovsk a été ciblée par des drones militaires, identifiés à tort comme des OVNI dans le texte source.",
+        "ru": "Местные сообщения указывают на то, что завод «Азот» в Новомосковске подвергся атаке военных беспилотников, ошибочно принятых за НЛО в исходном тексте.",
+        "zh": "当地报告显示，新莫斯科夫斯克的阿佐特工厂遭到军用无人机袭击，原文将其误认为是不明飞行物。",
+        "ar": "تشير التقارير المحلية إلى أن مصنع آزوت في نوفوموسكوفسك تعرض لهجوم بطائرات بدون طيار عسكرية، تم تحديدها بشكل خاطئ على أنها أجسام طائرة مجهولة في النص الأصلي."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "In der Nacht wurde das Werk „Azot“ in Nowomoskowsk in der Region Tula des Sumpfreichs mehrere Stunden lang ...",
+          "url": "https://bsky.app/profile/did:plc:ehj3bevkjdk644tzcpb2ufjn/post/3n63ztctzac2w"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: military drone attack"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-A4839B77",
       "date": "2027-01-02T01:44:34.316Z",
