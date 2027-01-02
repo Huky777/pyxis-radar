@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2027-01-02T05:17:02.002Z",
+  "updatedAt": "2027-01-02T05:27:23.073Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": true,
+      "ok": false,
       "count": 0
     },
     "gnews": {
@@ -52,13 +52,14 @@
       "kept": 2
     },
     "africa_mena": {
-      "updatedAt": "2027-01-02T04:29:39.115Z",
+      "updatedAt": "2027-01-02T05:27:23.048Z",
       "rawCount": 34,
-      "queued": 1,
-      "kept": 1
+      "queued": 3,
+      "kept": 2
     }
   },
   "rejectedCache": {
+    "c788de8085db": 1798867639496,
     "e4bcb53360b1": 1798867018207,
     "933744b8b0fd": 1798866287071,
     "23bd6dbf31a1": 1798864724197,
@@ -857,8 +858,7 @@
     "91542bcdde5e": 1798579869440,
     "f133d3b97964": 1798577419747,
     "d7cc2b8bd328": 1798576512672,
-    "5e81f1d0ee3e": 1798576512672,
-    "58aabe21ed34": 1798576512672
+    "5e81f1d0ee3e": 1798576512672
   },
   "events": [
     {
@@ -1448,6 +1448,57 @@
           "source": "Google News CL",
           "title": "VIDEO: Misterioso objeto es captado entrando al cráter del volcán de Fuego en plena erupción",
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORGo3SkM3UDhQY01wSVdxTnVkSDVWRGU5TWpENTVwV2IxeDR2dVdMTTBXVVZ2WERWbV9lRlg2eEppTTRMc3NuZ0x1RGs5NDNUMGRhZFN6UDVDVUNldGZhMkFFbDVBYVNVaUxEODRIT3RWZF9EUm1xRG4tU0hxSm91Nmhqb2dXTS03NDdDSjdhcml4STNTMnJVUTJlM3Zhdw?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-DEE16854",
+      "date": "2027-01-01T01:51:00.000Z",
+      "firstSeen": "2027-01-01T01:51:00.000Z",
+      "lastSeen": "2027-01-01T01:51:00.000Z",
+      "sightingDate": "2027-01-01",
+      "lat": 37.5665,
+      "lng": 126.978,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS GH",
+      "location": "Seoul, South Korea",
+      "sector": "africa_mena",
+      "title": {
+        "en": "Five silent white orbs observed over Seoul hotel",
+        "it": "Cinque sfere bianche silenziose osservate sopra un hotel di Seoul",
+        "es": "Cinco orbes blancos silenciosos observados sobre un hotel de Seúl",
+        "pt": "Cinco orbes brancos silenciosos observados sobre um hotel em Seul",
+        "fr": "Cinq orbes blancs silencieux observés au-dessus d'un hôtel de Séoul",
+        "ru": "Пять беззвучных белых сфер замечены над отелем в Сеуле",
+        "zh": "首尔一家酒店上空出现五个无声的白色球体",
+        "ar": "تم رصد خمس كرات بيضاء صامتة فوق فندق في سيول"
+      },
+      "summary": {
+        "en": "Five silent, white spherical objects were spotted hovering above a hotel in Seoul on January 1.",
+        "it": "Cinque oggetti sferici bianchi e silenziosi sono stati avvistati mentre sorvolavano un hotel a Seoul il 1° gennaio.",
+        "es": "Cinco objetos esféricos blancos y silenciosos fueron vistos sobrevolando un hotel en Seúl el 1 de enero.",
+        "pt": "Cinco objetos esféricos brancos e silenciosos foram vistos pairando sobre um hotel em Seul em 1º de janeiro.",
+        "fr": "Cinq objets sphériques blancs et silencieux ont été aperçus au-dessus d'un hôtel à Séoul le 1er janvier.",
+        "ru": "Пять беззвучных белых сферических объектов были замечены зависшими над отелем в Сеуле 1 января.",
+        "zh": "1月1日，在首尔一家酒店上空发现五个无声的白色球状物体。",
+        "ar": "تم رصد خمسة أجسام كروية بيضاء صامتة تحوم فوق فندق في سيول في الأول من يناير."
+      },
+      "links": [
+        {
+          "source": "Google News GH",
+          "title": "Five Silent White UFO Orbs Spotted Above a Hotel in Seoul - ua-stena.info",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTFJpR3VkT1JPU0ZESV9iWmVaaXhReUNpRG0zWnU0Rm5fWlh1Snc0VUVKMVZJTUhhMXlwNEhUeTBobDZ6Sy1QSEY3dlZtbmY5RFg5b21ocXFIZHZ2WFJ6Ul9GN2FpRDRoV055QXEweWNwRGdBV1NTckhFa2hDTl9CeGM0NTBxSU0?oc=5"
         }
       ],
       "checks": {
