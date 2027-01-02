@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T10:17:45.755Z",
+  "updatedAt": "2027-01-02T10:26:29.321Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,11 +7,11 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 15
+      "count": 0
     },
     "gnews": {
       "ok": true,
-      "count": 164
+      "count": 163
     },
     "reddit": {
       "ok": false,
@@ -19,7 +19,7 @@
     },
     "bluesky": {
       "ok": true,
-      "count": 25
+      "count": 26
     },
     "mastodon": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2027-01-02T09:28:37.580Z",
-      "rawCount": 88,
-      "queued": 9,
-      "kept": 2
+      "updatedAt": "2027-01-02T10:26:29.299Z",
+      "rawCount": 73,
+      "queued": 3,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2027-01-02T09:43:52.104Z",
@@ -59,6 +59,8 @@
     }
   },
   "rejectedCache": {
+    "633b9403ac41": 1798885586021,
+    "910f92835f47": 1798885586021,
     "44d7fa60f468": 1798883849635,
     "dd42f2c62325": 1798882111113,
     "93344a664fac": 1798882111113,
@@ -856,9 +858,7 @@
     "dbbb3c67bd0c": 1798595257428,
     "29575bfa0b5d": 1798595257428,
     "a3d95789d4fb": 1798594091317,
-    "ad9b13f1aa51": 1798591016506,
-    "acf0edd1ab4f": 1798591016506,
-    "9ae4db439000": 1798591016506
+    "ad9b13f1aa51": 1798591016506
   },
   "events": [
     {
@@ -901,6 +901,57 @@
           "source": "Mastodon #ufo",
           "title": "Massive flying saucer caught on camera above North Ossetia, Russia http:// dlvr.it/TWwBSq # mystery # UFO #...",
           "url": "https://mastodon.au/@vibewire/117891370537619983"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-73F3EE8C",
+      "date": "2027-01-02T08:39:15.735Z",
+      "firstSeen": "2027-01-02T08:39:15.735Z",
+      "lastSeen": "2027-01-02T08:39:15.735Z",
+      "sightingDate": "2027-01-02",
+      "lat": 34.0928,
+      "lng": -118.3287,
+      "region": "NA",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Hollywood, USA",
+      "sector": "americas",
+      "title": {
+        "en": "Light-based UAP reported in Hollywood",
+        "it": "UAP basato su luci segnalato a Hollywood",
+        "es": "UAP basado en luces reportado en Hollywood",
+        "pt": "UAP baseado em luzes relatado em Hollywood",
+        "fr": "UAP lumineux signalé à Hollywood",
+        "ru": "Световой НЛО замечен в Голливуде",
+        "zh": "好莱坞报告出现光基不明飞行物",
+        "ar": "الإبلاغ عن جسم طائر مجهول ضوئي في هوليوود"
+      },
+      "summary": {
+        "en": "Witnesses reported an unidentified object composed of lights in the sky over Hollywood on January 2, 2027.",
+        "it": "I testimoni hanno segnalato un oggetto non identificato composto da luci nel cielo sopra Hollywood il 2 gennaio 2027.",
+        "es": "Testigos reportaron un objeto no identificado compuesto por luces en el cielo sobre Hollywood el 2 de enero de 2027.",
+        "pt": "Testemunhas relataram um objeto não identificado composto por luzes no céu sobre Hollywood em 2 de janeiro de 2027.",
+        "fr": "Des témoins ont signalé un objet non identifié composé de lumières dans le ciel au-dessus d'Hollywood le 2 janvier 2027.",
+        "ru": "Свидетели сообщили о неопознанном объекте, состоящем из огней, в небе над Голливудом 2 января 2027 года.",
+        "zh": "目击者报告称，2027年1月2日，好莱坞上空出现了一个由光组成的不明飞行物。",
+        "ar": "أبلغ شهود عيان عن جسم مجهول يتكون من أضواء في السماء فوق هوليوود في 2 يناير 2027."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO or UAP)",
+          "title": "UFO made of lights photographed in Hollywood.",
+          "url": "https://bsky.app/profile/did:plc:qn3vews2hilvecltbt7gh5yq/post/3n64cslakyh2h"
         }
       ],
       "checks": {
