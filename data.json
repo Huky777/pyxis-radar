@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:21:49.087Z",
+  "updatedAt": "2027-01-02T09:28:37.603Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -7,7 +7,7 @@
   "sources": {
     "gdelt": {
       "ok": true,
-      "count": 0
+      "count": 15
     },
     "gnews": {
       "ok": true,
@@ -23,15 +23,15 @@
     },
     "mastodon": {
       "ok": true,
-      "count": 28
+      "count": 29
     }
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2027-01-02T08:35:22.131Z",
-      "rawCount": 72,
-      "queued": 6,
-      "kept": 0
+      "updatedAt": "2027-01-02T09:28:37.580Z",
+      "rawCount": 88,
+      "queued": 9,
+      "kept": 2
     },
     "europe": {
       "updatedAt": "2027-01-02T08:49:22.193Z",
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "dd42f2c62325": 1798882111113,
+    "93344a664fac": 1798882111113,
+    "a8afb47f6ecd": 1798882111113,
+    "363028e0d051": 1798882111113,
+    "e17861bf676c": 1798882111113,
+    "65644a471cca": 1798882111113,
+    "b6599109617b": 1798882111113,
     "2c1409a438be": 1798881705084,
     "42bb35fb3c46": 1798881705084,
     "3740b5f962a5": 1798880436163,
@@ -851,16 +858,60 @@
     "ad9b13f1aa51": 1798591016506,
     "acf0edd1ab4f": 1798591016506,
     "9ae4db439000": 1798591016506,
-    "7e38655b6f70": 1798591016506,
-    "1f1b3e9e86f3": 1798591016506,
-    "ae56d59d736d": 1798591016506,
-    "3175cc97b4f4": 1798591016506,
-    "5686894a203b": 1798591016506,
-    "df0d2bc2e40e": 1798589894553,
-    "5da1f816e147": 1798588441555,
-    "1c3e13242657": 1798586763659
+    "7e38655b6f70": 1798591016506
   },
   "events": [
+    {
+      "id": "PYX-8A5B51C5",
+      "date": "2027-01-02T08:45:55.000Z",
+      "firstSeen": "2027-01-02T08:45:55.000Z",
+      "lastSeen": "2027-01-02T08:45:55.000Z",
+      "sightingDate": "2027-01-02",
+      "lat": 43,
+      "lng": 44.5,
+      "region": "EU",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "MASTODON (mastodon.social)",
+      "location": "North Ossetia, Russia",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified object reported in North Ossetia",
+        "it": "Oggetto non identificato segnalato in Ossezia del Nord",
+        "es": "Objeto no identificado reportado en Osetia del Norte",
+        "pt": "Objeto não identificado relatado na Ossétia do Norte",
+        "fr": "Objet non identifié signalé en Ossétie du Nord",
+        "ru": "Неопознанный объект замечен в Северной Осетии",
+        "zh": "北奥塞梯报告不明飞行物",
+        "ar": "رصد جسم غير محدد في أوسيتيا الشمالية"
+      },
+      "summary": {
+        "en": "Witnesses reported a massive flying object captured on camera over North Ossetia, Russia.",
+        "it": "I testimoni hanno segnalato un enorme oggetto volante ripreso in video sopra l'Ossezia del Nord, in Russia.",
+        "es": "Testigos reportaron un objeto volador masivo captado en cámara sobre Osetia del Norte, Rusia.",
+        "pt": "Testemunhas relataram um objeto voador massivo capturado em câmera sobre a Ossétia do Norte, Rússia.",
+        "fr": "Des témoins ont signalé un objet volant massif capturé en vidéo au-dessus de l'Ossétie du Nord, en Russie.",
+        "ru": "Очевидцы сообщили о массивном летающем объекте, заснятом на камеру над Северной Осетией, Россия.",
+        "zh": "目击者报告在俄罗斯北奥塞梯上空拍摄到了一个巨大的飞行物体。",
+        "ar": "أبلغ شهود عيان عن جسم طائر ضخم تم تصويره فوق أوسيتيا الشمالية في روسيا."
+      },
+      "links": [
+        {
+          "source": "Mastodon #ufo",
+          "title": "Massive flying saucer caught on camera above North Ossetia, Russia http:// dlvr.it/TWwBSq # mystery # UFO #...",
+          "url": "https://mastodon.au/@vibewire/117891370537619983"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-37D87E09",
       "date": "2027-01-02T05:58:36.878Z",
@@ -4248,6 +4299,57 @@
         "ais": "NONE",
         "sat": "NONE",
         "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-06722BB8",
+      "date": "2026-12-27T12:34:57.000Z",
+      "firstSeen": "2026-12-27T12:34:57.000Z",
+      "lastSeen": "2026-12-27T12:34:57.000Z",
+      "sightingDate": "2026-12-27",
+      "lat": 50.4,
+      "lng": 24,
+      "region": "EU",
+      "domain": "air",
+      "state": 0,
+      "sources": 1,
+      "channels": "GOOGLE NEWS MX",
+      "location": "Near Polish-Ukrainian Border, Poland",
+      "sector": "americas",
+      "title": {
+        "en": "Russian drone crash near Polish border",
+        "it": "Drone russo precipita vicino al confine polacco",
+        "es": "Dron ruso se estrella cerca de la frontera polaca",
+        "pt": "Drone russo cai perto da fronteira polonesa",
+        "fr": "Un drone russe s'écrase près de la frontière polonaise",
+        "ru": "Российский беспилотник разбился у польской границы",
+        "zh": "俄罗斯无人机在波兰边境附近坠毁",
+        "ar": "تحطم طائرة بدون طيار روسية بالقرب من الحدود البولندية"
+      },
+      "summary": {
+        "en": "Polish authorities confirmed the crash of a Russian drone 20 kilometers from the Ukrainian border.",
+        "it": "Le autorità polacche hanno confermato lo schianto di un drone russo a 20 chilometri dal confine ucraino.",
+        "es": "Las autoridades polacas confirmaron el accidente de un dron ruso a 20 kilómetros de la frontera ucraniana.",
+        "pt": "As autoridades polonesas confirmaram a queda de um drone russo a 20 quilômetros da fronteira ucraniana.",
+        "fr": "Les autorités polonaises ont confirmé le crash d'un drone russe à 20 kilomètres de la frontière ukrainienne.",
+        "ru": "Польские власти подтвердили падение российского беспилотника в 20 километрах от украинской границы.",
+        "zh": "波兰当局证实一架俄罗斯无人机在距离乌克兰边境20公里处坠毁。",
+        "ar": "أكدت السلطات البولندية تحطم طائرة بدون طيار روسية على بعد 20 كيلومتراً من الحدود الأوكرانية."
+      },
+      "links": [
+        {
+          "source": "Google News MX",
+          "title": "La Fiscalía polaca confirma la caída de un dron ruso a 20 kilómetros de la frontera con Ucrania",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQODludjRTTGFpc2Q1NmtheU82bUJFR1lWLXhwUDRwXzlrVVJnbWtoWTRzNW1uZHJtLTRaMUN5YndLSzZtZV9rRjBmcWxIaTJ4OVc4M0pZMldDNmw3Sk93bUNzWEVJQjJXM3FKaXdHTlFEbWtWWkVvY1VsamZqZDlBM2RXWEtXd01XNjZnYlhTMzkyNHR0UHN1bHdOdGdGVVR6cEJyQlhheWpwM1F1dm5najF2aDlmMG5mUW5RWU5IYjV2cDV3cnRjd3RCNHpNSi1hZlBKN0ppbkRMTTZfRGdlRnlR0gHiAUFVX3lxTE4zeWdmMGhlLVlQLXJPdlZObWQxUm01OEttY0pPYWVjdGl0Rk0zYmloWTRadU1QbUtNV3JhU3VwR0t2VUNZUmFFNk9ocmhmejg5a0VsQzZoNjFWVWk2SVBKQ2FpSmdOSWNMc3dfdzlSamNJM2JDOUJsbWFJMktwT0lVeXFZTFJFdWxEVlNPNUZrWUJJSUM3NC1sWDhGRGJlSy1rWU1hWERHMmNrS0d5bGRoN3oxTndwYWQ3akZGTlBPR3paSy1yZlVNWnRKZkZsZTl4X0VuTjZFV19RdDByLVlfZnc?oc=5"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "AI: Russian drone"
       },
       "notes": [],
       "aiVerified": true
