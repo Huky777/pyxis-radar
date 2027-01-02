@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2027-01-02T00:16:18.403Z",
+  "updatedAt": "2027-01-02T00:35:44.249Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
   },
   "sources": {
     "gdelt": {
-      "ok": true,
-      "count": 14
+      "ok": false,
+      "count": 0
     },
     "gnews": {
       "ok": true,
@@ -28,10 +28,10 @@
   },
   "sectors": {
     "americas": {
-      "updatedAt": "2027-01-01T23:24:44.871Z",
-      "rawCount": 86,
-      "queued": 7,
-      "kept": 0
+      "updatedAt": "2027-01-02T00:35:44.229Z",
+      "rawCount": 72,
+      "queued": 8,
+      "kept": 1
     },
     "europe": {
       "updatedAt": "2027-01-01T23:40:20.143Z",
@@ -59,6 +59,13 @@
     }
   },
   "rejectedCache": {
+    "f06c07da9492": 1798850137777,
+    "20588d9f8a78": 1798850137777,
+    "efb11cb915be": 1798850137777,
+    "2a3da6cbada5": 1798850137777,
+    "523573724bfb": 1798850137777,
+    "0a7a35d79465": 1798850137777,
+    "1eb8a0be6471": 1798850137777,
     "d4a0399abec5": 1798848975783,
     "44ed427202b5": 1798845879219,
     "8d90d877d7ec": 1798845879219,
@@ -851,16 +858,60 @@
     "fa016b659ec0": 1798565835690,
     "a7b2540da21f": 1798564791145,
     "adc08342aa3d": 1798562423167,
-    "8d7961f95c5a": 1798562423167,
-    "745eae5cf1ef": 1798562423167,
-    "ccb315650556": 1798562423167,
-    "559cb61e16ff": 1798562423167,
-    "7907d6d27cf9": 1798562423167,
-    "8754c38a3f6a": 1798562423167,
-    "8936006fedfb": 1798562423167,
-    "66030aa1a7d0": 1798562423167
+    "8d7961f95c5a": 1798562423167
   },
   "events": [
+    {
+      "id": "PYX-69E0EACC",
+      "date": "2027-01-01T23:27:45.286Z",
+      "firstSeen": "2027-01-01T23:27:45.286Z",
+      "lastSeen": "2027-01-01T23:27:45.286Z",
+      "sightingDate": "2027-01-01",
+      "lat": 32.0853,
+      "lng": 34.7818,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "BLUESKY PUBLIC",
+      "location": "Tel Aviv, Israel",
+      "sector": "americas",
+      "title": {
+        "en": "Unidentified object reported in Tel Aviv",
+        "it": "Oggetto non identificato segnalato a Tel Aviv",
+        "es": "Objeto no identificado reportado en Tel Aviv",
+        "pt": "Objeto não identificado relatado em Tel Aviv",
+        "fr": "Objet non identifié signalé à Tel Aviv",
+        "ru": "Неопознанный объект замечен в Тель-Авиве",
+        "zh": "特拉维夫报告不明飞行物",
+        "ar": "الإبلاغ عن جسم مجهول في تل أبيب"
+      },
+      "summary": {
+        "en": "An unidentified flying object was reported by witnesses in the skies over Tel Aviv on January 1, 2027.",
+        "it": "Un oggetto volante non identificato è stato segnalato da testimoni nei cieli sopra Tel Aviv il 1 gennaio 2027.",
+        "es": "Un objeto volador no identificado fue reportado por testigos en los cielos sobre Tel Aviv el 1 de enero de 2027.",
+        "pt": "Um objeto voador não identificado foi relatado por testemunhas nos céus sobre Tel Aviv em 1 de janeiro de 2027.",
+        "fr": "Un objet volant non identifié a été signalé par des témoins dans le ciel au-dessus de Tel Aviv le 1er janvier 2027.",
+        "ru": "1 января 2027 года свидетели сообщили о неопознанном летающем объекте в небе над Тель-Авивом.",
+        "zh": "2027年1月1日，目击者报告在特拉维夫上空发现不明飞行物。",
+        "ar": "أبلغ شهود عيان عن جسم طائر مجهول في سماء تل أبيب في 1 يناير 2027."
+      },
+      "links": [
+        {
+          "source": "Bluesky (UFO / UFOsky / UAP)",
+          "title": "Unidentified flying object in Tel Aviv!",
+          "url": "https://bsky.app/profile/did:plc:rxrzrsj77oljiacmzhxuthfs/post/3n63dyfoavk2g"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
     {
       "id": "PYX-05A7566E",
       "date": "2027-01-01T20:37:39.000Z",
