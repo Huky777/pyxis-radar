@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:00:29.326Z",
+  "updatedAt": "2027-01-02T01:26:00.709Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 158
+      "count": 159
     },
     "reddit": {
       "ok": false,
@@ -40,10 +40,10 @@
       "kept": 1
     },
     "eurasia": {
-      "updatedAt": "2027-01-01T23:52:29.428Z",
-      "rawCount": 35,
-      "queued": 1,
-      "kept": 1
+      "updatedAt": "2027-01-02T01:26:00.691Z",
+      "rawCount": 36,
+      "queued": 3,
+      "kept": 2
     },
     "apac": {
       "updatedAt": "2027-01-02T00:02:47.320Z",
@@ -59,6 +59,7 @@
     }
   },
   "rejectedCache": {
+    "ee4fff4a9180": 1798853151674,
     "f06c07da9492": 1798850137777,
     "20588d9f8a78": 1798850137777,
     "efb11cb915be": 1798850137777,
@@ -857,8 +858,7 @@
     "d1e20ca9ae81": 1798565835690,
     "fa016b659ec0": 1798565835690,
     "a7b2540da21f": 1798564791145,
-    "adc08342aa3d": 1798562423167,
-    "8d7961f95c5a": 1798562423167
+    "adc08342aa3d": 1798562423167
   },
   "events": [
     {
@@ -1008,6 +1008,57 @@
           "source": "Bluesky (UFO or UAP)",
           "title": "OVNI en Palm Beach, Florida, USA. 🇺🇸 29.12.2026. #ufo #uap",
           "url": "https://bsky.app/profile/did:plc:ppd773d4wnof6p7moqfnaj5g/post/3n62khzvpls2i"
+        }
+      ],
+      "checks": {
+        "adsb": "PENDING",
+        "ais": "NONE",
+        "sat": "NONE",
+        "weather": "CLEAR"
+      },
+      "notes": [],
+      "aiVerified": true
+    },
+    {
+      "id": "PYX-A9601C49",
+      "date": "2027-01-01T14:49:35.000Z",
+      "firstSeen": "2027-01-01T14:49:35.000Z",
+      "lastSeen": "2027-01-01T14:49:35.000Z",
+      "sightingDate": "2027-01-01",
+      "lat": 24.0807,
+      "lng": 120.5467,
+      "region": "APAC",
+      "domain": "air",
+      "state": 1,
+      "sources": 1,
+      "channels": "GOOGLE NEWS ZH/TW",
+      "location": "Changhua, Taiwan",
+      "sector": "eurasia",
+      "title": {
+        "en": "Mysterious white light observed in the night sky over Changhua",
+        "it": "Misteriosa luce bianca osservata nel cielo notturno sopra Changhua",
+        "es": "Misteriosa luz blanca observada en el cielo nocturno sobre Changhua",
+        "pt": "Luz branca misteriosa observada no céu noturno sobre Changhua",
+        "fr": "Mystérieuse lumière blanche observée dans le ciel nocturne au-dessus de Changhua",
+        "ru": "Загадочный белый свет наблюдался в ночном небе над Чжанхуа",
+        "zh": "彰化夜空出现神秘白光",
+        "ar": "ضوء أبيض غامض شوهد في سماء الليل فوق تشانغوا"
+      },
+      "summary": {
+        "en": "Residents in Changhua reported seeing an unidentified white light in the sky on New Year's Day. No conventional explanation has been provided.",
+        "it": "I residenti di Changhua hanno riferito di aver visto una luce bianca non identificata nel cielo il giorno di Capodanno. Non è stata fornita alcuna spiegazione convenzionale.",
+        "es": "Los residentes de Changhua informaron haber visto una luz blanca no identificada en el cielo el día de Año Nuevo. No se ha proporcionado ninguna explicación convencional.",
+        "pt": "Residentes em Changhua relataram ter visto uma luz branca não identificada no céu no dia de Ano Novo. Nenhuma explicação convencional foi fornecida.",
+        "fr": "Des résidents de Changhua ont signalé avoir vu une lumière blanche non identifiée dans le ciel le jour du Nouvel An. Aucune explication conventionnelle n'a été fournie.",
+        "ru": "Жители Чжанхуа сообщили о наблюдении неопознанного белого света в небе в день Нового года. Обычного объяснения не предоставлено.",
+        "zh": "彰化居民报告称在元旦当天看到天空中出现不明白光。目前尚未有常规解释。",
+        "ar": "أبلغ سكان تشانغوا عن رؤية ضوء أبيض مجهول الهوية في السماء في يوم رأس السنة الجديدة. لم يتم تقديم أي تفسير تقليدي."
+      },
+      "links": [
+        {
+          "source": "Google News ZH/TW",
+          "title": "討論牆 | 彰化夜空驚見神秘白色光點 民眾驚:UFO現蹤?",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1LYkIyX2EtSlZIRkJpSzdIZEx5d0tvcklwMXBIV2dvYnZvbWtRM3BaODhCREVzOTdCRlFKeGx4M0U4RUdUYkhNMWduckZva2tGbUI5cDlYaW9Gd29pTHZNdXJLb3A?oc=5"
         }
       ],
       "checks": {
