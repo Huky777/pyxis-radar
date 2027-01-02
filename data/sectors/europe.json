@@ -1,8 +1,8 @@
 {
   "sector": "europe",
-  "updatedAt": "2027-01-02T10:41:06.586Z",
-  "rawCount": 34,
-  "queued": 2,
+  "updatedAt": "2027-01-02T11:38:36.697Z",
+  "rawCount": 31,
+  "queued": 1,
   "kept": 1,
   "aiVerifier": {
     "enabled": true,
@@ -12,13 +12,13 @@
   "sources": {
     "gdelt": {
       "queried": true,
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     "gnews": {
       "queried": true,
       "ok": true,
-      "count": 28
+      "count": 26
     },
     "reddit": {
       "queried": false,
@@ -33,7 +33,7 @@
     "mastodon": {
       "queried": true,
       "ok": true,
-      "count": 6
+      "count": 5
     }
   }
 }
