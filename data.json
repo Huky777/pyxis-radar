@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:26:00.709Z",
+  "updatedAt": "2027-01-02T01:35:12.209Z",
   "aiVerifier": {
     "enabled": true,
     "model": "gemini-3.1-flash-lite"
@@ -11,7 +11,7 @@
     },
     "gnews": {
       "ok": true,
-      "count": 159
+      "count": 165
     },
     "reddit": {
       "ok": false,
@@ -46,10 +46,10 @@
       "kept": 2
     },
     "apac": {
-      "updatedAt": "2027-01-02T00:02:47.320Z",
-      "rawCount": 40,
-      "queued": 2,
-      "kept": 2
+      "updatedAt": "2027-01-02T01:35:12.191Z",
+      "rawCount": 46,
+      "queued": 6,
+      "kept": 3
     },
     "africa_mena": {
       "updatedAt": "2027-01-02T00:16:18.387Z",
@@ -59,6 +59,9 @@
     }
   },
   "rejectedCache": {
+    "55e54652e5d3": 1798853705710,
+    "ceb4efe84e64": 1798853705710,
+    "f62697eaeea0": 1798853705710,
     "ee4fff4a9180": 1798853151674,
     "f06c07da9492": 1798850137777,
     "20588d9f8a78": 1798850137777,
@@ -855,10 +858,7 @@
     "8d7c632c06f1": 1798565835690,
     "a6fe1e3b22a1": 1798565835690,
     "b86715c4ae32": 1798565835690,
-    "d1e20ca9ae81": 1798565835690,
-    "fa016b659ec0": 1798565835690,
-    "a7b2540da21f": 1798564791145,
-    "adc08342aa3d": 1798562423167
+    "d1e20ca9ae81": 1798565835690
   },
   "events": [
     {
@@ -1231,7 +1231,7 @@
       "region": "APAC",
       "domain": "air",
       "state": 2,
-      "sources": 5,
+      "sources": 6,
       "channels": "GOOGLE NEWS IN, GOOGLE NEWS GH, GOOGLE NEWS PH, GOOGLE NEWS NG",
       "location": "Nagpur, India",
       "sector": "eurasia",
@@ -1280,6 +1280,11 @@
           "source": "Bluesky (UFO / UFOsky / UAP)",
           "title": "This week in the unknown, Dec 26 - Jan 1. A fireball and booms over villages near Nagpur, a glowing ball ab...",
           "url": "https://bsky.app/profile/did:plc:akamyvhk6gwklgg74p327ovw/post/3n5zpmrpmxk2u"
+        },
+        {
+          "source": "Google News PH",
+          "title": "UFO Spotted In Nagpur? Residents Report Bright Streaks of Light and Vibrations Across Khapa, Parseoni and...",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQejVTZ2dabGVEWnBXMU5nXzBVNTVYWTd6X2w3aFlOcDNBd3k1RmYtcnhqdHJkYXdQdHVyd1h6b1VLNEdFb3puVXhqMnBrMGNLaGpUYm5WN1NtV3VxSFR1YWJMZUtWS3BlMDNtN2VFSE11S0Rvcm9hSGRBSEpyUHJuTGdLSG1wanpIOWRROGFpR05uSkdNUk5NeGVhMnRDWVI3aXNKU3hhTVQ2VDRSYUNyU2U5LXJ0Q0pZekZlUTJlcGdwdDlfRnlweXQ2cGJOVmhZTFQ2Y3AzaENaSFZVS2h5UWIxd0twQVJlSFktRXlR0gHzAUFVX3lxTFBOQ3VIUF9mOHVNVjA5aDJEYjRfZ0NoZXhxMFg4Zk9BR3N0STYyNVBuTkVka2d5U0R5SUlEU2dCTndTem1hODdPWWdjem1EWmlDNHN0cUhTdzZaZTd2M01ZaDBLNnlSQkRzV0lFb2Y3TlJncUxfZ2ZwWGF3dktyaThUaVdwZjUtcTlkZnVWV3dkWnd0RTZ4SXpYaEhWZTFlb2xJRkhWd2l1YWR5YV9KNXNvM3FseXVzeU9RbWduVE1vUnB6eDU0V1pvazJUdW5uN09SZ3JpVXZsdElfN21tcXZISi1FaUpvaFAwTXZqUWtvY0dvRQ?oc=5"
         }
       ],
       "checks": {
